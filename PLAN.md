@@ -166,3 +166,7 @@ Usuario aprueba diagnóstico NSR03, no red. [NSR03.0 contrato](protocols/NSR03.0
 
 ## NSR04.2 — contrato congelado (28/11/2026)
 [Preregistro](protocols/NSR04.2.md): 64 mundos desarrollo y 128 evaluación por condición, cuatro condiciones y 1536 feedback+12 probes; semillas separadas y bloqueo procedimental. Ajuste acotado de tres multiplicadores (729 triples), interpolaciones con controles y certificado dual de desarrollo <=.002, no solver general ni óptimo poblacional afirmado. Gates funcionales/valor incremental ambos q y comparadores MIX-FIX/CONF, costo <=3x estado lógico/10x tiempo prospectivo (si medible), IC descriptivos por mundo. Presupuesto300s total, unidades <=45s, 0 CI/pago/red. Próxima unidad: código integrado, fixtures y preflight nuevo antes de datos; congelar política antes de evaluación. STOP anteriores preservados.
+
+
+## NSR04.2a — instrumento integrado PASS (28/11/2026)
+[Informe](evidence/NSR04.2a_result.md), [preflight](evidence/NSR04.2_preflight.json), [fixture](evidence/NSR04.2a_fixture.json): 143/143 y vector6/6, 32361 comparaciones, etiquetas independientes en4608 encuentros, cuatro calendarios sintéticos y selector con certificado. 2236ms de cálculo acumulado. GO NSR04.2b: driver de condición y guardias, desarrollo único por condición, ajustar solo scores, guardar y verificar política de ambos q antes de evaluación. No semillas desarrollo/evaluación abiertas, no red/CI/pago/reservas.
