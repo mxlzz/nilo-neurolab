@@ -162,3 +162,7 @@ Usuario aprueba diagnóstico NSR03, no red. [NSR03.0 contrato](protocols/NSR03.0
 
 ## NSR04.1 — fixture técnico PASS (28/11/2026)
 [Preregistro](protocols/NSR04.1.md), [resultado](evidence/NSR04.1_result.md): 2720 casos, 34636800 trayectorias ponderadas, 135848 comparaciones, max error5.62e-14; 4 calendarios sintéticos, ventana máxima10, certificados LP y caso infactible correctos. 654B lógicos, ~149..155ms por calendario sintético (no coste aislado ni RAM). GO NSR04.2: contrato de cohorte desarrollo/evaluación separadas, solver existente y presupuesto antes de semillas; no ejecutar sin prereg/preflight. Sin red, CI ni reservas, STOP anteriores preservados.
+
+
+## NSR04.2 — contrato congelado (28/11/2026)
+[Preregistro](protocols/NSR04.2.md): 64 mundos desarrollo y 128 evaluación por condición, cuatro condiciones y 1536 feedback+12 probes; semillas separadas y bloqueo procedimental. Ajuste acotado de tres multiplicadores (729 triples), interpolaciones con controles y certificado dual de desarrollo <=.002, no solver general ni óptimo poblacional afirmado. Gates funcionales/valor incremental ambos q y comparadores MIX-FIX/CONF, costo <=3x estado lógico/10x tiempo prospectivo (si medible), IC descriptivos por mundo. Presupuesto300s total, unidades <=45s, 0 CI/pago/red. Próxima unidad: código integrado, fixtures y preflight nuevo antes de datos; congelar política antes de evaluación. STOP anteriores preservados.
