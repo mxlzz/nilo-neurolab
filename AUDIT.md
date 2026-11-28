@@ -158,3 +158,7 @@ Contraejemplo informacional de un paso no cota global, mezcla convexa exacta en 
 
 ## NSR04.0 (autoverificación)
 Aprobación explícita de alcance diagnóstico. Derivación documental conserva información observada; L/J por hipótesis H no etiquetas; eventos T/F/V marginalizados y normalizados por evidencia sin restricciones; no requiere verdad latente ni futuro. LP restringido a selector LOCAL/FULL con acciones exógenas, ratio de expectativas no media de ratios ni techo de todas políticas. Factibilidad, calibración y costo pendientes; ventana máxima10 deducida, no fixture ejecutado todavía. Control mezcla informado por datos históricos abiertos (no confirmación), política de confianza congelada; no atribuir decisiones a consolidación o aprendizaje neuronal. Próxima unidad técnica no necesita aprobación adicional, no cohorte hasta preregistro/fixtures. Autoverificación, no auditor independiente.
+
+
+## NSR04.1 cierre (autoverificación)
+Forward restringido y enumeración explícita coinciden en 2720 casos y calendario completo; denominador no restringido, marginal FULL y g0, probes aislados. Ventana10 válida solo calendario fijo, no memoria completa del aprendizaje: requiere snapshots. Certificados LP sintéticos no implican factibilidad real ni solver implementado. Tiempo agregado incluye checks, costo lógico excluye objetos/temporales; 512 calendarios podrían superar60s, dimensionar y dividir unidades antes de datos, no ajustar tras resultados. No auditor independiente, no nueva cohorte, STOP anteriores/gates/reservas intactos. GO contrato NSR04.2.
