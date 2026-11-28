@@ -113,3 +113,6 @@
 
 
 - 28/11 revisión documental NSR03 (e62f151): origen local/común ambiguo incluso con H conocida, revisión de causas latentes/incertidumbre/decisión restringida y observación activa. Interpolación retrospectiva de agregados: intervalo lambda [.06199,.12510] q.10 vs [.93107,1] q.25, sin cohorte ni cambio de gate. NSR04 diagnóstico propuesto pendiente aprobación, no partición variable, red, CI, semillas ni gasto. Usuario solicita botón Continúa cuando no se requiera intervención; se registra regla de interfaz sin alterar autorizaciones.
+
+
+- 28/11 usuario aprueba NSR04 diagnóstico. NSR04.0 contrato480f50b releído: derivación de masas P(E,y|historial) por ventana (L,t], transición restringida y marginalización H; referencia de riesgo LP entre acciones LOCAL/FULL, sin intervención en aprendizaje. Métrica poblacional ratio de expectativas nueva, no redefinir NSR03.1. MIX-FIX .1/1 informado por agregados abiertos y CONF .75 fijados, sin selección futura sobre evaluación. GO técnico NSR04.1 (fixtures antes de cohorte); 0 experimentos, código de modelos, semillas, CI, pago o red. No auditor independiente.
