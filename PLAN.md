@@ -150,3 +150,7 @@ Usuario aprueba diagnóstico NSR03, no red. [NSR03.0 contrato](protocols/NSR03.0
 
 ## NSR03.1 — adquisición de relaciones y límite de revisión selectiva
 [Preregistro](protocols/NSR03.1.md), [resultado](evidence/NSR03.1_result.md). PCG32 preflight143/143; posterior factorizado exacto, 128 mundos/condición, 1536 experiencias y12 probes. Identificación final 100%/85.16% (g.03/q.10/.25), transferencia +32.26/+2.15pp, falsa propagación pérdida23.98/1.70pp. Gate funcional primario FAIL por falsa propagación con q.10; STOP etapa partición variable. FACT32 conducta idéntica, gate compacto global FAIL por empate numérico g0/q.10/384 (pérdida MAP4.17pp); no tuning ni nueva corrida. Próxima unidad documental: incertidumbre sobre origen del cambio, objetivo de decisión y alternativas robustas; nueva pregunta o cambio de contrato requiere aprobación. H cerrada parcial y campañas anteriores STOP.
+
+
+## NSR03 revisión de decisión — 28/11/2026
+[Revisión](evidence/NSR03_DECISION_REVIEW_20261128.md): ambigüedad de evento aun con H conocida, objetivo simétrico distinto de protección condicional. Mezcla teórica LOCAL/FULL retrospectiva lambda=.1: +3.23pp transferencia/-2.40pp protección q.10, no solución simultánea q.25 con lambda fija; no nuevo resultado, STOP NSR03 intacto. NSR04 propuesto: separar inferencia de aplicación prospectiva dependiente de riesgo, referencia restringida y control mezcla, sin tuning ni red. Pendiente aprobación explícita de nueva pregunta; primera unidad documental, no ejecución.
