@@ -116,3 +116,6 @@
 
 
 - 28/11 usuario aprueba NSR04 diagnóstico. NSR04.0 contrato480f50b releído: derivación de masas P(E,y|historial) por ventana (L,t], transición restringida y marginalización H; referencia de riesgo LP entre acciones LOCAL/FULL, sin intervención en aprendizaje. Métrica poblacional ratio de expectativas nueva, no redefinir NSR03.1. MIX-FIX .1/1 informado por agregados abiertos y CONF .75 fijados, sin selección futura sobre evaluación. GO técnico NSR04.1 (fixtures antes de cohorte); 0 experimentos, código de modelos, semillas, CI, pago o red. No auditor independiente.
+
+
+- 28/11 NSR04.1 prereg59b61d7, código be9d78a, salida a469f7a, informe b0e1b49; PASS técnico 2720 casos/34636800 términos/135848 comparaciones, error5.62e-14, 13823ms. Cuatro calendarios sintéticos, ventana max[2,10,10,10], 6192 decisiones de fixture, certificados LP brecha max6.94e-18 y caso infactible correcto. 654B mínimos lógicos, tiempo orientativo149..155ms/calendario, no RAM. GO a contrato NSR04.2, no cohortes, semillas, red, CI, pago. Auditoría propia.
