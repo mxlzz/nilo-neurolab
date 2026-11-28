@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_NSR04_1_fixture_PASS",
+  "status": "N_NSR04_2_contract_frozen",
   "stage": "N_selective_revision_diagnostic",
-  "current_task": "NSR04.1_closed_technical_GO",
-  "next_action": "NSR04.2: preregistrar contrato de cohorte desarrollo y evaluación separadas (tamaños, semillas nuevas bloqueadas, costo total y por unidad, criterio factibilidad/calibración, solver LP existente o dual certificado, manejo de empates, congelación antes de evaluación). Mantener criterios NSR04.0, MIX-FIX/CONF/FULL/LOCAL, ratio primario y mundo pareado. No abrir datos sin contrato y preflight PCG32; no red/CI ni reservas. STOP NSR03/E09/NR01/NX01 y H parcial.",
-  "scientific_next": "NSR04.2_development_evaluation_contract",
+  "current_task": "NSR04.2_contract_closed_no_data",
+  "next_action": "NSR04.2a: implementar harness integrado reutilizando FULL/LOCAL, forward restringido y PCG32; fixtures paridad flags NSR03.1, selector/mezcla/interpolación/certificado, ring y feedback; ejecutar y guardar preflight49000..51047 antes de abrir desarrollo. Presupuesto contrato300s total, fixtures<=30s y preflight<=10s. No abrir evaluación36000..36127 hasta política congelada y verificada. No red/CI/pago/reservas; STOP anteriores.",
+  "scientific_next": "NSR04.2a_integration_fixture_preflight",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -31,16 +31,16 @@
     "26000..26019"
   ],
   "blockers": [
-    "NSR04 posterior de eventos y LP validados en fixtures; factibilidad y valor incremental en cohortes no establecidos.",
-    "Costo 654B lógico, 149..155ms calendario sintético; presupuesto y solver de cohorte pendientes, no extrapolar memoria física.",
-    "NSR03 STOP y ninguna arquitectura neuronal autorizada."
+    "NSR04.2 diseño congelado, falta harness integrado y preflight; ninguna cohorte abierta.",
+    "Factibilidad, ventaja incremental y costo real desconocidos; rejilla finita puede quedar inconclusa.",
+    "NSR03 STOP, H parcial y ninguna arquitectura neuronal autorizada."
   ],
-  "future_execution_dependency": "Contrato NSR04.2 y preflight antes de nuevos datos; congelar política de desarrollo antes de evaluación. Red exige aprobación específica.",
+  "future_execution_dependency": "Fixtures integrados y preflight PASS antes de desarrollo; certificado y política congelada antes de evaluación; no red sin autorización específica.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "8f3b89f18a2abb8bfd59c4d9b01a50a315c9315e",
+  "last_confirmed_non_state_write": "3d07d07ede38693e7f0a7af744dbeced3821c596",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -157,7 +157,8 @@
     "protocols/NSR04.1.md",
     "experiments/nsr04_1_fixture.js",
     "evidence/NSR04.1_fixture.json",
-    "evidence/NSR04.1_result.md"
+    "evidence/NSR04.1_result.md",
+    "protocols/NSR04.2.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -695,7 +696,7 @@
       }
     },
     "nsr04": {
-      "status": "NSR04.1_technical_PASS",
+      "status": "NSR04.2_contract_frozen",
       "candidate": "risk_conditioned_transfer_readout",
       "reference": "restricted_selector_population_ratio",
       "event_posterior": "fixture_validated",
@@ -728,6 +729,34 @@
           155
         ],
         "seeded_runs": 0,
+        "neuronal_runs": 0,
+        "ci_jobs": 0
+      },
+      "nsr04_2": {
+        "status": "contract_frozen_no_data",
+        "development_seed_range": [
+          35000,
+          35063
+        ],
+        "evaluation_seed_range": [
+          36000,
+          36127
+        ],
+        "preflight_seed_range": [
+          49000,
+          51047
+        ],
+        "conditions": 4,
+        "development_worlds_per_condition": 64,
+        "evaluation_worlds_per_condition": 128,
+        "feedback_per_world": 1536,
+        "probes_per_world": 12,
+        "grid_triples": 729,
+        "dual_gap_max": 0.002,
+        "budget_total_seconds": 300,
+        "spent_calculation_seconds": 0,
+        "development_opened": false,
+        "evaluation_opened": false,
         "neuronal_runs": 0,
         "ci_jobs": 0
       }
