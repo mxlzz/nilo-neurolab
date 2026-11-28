@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_NSR03_1_STOP_selective_revision",
+  "status": "N_NSR04_scope_approval_required",
   "stage": "N_selective_revision_diagnostic",
-  "current_task": "NSR03.1_closed_functional_FAIL",
-  "next_action": "Revisión exclusivamente documental: analizar falsa propagación bajo incertidumbre de origen y objetivo simétrico, alternativas existentes de inferencia y decisión robusta/costes, sin modificar métricas ni reejecutar NSR03.1. No abrir partición variable ni red; nueva pregunta discriminante/cambio de contrato requiere aprobación explícita. H cerrada parcial; E09/NR01/NX01 STOP.",
-  "scientific_next": "NSR03_selective_revision_tradeoff_documentary_review",
+  "current_task": "NSR03_decision_review_closed",
+  "next_action": "Esperar aprobación explícita de nueva pregunta NSR04: decisión de transferencia bajo incertidumbre y protección, separada de actualización de creencias. Si aprobada, primera unidad documental: identificabilidad, referencia de riesgo restringido, controles fuertes/mezcla fijada ex ante y presupuesto; no ejecutar nueva cohorte ni red sin contrato. NSR03/E09/NR01/NX01 STOP, H cerrada parcial.",
+  "scientific_next": "NSR04_selective_application_risk_diagnostic_proposed",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -31,16 +31,16 @@
     "26000..26019"
   ],
   "blockers": [
-    "NSR03.1 identificación y transferencia positivas, gate funcional primario FAIL por pérdida23.98pp en falsa propagación q.10; STOP partición variable.",
-    "FACT32 conducta idéntica pero gate compacto FAIL por caída MAP4.17pp en empate nulo g0/q.10/384; no ajuste.",
-    "NSR01 evidencia empírica limitada por PRNG; STOP anteriores y reservas intactos."
+    "NSR03.1 STOP funcional por falsa propagación q.10; no reabrir partición variable.",
+    "Ambigüedad instantánea de origen aun con H conocida; mezcla retrospectiva no valida nueva política ni ambas condiciones.",
+    "NSR04 nueva pregunta pendiente aprobación; referencia de decisión restringida no derivada todavía."
   ],
-  "future_execution_dependency": "Solo revisión documental; nuevo contrato experimental requiere aprobación específica.",
+  "future_execution_dependency": "Aprobación explícita de alcance NSR04; después contrato documental, ninguna red autorizada.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "53de930a1845f0c9802f78a58113a603735979aa",
+  "last_confirmed_non_state_write": "4dd6913f86bd1286e477f57bc0a8f107fde4534b",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -151,7 +151,8 @@
     "evidence/NSR03.1_q10_g3.json",
     "evidence/NSR03.1_q25_g0.json",
     "evidence/NSR03.1_q25_g3.json",
-    "evidence/NSR03.1_result.md"
+    "evidence/NSR03.1_result.md",
+    "evidence/NSR03_DECISION_REVIEW_20261128.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -170,7 +171,7 @@
     "simulation": "documentary_pass",
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-11-28",
   "input_preflight": {
     "drive_exe_gen_data_sha256": "exact_match",
     "cd_archive": "verified_exact_in_windows",
@@ -504,7 +505,7 @@
     }
   },
   "n_orientation": {
-    "status": "NSR03_diagnostic_STOP_documentary_review",
+    "status": "NSR04_proposed_approval_pending",
     "candidate": "selective_revision_retention_recurrent_contexts",
     "delay": "immediate_initially_delayed_credit_separate_extension",
     "baseline_first": true,
@@ -671,7 +672,28 @@
         "compact_behavior_loss": 0,
         "neuronal_runs": 0,
         "ci_jobs": 0
+      },
+      "decision_review": {
+        "status": "documentary_closed",
+        "mixture_lambda_ranges": [
+          [
+            0.06199283239566802,
+            0.1250979093796788
+          ],
+          [
+            0.9310739732681843,
+            1
+          ]
+        ],
+        "retrospective_only": true,
+        "rerun": false
       }
+    },
+    "nsr04": {
+      "status": "proposed_approval_pending",
+      "candidate": "risk_conditioned_transfer_readout",
+      "neuronal_runs": 0,
+      "ci_jobs": 0
     }
   }
 }
