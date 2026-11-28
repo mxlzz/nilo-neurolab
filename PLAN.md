@@ -154,3 +154,7 @@ Usuario aprueba diagnóstico NSR03, no red. [NSR03.0 contrato](protocols/NSR03.0
 
 ## NSR03 revisión de decisión — 28/11/2026
 [Revisión](evidence/NSR03_DECISION_REVIEW_20261128.md): ambigüedad de evento aun con H conocida, objetivo simétrico distinto de protección condicional. Mezcla teórica LOCAL/FULL retrospectiva lambda=.1: +3.23pp transferencia/-2.40pp protección q.10, no solución simultánea q.25 con lambda fija; no nuevo resultado, STOP NSR03 intacto. NSR04 propuesto: separar inferencia de aplicación prospectiva dependiente de riesgo, referencia restringida y control mezcla, sin tuning ni red. Pendiente aprobación explícita de nueva pregunta; primera unidad documental, no ejecución.
+
+
+## NSR04 aprobado — 28/11/2026
+[Contrato documental NSR04.0](protocols/NSR04.0.md): posterior conjunto evento/contingencia mediante forward restringido en ventana acotada; decisión entre LOCAL/FULL por riesgo, referencia LP de objetivo poblacional por encuentro (no techo de medias por mundo NSR03.1). MIX-FIX congelado informado por datos antiguos, CONF fijo y referencia RISK; sin afirmar factibilidad ni costo. GO técnico NSR04.1: preregistrar y comprobar fixtures independientes de trayectorias/normalización/ventana y LP antes de nueva cohorte. No reabrir NSR03 ni red, CI, reservas; diagnóstico aprobado.
