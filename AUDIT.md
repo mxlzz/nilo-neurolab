@@ -162,3 +162,7 @@ Aprobación explícita de alcance diagnóstico. Derivación documental conserva 
 
 ## NSR04.1 cierre (autoverificación)
 Forward restringido y enumeración explícita coinciden en 2720 casos y calendario completo; denominador no restringido, marginal FULL y g0, probes aislados. Ventana10 válida solo calendario fijo, no memoria completa del aprendizaje: requiere snapshots. Certificados LP sintéticos no implican factibilidad real ni solver implementado. Tiempo agregado incluye checks, costo lógico excluye objetos/temporales; 512 calendarios podrían superar60s, dimensionar y dividir unidades antes de datos, no ajustar tras resultados. No auditor independiente, no nueva cohorte, STOP anteriores/gates/reservas intactos. GO contrato NSR04.2.
+
+
+## NSR04.2 contrato (autoverificación)
+Congelado antes de datos: n64/128 por condición, evaluación separada y política persistida antes de abrir; semillas públicas no blindaje criptográfico. Semianchos orientativos del contraste histórico FULL-LOCAL, no potencia de RISK. Rejilla finita y cota dual empírica: falta certificado no implica infactibilidad; no ampliar rejilla ni n tras resultados. Ajuste sobre posterior de eventos, etiquetas de verdad solo evaluación. Regla de valor incremental exigida frente a ambos controles en ambos q, coste definido prospectivamente; no igualdad de recursos ni prueba neuronal. Riesgo de costo y margen estrecho, diagnóstico puede quedar inconcluso. Auditoría propia; sin ejecución nueva.
