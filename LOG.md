@@ -119,3 +119,6 @@
 
 
 - 28/11 NSR04.1 prereg59b61d7, código be9d78a, salida a469f7a, informe b0e1b49; PASS técnico 2720 casos/34636800 términos/135848 comparaciones, error5.62e-14, 13823ms. Cuatro calendarios sintéticos, ventana max[2,10,10,10], 6192 decisiones de fixture, certificados LP brecha max6.94e-18 y caso infactible correcto. 654B mínimos lógicos, tiempo orientativo149..155ms/calendario, no RAM. GO a contrato NSR04.2, no cohortes, semillas, red, CI, pago. Auditoría propia.
+
+
+- 28/11 NSR04.2 contrato 8c4e2cc releído: desarrollo35000..35063, evaluación36000..36127, preflight49000..51047, cuatro condiciones, máximo1536 feedback+12 probes. Precisión de diseño desde datos abiertos NSR03.1 (no ajuste adicional), rejilla729 mu y mezcla convexa, gap<=.002, gates de función/valor/costo explícitos. 300s cap total, lotes acotados. No nueva cohorte/código de modelos/semillas/CI/pago; próxima integración y preflight.
