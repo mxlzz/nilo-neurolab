@@ -122,3 +122,6 @@
 
 
 - 28/11 NSR04.2 contrato 8c4e2cc releído: desarrollo35000..35063, evaluación36000..36127, preflight49000..51047, cuatro condiciones, máximo1536 feedback+12 probes. Precisión de diseño desde datos abiertos NSR03.1 (no ajuste adicional), rejilla729 mu y mezcla convexa, gap<=.002, gates de función/valor/costo explícitos. 300s cap total, lotes acotados. No nueva cohorte/código de modelos/semillas/CI/pago; próxima integración y preflight.
+
+
+- 28/11 NSR04.2a módulos c67603c/e8eb40f/ed167d5/7b2c22a/55cfc20, preflight7056af5 (143/143, maxz3.227512,1564ms), fixture63a9762 (32361 comparaciones, error3.47e-18,672ms), informe c7ebcba. PASS técnico, 729 triples y gap fixture .001, caso infactible correcto; 2236ms acumulados. No cohortes abiertas. Próxima NSR04.2b driver y desarrollo por condición; evaluación sigue bloqueada.
