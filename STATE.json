@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_NSR04_0_documentary_GO",
+  "status": "N_NSR04_1_fixture_PASS",
   "stage": "N_selective_revision_diagnostic",
-  "current_task": "NSR04.0_closed_reference_derived",
-  "next_action": "NSR04.1: preregistrar fixture técnico independiente de forward restringido sobre trayectorias de pareja (T/F/V e y), comparación con FULL, g0, ventana máxima y costos; fixture LP conocido, primal/dual y empates. <=60s cálculo, sin nuevas semillas experimentales/CI/red. Si PASS, contrato de desarrollo y evaluación nueva antes de datos, preflight PCG32 y reservas antiguas intactas. No afirmar factibilidad ni reabrir NSR03; H cerrada parcial; E09/NR01/NX01 STOP.",
-  "scientific_next": "NSR04.1_event_posterior_and_lp_fixture",
+  "current_task": "NSR04.1_closed_technical_GO",
+  "next_action": "NSR04.2: preregistrar contrato de cohorte desarrollo y evaluación separadas (tamaños, semillas nuevas bloqueadas, costo total y por unidad, criterio factibilidad/calibración, solver LP existente o dual certificado, manejo de empates, congelación antes de evaluación). Mantener criterios NSR04.0, MIX-FIX/CONF/FULL/LOCAL, ratio primario y mundo pareado. No abrir datos sin contrato y preflight PCG32; no red/CI ni reservas. STOP NSR03/E09/NR01/NX01 y H parcial.",
+  "scientific_next": "NSR04.2_development_evaluation_contract",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -31,16 +31,16 @@
     "26000..26019"
   ],
   "blockers": [
-    "NSR04 referencia derivada documentalmente; falta validación instrumental de posterior de eventos y LP, factibilidad y costo no establecidos.",
-    "NSR03.1 STOP funcional, no reabrir partición variable ni alterar gates.",
-    "No arquitectura neuronal autorizada."
+    "NSR04 posterior de eventos y LP validados en fixtures; factibilidad y valor incremental en cohortes no establecidos.",
+    "Costo 654B lógico, 149..155ms calendario sintético; presupuesto y solver de cohorte pendientes, no extrapolar memoria física.",
+    "NSR03 STOP y ninguna arquitectura neuronal autorizada."
   ],
-  "future_execution_dependency": "Diagnóstico NSR04 aprobado; fixture NSR04.1 antes de contrato y preflight de nueva cohorte. Red requiere aprobación específica.",
+  "future_execution_dependency": "Contrato NSR04.2 y preflight antes de nuevos datos; congelar política de desarrollo antes de evaluación. Red exige aprobación específica.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "e539bf72f28a7ccb98911cf57f2d1975fadf5129",
+  "last_confirmed_non_state_write": "8f3b89f18a2abb8bfd59c4d9b01a50a315c9315e",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -153,7 +153,11 @@
     "evidence/NSR03.1_q25_g3.json",
     "evidence/NSR03.1_result.md",
     "evidence/NSR03_DECISION_REVIEW_20261128.md",
-    "protocols/NSR04.0.md"
+    "protocols/NSR04.0.md",
+    "protocols/NSR04.1.md",
+    "experiments/nsr04_1_fixture.js",
+    "evidence/NSR04.1_fixture.json",
+    "evidence/NSR04.1_result.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -691,10 +695,10 @@
       }
     },
     "nsr04": {
-      "status": "NSR04.0_documentary_GO",
+      "status": "NSR04.1_technical_PASS",
       "candidate": "risk_conditioned_transfer_readout",
       "reference": "restricted_selector_population_ratio",
-      "event_posterior": "derived_unverified",
+      "event_posterior": "fixture_validated",
       "window_max_deduced": 10,
       "mix_fix": [
         0.1,
@@ -703,7 +707,30 @@
       "conf_threshold": 0.75,
       "seeded_runs": 0,
       "neuronal_runs": 0,
-      "ci_jobs": 0
+      "ci_jobs": 0,
+      "nsr04_1": {
+        "status": "PASS",
+        "cases": 2720,
+        "trajectory_terms": 34636800,
+        "checks": 135848,
+        "max_error": 5.617728504603292e-14,
+        "elapsed_ms": 13823,
+        "max_window": [
+          2,
+          10,
+          10,
+          10
+        ],
+        "logical_bytes": 654,
+        "lp_max_gap": 6.938893903907228e-18,
+        "calendar_ms_range": [
+          149,
+          155
+        ],
+        "seeded_runs": 0,
+        "neuronal_runs": 0,
+        "ci_jobs": 0
+      }
     }
   }
 }
