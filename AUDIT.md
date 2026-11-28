@@ -166,3 +166,7 @@ Forward restringido y enumeración explícita coinciden en 2720 casos y calendar
 
 ## NSR04.2 contrato (autoverificación)
 Congelado antes de datos: n64/128 por condición, evaluación separada y política persistida antes de abrir; semillas públicas no blindaje criptográfico. Semianchos orientativos del contraste histórico FULL-LOCAL, no potencia de RISK. Rejilla finita y cota dual empírica: falta certificado no implica infactibilidad; no ampliar rejilla ni n tras resultados. Ajuste sobre posterior de eventos, etiquetas de verdad solo evaluación. Regla de valor incremental exigida frente a ambos controles en ambos q, coste definido prospectivamente; no igualdad de recursos ni prueba neuronal. Riesgo de costo y margen estrecho, diagnóstico puede quedar inconcluso. Auditoría propia; sin ejecución nueva.
+
+
+## NSR04.2a cierre (autoverificación)
+Preflight nuevo y algoritmo PCG sin cambios de dominio, forward extraído de fixture validado; comparación independiente de flags y calendario, feedback reconstruible y API observada, no aislamiento de proceso. Fit recibe scores/masas, verdad transitoria separada solo para métricas una vez congelada elección. Fixture certificado no factibilidad real. Date.now grueso, costo/eficiencia pendientes; 2.236s contabilizados; driver y agregación/IC pendientes antes de datos. GO desarrollo acotado, evaluación bloqueada; no auditor independiente ni semillas desarrollo/evaluación, no red/CI/pago.
