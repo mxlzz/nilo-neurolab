@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_NSR04_scope_approval_required",
+  "status": "N_NSR04_0_documentary_GO",
   "stage": "N_selective_revision_diagnostic",
-  "current_task": "NSR03_decision_review_closed",
-  "next_action": "Esperar aprobación explícita de nueva pregunta NSR04: decisión de transferencia bajo incertidumbre y protección, separada de actualización de creencias. Si aprobada, primera unidad documental: identificabilidad, referencia de riesgo restringido, controles fuertes/mezcla fijada ex ante y presupuesto; no ejecutar nueva cohorte ni red sin contrato. NSR03/E09/NR01/NX01 STOP, H cerrada parcial.",
-  "scientific_next": "NSR04_selective_application_risk_diagnostic_proposed",
+  "current_task": "NSR04.0_closed_reference_derived",
+  "next_action": "NSR04.1: preregistrar fixture técnico independiente de forward restringido sobre trayectorias de pareja (T/F/V e y), comparación con FULL, g0, ventana máxima y costos; fixture LP conocido, primal/dual y empates. <=60s cálculo, sin nuevas semillas experimentales/CI/red. Si PASS, contrato de desarrollo y evaluación nueva antes de datos, preflight PCG32 y reservas antiguas intactas. No afirmar factibilidad ni reabrir NSR03; H cerrada parcial; E09/NR01/NX01 STOP.",
+  "scientific_next": "NSR04.1_event_posterior_and_lp_fixture",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -31,16 +31,16 @@
     "26000..26019"
   ],
   "blockers": [
-    "NSR03.1 STOP funcional por falsa propagación q.10; no reabrir partición variable.",
-    "Ambigüedad instantánea de origen aun con H conocida; mezcla retrospectiva no valida nueva política ni ambas condiciones.",
-    "NSR04 nueva pregunta pendiente aprobación; referencia de decisión restringida no derivada todavía."
+    "NSR04 referencia derivada documentalmente; falta validación instrumental de posterior de eventos y LP, factibilidad y costo no establecidos.",
+    "NSR03.1 STOP funcional, no reabrir partición variable ni alterar gates.",
+    "No arquitectura neuronal autorizada."
   ],
-  "future_execution_dependency": "Aprobación explícita de alcance NSR04; después contrato documental, ninguna red autorizada.",
+  "future_execution_dependency": "Diagnóstico NSR04 aprobado; fixture NSR04.1 antes de contrato y preflight de nueva cohorte. Red requiere aprobación específica.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "4dd6913f86bd1286e477f57bc0a8f107fde4534b",
+  "last_confirmed_non_state_write": "e539bf72f28a7ccb98911cf57f2d1975fadf5129",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -152,7 +152,8 @@
     "evidence/NSR03.1_q25_g0.json",
     "evidence/NSR03.1_q25_g3.json",
     "evidence/NSR03.1_result.md",
-    "evidence/NSR03_DECISION_REVIEW_20261128.md"
+    "evidence/NSR03_DECISION_REVIEW_20261128.md",
+    "protocols/NSR04.0.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -505,13 +506,13 @@
     }
   },
   "n_orientation": {
-    "status": "NSR04_proposed_approval_pending",
+    "status": "NSR04_diagnostic_approved",
     "candidate": "selective_revision_retention_recurrent_contexts",
     "delay": "immediate_initially_delayed_credit_separate_extension",
     "baseline_first": true,
     "experiments_authorized": false,
     "old_reservations_untouched": true,
-    "diagnostic_authorized": false,
+    "diagnostic_authorized": true,
     "nsr00": {
       "status": "STOP_exact_tabular_ceiling",
       "partial_sequences": 3584,
@@ -690,8 +691,17 @@
       }
     },
     "nsr04": {
-      "status": "proposed_approval_pending",
+      "status": "NSR04.0_documentary_GO",
       "candidate": "risk_conditioned_transfer_readout",
+      "reference": "restricted_selector_population_ratio",
+      "event_posterior": "derived_unverified",
+      "window_max_deduced": 10,
+      "mix_fix": [
+        0.1,
+        1
+      ],
+      "conf_threshold": 0.75,
+      "seeded_runs": 0,
       "neuronal_runs": 0,
       "ci_jobs": 0
     }
