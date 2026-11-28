@@ -158,3 +158,7 @@ Usuario aprueba diagnóstico NSR03, no red. [NSR03.0 contrato](protocols/NSR03.0
 
 ## NSR04 aprobado — 28/11/2026
 [Contrato documental NSR04.0](protocols/NSR04.0.md): posterior conjunto evento/contingencia mediante forward restringido en ventana acotada; decisión entre LOCAL/FULL por riesgo, referencia LP de objetivo poblacional por encuentro (no techo de medias por mundo NSR03.1). MIX-FIX congelado informado por datos antiguos, CONF fijo y referencia RISK; sin afirmar factibilidad ni costo. GO técnico NSR04.1: preregistrar y comprobar fixtures independientes de trayectorias/normalización/ventana y LP antes de nueva cohorte. No reabrir NSR03 ni red, CI, reservas; diagnóstico aprobado.
+
+
+## NSR04.1 — fixture técnico PASS (28/11/2026)
+[Preregistro](protocols/NSR04.1.md), [resultado](evidence/NSR04.1_result.md): 2720 casos, 34636800 trayectorias ponderadas, 135848 comparaciones, max error5.62e-14; 4 calendarios sintéticos, ventana máxima10, certificados LP y caso infactible correctos. 654B lógicos, ~149..155ms por calendario sintético (no coste aislado ni RAM). GO NSR04.2: contrato de cohorte desarrollo/evaluación separadas, solver existente y presupuesto antes de semillas; no ejecutar sin prereg/preflight. Sin red, CI ni reservas, STOP anteriores preservados.
