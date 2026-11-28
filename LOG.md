@@ -110,3 +110,6 @@
 
 
 - 26/11 NSR03.1 prereg be45fa6, RNG a7e0934/preflight c75d5e2 PASS143/143+6/6, código4e3a534. Lote34000..34127, cuatro condiciones, 3962880 decisiones/25784ms, 7056 fixture y 730 agregados recálculo exacto. Resultados 0dad858/8bc95de/e0997f8/a6719d5; informe9149823. MAP final100%/85.16% g.03; transferencia+32.26/+2.15pp; falsa propagación pérdida23.98/1.70pp. Primario FAIL, STOP ampliación, q.25 cumple descriptivamente. FACT32 conducta idéntica pero gate compacto FAIL por MAP de empate g0/q.10/384. 0 red/CI/originales/pago/reservas. Próximo análisis documental de origen de cambios y coste; no rescatar.
+
+
+- 28/11 revisión documental NSR03 (e62f151): origen local/común ambiguo incluso con H conocida, revisión de causas latentes/incertidumbre/decisión restringida y observación activa. Interpolación retrospectiva de agregados: intervalo lambda [.06199,.12510] q.10 vs [.93107,1] q.25, sin cohorte ni cambio de gate. NSR04 diagnóstico propuesto pendiente aprobación, no partición variable, red, CI, semillas ni gasto. Usuario solicita botón Continúa cuando no se requiera intervención; se registra regla de interfaz sin alterar autorizaciones.
