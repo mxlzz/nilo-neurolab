@@ -1,0 +1,136 @@
+{
+  "pass": true,
+  "checks": 32361,
+  "maxError": 3.469446951953614e-18,
+  "flagCounts": [
+    4608,
+    768,
+    436,
+    27,
+    62,
+    408
+  ],
+  "synthetic": [
+    {
+      "g": 0,
+      "q": 0.1,
+      "counts": [
+        1548,
+        12,
+        10,
+        0,
+        30,
+        62
+      ],
+      "checks": 3096,
+      "cost": {
+        "base_ms": 21,
+        "event_ms": 119,
+        "select_ms": 0,
+        "maxError": 3.3306690738754696e-16,
+        "maxWindow": 10
+      },
+      "checksum": "51d55643"
+    },
+    {
+      "g": 0,
+      "q": 0.25,
+      "counts": [
+        1548,
+        12,
+        10,
+        0,
+        30,
+        62
+      ],
+      "checks": 3096,
+      "cost": {
+        "base_ms": 22,
+        "event_ms": 113,
+        "select_ms": 0,
+        "maxError": 3.3306690738754696e-16,
+        "maxWindow": 10
+      },
+      "checksum": "83320d9b"
+    },
+    {
+      "g": 0.03,
+      "q": 0.1,
+      "counts": [
+        1548,
+        12,
+        10,
+        51,
+        23,
+        52
+      ],
+      "checks": 3096,
+      "cost": {
+        "base_ms": 23,
+        "event_ms": 113,
+        "select_ms": 4,
+        "maxError": 3.3306690738754696e-16,
+        "maxWindow": 10
+      },
+      "checksum": "2db03cfd"
+    },
+    {
+      "g": 0.03,
+      "q": 0.25,
+      "counts": [
+        1548,
+        12,
+        10,
+        51,
+        23,
+        52
+      ],
+      "checks": 3096,
+      "cost": {
+        "base_ms": 23,
+        "event_ms": 119,
+        "select_ms": 2,
+        "maxError": 3.3306690738754696e-16,
+        "maxWindow": 10
+      },
+      "checksum": "e45a8db5"
+    }
+  ],
+  "fit": {
+    "status": "CERTIFIED",
+    "best": {
+      "policy": {
+        "mu": [
+          0,
+          0,
+          0
+        ],
+        "control": 4,
+        "alpha": 0.4999999999999999,
+        "den": [
+          1,
+          1,
+          1
+        ]
+      },
+      "v": [
+        0.024999999999999998,
+        0.06,
+        -0.029999999999999995,
+        0
+      ]
+    },
+    "gap": 0.0010000000000000044,
+    "upper": 0.026000000000000002,
+    "triples": 729,
+    "candidates": 1409
+  },
+  "infeasible": {
+    "status": "INFEASIBLE_MAX_T",
+    "maxT": 0.015
+  },
+  "clock": "Date.now",
+  "elapsed_ms": 672,
+  "seeded_runs": 0,
+  "ci_jobs": 0
+}
