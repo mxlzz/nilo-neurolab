@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_NSR04_2a_instrument_PASS",
+  "status": "N_NSR04_2b_certified_frozen",
   "stage": "N_selective_revision_diagnostic",
-  "current_task": "NSR04.2a_closed_preflight_GO",
-  "next_action": "NSR04.2b: escribir y releer driver de condición con guardias fase/semillas, presupuestos, agregación ratio y mundo/IC, registro parcial. Ejecutar desarrollo35000..35063 una vez por condición (4), ajustar solo filas prospectivas g=.03, guardar resultados/candidatos/costo; ambas certificaciones obligatorias y política congelada verificada antes de evaluación36000..36127. Preflight y fixture PASS. 2.236s gastados de300s; no red/CI/pago/reservas.",
-  "scientific_next": "NSR04.2b_development_and_policy_freeze",
+  "current_task": "NSR04.2b_closed_development_frozen",
+  "next_action": "NSR04.2c: ejecutar evaluación congelada usando evidence/NSR04.2b_frozen_policy.json blob7f3268b137b51e59a17a85dfe251914e320f9535, verificar identidad de código y preflight. Ocho lotes fijos de64 mundos por condición (36000..36063 y36064..36127), <=25s por lote, cap restante255575ms; guardar/releer cada resultado, no cambiar política ni detener por rendimiento intermedio. Al cierre evaluar gates funcional/incremental ambos q y costos, IC por mundo. NSR03 STOP, H parcial, no red/CI/pago/reservas.",
+  "scientific_next": "NSR04.2c_frozen_evaluation",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -31,16 +31,16 @@
     "26000..26019"
   ],
   "blockers": [
-    "Instrumento integrado y preflight PASS; driver de condición, agregación/IC y guardias de fase pendientes antes de abrir desarrollo.",
-    "Factibilidad y ventaja RISK desconocidas; evaluación bloqueada hasta certificación de ambos q.",
-    "Date.now grueso, costo físico no medido; ninguna arquitectura neuronal autorizada."
+    "Política certificada en desarrollo, eficacia y valor incremental no demostrados; q.10 protección realizada falla margen y q.25 selector mu0 casi FULL.",
+    "Evaluación nueva pendiente; no ajuste después de freeze. Costos físicos y cobertura explícita de selección no medidos.",
+    "NSR03 STOP, H parcial, ninguna arquitectura neuronal autorizada."
   ],
-  "future_execution_dependency": "Driver persistido/verificado antes de abrir desarrollo; certificación y política congelada antes de evaluación. Red exige aprobación específica.",
+  "future_execution_dependency": "Freeze y código verificados antes de cada lote evaluación; no red sin autorización específica.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "90bda97db060480cf79df328c2f008faa860fc15",
+  "last_confirmed_non_state_write": "c874b02318850b7b905bb68fb186b5c3052b766e",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -166,7 +166,14 @@
     "experiments/nsr04_2a_fixture.js",
     "evidence/NSR04.2_preflight.json",
     "evidence/NSR04.2a_fixture.json",
-    "evidence/NSR04.2a_result.md"
+    "evidence/NSR04.2a_result.md",
+    "experiments/nsr04_driver.js",
+    "evidence/NSR04.2b_dev_q10_g0.json",
+    "evidence/NSR04.2b_dev_q10_g3.json",
+    "evidence/NSR04.2b_dev_q25_g0.json",
+    "evidence/NSR04.2b_dev_q25_g3.json",
+    "evidence/NSR04.2b_frozen_policy.json",
+    "evidence/NSR04.2b_result.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -185,7 +192,7 @@
     "simulation": "documentary_pass",
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-30",
   "input_preflight": {
     "drive_exe_gen_data_sha256": "exact_match",
     "cd_archive": "verified_exact_in_windows",
@@ -704,7 +711,7 @@
       }
     },
     "nsr04": {
-      "status": "NSR04.2a_instrument_PASS",
+      "status": "NSR04.2b_development_certified_frozen",
       "candidate": "risk_conditioned_transfer_readout",
       "reference": "restricted_selector_population_ratio",
       "event_posterior": "fixture_validated",
@@ -741,7 +748,7 @@
         "ci_jobs": 0
       },
       "nsr04_2": {
-        "status": "instrument_PASS_development_pending",
+        "status": "development_complete_policy_frozen",
         "development_seed_range": [
           35000,
           35063
@@ -762,8 +769,8 @@
         "grid_triples": 729,
         "dual_gap_max": 0.002,
         "budget_total_seconds": 300,
-        "spent_calculation_seconds": 2.236,
-        "development_opened": false,
+        "spent_calculation_seconds": 44.425,
+        "development_opened": true,
         "evaluation_opened": false,
         "neuronal_runs": 0,
         "ci_jobs": 0,
@@ -774,7 +781,28 @@
         "fixture_checks": 32361,
         "fixture_max_error": 3.469446951953614e-18,
         "fixture_max_window": 10,
-        "clock": "Date.now"
+        "clock": "Date.now",
+        "development_complete": true,
+        "development_encounters": 396288,
+        "development_worlds": 256,
+        "development_dual_gaps": [
+          0.00020859957598970066,
+          0
+        ],
+        "freeze_blob": "7f3268b137b51e59a17a85dfe251914e320f9535",
+        "freeze_commit": "490b93118edc52041d00bfac01c1fa60b4b9f5bc",
+        "evaluation_batch_plan": [
+          [
+            36000,
+            36063
+          ],
+          [
+            36064,
+            36127
+          ]
+        ],
+        "evaluation_batches_completed": [],
+        "recomputed_accuracy_checks": 132
       }
     }
   }
