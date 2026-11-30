@@ -1,0 +1,50 @@
+{
+  "pass": true,
+  "checks": 132,
+  "elapsed_ms": 103,
+  "oracle": {
+    "n": 896,
+    "correct": 874,
+    "expectedCorrect": 831.625,
+    "loss": 90.109133472793,
+    "terminals": 24
+  },
+  "op": {
+    "counts": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "edges": [
+      1,
+      2,
+      10,
+      11,
+      19,
+      20,
+      28,
+      29,
+      37,
+      38,
+      46,
+      47,
+      48,
+      55,
+      56,
+      57
+    ],
+    "pass": true
+  },
+  "code_blobs": [
+    "52b13db7f146a85c7c9a6aafdc23c9e9561378c1",
+    "96b9097014faa889ade1239d8af0a7ceb016f8a6",
+    "9240af6a3857888cb88217335baf447da058a4de",
+    "7f39f67b5db3585025b42b3fa903de81cc53e006"
+  ],
+  "preflight_blob": "e180b3d06bd31068bf1ca29d8f3f13530eba1fb4"
+}
