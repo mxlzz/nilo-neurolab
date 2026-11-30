@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_NTR00_closed_functional_PASS_complexity_STOP",
+  "status": "N_STOP_NTR01_1_causal_neural_contract_approval_required",
   "stage": "N_selective_revision_diagnostic",
-  "current_task": "NTR00.1_closed_integrated_screening",
-  "next_action": "Esperar aprobación de NTR01: revisar y diseñar pregunta discriminante de transformación de experiencias en representaciones persistentes cuando desaparecen registros literales, con intervención causal y controles de estadísticas de sufijos/gramática a igual información/presupuesto. Reutilizar alternativas existentes, verificar licencia/API/costo y justificar una unidad integrada antes de contrato experimental. No repetir NTR00 ni bajar cap post hoc, no abrir evaluación38000..38031, no red/CI/pago/reservas. H parcial, NSR/NR01/NX01/I3c STOP, G05/R-ACT-I3c/G09 abiertos.",
-  "scientific_next": "NTR01_persistent_representation_without_literal_history_proposed",
+  "current_task": "NTR01.0_closed_documentary_proposal",
+  "next_action": "Esperar aprobación explícita de NTR01.1 y excepción acotada para prueba neuronal de equivalencia funcional/causal pese a techo de tabla factorizada, según protocols/NTR01.0.md. Si aprobado, congelar contrato técnico (código, presupuesto, semillas nuevas, controles, gates, purga, selección dev, factibilidad runtime y persistencia) antes de datos; usar RNN estándar, no motor nuevo. Si no se aprueba, STOP documental por techo. No afirmar superioridad, no alterar puertas históricas ni reabrir NTR00/NSR/NR01/NX01/I3c; evaluación NTR00 y reservas intactas, H parcial, no CI/pago.",
+  "scientific_next": "NTR01.1_compositional_persistence_causal_neural_test_proposed",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -31,16 +31,16 @@
     "26000..26019"
   ],
   "blockers": [
-    "NTR00 hito descriptivo PASS mediante FIFO9 16KiB, STOP complejidad según contrato; no representación adquirida compacta ni red demostrada.",
-    "Nueva pregunta NTR01 requiere aprobación de alcance; no experimento/red autorizados.",
-    "Auditoría propia, estado lógico y tiempos agregados, no RAM física ni confirmación independiente."
+    "Tabla factorizada tiene techo1 bajo prior de composición compartido; gate histórico de superioridad no aplicable a prueba de realización causal sin excepción explícita.",
+    "NTR01.1 y prueba neuronal concreta requieren autorización; ejecución/PyTorch y persistencia de resultados no validadas.",
+    "No prueba de formación autónoma de ley ni retención R-ACT-I3c; auditoría propia."
   ],
-  "future_execution_dependency": "Aprobación de orientación NTR01 antes de diseño discriminante; contrato y red requieren aprobación específica.",
+  "future_execution_dependency": "Aprobación explícita de contrato y excepción acotada; preregistro técnico previo a cualquier modelo/dato.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "6e260fff598c6ef7c03ca45a708def18c12f9003",
+  "last_confirmed_non_state_write": "83f2301ba83275fcffbac371316d7bd61fd515a2",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -202,7 +202,8 @@
     "evidence/NTR00.1_dev_37012.json",
     "evidence/NTR00.1_summary.json",
     "evidence/NTR00.1_checkpoint_audit.json",
-    "evidence/NTR00.1_result.md"
+    "evidence/NTR00.1_result.md",
+    "protocols/NTR01.0.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -555,7 +556,7 @@
     }
   },
   "n_orientation": {
-    "status": "NTR00_closed_STOP_COMPLEXITY_NTR01_approval_pending",
+    "status": "NTR01_documentary_closed_causal_neural_approval_pending",
     "candidate": "learned_reusable_temporal_units_and_active_retention",
     "delay": "immediate_initially_delayed_credit_separate_extension",
     "baseline_first": true,
@@ -934,7 +935,31 @@
       "fifo4_retention": 0,
       "fifo16_retention": 1,
       "v9_16_retention": 0.328125,
-      "ntr01_approved": false
+      "ntr01_approved": true,
+      "ntr01": {
+        "status": "documentary_proposal_closed",
+        "protocol": "protocols/NTR01.0.md",
+        "next": "NTR01.1",
+        "diagnostic_authorized": false,
+        "neuronal_authorized": false,
+        "ceiling_exception_approved": false,
+        "proposed_dev": [
+          39000,
+          39007
+        ],
+        "proposed_eval": [
+          40000,
+          40015
+        ],
+        "proposed_preflight": [
+          58000,
+          60047
+        ],
+        "proposed_budget_seconds": 240,
+        "seeded_runs": 0,
+        "neuronal_runs": 0,
+        "ci_jobs": 0
+      }
     }
   }
 }
