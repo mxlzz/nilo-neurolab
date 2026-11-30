@@ -1,0 +1,11 @@
+{
+  "pass": false,
+  "error": "Error: fixture opportunities",
+  "elapsed_ms": 514,
+  "code_blobs": [
+    "3ac45e47efb5e3423b67bd6ad5bf26db03f6c775",
+    "96b9097014faa889ade1239d8af0a7ceb016f8a6",
+    "f9b993df8cae49fc54cfb9ddd6e5c7da5d17dec6",
+    "245ccd1801ff3fecc850ee495b952c9cb31aa79c"
+  ]
+}
