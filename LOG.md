@@ -143,3 +143,6 @@
 
 
 - 30/11 NTR00.1a aprobada, enmienda1c5a43a; RNG c890672/harness c04d158/fixture80c2682, modelos sin cambios. Preflight26b0f2b 601/601, maxz4.743887,594ms; fixture f53fac6 132 checks,103ms. Cuatro lotes094cac2/51a95e0/f8f41de/78889fb, 16 mundos×15 brazos, 74719ms; 75930ms acumulados. Resumen10012fe y auditoría e6d92fc (720 snapshots), informe cb7b5b2. FIFO9 16KiB cumple todos puntos100%, 4KiB pierde retorno completo; postB retiene576..610 vs0 ventanas A. STOP_COMPLEXITY sin evaluación/red/CI/pago/reservas. Propuesta NTR01 persistencia tras desaparición de registros, pendiente aprobación.
+
+
+- 30/11 NTR01 orientación aprobada. NTR01.0 fcd985e (blobdb489708): V9 ya acredita utilidad de agregados sin episodios, nueva pregunta composición funcional y causalidad neuronal tras purga y B. HVM licencia no identificada, FlexFringe GPL-3.0, jax_rtrl MIT; entorno detecta torch/jax sin flax/optax, no benchmark. Propuesta RNN tanh estándar con BPTT de consulta, controles factorizado/literal/recurrente fijo/MLP, ablaciones; tabla exacta satura por prior compartido. Solicitar excepción explícita de equivalencia causal, no superioridad; sin aprobación contrato/red ni cambio gates, 0 semillas/CI/pago.
