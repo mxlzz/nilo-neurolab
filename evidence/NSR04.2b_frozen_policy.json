@@ -1,0 +1,105 @@
+{
+  "stage": "NSR04.2b",
+  "date": "2026-11-30",
+  "status": "FROZEN",
+  "development_complete": true,
+  "development_seed_range": [
+    35000,
+    35063
+  ],
+  "evaluation_seed_range": [
+    36000,
+    36127
+  ],
+  "evaluation_batches": [
+    [
+      36000,
+      36063
+    ],
+    [
+      36064,
+      36127
+    ]
+  ],
+  "conditions": [
+    "q10_g0",
+    "q10_g3",
+    "q25_g0",
+    "q25_g3"
+  ],
+  "development_blobs": [
+    "6d31730336748a4b893497bb4d0caba63f7f8693",
+    "7d8aee722aad9fa711a28b6d08ecfb7a92e6bb5d",
+    "4d0fe7811a22f375569cd707ea0bcfd8d7663150",
+    "ef8536300e940cc156cc77f833317d0fdf7f97c4"
+  ],
+  "code_blobs": {
+    "events": "21e35be164b7cc22a79a095953a2303f9da6ea86",
+    "policy": "300952265ff6f87a34f5241ace5393cdcfebbab1",
+    "instrument": "1b2872dc1c7ae6531bd4f79c6487b813319edf79",
+    "rng": "161e92b03557c6b1f7092bd7de4fc20724bdaedb",
+    "driver": "22d6ee88fa6044d8278c18dd1d2d68464e416757"
+  },
+  "certificates": [
+    {
+      "q": 0.1,
+      "status": "CERTIFIED",
+      "policy": {
+        "mu": [
+          0.003,
+          0.03,
+          0
+        ],
+        "control": 1,
+        "alpha": 0.9345875644114889,
+        "den": [
+          0.031082503802849302,
+          0.013288956167594885,
+          0.006369212258439401
+        ]
+      },
+      "expected_gains": [
+        0.006964008402340017,
+        0.03473339305290153,
+        -0.03,
+        0.010167845623176035
+      ],
+      "dual_upper": 0.007172607978329718,
+      "gap": 0.00020859957598970066
+    },
+    {
+      "q": 0.25,
+      "status": "CERTIFIED",
+      "policy": {
+        "mu": [
+          0,
+          0,
+          0
+        ],
+        "control": 0,
+        "alpha": 1,
+        "den": [
+          0.030865027443320914,
+          0.01323688010602244,
+          0.006349287412049305
+        ]
+      },
+      "expected_gains": [
+        0.001969533811858424,
+        0.026277435312794965,
+        -0.020726360931092022,
+        0.0027305855763172554
+      ],
+      "dual_upper": 0.001969533811858424,
+      "gap": 0
+    }
+  ],
+  "null_policy": null,
+  "score_tie_tolerance": 1e-12,
+  "spent_ms": 44425,
+  "development_recompute": {
+    "checks": 132,
+    "max_error": 0
+  },
+  "no_evaluation_opened": true
+}
