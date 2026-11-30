@@ -137,3 +137,6 @@
 
 
 - 30/11 usuario confirma continuar considerando revisión de avance y prioridad de capacidades integradas. NTR00.0 documental0feb047 (blob710a0238) define familia, techo/aliasing, control IID, aristas reservadas y primer retorno sin feedback, propuesta cribado16 mundos/caps4/16KiB/120s. Orden9 y parser informado plausiblemente suficientes; no margen neuronal demostrado. No experimentos, semillas, red, CI ni pago. Pendiente aprobación de NTR00.1; auditoría propia. El 25% comunicado era estimación orientativa, no indicador validado.
+
+
+- 30/11 NTR00.1 aprobado; contrato d61af3a, RNG518f2dd/modelos b8a3280/harness4b0670d/fixture30310c2. Preflight+fixture a7f5e02: pass=false, Error fixture opportunities, 514ms. Diagnóstico fbf54a1: periodo[0,1,2,4,5,6], conteos[22,22,21,0,21,21,21,0], seis aristas; defecto fixture y pérdida del detalle de preflight por catch. STOP antes de desarrollo37000..37015/evaluación38000..38031; no conclusiones científicas. Corrección única propuesta, pendiente aprobación; sin red/CI/pago/reservas.
