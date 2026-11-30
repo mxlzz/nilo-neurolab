@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_NTR00_1_diagnostic_contract_approval_required",
+  "status": "N_STOP_NTR00_1_instrumental_correction_approval_required",
   "stage": "N_selective_revision_diagnostic",
-  "current_task": "NTR00.0_closed_documentary_integrated_design",
-  "next_action": "Esperar aprobación explícita de NTR00.1 cribado diagnóstico propuesto en protocols/NTR00.0.md. Si aprobado, congelar detalles de instrumento/formatos/caps/PCG32, implementar y verificar preflight/fixtures antes de desarrollo 16 mundos; <=120s cálculo, 0 pago/CI/red. Evaluación32 mundos bloqueada y condicional. Si baseline cumple hito conjunto, STOP complejidad; si no, discriminar carencia y justificar intervención mínima. No reabrir NSR/NR01/NX01/I3c, H parcial; puertas históricas intactas.",
-  "scientific_next": "NTR00.1_integrated_functional_screening_proposed",
+  "current_task": "NTR00.1_instrumental_STOP_before_development",
+  "next_action": "Esperar aprobación de corrección instrumental única NTR00.1a según evidence/NTR00.1_instrumental_stop.md: enmienda previa, corregir únicamente cobertura del fixture determinista y persistencia separada de preflight/error, verificar rango preflight nuevo no usado. Mantener modelos/familia/caps/gates y desarrollo37000..37015/evaluación38000..38031 intactos. Cap acumulado120s (0.514s usado); si nuevo fallo STOP. No datos hasta PASS integral. No red/CI/pago/reservas; STOP anteriores y H parcial.",
+  "scientific_next": "NTR00.1a_single_instrumental_correction_proposed",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -31,16 +31,16 @@
     "26000..26019"
   ],
   "blockers": [
-    "NTR00.1 cribado diagnóstico requiere aprobación explícita antes de código/datos.",
-    "Orden variable puede saturar familia; no se demostró margen ni necesidad neuronal.",
-    "Evaluación bloqueada, arquitectura neuronal no autorizada; auditoría independiente pendiente."
+    "Fixture determinista visita solo seis motivos y seis aristas, rechaza control de oportunidad; no datos de desarrollo.",
+    "El catch exterior no preservó estadísticas de preflight; validación completa pendiente.",
+    "Contrato exige STOP instrumental; corrección única requiere aprobación. Evaluación y red bloqueadas."
   ],
-  "future_execution_dependency": "Aprobación del cribado NTR00.1; después preregistro de detalles, preflight y fixtures; no evaluación ni red automática.",
+  "future_execution_dependency": "Aprobación explícita de corrección acotada; enmienda antes de código y nuevo preflight/fixture. No desarrollo hasta PASS integral.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "f8bcb3a8830ce75026c12bddfbf227a7cf1779be",
+  "last_confirmed_non_state_write": "a7a703917cc1fbf7bd825063ad27f3c63b36c811",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -185,7 +185,14 @@
     "evidence/NSR04.2c_summary.json",
     "evidence/NSR04.2c_result.md",
     "evidence/NTR_STRATEGIC_REVIEW_20261130.md",
-    "protocols/NTR00.0.md"
+    "protocols/NTR00.0.md",
+    "protocols/NTR00.1.md",
+    "experiments/ntr00_rng.js",
+    "experiments/ntr00_models.js",
+    "experiments/ntr00_harness.js",
+    "experiments/ntr00_fixture.js",
+    "evidence/NTR00.1_preflight.json",
+    "evidence/NTR00.1_instrumental_stop.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -538,7 +545,7 @@
     }
   },
   "n_orientation": {
-    "status": "NTR00_1_diagnostic_approval_pending",
+    "status": "NTR00.1_instrumental_STOP",
     "candidate": "learned_reusable_temporal_units_and_active_retention",
     "delay": "immediate_initially_delayed_credit_separate_extension",
     "baseline_first": true,
@@ -847,9 +854,9 @@
       }
     },
     "ntr": {
-      "status": "NTR00.0_documentary_closed_screening_proposed",
+      "status": "NTR00.1_instrumental_STOP",
       "review": "evidence/NTR_STRATEGIC_REVIEW_20261130.md",
-      "next": "NTR00.1",
+      "next": "NTR00.1a",
       "documentary_authorized": true,
       "diagnostic_authorized": false,
       "experiments_authorized": false,
@@ -872,7 +879,30 @@
       ],
       "screening_budget_seconds": 120,
       "nominal_stationary_oracle_accuracy": 0.9285714285714286,
-      "terminal_oracle_accuracy": 1
+      "terminal_oracle_accuracy": 1,
+      "screening_approved": true,
+      "correction_authorized": false,
+      "spent_calculation_seconds": 0.514,
+      "preflight_opened": [
+        52000,
+        54047
+      ],
+      "preflight_detail_lost": true,
+      "fixture_pass": false,
+      "fixture_error": "fixture opportunities",
+      "fixture_counts": [
+        22,
+        22,
+        21,
+        0,
+        21,
+        21,
+        21,
+        0
+      ],
+      "fixture_edges": 6,
+      "development_opened": false,
+      "evaluation_opened": false
     }
   }
 }
