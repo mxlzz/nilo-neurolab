@@ -131,3 +131,6 @@
 
 
 - 30/11 NSR04.2c ocho lotes e38f7d3/d32e966/1ead900/66e628f/b996be2/5fc7dee/c1a7679/4fd366c, 512 calendarios y792576 encuentros,94523ms; 138948ms acumulados/300000ms. Resumen c14f15d, informe c103877; 132 agregados verificados error8.88e-16. Instrumento PASS, RISK q.10 T+3.07/F-3.51pp funcional FAIL; q.25 +2.57/-2.57pp PASS descriptivo, incremental FAIL ambos; MIX-FIX satisface puntos funcionales. STOP NSR04 sin tuning/red/nueva cohorte. Próxima orientación pendiente decisión de alcance: formación de representaciones temporales y retención activa, primero revisión discriminante. No reservas/CI/pago, auditoría propia.
+
+
+- 30/11 usuario aprueba reorientación temporal. Revisión documental3f85684 (NTR_STRATEGIC_REVIEW_20261130.md) contrasta NR01/NX01/I3c/NSR/H, antecedentes HCM/HVM, SEQUITUR, orden variable, PSR y HTM. Ejemplo AB/CB predicción distinta prueba límite reactivo pero tabla orden2 satura, no benchmark. Pregunta candidata: unidades temporales adquiridas, reuso en composiciones inéditas y conservación activa. GO NTR00.0 documental de identificabilidad y diseño; no experimentos/red/CI/semillas/pago, nueva campaña requiere aprobación. Autoverificación.
