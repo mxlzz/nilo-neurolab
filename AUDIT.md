@@ -170,3 +170,7 @@ Congelado antes de datos: n64/128 por condición, evaluación separada y políti
 
 ## NSR04.2a cierre (autoverificación)
 Preflight nuevo y algoritmo PCG sin cambios de dominio, forward extraído de fixture validado; comparación independiente de flags y calendario, feedback reconstruible y API observada, no aislamiento de proceso. Fit recibe scores/masas, verdad transitoria separada solo para métricas una vez congelada elección. Fixture certificado no factibilidad real. Date.now grueso, costo/eficiencia pendientes; 2.236s contabilizados; driver y agregación/IC pendientes antes de datos. GO desarrollo acotado, evaluación bloqueada; no auditor independiente ni semillas desarrollo/evaluación, no red/CI/pago.
+
+
+## NSR04.2b cierre (autoverificación)
+Driver previo a datos y guardia de evaluación sin freeze, preflight y semillas correctas; cuatro lotes completos y certificados empíricos dev con cota dual, no óptimo poblacional. Registros latentes transitorios separados de ajuste; no filas crudas persistidas conforme contrato, ni cobertura explícita de selección por brazo (sí discrepancia perjudicial y desacuerdos). 132 agregados recálculo exacto. q.10 realizado F cae más de3pp; q.25 mu0 y MIX-FIX sin diferencia, riesgo alto de FAIL incremental. No seleccionar por dev ni cambiar contrato; freeze escrito y releído antes de evaluación, ocho lotes fijos64. Reloj Date.now grueso y ajuste offline separado; no gate costo aún. Sin auditor independiente. No ejecución neuronal, CI, pago, reservas ni reapertura.
