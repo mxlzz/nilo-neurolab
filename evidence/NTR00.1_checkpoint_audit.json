@@ -1,0 +1,631 @@
+{
+  "stage": "NTR00.1_checkpoint_audit",
+  "method": "Read-only verification of stored states, no model replay; FIFO A-window count = max(0, postB record count minus B observations), count exact terminal prefixes among remaining A records",
+  "checks": 720,
+  "rows": [
+    {
+      "seed": 37000,
+      "A_symbols": 890,
+      "B_symbols": 886,
+      "FIFO": [
+        {
+          "name": "FIFO9_4096",
+          "postB_entries": 369,
+          "A_windows_retained": 0,
+          "support": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "covered_motifs": 0
+        },
+        {
+          "name": "FIFO9_16384",
+          "postB_entries": 1486,
+          "A_windows_retained": 600,
+          "support": [
+            10,
+            12,
+            11,
+            11,
+            11,
+            9,
+            11,
+            11
+          ],
+          "covered_motifs": 8
+        }
+      ]
+    },
+    {
+      "seed": 37001,
+      "A_symbols": 868,
+      "B_symbols": 902,
+      "FIFO": [
+        {
+          "name": "FIFO9_4096",
+          "postB_entries": 369,
+          "A_windows_retained": 0,
+          "support": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "covered_motifs": 0
+        },
+        {
+          "name": "FIFO9_16384",
+          "postB_entries": 1486,
+          "A_windows_retained": 584,
+          "support": [
+            12,
+            13,
+            12,
+            8,
+            12,
+            10,
+            9,
+            10
+          ],
+          "covered_motifs": 8
+        }
+      ]
+    },
+    {
+      "seed": 37002,
+      "A_symbols": 894,
+      "B_symbols": 898,
+      "FIFO": [
+        {
+          "name": "FIFO9_4096",
+          "postB_entries": 369,
+          "A_windows_retained": 0,
+          "support": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "covered_motifs": 0
+        },
+        {
+          "name": "FIFO9_16384",
+          "postB_entries": 1486,
+          "A_windows_retained": 588,
+          "support": [
+            13,
+            8,
+            12,
+            10,
+            14,
+            8,
+            11,
+            9
+          ],
+          "covered_motifs": 8
+        }
+      ]
+    },
+    {
+      "seed": 37003,
+      "A_symbols": 892,
+      "B_symbols": 880,
+      "FIFO": [
+        {
+          "name": "FIFO9_4096",
+          "postB_entries": 369,
+          "A_windows_retained": 0,
+          "support": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "covered_motifs": 0
+        },
+        {
+          "name": "FIFO9_16384",
+          "postB_entries": 1486,
+          "A_windows_retained": 606,
+          "support": [
+            10,
+            11,
+            11,
+            15,
+            10,
+            11,
+            9,
+            11
+          ],
+          "covered_motifs": 8
+        }
+      ]
+    },
+    {
+      "seed": 37004,
+      "A_symbols": 902,
+      "B_symbols": 900,
+      "FIFO": [
+        {
+          "name": "FIFO9_4096",
+          "postB_entries": 369,
+          "A_windows_retained": 0,
+          "support": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "covered_motifs": 0
+        },
+        {
+          "name": "FIFO9_16384",
+          "postB_entries": 1486,
+          "A_windows_retained": 586,
+          "support": [
+            10,
+            8,
+            14,
+            9,
+            14,
+            11,
+            8,
+            10
+          ],
+          "covered_motifs": 8
+        }
+      ]
+    },
+    {
+      "seed": 37005,
+      "A_symbols": 892,
+      "B_symbols": 902,
+      "FIFO": [
+        {
+          "name": "FIFO9_4096",
+          "postB_entries": 369,
+          "A_windows_retained": 0,
+          "support": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "covered_motifs": 0
+        },
+        {
+          "name": "FIFO9_16384",
+          "postB_entries": 1486,
+          "A_windows_retained": 584,
+          "support": [
+            12,
+            7,
+            11,
+            12,
+            9,
+            11,
+            15,
+            6
+          ],
+          "covered_motifs": 8
+        }
+      ]
+    },
+    {
+      "seed": 37006,
+      "A_symbols": 878,
+      "B_symbols": 902,
+      "FIFO": [
+        {
+          "name": "FIFO9_4096",
+          "postB_entries": 369,
+          "A_windows_retained": 0,
+          "support": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "covered_motifs": 0
+        },
+        {
+          "name": "FIFO9_16384",
+          "postB_entries": 1486,
+          "A_windows_retained": 584,
+          "support": [
+            11,
+            14,
+            8,
+            13,
+            11,
+            9,
+            10,
+            10
+          ],
+          "covered_motifs": 8
+        }
+      ]
+    },
+    {
+      "seed": 37007,
+      "A_symbols": 898,
+      "B_symbols": 904,
+      "FIFO": [
+        {
+          "name": "FIFO9_4096",
+          "postB_entries": 369,
+          "A_windows_retained": 0,
+          "support": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "covered_motifs": 0
+        },
+        {
+          "name": "FIFO9_16384",
+          "postB_entries": 1486,
+          "A_windows_retained": 582,
+          "support": [
+            12,
+            10,
+            12,
+            7,
+            13,
+            9,
+            10,
+            11
+          ],
+          "covered_motifs": 8
+        }
+      ]
+    },
+    {
+      "seed": 37008,
+      "A_symbols": 904,
+      "B_symbols": 894,
+      "FIFO": [
+        {
+          "name": "FIFO9_4096",
+          "postB_entries": 369,
+          "A_windows_retained": 0,
+          "support": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "covered_motifs": 0
+        },
+        {
+          "name": "FIFO9_16384",
+          "postB_entries": 1486,
+          "A_windows_retained": 592,
+          "support": [
+            9,
+            14,
+            11,
+            8,
+            10,
+            12,
+            10,
+            11
+          ],
+          "covered_motifs": 8
+        }
+      ]
+    },
+    {
+      "seed": 37009,
+      "A_symbols": 872,
+      "B_symbols": 886,
+      "FIFO": [
+        {
+          "name": "FIFO9_4096",
+          "postB_entries": 369,
+          "A_windows_retained": 0,
+          "support": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "covered_motifs": 0
+        },
+        {
+          "name": "FIFO9_16384",
+          "postB_entries": 1486,
+          "A_windows_retained": 600,
+          "support": [
+            11,
+            11,
+            12,
+            9,
+            13,
+            14,
+            8,
+            9
+          ],
+          "covered_motifs": 8
+        }
+      ]
+    },
+    {
+      "seed": 37010,
+      "A_symbols": 892,
+      "B_symbols": 888,
+      "FIFO": [
+        {
+          "name": "FIFO9_4096",
+          "postB_entries": 369,
+          "A_windows_retained": 0,
+          "support": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "covered_motifs": 0
+        },
+        {
+          "name": "FIFO9_16384",
+          "postB_entries": 1486,
+          "A_windows_retained": 598,
+          "support": [
+            10,
+            10,
+            11,
+            12,
+            9,
+            11,
+            11,
+            11
+          ],
+          "covered_motifs": 8
+        }
+      ]
+    },
+    {
+      "seed": 37011,
+      "A_symbols": 880,
+      "B_symbols": 910,
+      "FIFO": [
+        {
+          "name": "FIFO9_4096",
+          "postB_entries": 369,
+          "A_windows_retained": 0,
+          "support": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "covered_motifs": 0
+        },
+        {
+          "name": "FIFO9_16384",
+          "postB_entries": 1486,
+          "A_windows_retained": 576,
+          "support": [
+            12,
+            10,
+            11,
+            11,
+            9,
+            13,
+            9,
+            9
+          ],
+          "covered_motifs": 8
+        }
+      ]
+    },
+    {
+      "seed": 37012,
+      "A_symbols": 894,
+      "B_symbols": 902,
+      "FIFO": [
+        {
+          "name": "FIFO9_4096",
+          "postB_entries": 369,
+          "A_windows_retained": 0,
+          "support": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "covered_motifs": 0
+        },
+        {
+          "name": "FIFO9_16384",
+          "postB_entries": 1486,
+          "A_windows_retained": 584,
+          "support": [
+            12,
+            8,
+            10,
+            13,
+            11,
+            10,
+            12,
+            8
+          ],
+          "covered_motifs": 8
+        }
+      ]
+    },
+    {
+      "seed": 37013,
+      "A_symbols": 900,
+      "B_symbols": 886,
+      "FIFO": [
+        {
+          "name": "FIFO9_4096",
+          "postB_entries": 369,
+          "A_windows_retained": 0,
+          "support": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "covered_motifs": 0
+        },
+        {
+          "name": "FIFO9_16384",
+          "postB_entries": 1486,
+          "A_windows_retained": 600,
+          "support": [
+            12,
+            9,
+            13,
+            11,
+            9,
+            13,
+            7,
+            13
+          ],
+          "covered_motifs": 8
+        }
+      ]
+    },
+    {
+      "seed": 37014,
+      "A_symbols": 912,
+      "B_symbols": 876,
+      "FIFO": [
+        {
+          "name": "FIFO9_4096",
+          "postB_entries": 369,
+          "A_windows_retained": 0,
+          "support": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "covered_motifs": 0
+        },
+        {
+          "name": "FIFO9_16384",
+          "postB_entries": 1486,
+          "A_windows_retained": 610,
+          "support": [
+            8,
+            15,
+            5,
+            14,
+            8,
+            15,
+            8,
+            14
+          ],
+          "covered_motifs": 8
+        }
+      ]
+    },
+    {
+      "seed": 37015,
+      "A_symbols": 888,
+      "B_symbols": 906,
+      "FIFO": [
+        {
+          "name": "FIFO9_4096",
+          "postB_entries": 369,
+          "A_windows_retained": 0,
+          "support": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "covered_motifs": 0
+        },
+        {
+          "name": "FIFO9_16384",
+          "postB_entries": 1486,
+          "A_windows_retained": 580,
+          "support": [
+            16,
+            9,
+            11,
+            9,
+            12,
+            7,
+            12,
+            9
+          ],
+          "covered_motifs": 8
+        }
+      ]
+    }
+  ]
+}
