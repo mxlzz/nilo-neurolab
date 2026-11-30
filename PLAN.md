@@ -174,3 +174,7 @@ Usuario aprueba diagnóstico NSR03, no red. [NSR03.0 contrato](protocols/NSR03.0
 
 ## NSR04.2b — desarrollo certificado, política congelada (30/11/2026)
 [Resultado](evidence/NSR04.2b_result.md), [freeze](evidence/NSR04.2b_frozen_policy.json). 256 mundos de desarrollo,396288 encuentros, ambas condiciones g=.03 CERTIFIED (gap .0002086/0). Resultados realizados preliminares q.10 RISK T+2.94pp/F-3.41pp; q.25 selector mu0 equivalente a FULL salvo tolerancia, sin mejora observada vs MIX-FIX. No cambiar parámetros ni decidir por dev. GO a evaluación preregistrada ocho lotes64 (semillas36000..36127), 44.425s usados de300s, cap25s/lote; resultados intermedios no modifican política ni continuación. H parcial y STOP anteriores preservados.
+
+
+## NSR04.2c — evaluación final y STOP (30/11/2026)
+[Informe](evidence/NSR04.2c_result.md), [agregados](evidence/NSR04.2c_summary.json). 512 calendarios/792576 encuentros, ocho lotes congelados completos, instrumento PASS. RISK q.10 T+3.07pp/F-3.51pp, funcional FAIL; q.25 T+2.57pp/F-2.57pp funcional PASS descriptivo, idéntico a MIX-FIX. Incremental FAIL en ambos q frente a ambos controles; MIX-FIX satisface puntos funcionales ambos q. STOP NSR04, no red ni tuning, costo formal no evaluado al fallar requisitos previos. Revisión de valor marginal recomienda nueva orientación de representaciones temporales reutilizables y retención activa, primero síntesis/antecedentes/identificabilidad, pendiente aprobación de alcance; no repetir NR01/NX01/I3c ni alterar puertas históricas.
