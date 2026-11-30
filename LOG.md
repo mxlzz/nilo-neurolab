@@ -125,3 +125,6 @@
 
 
 - 28/11 NSR04.2a módulos c67603c/e8eb40f/ed167d5/7b2c22a/55cfc20, preflight7056af5 (143/143, maxz3.227512,1564ms), fixture63a9762 (32361 comparaciones, error3.47e-18,672ms), informe c7ebcba. PASS técnico, 729 triples y gap fixture .001, caso infactible correcto; 2236ms acumulados. No cohortes abiertas. Próxima NSR04.2b driver y desarrollo por condición; evaluación sigue bloqueada.
+
+
+- 30/11 NSR04.2b driver c91049c, guardias3/3; desarrollo a348925/8d07b2c/fa489e5/09bb653, 64 mundos por condición,42189ms, 396288 encuentros, 132 agregados exactos. Certificados q.10/.25 gap .0002086/0. Freeze490b931 (blob7f3268b...), informe b25dd17. RISK q.10 realizado T+2.94pp/F-3.41pp y q.25 idéntico FULL/MIX-FIX, pronóstico incremental adverso, no gate dev. 44.425s acumulados; evaluación no abierta; no red/CI/pago/reservas.
