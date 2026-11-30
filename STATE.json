@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_NSR04_closed_reorientation_approval_required",
+  "status": "N_STOP_NTR_documentary_orientation_approved",
   "stage": "N_selective_revision_diagnostic",
-  "current_task": "NSR04.2c_closed_functional_incremental_FAIL",
-  "next_action": "Esperar decisión de alcance: recomendar revisión discriminante acotada de formación de representaciones temporales reutilizables y retención activa en secuencias no preetiquetadas. Si se aprueba, síntesis de antecedentes/soluciones, contraste explícito NR01/NX01/I3c y baselines de memoria acotada, identificabilidad y techo antes de proponer un contrato. No ejecutar ni reabrir N por inercia; si no hay pregunta con valor marginal, mantener STOP. NSR00..04/NR01/NX01/E09 STOP o cierre, H parcial; G05/R-ACT-I3c/G09 sin superar.",
-  "scientific_next": "strategic_temporal_representation_review_proposed",
+  "current_task": "NTR_strategic_review_closed_documentary_GO",
+  "next_action": "NTR00.0 exclusivamente documental: especificar familia mínima de motivos temporales no etiquetados, distribuciones y control nulo, análisis de identificabilidad/techo (oráculo diagnóstico, controles de orden variable/gramática), splits de composiciones y primer retorno activo sin feedback. Si no hay margen discriminante, mantener STOP; si se justifica, presentar contrato diagnóstico para aprobación antes de código/corridas. No reabrir NSR00..04/NR01/NX01/I3c, H parcial, G05/R-ACT-I3c/G09 abiertos; no red/CI/pago/reservas.",
+  "scientific_next": "NTR00.0_temporal_family_identifiability_documentary",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -31,16 +31,16 @@
     "26000..26019"
   ],
   "blockers": [
-    "NSR04 funcional FAIL q.10 por F-3.5132pp; incremental FAIL ambos q; MIX-FIX satisface puntos funcionales. No tuning ni arquitectura.",
-    "Costo formal no evaluado por fallo de gates previos; cobertura de selección no instrumentada, auditoría propia.",
-    "Nueva orientación y contrato experimental requieren aprobación explícita; no reapertura automática de N/H."
+    "Familia y observabilidad concretas no definidas; margen frente a modelos de orden variable y gramática no demostrado.",
+    "HVM licencia/API/costo no comprobados; HTM y alternativas no adoptadas.",
+    "Nueva campaña experimental y red no autorizadas; NSR04 STOP y H parcial."
   ],
-  "future_execution_dependency": "Aprobación de alcance de revisión estratégica; ningún experimento ni red autorizado.",
+  "future_execution_dependency": "NTR00.0 documental autorizado; contrato diagnóstico nuevo requiere aprobación antes de modelos/datos; red requiere aprobación específica.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "94eeb5c791351c3ae4221911fbdd71ee1605cad5",
+  "last_confirmed_non_state_write": "5acf3ffcf6c2bdff3cb3b4f9bd730c40aee6f558",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -183,7 +183,8 @@
     "evidence/NSR04.2c_eval_q25_g3_a.json",
     "evidence/NSR04.2c_eval_q25_g3_b.json",
     "evidence/NSR04.2c_summary.json",
-    "evidence/NSR04.2c_result.md"
+    "evidence/NSR04.2c_result.md",
+    "evidence/NTR_STRATEGIC_REVIEW_20261130.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -536,8 +537,8 @@
     }
   },
   "n_orientation": {
-    "status": "NSR04_STOP_reorientation_approval_pending",
-    "candidate": "selective_revision_retention_recurrent_contexts",
+    "status": "NTR_documentary_orientation_approved",
+    "candidate": "learned_reusable_temporal_units_and_active_retention",
     "delay": "immediate_initially_delayed_credit_separate_extension",
     "baseline_first": true,
     "experiments_authorized": false,
@@ -843,6 +844,17 @@
           true
         ]
       }
+    },
+    "ntr": {
+      "status": "strategic_review_documentary_GO",
+      "review": "evidence/NTR_STRATEGIC_REVIEW_20261130.md",
+      "next": "NTR00.0",
+      "documentary_authorized": true,
+      "diagnostic_authorized": false,
+      "experiments_authorized": false,
+      "seeded_runs": 0,
+      "neuronal_runs": 0,
+      "ci_jobs": 0
     }
   }
 }
