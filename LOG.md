@@ -146,3 +146,6 @@
 
 
 - 30/11 NTR01 orientación aprobada. NTR01.0 fcd985e (blobdb489708): V9 ya acredita utilidad de agregados sin episodios, nueva pregunta composición funcional y causalidad neuronal tras purga y B. HVM licencia no identificada, FlexFringe GPL-3.0, jax_rtrl MIT; entorno detecta torch/jax sin flax/optax, no benchmark. Propuesta RNN tanh estándar con BPTT de consulta, controles factorizado/literal/recurrente fijo/MLP, ablaciones; tabla exacta satura por prior compartido. Solicitar excepción explícita de equivalencia causal, no superioridad; sin aprobación contrato/red ni cambio gates, 0 semillas/CI/pago.
+
+
+- 30/11 NTR01.1 y excepción aprobadas. Contrato6c15423; fuente a5c20519 blob33efc4b. Preflight828c558 332/332 y fixture c29b889 221 checks, gradiente max1.69e-11. Desarrollo39000..39007 commits6c17e25/1789429/71ba181/073da51/ec011f0/a8ccba2/c757c7d/04add69, 48 runs neuronales,16 referencias,165888 updates,56.539665s total. Transporte por Library y recuperación de visibilidad sin rerun, blobs exactos. Agregador9f388a0, resumen0cbc806 (976 checks), informe c07e185. RNN.10 funcional y causal FAIL; A simple83.33→18.06, B vistas94.10/inéditas45.83%, cruzada18.40%; purga0; FACT100. STOP NTR01.1; evaluación40000..40015 intacta. Próxima propuesta de operador condicionado pendiente aprobación; 0 CI/pago/reservas.
