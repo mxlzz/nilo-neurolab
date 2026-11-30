@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_NTR01_1_causal_neural_contract_approval_required",
+  "status": "N_STOP_NTR01_1_closed_functional_causal_FAIL",
   "stage": "N_selective_revision_diagnostic",
-  "current_task": "NTR01.0_closed_documentary_proposal",
-  "next_action": "Esperar aprobación explícita de NTR01.1 y excepción acotada para prueba neuronal de equivalencia funcional/causal pese a techo de tabla factorizada, según protocols/NTR01.0.md. Si aprobado, congelar contrato técnico (código, presupuesto, semillas nuevas, controles, gates, purga, selección dev, factibilidad runtime y persistencia) antes de datos; usar RNN estándar, no motor nuevo. Si no se aprueba, STOP documental por techo. No afirmar superioridad, no alterar puertas históricas ni reabrir NTR00/NSR/NR01/NX01/I3c; evaluación NTR00 y reservas intactas, H parcial, no CI/pago.",
-  "scientific_next": "NTR01.1_compositional_persistence_causal_neural_test_proposed",
+  "current_task": "NTR01.1_closed_neural_development_STOP",
+  "next_action": "Esperar aprobación de nueva orientación neuronal NTR01.2: revisar transiciones condicionadas por operador/multiplicativas y módulos existentes; definir intervención causal de composición explícita y protección de aprendizajes, control de especialización trivial y referencia FACT a igual información. No extender excepción NTR01.1 automáticamente; presentar contrato antes de datos/red, evitar tuning RNN estándar. No abrir evaluación40000..40015 ni NTR00 evaluación38000..38031, no CI/pago/reservas; H parcial y G05/R-ACT-I3c/G09 abiertos.",
+  "scientific_next": "NTR01.2_operator_conditioned_neural_transition_proposed",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -31,16 +31,16 @@
     "26000..26019"
   ],
   "blockers": [
-    "Tabla factorizada tiene techo1 bajo prior de composición compartido; gate histórico de superioridad no aplicable a prueba de realización causal sin excepción explícita.",
-    "NTR01.1 y prueba neuronal concreta requieren autorización; ejecución/PyTorch y persistencia de resultados no validadas.",
-    "No prueba de formación autónoma de ley ni retención R-ACT-I3c; auditoría propia."
+    "NTR01.1 funcional FAIL: adquisición/composición/retención insuficientes, causal FAIL por lesión celda6.51pp<10; FACT100%.",
+    "Nueva arquitectura/alcance y excepción específica requieren aprobación; no tuning ni evaluación de NTR01.1.",
+    "Purga no prueba consolidación, fronteras explícitas; estado lógico estimado y auditoría propia."
   ],
-  "future_execution_dependency": "Aprobación explícita de contrato y excepción acotada; preregistro técnico previo a cualquier modelo/dato.",
+  "future_execution_dependency": "Aprobación explícita de revisión de NTR01.2; contrato y arquitectura concreta antes de nuevos datos. STOP NTR01.1 preservado.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "83f2301ba83275fcffbac371316d7bd61fd515a2",
+  "last_confirmed_non_state_write": "a1060a6fc1f43c8136d6590a071f71d735309c00",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -203,7 +203,22 @@
     "evidence/NTR00.1_summary.json",
     "evidence/NTR00.1_checkpoint_audit.json",
     "evidence/NTR00.1_result.md",
-    "protocols/NTR01.0.md"
+    "protocols/NTR01.0.md",
+    "protocols/NTR01.1.md",
+    "experiments/ntr01.py",
+    "experiments/ntr01_aggregate.py",
+    "evidence/NTR01_preflight.json.gz.b64",
+    "evidence/NTR01_fixture.json.gz.b64",
+    "evidence/NTR01_world_39000.json.gz.b64",
+    "evidence/NTR01_world_39001.json.gz.b64",
+    "evidence/NTR01_world_39002.json.gz.b64",
+    "evidence/NTR01_world_39003.json.gz.b64",
+    "evidence/NTR01_world_39004.json.gz.b64",
+    "evidence/NTR01_world_39005.json.gz.b64",
+    "evidence/NTR01_world_39006.json.gz.b64",
+    "evidence/NTR01_world_39007.json.gz.b64",
+    "evidence/NTR01.1_summary.json",
+    "evidence/NTR01.1_result.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -556,7 +571,7 @@
     }
   },
   "n_orientation": {
-    "status": "NTR01_documentary_closed_causal_neural_approval_pending",
+    "status": "NTR01_1_STOP_NTR01_2_approval_pending",
     "candidate": "learned_reusable_temporal_units_and_active_retention",
     "delay": "immediate_initially_delayed_credit_separate_extension",
     "baseline_first": true,
@@ -937,12 +952,12 @@
       "v9_16_retention": 0.328125,
       "ntr01_approved": true,
       "ntr01": {
-        "status": "documentary_proposal_closed",
+        "status": "NTR01.1_closed_functional_causal_FAIL",
         "protocol": "protocols/NTR01.0.md",
-        "next": "NTR01.1",
+        "next": "NTR01.2",
         "diagnostic_authorized": false,
         "neuronal_authorized": false,
-        "ceiling_exception_approved": false,
+        "ceiling_exception_approved": true,
         "proposed_dev": [
           39000,
           39007
@@ -956,9 +971,41 @@
           60047
         ],
         "proposed_budget_seconds": 240,
-        "seeded_runs": 0,
-        "neuronal_runs": 0,
-        "ci_jobs": 0
+        "seeded_runs": 8,
+        "neuronal_runs": 48,
+        "ci_jobs": 0,
+        "ceiling_exception_scope": "NTR01.1_only_closed",
+        "contract": "protocols/NTR01.1.md",
+        "preflight_opened": [
+          58000,
+          60047
+        ],
+        "preflight_pass": true,
+        "preflight_checks": 332,
+        "fixture_checks": 221,
+        "fixture_pass": true,
+        "development_opened": true,
+        "development_complete": true,
+        "development_worlds": 8,
+        "neural_updates": 165888,
+        "spent_calculation_seconds": 56.53966483900038,
+        "evaluation_opened": false,
+        "selected_lr": 0.1,
+        "functional_gate": false,
+        "causal_gate": false,
+        "decision": "STOP",
+        "rnn_accuracy": {
+          "A_simple_pre": 0.8333333333333334,
+          "A_novel_pre": 0.3541666666666667,
+          "A_novel_post": 0.25,
+          "B_novel_post": 0.45833333333333337,
+          "cross": 0.1840277777777778
+        },
+        "fixed_gain": 0.0546875,
+        "cell_lesion_loss": 0.06510416666666667,
+        "purge_loss": 0,
+        "summary_blob": "31d626275b9097987b53ff94cd77b0e942b04765",
+        "ntr01_2_approved": false
       }
     }
   }
