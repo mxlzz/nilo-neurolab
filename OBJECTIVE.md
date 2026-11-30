@@ -7,3 +7,11 @@ H: reconstrucción histórica verificable de Creatures 1 Build 47 y genoma de re
 Incluye plasticidad, asociación, retención activa, reversión, interferencia, transferencia, representaciones adquiridas, crédito temporal y reorganización. Estímulos abstractos, acciones discretas, refuerzo externo y observación como condiciones de ensayo; no dependen de mundo, cuerpo, motivación, organismos, sociedad, lenguaje o LLM. H puede usar el juego original como instrumento histórico bajo autorización y entorno aislado, no como dependencia de N.
 
 Éxito científico: mecanismos con alcance causal verificable, comparación justa frente a alternativas simples, prueba con dinámica activa y sin nuevo refuerzo para retención, condiciones de transferencia e inversión, costos e incertidumbre; conservar negativos. G05 (crédito temporal), R-ACT-I3c (retención activa) y G09 (síntesis mínima) son criterios distintos. No redefinir puertas originales. Cambios sustantivos requieren aprobación.
+
+## Finalidad estratégica dentro del programa Nilo (30/11/2026)
+
+El horizonte de aplicación, reafirmado por el usuario, es contribuir al desarrollo de un sistema que pueda funcionar como cerebro artificial de Nilo y de los demás seres de su mundo. Se buscan principios neuronales generalizables y configurables, no una solución exclusiva para un individuo ni una topología necesariamente idéntica para todos.
+
+En cada revisión de hito se evaluará, además de la validez científica, la contribución concreta al horizonte de aplicación, el valor marginal de continuar y el riesgo de optimizar una tarea particular sin aportar mecanismos transferibles. Se distinguirán las capacidades proporcionadas por el diseño de las adquiridas mediante la experiencia. No se presume superioridad neuronal ni se descartan alternativas simples o híbridas cuando la evidencia las favorece.
+
+Esta aclaración estratégica conserva íntegro el objetivo científico y la independencia experimental definidos arriba. No incorpora percepción corporal, conducta general, mundo, motivación ni integración como requisitos experimentales de NeuroLab; tampoco autoriza nuevas campañas, excepciones, gastos, reapertura de líneas STOP ni cambios en los criterios de aceptación. Cualquier ampliación sustantiva requiere aprobación explícita.
