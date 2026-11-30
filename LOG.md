@@ -128,3 +128,6 @@
 
 
 - 30/11 NSR04.2b driver c91049c, guardias3/3; desarrollo a348925/8d07b2c/fa489e5/09bb653, 64 mundos por condición,42189ms, 396288 encuentros, 132 agregados exactos. Certificados q.10/.25 gap .0002086/0. Freeze490b931 (blob7f3268b...), informe b25dd17. RISK q.10 realizado T+2.94pp/F-3.41pp y q.25 idéntico FULL/MIX-FIX, pronóstico incremental adverso, no gate dev. 44.425s acumulados; evaluación no abierta; no red/CI/pago/reservas.
+
+
+- 30/11 NSR04.2c ocho lotes e38f7d3/d32e966/1ead900/66e628f/b996be2/5fc7dee/c1a7679/4fd366c, 512 calendarios y792576 encuentros,94523ms; 138948ms acumulados/300000ms. Resumen c14f15d, informe c103877; 132 agregados verificados error8.88e-16. Instrumento PASS, RISK q.10 T+3.07/F-3.51pp funcional FAIL; q.25 +2.57/-2.57pp PASS descriptivo, incremental FAIL ambos; MIX-FIX satisface puntos funcionales. STOP NSR04 sin tuning/red/nueva cohorte. Próxima orientación pendiente decisión de alcance: formación de representaciones temporales y retención activa, primero revisión discriminante. No reservas/CI/pago, auditoría propia.
