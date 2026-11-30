@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_NTR01_2_contract_ceiling_exception_pending",
+  "status": "N_STOP_NTR01_2_instrumental_budget_projection",
   "stage": "N_selective_revision_diagnostic",
-  "current_task": "NTR01.2_documentary_contract_proposed",
-  "next_action": "Esperar aprobación explícita de contrato protocols/NTR01.2.md y excepción específica de realización causal neuronal frente a FACT techo1. Si aprobados, cotejar exclusividad rangos propuestos, prerregistrar fuente/aggregator y verificar entorno/preflight/fixture antes de datos; no ajustar .1, no reservas antiguas, CI ni pago.",
-  "scientific_next": "NTR01.2_contract_and_ceiling_exception_approval",
+  "current_task": "NTR01.2_preflight_pass_fixture_budget_stop",
+  "next_action": "Esperar aprobación explícita de enmienda NTR01.2a: cap CPU360s en lugar de240s, mismos 25s/unidad/20s controles, cero CI/pago; conservar preflight/fixture y fallo histórico, comprobar diff/guardias y reevaluar proyección ya registrada, no repetir benchmark ni semillas. Si aprobada y controles/guardias verificados, abrir desarrollo61000..61007 por unidades, evaluación62000..62015 bloqueada hasta todos gates. No tocar reservas ni .1/NTR00 evaluación.",
+  "scientific_next": "NTR01.2a_budget_amendment_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -31,16 +31,16 @@
     "26000..26019"
   ],
   "blockers": [
-    "NTR01.1 permanece STOP funcional/causal; FACT100%.",
-    "NTR01.2 orientación aprobada, contrato propuesto y excepción de techo específica aún pendientes; no ejecución autorizada.",
-    "Compartición/retención debe distinguirse de especialización trivial; autoverificación documental."
+    "NTR01.2 STOP instrumental: proyección293.383926641s supera cap240s; fixture técnico615 checks y preflight332/332 correctos.",
+    "Se requiere aprobar exclusivamente enmienda presupuesto CPU360s; contrato y excepción específicos ya aprobados, no ampliar alcance.",
+    "NTR01.1 STOP y gates históricos intactos; no resultados científicos NTR01.2; auditoría propia y cobertura histórica parcial."
   ],
-  "future_execution_dependency": "Aprobación explícita de contrato y excepción de techo propia; luego preflight/fixture PASS y presupuesto viable antes de desarrollo.",
+  "future_execution_dependency": "Aprobación explícita NTR01.2a de presupuesto y verificación de modificación exclusiva de guardias antes de datos; sin nuevo benchmark.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "b1943f078c91cb9dd54028e281768e107c4698ae",
+  "last_confirmed_non_state_write": "5861556f26ac905ef9953a08644bececa61ad4dd",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -219,7 +219,13 @@
     "evidence/NTR01_world_39007.json.gz.b64",
     "evidence/NTR01.1_summary.json",
     "evidence/NTR01.1_result.md",
-    "protocols/NTR01.2.md"
+    "protocols/NTR01.2.md",
+    "experiments/ntr01_2.py",
+    "experiments/ntr01_2_aggregate.py",
+    "evidence/NTR01.2_pre_execution.md",
+    "evidence/NTR012_preflight.json.gz.b64",
+    "evidence/NTR012_fixture.json.gz.b64",
+    "evidence/NTR01.2_instrumental_stop.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -572,7 +578,7 @@
     }
   },
   "n_orientation": {
-    "status": "NTR01_2_orientation_approved_contract_exception_pending",
+    "status": "NTR01_2_instrumental_STOP_budget",
     "candidate": "learned_reusable_temporal_units_and_active_retention",
     "delay": "immediate_initially_delayed_credit_separate_extension",
     "baseline_first": true,
@@ -1008,10 +1014,10 @@
         "summary_blob": "31d626275b9097987b53ff94cd77b0e942b04765",
         "ntr01_2_approved": true,
         "ntr01_2": {
-          "status": "documentary_contract_proposed",
+          "status": "instrumental_STOP_budget_projection",
           "orientation_approved": true,
-          "contract_approved": false,
-          "ceiling_exception_approved": false,
+          "contract_approved": true,
+          "ceiling_exception_approved": true,
           "neuronal_authorized": false,
           "contract": "protocols/NTR01.2.md",
           "contract_commit": "822f14bb555378e0215405e3f30043fe1715ef1c",
@@ -1030,7 +1036,30 @@
           "budget_seconds": 240,
           "seeded_runs": 0,
           "neuronal_runs": 0,
-          "ci_jobs": 0
+          "ci_jobs": 0,
+          "ceiling_exception_scope": "NTR01.2_only",
+          "source_blob": "4d74d3d9f76f5578812d229e06599e903ae8e0d1",
+          "aggregator_blob": "55ab99b84ecc851ecf0e5aa998a87425f7ab3e0d",
+          "preflight_opened": [
+            63000,
+            65047
+          ],
+          "preflight_pass": true,
+          "preflight_checks": 332,
+          "max_abs_z": 2.8065214233994356,
+          "fixture_pass": false,
+          "fixture_checks": 615,
+          "fixture_technical_pass": true,
+          "max_gradient_error": 6.127742757655597e-11,
+          "projected_world_seconds": 11.390996943363426,
+          "projected_campaign_seconds": 293.3839266407222,
+          "spent_calculation_seconds": 0.5715674349999631,
+          "development_opened": false,
+          "evaluation_opened": false,
+          "proposed_amendment_budget_seconds": 360,
+          "budget_amendment_approved": false,
+          "pre_execution_commit": "d7e49c4e8f515e26e5e41f7bb652c1ae3d8fe979",
+          "report": "evidence/NTR01.2_instrumental_stop.md"
         }
       }
     }
