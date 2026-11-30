@@ -170,3 +170,7 @@ Usuario aprueba diagnóstico NSR03, no red. [NSR03.0 contrato](protocols/NSR03.0
 
 ## NSR04.2a — instrumento integrado PASS (28/11/2026)
 [Informe](evidence/NSR04.2a_result.md), [preflight](evidence/NSR04.2_preflight.json), [fixture](evidence/NSR04.2a_fixture.json): 143/143 y vector6/6, 32361 comparaciones, etiquetas independientes en4608 encuentros, cuatro calendarios sintéticos y selector con certificado. 2236ms de cálculo acumulado. GO NSR04.2b: driver de condición y guardias, desarrollo único por condición, ajustar solo scores, guardar y verificar política de ambos q antes de evaluación. No semillas desarrollo/evaluación abiertas, no red/CI/pago/reservas.
+
+
+## NSR04.2b — desarrollo certificado, política congelada (30/11/2026)
+[Resultado](evidence/NSR04.2b_result.md), [freeze](evidence/NSR04.2b_frozen_policy.json). 256 mundos de desarrollo,396288 encuentros, ambas condiciones g=.03 CERTIFIED (gap .0002086/0). Resultados realizados preliminares q.10 RISK T+2.94pp/F-3.41pp; q.25 selector mu0 equivalente a FULL salvo tolerancia, sin mejora observada vs MIX-FIX. No cambiar parámetros ni decidir por dev. GO a evaluación preregistrada ocho lotes64 (semillas36000..36127), 44.425s usados de300s, cap25s/lote; resultados intermedios no modifican política ni continuación. H parcial y STOP anteriores preservados.
