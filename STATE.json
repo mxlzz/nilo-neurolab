@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_NTR01_1_closed_functional_causal_FAIL",
+  "status": "N_STOP_NTR01_2_contract_ceiling_exception_pending",
   "stage": "N_selective_revision_diagnostic",
-  "current_task": "NTR01.1_closed_neural_development_STOP",
-  "next_action": "Esperar aprobación de nueva orientación neuronal NTR01.2: revisar transiciones condicionadas por operador/multiplicativas y módulos existentes; definir intervención causal de composición explícita y protección de aprendizajes, control de especialización trivial y referencia FACT a igual información. No extender excepción NTR01.1 automáticamente; presentar contrato antes de datos/red, evitar tuning RNN estándar. No abrir evaluación40000..40015 ni NTR00 evaluación38000..38031, no CI/pago/reservas; H parcial y G05/R-ACT-I3c/G09 abiertos.",
-  "scientific_next": "NTR01.2_operator_conditioned_neural_transition_proposed",
+  "current_task": "NTR01.2_documentary_contract_proposed",
+  "next_action": "Esperar aprobación explícita de contrato protocols/NTR01.2.md y excepción específica de realización causal neuronal frente a FACT techo1. Si aprobados, cotejar exclusividad rangos propuestos, prerregistrar fuente/aggregator y verificar entorno/preflight/fixture antes de datos; no ajustar .1, no reservas antiguas, CI ni pago.",
+  "scientific_next": "NTR01.2_contract_and_ceiling_exception_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -31,16 +31,16 @@
     "26000..26019"
   ],
   "blockers": [
-    "NTR01.1 funcional FAIL: adquisición/composición/retención insuficientes, causal FAIL por lesión celda6.51pp<10; FACT100%.",
-    "Nueva arquitectura/alcance y excepción específica requieren aprobación; no tuning ni evaluación de NTR01.1.",
-    "Purga no prueba consolidación, fronteras explícitas; estado lógico estimado y auditoría propia."
+    "NTR01.1 permanece STOP funcional/causal; FACT100%.",
+    "NTR01.2 orientación aprobada, contrato propuesto y excepción de techo específica aún pendientes; no ejecución autorizada.",
+    "Compartición/retención debe distinguirse de especialización trivial; autoverificación documental."
   ],
-  "future_execution_dependency": "Aprobación explícita de revisión de NTR01.2; contrato y arquitectura concreta antes de nuevos datos. STOP NTR01.1 preservado.",
+  "future_execution_dependency": "Aprobación explícita de contrato y excepción de techo propia; luego preflight/fixture PASS y presupuesto viable antes de desarrollo.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "989d51d1873d01dd4fda052b34b4d978b724ea3b",
+  "last_confirmed_non_state_write": "b1943f078c91cb9dd54028e281768e107c4698ae",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -218,7 +218,8 @@
     "evidence/NTR01_world_39006.json.gz.b64",
     "evidence/NTR01_world_39007.json.gz.b64",
     "evidence/NTR01.1_summary.json",
-    "evidence/NTR01.1_result.md"
+    "evidence/NTR01.1_result.md",
+    "protocols/NTR01.2.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -571,7 +572,7 @@
     }
   },
   "n_orientation": {
-    "status": "NTR01_1_STOP_NTR01_2_approval_pending",
+    "status": "NTR01_2_orientation_approved_contract_exception_pending",
     "candidate": "learned_reusable_temporal_units_and_active_retention",
     "delay": "immediate_initially_delayed_credit_separate_extension",
     "baseline_first": true,
@@ -1005,7 +1006,32 @@
         "cell_lesion_loss": 0.06510416666666667,
         "purge_loss": 0,
         "summary_blob": "31d626275b9097987b53ff94cd77b0e942b04765",
-        "ntr01_2_approved": false
+        "ntr01_2_approved": true,
+        "ntr01_2": {
+          "status": "documentary_contract_proposed",
+          "orientation_approved": true,
+          "contract_approved": false,
+          "ceiling_exception_approved": false,
+          "neuronal_authorized": false,
+          "contract": "protocols/NTR01.2.md",
+          "contract_commit": "822f14bb555378e0215405e3f30043fe1715ef1c",
+          "proposed_dev": [
+            61000,
+            61007
+          ],
+          "proposed_eval": [
+            62000,
+            62015
+          ],
+          "proposed_preflight": [
+            63000,
+            65047
+          ],
+          "budget_seconds": 240,
+          "seeded_runs": 0,
+          "neuronal_runs": 0,
+          "ci_jobs": 0
+        }
       }
     }
   }
