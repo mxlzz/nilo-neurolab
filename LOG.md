@@ -134,3 +134,6 @@
 
 
 - 30/11 usuario aprueba reorientación temporal. Revisión documental3f85684 (NTR_STRATEGIC_REVIEW_20261130.md) contrasta NR01/NX01/I3c/NSR/H, antecedentes HCM/HVM, SEQUITUR, orden variable, PSR y HTM. Ejemplo AB/CB predicción distinta prueba límite reactivo pero tabla orden2 satura, no benchmark. Pregunta candidata: unidades temporales adquiridas, reuso en composiciones inéditas y conservación activa. GO NTR00.0 documental de identificabilidad y diseño; no experimentos/red/CI/semillas/pago, nueva campaña requiere aprobación. Autoverificación.
+
+
+- 30/11 usuario confirma continuar considerando revisión de avance y prioridad de capacidades integradas. NTR00.0 documental0feb047 (blob710a0238) define familia, techo/aliasing, control IID, aristas reservadas y primer retorno sin feedback, propuesta cribado16 mundos/caps4/16KiB/120s. Orden9 y parser informado plausiblemente suficientes; no margen neuronal demostrado. No experimentos, semillas, red, CI ni pago. Pendiente aprobación de NTR00.1; auditoría propia. El 25% comunicado era estimación orientativa, no indicador validado.
