@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_NTR_documentary_orientation_approved",
+  "status": "N_STOP_NTR00_1_diagnostic_contract_approval_required",
   "stage": "N_selective_revision_diagnostic",
-  "current_task": "NTR_strategic_review_closed_documentary_GO",
-  "next_action": "NTR00.0 exclusivamente documental: especificar familia mínima de motivos temporales no etiquetados, distribuciones y control nulo, análisis de identificabilidad/techo (oráculo diagnóstico, controles de orden variable/gramática), splits de composiciones y primer retorno activo sin feedback. Si no hay margen discriminante, mantener STOP; si se justifica, presentar contrato diagnóstico para aprobación antes de código/corridas. No reabrir NSR00..04/NR01/NX01/I3c, H parcial, G05/R-ACT-I3c/G09 abiertos; no red/CI/pago/reservas.",
-  "scientific_next": "NTR00.0_temporal_family_identifiability_documentary",
+  "current_task": "NTR00.0_closed_documentary_integrated_design",
+  "next_action": "Esperar aprobación explícita de NTR00.1 cribado diagnóstico propuesto en protocols/NTR00.0.md. Si aprobado, congelar detalles de instrumento/formatos/caps/PCG32, implementar y verificar preflight/fixtures antes de desarrollo 16 mundos; <=120s cálculo, 0 pago/CI/red. Evaluación32 mundos bloqueada y condicional. Si baseline cumple hito conjunto, STOP complejidad; si no, discriminar carencia y justificar intervención mínima. No reabrir NSR/NR01/NX01/I3c, H parcial; puertas históricas intactas.",
+  "scientific_next": "NTR00.1_integrated_functional_screening_proposed",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -31,16 +31,16 @@
     "26000..26019"
   ],
   "blockers": [
-    "Familia y observabilidad concretas no definidas; margen frente a modelos de orden variable y gramática no demostrado.",
-    "HVM licencia/API/costo no comprobados; HTM y alternativas no adoptadas.",
-    "Nueva campaña experimental y red no autorizadas; NSR04 STOP y H parcial."
+    "NTR00.1 cribado diagnóstico requiere aprobación explícita antes de código/datos.",
+    "Orden variable puede saturar familia; no se demostró margen ni necesidad neuronal.",
+    "Evaluación bloqueada, arquitectura neuronal no autorizada; auditoría independiente pendiente."
   ],
-  "future_execution_dependency": "NTR00.0 documental autorizado; contrato diagnóstico nuevo requiere aprobación antes de modelos/datos; red requiere aprobación específica.",
+  "future_execution_dependency": "Aprobación del cribado NTR00.1; después preregistro de detalles, preflight y fixtures; no evaluación ni red automática.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "5acf3ffcf6c2bdff3cb3b4f9bd730c40aee6f558",
+  "last_confirmed_non_state_write": "f8bcb3a8830ce75026c12bddfbf227a7cf1779be",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -184,7 +184,8 @@
     "evidence/NSR04.2c_eval_q25_g3_b.json",
     "evidence/NSR04.2c_summary.json",
     "evidence/NSR04.2c_result.md",
-    "evidence/NTR_STRATEGIC_REVIEW_20261130.md"
+    "evidence/NTR_STRATEGIC_REVIEW_20261130.md",
+    "protocols/NTR00.0.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -537,7 +538,7 @@
     }
   },
   "n_orientation": {
-    "status": "NTR_documentary_orientation_approved",
+    "status": "NTR00_1_diagnostic_approval_pending",
     "candidate": "learned_reusable_temporal_units_and_active_retention",
     "delay": "immediate_initially_delayed_credit_separate_extension",
     "baseline_first": true,
@@ -846,15 +847,32 @@
       }
     },
     "ntr": {
-      "status": "strategic_review_documentary_GO",
+      "status": "NTR00.0_documentary_closed_screening_proposed",
       "review": "evidence/NTR_STRATEGIC_REVIEW_20261130.md",
-      "next": "NTR00.0",
+      "next": "NTR00.1",
       "documentary_authorized": true,
       "diagnostic_authorized": false,
       "experiments_authorized": false,
       "seeded_runs": 0,
       "neuronal_runs": 0,
-      "ci_jobs": 0
+      "ci_jobs": 0,
+      "protocol": "protocols/NTR00.0.md",
+      "integrated_milestone": "acquisition_reuse_active_retention_and_new_learning",
+      "development_proposed": [
+        37000,
+        37015
+      ],
+      "evaluation_proposed": [
+        38000,
+        38031
+      ],
+      "preflight_proposed": [
+        52000,
+        54047
+      ],
+      "screening_budget_seconds": 120,
+      "nominal_stationary_oracle_accuracy": 0.9285714285714286,
+      "terminal_oracle_accuracy": 1
     }
   }
 }
