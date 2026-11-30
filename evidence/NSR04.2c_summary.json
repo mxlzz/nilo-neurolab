@@ -1,0 +1,5826 @@
+{
+  "stage": "NSR04.2c",
+  "date": "2026-11-30",
+  "freeze_blob": "7f3268b137b51e59a17a85dfe251914e320f9535",
+  "batches": [
+    {
+      "path": "evidence/NSR04.2c_eval_q10_g0_a.json",
+      "blob": "27644906a4c5aaa676d89c25c3c86e056bab17e4",
+      "elapsed_ms": 11744,
+      "worlds": 64,
+      "seed_range": [
+        36000,
+        36063
+      ]
+    },
+    {
+      "path": "evidence/NSR04.2c_eval_q10_g0_b.json",
+      "blob": "e041e4e8253658fc1c78d696b876ed5645a2205a",
+      "elapsed_ms": 11851,
+      "worlds": 64,
+      "seed_range": [
+        36064,
+        36127
+      ]
+    },
+    {
+      "path": "evidence/NSR04.2c_eval_q10_g3_a.json",
+      "blob": "b4b883f007ff3cb1027b7fbe2f475d267ee21166",
+      "elapsed_ms": 12210,
+      "worlds": 64,
+      "seed_range": [
+        36000,
+        36063
+      ]
+    },
+    {
+      "path": "evidence/NSR04.2c_eval_q10_g3_b.json",
+      "blob": "d2f27dfa1325f22c063e1cdcb1529f184909dce9",
+      "elapsed_ms": 11553,
+      "worlds": 64,
+      "seed_range": [
+        36064,
+        36127
+      ]
+    },
+    {
+      "path": "evidence/NSR04.2c_eval_q25_g0_a.json",
+      "blob": "96d734923b9b834a2346f36f1dd0a168128cf0d4",
+      "elapsed_ms": 11810,
+      "worlds": 64,
+      "seed_range": [
+        36000,
+        36063
+      ]
+    },
+    {
+      "path": "evidence/NSR04.2c_eval_q25_g0_b.json",
+      "blob": "f0294f4147ce32bb530ef1a36ae756232fcbfaa2",
+      "elapsed_ms": 11819,
+      "worlds": 64,
+      "seed_range": [
+        36064,
+        36127
+      ]
+    },
+    {
+      "path": "evidence/NSR04.2c_eval_q25_g3_a.json",
+      "blob": "356bdda6c87d427cfd4137643c288fbaa7e66bc9",
+      "elapsed_ms": 11853,
+      "worlds": 64,
+      "seed_range": [
+        36000,
+        36063
+      ]
+    },
+    {
+      "path": "evidence/NSR04.2c_eval_q25_g3_b.json",
+      "blob": "91cc9b2426a94dd61e46edd6d14bcbea9fbf20d8",
+      "elapsed_ms": 11683,
+      "worlds": 64,
+      "seed_range": [
+        36064,
+        36127
+      ]
+    }
+  ],
+  "evaluation_encounters": 792576,
+  "evaluation_worlds": 512,
+  "elapsed_ms": 94523,
+  "total_calculation_ms": 138948,
+  "checks": 132,
+  "max_error": 8.881784197001252e-16,
+  "conditions": [
+    {
+      "name": "q10_g0",
+      "g": 0,
+      "q": 0.1,
+      "summary": {
+        "metrics": [
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.910312701873385,
+              "mean_world": 0.9103127018733853,
+              "regret": 2.241244801003627e-21,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.90234375,
+              "mean_world": 0.9023437500000001,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1445,
+              "worlds": 128,
+              "acc": 0.9557093425605536,
+              "mean_world": 0.9562263257575756,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 0,
+              "worlds": 0,
+              "acc": null,
+              "mean_world": null,
+              "regret": null,
+              "discrepancy_error": null
+            },
+            {
+              "n": 3457,
+              "worlds": 128,
+              "acc": 0.9511136823835695,
+              "mean_world": 0.9503632264456336,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 7459,
+              "worlds": 128,
+              "acc": 0.050140769540152834,
+              "mean_world": 0.0493605461641625,
+              "regret": 0,
+              "discrepancy_error": 0
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.910312701873385,
+              "mean_world": 0.9103127018733853,
+              "regret": 2.241244801003627e-21,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.90234375,
+              "mean_world": 0.9023437500000001,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1445,
+              "worlds": 128,
+              "acc": 0.9557093425605536,
+              "mean_world": 0.9562263257575756,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 0,
+              "worlds": 0,
+              "acc": null,
+              "mean_world": null,
+              "regret": null,
+              "discrepancy_error": null
+            },
+            {
+              "n": 3457,
+              "worlds": 128,
+              "acc": 0.9511136823835695,
+              "mean_world": 0.9503632264456336,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 7459,
+              "worlds": 128,
+              "acc": 0.050140769540152834,
+              "mean_world": 0.0493605461641625,
+              "regret": 0,
+              "discrepancy_error": 0
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.910312701873385,
+              "mean_world": 0.9103127018733853,
+              "regret": 2.241244801003627e-21,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.90234375,
+              "mean_world": 0.9023437500000001,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1445,
+              "worlds": 128,
+              "acc": 0.9557093425605536,
+              "mean_world": 0.9562263257575756,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 0,
+              "worlds": 0,
+              "acc": null,
+              "mean_world": null,
+              "regret": null,
+              "discrepancy_error": null
+            },
+            {
+              "n": 3457,
+              "worlds": 128,
+              "acc": 0.9511136823835695,
+              "mean_world": 0.9503632264456336,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 7459,
+              "worlds": 128,
+              "acc": 0.050140769540152834,
+              "mean_world": 0.0493605461641625,
+              "regret": 0,
+              "discrepancy_error": 0
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.910312701873385,
+              "mean_world": 0.9103127018733853,
+              "regret": 2.241244801003627e-21,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.90234375,
+              "mean_world": 0.9023437500000001,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1445,
+              "worlds": 128,
+              "acc": 0.9557093425605536,
+              "mean_world": 0.9562263257575756,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 0,
+              "worlds": 0,
+              "acc": null,
+              "mean_world": null,
+              "regret": null,
+              "discrepancy_error": null
+            },
+            {
+              "n": 3457,
+              "worlds": 128,
+              "acc": 0.9511136823835695,
+              "mean_world": 0.9503632264456336,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 7459,
+              "worlds": 128,
+              "acc": 0.050140769540152834,
+              "mean_world": 0.0493605461641625,
+              "regret": 0,
+              "discrepancy_error": 0
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.910312701873385,
+              "mean_world": 0.9103127018733853,
+              "regret": 2.241244801003627e-21,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.90234375,
+              "mean_world": 0.9023437500000001,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1445,
+              "worlds": 128,
+              "acc": 0.9557093425605536,
+              "mean_world": 0.9562263257575756,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 0,
+              "worlds": 0,
+              "acc": null,
+              "mean_world": null,
+              "regret": null,
+              "discrepancy_error": null
+            },
+            {
+              "n": 3457,
+              "worlds": 128,
+              "acc": 0.9511136823835695,
+              "mean_world": 0.9503632264456336,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 7459,
+              "worlds": 128,
+              "acc": 0.050140769540152834,
+              "mean_world": 0.0493605461641625,
+              "regret": 0,
+              "discrepancy_error": 0
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.910312701873385,
+              "mean_world": 0.9103127018733853,
+              "regret": 2.241244801003627e-21,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.90234375,
+              "mean_world": 0.9023437500000001,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1445,
+              "worlds": 128,
+              "acc": 0.9557093425605536,
+              "mean_world": 0.9562263257575756,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 0,
+              "worlds": 0,
+              "acc": null,
+              "mean_world": null,
+              "regret": null,
+              "discrepancy_error": null
+            },
+            {
+              "n": 3457,
+              "worlds": 128,
+              "acc": 0.9511136823835695,
+              "mean_world": 0.9503632264456336,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 7459,
+              "worlds": 128,
+              "acc": 0.050140769540152834,
+              "mean_world": 0.0493605461641625,
+              "regret": 0,
+              "discrepancy_error": 0
+            }
+          ]
+        ],
+        "contrasts": [
+          {
+            "a": "FULL",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-FIX",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-FIX",
+            "b": "FULL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-01",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-01",
+            "b": "FULL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-01",
+            "b": "MIX-FIX",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "CONF",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "CONF",
+            "b": "FULL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "CONF",
+            "b": "MIX-FIX",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "CONF",
+            "b": "MIX-01",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "FULL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "MIX-FIX",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "MIX-01",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "CONF",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          }
+        ],
+        "cal": [
+          {
+            "n": 198144,
+            "expected": 0,
+            "actual": 0,
+            "brier": 0,
+            "logloss": 9.99200722162641e-16,
+            "joint_brier": 0.1396284415254915,
+            "joint_logloss": 0.24724847391458868,
+            "joint_p": [
+              0.4911451426954191,
+              0.5088548573045812,
+              0,
+              0
+            ],
+            "joint_actual": [
+              0.48969436369509045,
+              0.5103056363049095,
+              0,
+              0
+            ],
+            "bins": [
+              [
+                198144,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "n": 198144,
+            "expected": 0.01724713388719481,
+            "actual": 0.0174469072997416,
+            "brier": 0.01521011734869939,
+            "logloss": 0.06075659985202182,
+            "joint_brier": 0.16529252511169498,
+            "joint_logloss": 0.30692701391794763,
+            "joint_p": [
+              0.4826118518240707,
+              0.5001410142887343,
+              0.008533290871348131,
+              0.008713843015846675
+            ],
+            "joint_actual": [
+              0.4812863372093023,
+              0.5012667554909561,
+              0.008408026485788114,
+              0.009038880813953489
+            ],
+            "bins": [
+              [
+                145618,
+                219.2351058852959,
+                210
+              ],
+              [
+                31434,
+                694.1342839335648,
+                739
+              ],
+              [
+                12127,
+                795.751498239457,
+                791
+              ],
+              [
+                7140,
+                1152.1355760232022,
+                1167
+              ],
+              [
+                1825,
+                556.1596328628066,
+                550
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "n": 198144,
+            "expected": 0.0073333008722231115,
+            "actual": 0.0072926760335917315,
+            "brier": 0.0004256477998408956,
+            "logloss": 0.0016872377429438033,
+            "joint_brier": 0.13971006023368998,
+            "joint_logloss": 0.2477691379114643,
+            "joint_p": [
+              0.48751772881122024,
+              0.505148970316557,
+              0.0036274138841987254,
+              0.0037058869880244013
+            ],
+            "joint_actual": [
+              0.48618681363049093,
+              0.5065205103359173,
+              0.0035075500645994832,
+              0.003785125968992248
+            ],
+            "bins": [
+              [
+                196608,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                1536,
+                1453.0495680257761,
+                1445
+              ]
+            ]
+          },
+          {
+            "n": 1536,
+            "expected": 0.9459958125167813,
+            "actual": 0.9407552083333334,
+            "brier": 0.05490856617947553,
+            "logloss": 0.21765366883962714,
+            "joint_brier": 0.17289588278242218,
+            "joint_logloss": 0.35279196880187796,
+            "joint_p": [
+              0.02715614483442688,
+              0.026848042648789764,
+              0.4679363910616356,
+              0.47805942145514774
+            ],
+            "joint_actual": [
+              0.022135416666666668,
+              0.037109375,
+              0.4524739583333333,
+              0.48828125
+            ],
+            "bins": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                1536,
+                1453.0495680257761,
+                1445
+              ]
+            ]
+          }
+        ],
+        "ident": [
+          [
+            0.33333333333333354,
+            0.33333333333333354
+          ],
+          [
+            0.33333333333333354,
+            0.3333333333333336
+          ],
+          [
+            0.33333333333333354,
+            0.3333333333333336
+          ]
+        ],
+        "cost": {
+          "base_ms": 3336,
+          "event_ms": 16884,
+          "select_ms": 32,
+          "maxError": 6.661338147750939e-16,
+          "maxWindow": 10
+        },
+        "distinctChecksums": 128,
+        "feedback_checks": 396288
+      },
+      "risk": {
+        "T": 0,
+        "F": 0,
+        "V": 0,
+        "global": 0,
+        "global_loss": 0
+      },
+      "opportunity_pass": true,
+      "functional": null,
+      "incremental": null,
+      "controlFunctional": null,
+      "elapsed_ms": 23595
+    },
+    {
+      "name": "q10_g3",
+      "g": 0.03,
+      "q": 0.1,
+      "summary": {
+        "metrics": [
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.8019723029715762,
+              "mean_world": 0.8019723029715772,
+              "regret": 0.009980755390137385,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.7858072916666666,
+              "mean_world": 0.7858072916666669,
+              "regret": 0.009324143576419442,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1274,
+              "worlds": 128,
+              "acc": 0.9215070643642073,
+              "mean_world": 0.9237858495670995,
+              "regret": 0.008742964152782908,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 6108,
+              "worlds": 128,
+              "acc": 0.1031434184675835,
+              "mean_world": 0.10384718253300518,
+              "regret": 0.06954178453841132,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 2684,
+              "worlds": 128,
+              "acc": 0.9046199701937406,
+              "mean_world": 0.9057275445342924,
+              "regret": 0.056793834462551554,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 6126,
+              "worlds": 128,
+              "acc": 0.09826967025791708,
+              "mean_world": 0.0982345420305658,
+              "regret": 0.011675516234426773,
+              "discrepancy_error": 0
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.8120861595607235,
+              "mean_world": 0.8120861595607238,
+              "regret": 1.68093360075272e-20,
+              "discrepancy_error": 0.02066174095607235
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.78515625,
+              "mean_world": 0.7851562499999998,
+              "regret": 0,
+              "discrepancy_error": 0.035807291666666664
+            },
+            {
+              "n": 1274,
+              "worlds": 128,
+              "acc": 0.9120879120879121,
+              "mean_world": 0.9127753539862911,
+              "regret": 0,
+              "discrepancy_error": 0.036891679748822605
+            },
+            {
+              "n": 6108,
+              "worlds": 128,
+              "acc": 0.41388343156516044,
+              "mean_world": 0.4136853366171791,
+              "regret": 0,
+              "discrepancy_error": 0.02504911591355599
+            },
+            {
+              "n": 2684,
+              "worlds": 128,
+              "acc": 0.6549925484351714,
+              "mean_world": 0.6526368298820968,
+              "regret": 0,
+              "discrepancy_error": 0.27049180327868855
+            },
+            {
+              "n": 6126,
+              "worlds": 128,
+              "acc": 0.10218739797584069,
+              "mean_world": 0.1014918759788438,
+              "regret": 0,
+              "discrepancy_error": 0.031015344433561867
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.8029836886304911,
+              "mean_world": 0.802983688630491,
+              "regret": 0.008982679851123644,
+              "discrepancy_error": 0.0020661740956072357
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.7857421875000004,
+              "mean_world": 0.7857421875,
+              "regret": 0.008391729218777491,
+              "discrepancy_error": 0.0035807291666666657
+            },
+            {
+              "n": 1274,
+              "worlds": 128,
+              "acc": 0.920565149136578,
+              "mean_world": 0.922684800009019,
+              "regret": 0.007868667737504616,
+              "discrepancy_error": 0.00368916797488226
+            },
+            {
+              "n": 6108,
+              "worlds": 128,
+              "acc": 0.13421741977734122,
+              "mean_world": 0.13483099794142261,
+              "regret": 0.0625876060845702,
+              "discrepancy_error": 0.0025049115913555963
+            },
+            {
+              "n": 2684,
+              "worlds": 128,
+              "acc": 0.8796572280178843,
+              "mean_world": 0.8804184730690736,
+              "regret": 0.0511144510162964,
+              "discrepancy_error": 0.027049180327868856
+            },
+            {
+              "n": 6126,
+              "worlds": 128,
+              "acc": 0.09866144302970943,
+              "mean_world": 0.09856027542539361,
+              "regret": 0.010507964610984095,
+              "discrepancy_error": 0.0031015344433561864
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.8029836886304911,
+              "mean_world": 0.802983688630491,
+              "regret": 0.008982679851123644,
+              "discrepancy_error": 0.0020661740956072357
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.7857421875000004,
+              "mean_world": 0.7857421875,
+              "regret": 0.008391729218777491,
+              "discrepancy_error": 0.0035807291666666657
+            },
+            {
+              "n": 1274,
+              "worlds": 128,
+              "acc": 0.920565149136578,
+              "mean_world": 0.922684800009019,
+              "regret": 0.007868667737504616,
+              "discrepancy_error": 0.00368916797488226
+            },
+            {
+              "n": 6108,
+              "worlds": 128,
+              "acc": 0.13421741977734122,
+              "mean_world": 0.13483099794142261,
+              "regret": 0.0625876060845702,
+              "discrepancy_error": 0.0025049115913555963
+            },
+            {
+              "n": 2684,
+              "worlds": 128,
+              "acc": 0.8796572280178843,
+              "mean_world": 0.8804184730690736,
+              "regret": 0.0511144510162964,
+              "discrepancy_error": 0.027049180327868856
+            },
+            {
+              "n": 6126,
+              "worlds": 128,
+              "acc": 0.09866144302970943,
+              "mean_world": 0.09856027542539361,
+              "regret": 0.010507964610984095,
+              "discrepancy_error": 0.0031015344433561864
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.8019723029715762,
+              "mean_world": 0.8019723029715772,
+              "regret": 0.009980755390137385,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.7858072916666666,
+              "mean_world": 0.7858072916666669,
+              "regret": 0.009324143576419442,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1274,
+              "worlds": 128,
+              "acc": 0.9215070643642073,
+              "mean_world": 0.9237858495670995,
+              "regret": 0.008742964152782908,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 6108,
+              "worlds": 128,
+              "acc": 0.1031434184675835,
+              "mean_world": 0.10384718253300518,
+              "regret": 0.06954178453841132,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 2684,
+              "worlds": 128,
+              "acc": 0.9046199701937406,
+              "mean_world": 0.9057275445342924,
+              "regret": 0.056793834462551554,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 6126,
+              "worlds": 128,
+              "acc": 0.09826967025791708,
+              "mean_world": 0.0982345420305658,
+              "regret": 0.011675516234426773,
+              "discrepancy_error": 0
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.8085957949891776,
+              "mean_world": 0.8085957949891769,
+              "regret": 0.0032223300621397936,
+              "discrepancy_error": 0.012619752314874085
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.7869816163367412,
+              "mean_world": 0.786981616336741,
+              "regret": 0.002060176870288401,
+              "discrepancy_error": 0.02546354909179993
+            },
+            {
+              "n": 1274,
+              "worlds": 128,
+              "acc": 0.9216245198880294,
+              "mean_world": 0.922919965688059,
+              "regret": 0.001383673073931815,
+              "discrepancy_error": 0.025154316302524463
+            },
+            {
+              "n": 6108,
+              "worlds": 128,
+              "acc": 0.13387438721790684,
+              "mean_world": 0.13448332046814826,
+              "regret": 0.05886369149924191,
+              "discrepancy_error": 0.01280828337378535
+            },
+            {
+              "n": 2684,
+              "worlds": 128,
+              "acc": 0.8694880550214149,
+              "mean_world": 0.8705526861799255,
+              "regret": 0.04445990187117417,
+              "discrepancy_error": 0.04798753589458215
+            },
+            {
+              "n": 6126,
+              "worlds": 128,
+              "acc": 0.08479546484771305,
+              "mean_world": 0.08430981124256777,
+              "regret": 0.003272432228503426,
+              "discrepancy_error": 0.02765900646146707
+            }
+          ]
+        ],
+        "contrasts": [
+          {
+            "a": "FULL",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0.010113856589147287,
+                "mean_world": 0.010113856589147291,
+                "sd": 0.005266485801059921,
+                "ic95": [
+                  0.009201484472524014,
+                  0.01102622870577056
+                ]
+              },
+              {
+                "theta": -0.0006510416666666666,
+                "mean_world": -0.0006510416666666681,
+                "sd": 0.07576966822930077,
+                "ic95": [
+                  -0.013777466988899067,
+                  0.012475383655565735
+                ]
+              },
+              {
+                "theta": -0.009419152276295133,
+                "mean_world": -0.011010495580808083,
+                "sd": 0.07934551333876029,
+                "ic95": [
+                  -0.02316506115824357,
+                  0.004326756605653305
+                ]
+              },
+              {
+                "theta": 0.31074001309757693,
+                "mean_world": 0.30983815408417403,
+                "sd": 0.08195042566480769,
+                "ic95": [
+                  0.29654282617894306,
+                  0.3249372000162108
+                ]
+              },
+              {
+                "theta": -0.2496274217585693,
+                "mean_world": -0.2530907146521964,
+                "sd": 0.10657163254664999,
+                "ic95": [
+                  -0.26809001515225434,
+                  -0.2311648283648843
+                ]
+              },
+              {
+                "theta": 0.0039177277179236044,
+                "mean_world": 0.0032573339482779894,
+                "sd": 0.03985114650832988,
+                "ic95": [
+                  -0.002986131185930568,
+                  0.010821586621777776
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-FIX",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0.001011385658914704,
+                "mean_world": 0.0010113856589147041,
+                "sd": 0.0005266485801059882,
+                "ic95": [
+                  0.0009201484472523773,
+                  0.0011026228705770305
+                ]
+              },
+              {
+                "theta": -0.00006510416666666759,
+                "mean_world": -0.00006510416666666752,
+                "sd": 0.007576966822930049,
+                "ic95": [
+                  -0.0013777466988899028,
+                  0.0012475383655565677
+                ]
+              },
+              {
+                "theta": -0.0009419152276295114,
+                "mean_world": -0.0011010495580808057,
+                "sd": 0.007934551333876003,
+                "ic95": [
+                  -0.0023165061158243504,
+                  0.0004326756605653279
+                ]
+              },
+              {
+                "theta": 0.031074001309757654,
+                "mean_world": 0.030983815408417367,
+                "sd": 0.008195042566480766,
+                "ic95": [
+                  0.02965428261789427,
+                  0.03249372000162104
+                ]
+              },
+              {
+                "theta": -0.024962742175856947,
+                "mean_world": -0.025309071465219643,
+                "sd": 0.010657163254664995,
+                "ic95": [
+                  -0.026809001515225448,
+                  -0.023116482836488445
+                ]
+              },
+              {
+                "theta": 0.0003917727717923595,
+                "mean_world": 0.0003257333948277981,
+                "sd": 0.003985114650832985,
+                "ic95": [
+                  -0.00029861311859305723,
+                  0.0010821586621777763
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-FIX",
+            "b": "FULL",
+            "metrics": [
+              {
+                "theta": -0.009102470930232583,
+                "mean_world": -0.009102470930232578,
+                "sd": 0.004739837220953934,
+                "ic95": [
+                  -0.009923605835193531,
+                  -0.008281336025271636
+                ]
+              },
+              {
+                "theta": 0.0005859374999999991,
+                "mean_world": 0.0005859375000000008,
+                "sd": 0.06819270140637067,
+                "ic95": [
+                  -0.011227845290009158,
+                  0.012399720290009157
+                ]
+              },
+              {
+                "theta": 0.008477237048665622,
+                "mean_world": 0.009909446022727279,
+                "sd": 0.07141096200488428,
+                "ic95": [
+                  -0.003894080945087976,
+                  0.02084855504241922
+                ]
+              },
+              {
+                "theta": -0.27966601178781925,
+                "mean_world": -0.27885433867575676,
+                "sd": 0.07375538309832697,
+                "ic95": [
+                  -0.2924434800145897,
+                  -0.2668885435610488
+                ]
+              },
+              {
+                "theta": 0.2246646795827122,
+                "mean_world": 0.2277816431869769,
+                "sd": 0.09591446929198498,
+                "ic95": [
+                  0.20804834552839568,
+                  0.2412810136370287
+                ]
+              },
+              {
+                "theta": -0.0035259549461312445,
+                "mean_world": -0.0029316005534501914,
+                "sd": 0.035866031857496906,
+                "ic95": [
+                  -0.009739427959600002,
+                  0.0026875180673375135
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-01",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0.001011385658914704,
+                "mean_world": 0.0010113856589147041,
+                "sd": 0.0005266485801059882,
+                "ic95": [
+                  0.0009201484472523773,
+                  0.0011026228705770305
+                ]
+              },
+              {
+                "theta": -0.00006510416666666759,
+                "mean_world": -0.00006510416666666752,
+                "sd": 0.007576966822930049,
+                "ic95": [
+                  -0.0013777466988899028,
+                  0.0012475383655565677
+                ]
+              },
+              {
+                "theta": -0.0009419152276295114,
+                "mean_world": -0.0011010495580808057,
+                "sd": 0.007934551333876003,
+                "ic95": [
+                  -0.0023165061158243504,
+                  0.0004326756605653279
+                ]
+              },
+              {
+                "theta": 0.031074001309757654,
+                "mean_world": 0.030983815408417367,
+                "sd": 0.008195042566480766,
+                "ic95": [
+                  0.02965428261789427,
+                  0.03249372000162104
+                ]
+              },
+              {
+                "theta": -0.024962742175856947,
+                "mean_world": -0.025309071465219643,
+                "sd": 0.010657163254664995,
+                "ic95": [
+                  -0.026809001515225448,
+                  -0.023116482836488445
+                ]
+              },
+              {
+                "theta": 0.0003917727717923595,
+                "mean_world": 0.0003257333948277981,
+                "sd": 0.003985114650832985,
+                "ic95": [
+                  -0.00029861311859305723,
+                  0.0010821586621777763
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-01",
+            "b": "FULL",
+            "metrics": [
+              {
+                "theta": -0.009102470930232583,
+                "mean_world": -0.009102470930232578,
+                "sd": 0.004739837220953934,
+                "ic95": [
+                  -0.009923605835193531,
+                  -0.008281336025271636
+                ]
+              },
+              {
+                "theta": 0.0005859374999999991,
+                "mean_world": 0.0005859375000000008,
+                "sd": 0.06819270140637067,
+                "ic95": [
+                  -0.011227845290009158,
+                  0.012399720290009157
+                ]
+              },
+              {
+                "theta": 0.008477237048665622,
+                "mean_world": 0.009909446022727279,
+                "sd": 0.07141096200488428,
+                "ic95": [
+                  -0.003894080945087976,
+                  0.02084855504241922
+                ]
+              },
+              {
+                "theta": -0.27966601178781925,
+                "mean_world": -0.27885433867575676,
+                "sd": 0.07375538309832697,
+                "ic95": [
+                  -0.2924434800145897,
+                  -0.2668885435610488
+                ]
+              },
+              {
+                "theta": 0.2246646795827122,
+                "mean_world": 0.2277816431869769,
+                "sd": 0.09591446929198498,
+                "ic95": [
+                  0.20804834552839568,
+                  0.2412810136370287
+                ]
+              },
+              {
+                "theta": -0.0035259549461312445,
+                "mean_world": -0.0029316005534501914,
+                "sd": 0.035866031857496906,
+                "ic95": [
+                  -0.009739427959600002,
+                  0.0026875180673375135
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-01",
+            "b": "MIX-FIX",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "CONF",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "CONF",
+            "b": "FULL",
+            "metrics": [
+              {
+                "theta": -0.010113856589147287,
+                "mean_world": -0.010113856589147291,
+                "sd": 0.005266485801059921,
+                "ic95": [
+                  -0.01102622870577056,
+                  -0.009201484472524014
+                ]
+              },
+              {
+                "theta": 0.0006510416666666666,
+                "mean_world": 0.0006510416666666681,
+                "sd": 0.07576966822930077,
+                "ic95": [
+                  -0.012475383655565735,
+                  0.013777466988899067
+                ]
+              },
+              {
+                "theta": 0.009419152276295133,
+                "mean_world": 0.011010495580808083,
+                "sd": 0.07934551333876029,
+                "ic95": [
+                  -0.004326756605653305,
+                  0.02316506115824357
+                ]
+              },
+              {
+                "theta": -0.31074001309757693,
+                "mean_world": -0.30983815408417403,
+                "sd": 0.08195042566480769,
+                "ic95": [
+                  -0.3249372000162108,
+                  -0.29654282617894306
+                ]
+              },
+              {
+                "theta": 0.2496274217585693,
+                "mean_world": 0.2530907146521964,
+                "sd": 0.10657163254664999,
+                "ic95": [
+                  0.2311648283648843,
+                  0.26809001515225434
+                ]
+              },
+              {
+                "theta": -0.0039177277179236044,
+                "mean_world": -0.0032573339482779894,
+                "sd": 0.03985114650832988,
+                "ic95": [
+                  -0.010821586621777776,
+                  0.002986131185930568
+                ]
+              }
+            ]
+          },
+          {
+            "a": "CONF",
+            "b": "MIX-FIX",
+            "metrics": [
+              {
+                "theta": -0.001011385658914704,
+                "mean_world": -0.0010113856589147041,
+                "sd": 0.0005266485801059882,
+                "ic95": [
+                  -0.0011026228705770305,
+                  -0.0009201484472523773
+                ]
+              },
+              {
+                "theta": 0.00006510416666666759,
+                "mean_world": 0.00006510416666666752,
+                "sd": 0.007576966822930049,
+                "ic95": [
+                  -0.0012475383655565677,
+                  0.0013777466988899028
+                ]
+              },
+              {
+                "theta": 0.0009419152276295114,
+                "mean_world": 0.0011010495580808057,
+                "sd": 0.007934551333876003,
+                "ic95": [
+                  -0.0004326756605653279,
+                  0.0023165061158243504
+                ]
+              },
+              {
+                "theta": -0.031074001309757654,
+                "mean_world": -0.030983815408417367,
+                "sd": 0.008195042566480766,
+                "ic95": [
+                  -0.03249372000162104,
+                  -0.02965428261789427
+                ]
+              },
+              {
+                "theta": 0.024962742175856947,
+                "mean_world": 0.025309071465219643,
+                "sd": 0.010657163254664995,
+                "ic95": [
+                  0.023116482836488445,
+                  0.026809001515225448
+                ]
+              },
+              {
+                "theta": -0.0003917727717923595,
+                "mean_world": -0.0003257333948277981,
+                "sd": 0.003985114650832985,
+                "ic95": [
+                  -0.0010821586621777763,
+                  0.00029861311859305723
+                ]
+              }
+            ]
+          },
+          {
+            "a": "CONF",
+            "b": "MIX-01",
+            "metrics": [
+              {
+                "theta": -0.001011385658914704,
+                "mean_world": -0.0010113856589147041,
+                "sd": 0.0005266485801059882,
+                "ic95": [
+                  -0.0011026228705770305,
+                  -0.0009201484472523773
+                ]
+              },
+              {
+                "theta": 0.00006510416666666759,
+                "mean_world": 0.00006510416666666752,
+                "sd": 0.007576966822930049,
+                "ic95": [
+                  -0.0012475383655565677,
+                  0.0013777466988899028
+                ]
+              },
+              {
+                "theta": 0.0009419152276295114,
+                "mean_world": 0.0011010495580808057,
+                "sd": 0.007934551333876003,
+                "ic95": [
+                  -0.0004326756605653279,
+                  0.0023165061158243504
+                ]
+              },
+              {
+                "theta": -0.031074001309757654,
+                "mean_world": -0.030983815408417367,
+                "sd": 0.008195042566480766,
+                "ic95": [
+                  -0.03249372000162104,
+                  -0.02965428261789427
+                ]
+              },
+              {
+                "theta": 0.024962742175856947,
+                "mean_world": 0.025309071465219643,
+                "sd": 0.010657163254664995,
+                "ic95": [
+                  0.023116482836488445,
+                  0.026809001515225448
+                ]
+              },
+              {
+                "theta": -0.0003917727717923595,
+                "mean_world": -0.0003257333948277981,
+                "sd": 0.003985114650832985,
+                "ic95": [
+                  -0.0010821586621777763,
+                  0.00029861311859305723
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0.006623492017600893,
+                "mean_world": 0.006623492017600895,
+                "sd": 0.004291702057641449,
+                "ic95": [
+                  0.0058799925687922135,
+                  0.007366991466409572
+                ]
+              },
+              {
+                "theta": 0.0011743246700745222,
+                "mean_world": 0.0011743246700745224,
+                "sd": 0.06755198720470765,
+                "ic95": [
+                  -0.010528460047519015,
+                  0.01287710938766806
+                ]
+              },
+              {
+                "theta": 0.00011745552382209833,
+                "mean_world": -0.0008658838790403825,
+                "sd": 0.07381715917250402,
+                "ic95": [
+                  -0.012670714861784968,
+                  0.012905625909429163
+                ]
+              },
+              {
+                "theta": 0.03073096875032342,
+                "mean_world": 0.030636137935143075,
+                "sd": 0.026214911240684136,
+                "ic95": [
+                  0.026189467081233077,
+                  0.03527247041941376
+                ]
+              },
+              {
+                "theta": -0.03513191517232593,
+                "mean_world": -0.035174858354367594,
+                "sd": 0.04566734701652064,
+                "ic95": [
+                  -0.04304337940710028,
+                  -0.027220450937551585
+                ]
+              },
+              {
+                "theta": -0.013474205410203992,
+                "mean_world": -0.01392473078799805,
+                "sd": 0.0289220878928685,
+                "ic95": [
+                  -0.018484701506608553,
+                  -0.00846370931379943
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "FULL",
+            "metrics": [
+              {
+                "theta": -0.0034903645715463937,
+                "mean_world": -0.0034903645715463937,
+                "sd": 0.0033058909450712484,
+                "ic95": [
+                  -0.004063080958301549,
+                  -0.002917648184791238
+                ]
+              },
+              {
+                "theta": 0.001825366336741189,
+                "mean_world": 0.001825366336741189,
+                "sd": 0.03843480283532397,
+                "ic95": [
+                  -0.004833123544273063,
+                  0.00848385621775544
+                ]
+              },
+              {
+                "theta": 0.009536607800117232,
+                "mean_world": 0.010144611701767699,
+                "sd": 0.03512972940408523,
+                "ic95": [
+                  0.003450692678812338,
+                  0.015622522921422126
+                ]
+              },
+              {
+                "theta": -0.2800090443472534,
+                "mean_world": -0.279202016149031,
+                "sd": 0.0739477915166365,
+                "ic95": [
+                  -0.29281984563187313,
+                  -0.2671982430626336
+                ]
+              },
+              {
+                "theta": 0.21449550658624345,
+                "mean_world": 0.21791585629782892,
+                "sd": 0.08328846182725648,
+                "ic95": [
+                  0.2000665167288442,
+                  0.22892449644364268
+                ]
+              },
+              {
+                "theta": -0.017391933128127597,
+                "mean_world": -0.017182064736276034,
+                "sd": 0.024656067394520077,
+                "ic95": [
+                  -0.02166337887888173,
+                  -0.013120487377373466
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "MIX-FIX",
+            "metrics": [
+              {
+                "theta": 0.00561210635868619,
+                "mean_world": 0.0056121063586861905,
+                "sd": 0.0038953175542090317,
+                "ic95": [
+                  0.0049372770216094194,
+                  0.00628693569576296
+                ]
+              },
+              {
+                "theta": 0.0012394288367411899,
+                "mean_world": 0.0012394288367411905,
+                "sd": 0.061138968330774694,
+                "ic95": [
+                  -0.009352357043111699,
+                  0.011831214716594077
+                ]
+              },
+              {
+                "theta": 0.0010593707514516097,
+                "mean_world": 0.00023516567904042387,
+                "sd": 0.06678975620886875,
+                "ic95": [
+                  -0.010511364183174804,
+                  0.012630105686078023
+                ]
+              },
+              {
+                "theta": -0.000343032559434232,
+                "mean_world": -0.00034767747327430984,
+                "sd": 0.023683295742826026,
+                "ic95": [
+                  -0.004445954219480931,
+                  0.0037598891006124673
+                ]
+              },
+              {
+                "theta": -0.010169172996468981,
+                "mean_world": -0.009865786889147915,
+                "sd": 0.03935068684026218,
+                "ic95": [
+                  -0.016986331686197897,
+                  -0.0033520143067400634
+                ]
+              },
+              {
+                "theta": -0.013865978181996367,
+                "mean_world": -0.014250464182825842,
+                "sd": 0.0258978834692777,
+                "ic95": [
+                  -0.018352557591775155,
+                  -0.00937939877221758
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "MIX-01",
+            "metrics": [
+              {
+                "theta": 0.00561210635868619,
+                "mean_world": 0.0056121063586861905,
+                "sd": 0.0038953175542090317,
+                "ic95": [
+                  0.0049372770216094194,
+                  0.00628693569576296
+                ]
+              },
+              {
+                "theta": 0.0012394288367411899,
+                "mean_world": 0.0012394288367411905,
+                "sd": 0.061138968330774694,
+                "ic95": [
+                  -0.009352357043111699,
+                  0.011831214716594077
+                ]
+              },
+              {
+                "theta": 0.0010593707514516097,
+                "mean_world": 0.00023516567904042387,
+                "sd": 0.06678975620886875,
+                "ic95": [
+                  -0.010511364183174804,
+                  0.012630105686078023
+                ]
+              },
+              {
+                "theta": -0.000343032559434232,
+                "mean_world": -0.00034767747327430984,
+                "sd": 0.023683295742826026,
+                "ic95": [
+                  -0.004445954219480931,
+                  0.0037598891006124673
+                ]
+              },
+              {
+                "theta": -0.010169172996468981,
+                "mean_world": -0.009865786889147915,
+                "sd": 0.03935068684026218,
+                "ic95": [
+                  -0.016986331686197897,
+                  -0.0033520143067400634
+                ]
+              },
+              {
+                "theta": -0.013865978181996367,
+                "mean_world": -0.014250464182825842,
+                "sd": 0.0258978834692777,
+                "ic95": [
+                  -0.018352557591775155,
+                  -0.00937939877221758
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "CONF",
+            "metrics": [
+              {
+                "theta": 0.006623492017600893,
+                "mean_world": 0.006623492017600895,
+                "sd": 0.004291702057641449,
+                "ic95": [
+                  0.0058799925687922135,
+                  0.007366991466409572
+                ]
+              },
+              {
+                "theta": 0.0011743246700745222,
+                "mean_world": 0.0011743246700745224,
+                "sd": 0.06755198720470765,
+                "ic95": [
+                  -0.010528460047519015,
+                  0.01287710938766806
+                ]
+              },
+              {
+                "theta": 0.00011745552382209833,
+                "mean_world": -0.0008658838790403825,
+                "sd": 0.07381715917250402,
+                "ic95": [
+                  -0.012670714861784968,
+                  0.012905625909429163
+                ]
+              },
+              {
+                "theta": 0.03073096875032342,
+                "mean_world": 0.030636137935143075,
+                "sd": 0.026214911240684136,
+                "ic95": [
+                  0.026189467081233077,
+                  0.03527247041941376
+                ]
+              },
+              {
+                "theta": -0.03513191517232593,
+                "mean_world": -0.035174858354367594,
+                "sd": 0.04566734701652064,
+                "ic95": [
+                  -0.04304337940710028,
+                  -0.027220450937551585
+                ]
+              },
+              {
+                "theta": -0.013474205410203992,
+                "mean_world": -0.01392473078799805,
+                "sd": 0.0289220878928685,
+                "ic95": [
+                  -0.018484701506608553,
+                  -0.00846370931379943
+                ]
+              }
+            ]
+          }
+        ],
+        "cal": [
+          {
+            "n": 198144,
+            "expected": 0.030823853390025645,
+            "actual": 0.030826065891472867,
+            "brier": 0.021721485770002342,
+            "logloss": 0.07290483701797955,
+            "joint_brier": 0.2851490070408433,
+            "joint_logloss": 0.4811051598087216,
+            "joint_p": [
+              0.4809052423605061,
+              0.48827090424946845,
+              0.01524944530676379,
+              0.015574408083261866
+            ],
+            "joint_actual": [
+              0.4817910206718346,
+              0.4873829134366925,
+              0.015302002583979329,
+              0.01552406330749354
+            ],
+            "bins": [
+              [
+                151500,
+                25.83798782564047,
+                31
+              ],
+              [
+                18085,
+                463.7509550450984,
+                427
+              ],
+              [
+                8679,
+                635.4238965767514,
+                598
+              ],
+              [
+                13613,
+                2208.511444410485,
+                2219
+              ],
+              [
+                4225,
+                1582.1339903396781,
+                1612
+              ],
+              [
+                2042,
+                1191.903331915587,
+                1221
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "n": 198144,
+            "expected": 0.013217764439240002,
+            "actual": 0.013545704134366924,
+            "brier": 0.012356215564395546,
+            "logloss": 0.0511123038765577,
+            "joint_brier": 0.28666281161680374,
+            "joint_logloss": 0.4787585580243859,
+            "joint_p": [
+              0.48951257835982914,
+              0.4972696572009307,
+              0.006642109307440406,
+              0.006575655131799588
+            ],
+            "joint_actual": [
+              0.4902596091731266,
+              0.49619468669250644,
+              0.006833414082687338,
+              0.006712290051679587
+            ],
+            "bins": [
+              [
+                153120,
+                215.6518204946603,
+                229
+              ],
+              [
+                27214,
+                669.1211052595335,
+                667
+              ],
+              [
+                12476,
+                913.4176702422751,
+                949
+              ],
+              [
+                5334,
+                820.830121052302,
+                839
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "n": 198144,
+            "expected": 0.006364282345669729,
+            "actual": 0.006429667312661498,
+            "brier": 0.0010632011429402887,
+            "logloss": 0.0034269107135430008,
+            "joint_brier": 0.27343749919489524,
+            "joint_logloss": 0.4349386003021895,
+            "joint_p": [
+              0.49298386705727587,
+              0.500651850597054,
+              0.0031708206099936337,
+              0.003193461735676095
+            ],
+            "joint_actual": [
+              0.49386304909560724,
+              0.4997072835917313,
+              0.003229974160206718,
+              0.0031996931524547806
+            ],
+            "bins": [
+              [
+                196608,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                25,
+                10.92538218419512,
+                15
+              ],
+              [
+                238,
+                159.58457094838712,
+                169
+              ],
+              [
+                1273,
+                1090.5344079678005,
+                1090
+              ]
+            ]
+          },
+          {
+            "n": 1536,
+            "expected": 0.820992422591395,
+            "actual": 0.8294270833333334,
+            "brier": 0.13715294743929723,
+            "logloss": 0.4420714820469211,
+            "joint_brier": 0.35237841873731246,
+            "joint_logloss": 0.637232406646469,
+            "joint_p": [
+              0.08976363174016326,
+              0.08924394566844197,
+              0.40903585868917874,
+              0.41195656390221624
+            ],
+            "joint_actual": [
+              0.091796875,
+              0.07877604166666667,
+              0.4166666666666667,
+              0.4127604166666667
+            ],
+            "bins": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                25,
+                10.92538218419512,
+                15
+              ],
+              [
+                238,
+                159.58457094838712,
+                169
+              ],
+              [
+                1273,
+                1090.5344079678005,
+                1090
+              ]
+            ]
+          }
+        ],
+        "ident": [
+          [
+            0.6953125,
+            0.6088496191247528
+          ],
+          [
+            0.9765625,
+            0.9480767919783194
+          ],
+          [
+            1,
+            0.9999995842738558
+          ]
+        ],
+        "cost": {
+          "base_ms": 3260,
+          "event_ms": 16886,
+          "select_ms": 193,
+          "maxError": 5.551115123125783e-16,
+          "maxWindow": 10
+        },
+        "distinctChecksums": 128,
+        "feedback_checks": 396288
+      },
+      "risk": {
+        "T": 0.030730968750323343,
+        "F": -0.03513191517232572,
+        "V": 0.00011745552382214086,
+        "global": 0.006623492017601373,
+        "global_loss": 0.0034903645715459453
+      },
+      "opportunity_pass": true,
+      "functional": false,
+      "incremental": [
+        {
+          "control": "MIX-FIX",
+          "T": -0.0003430325594343808,
+          "F": -0.010169172996469356,
+          "pass": false
+        },
+        {
+          "control": "CONF",
+          "T": 0.030730968750323343,
+          "F": -0.03513191517232572,
+          "pass": false
+        }
+      ],
+      "controlFunctional": [
+        {
+          "control": "MIX-FIX",
+          "pass": true
+        },
+        {
+          "control": "CONF",
+          "pass": false
+        }
+      ],
+      "elapsed_ms": 23763
+    },
+    {
+      "name": "q25_g0",
+      "g": 0,
+      "q": 0.25,
+      "summary": {
+        "metrics": [
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.8373152858527132,
+              "mean_world": 0.8373152858527128,
+              "regret": 3.36186720150544e-21,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.8307291666666666,
+              "mean_world": 0.8307291666666665,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1445,
+              "worlds": 128,
+              "acc": 0.873356401384083,
+              "mean_world": 0.8736446496212117,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 0,
+              "worlds": 0,
+              "acc": null,
+              "mean_world": null,
+              "regret": null,
+              "discrepancy_error": null
+            },
+            {
+              "n": 3457,
+              "worlds": 128,
+              "acc": 0.8617298235464276,
+              "mean_world": 0.8612321922018606,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 7459,
+              "worlds": 128,
+              "acc": 0.14063547392411851,
+              "mean_world": 0.13993288813119287,
+              "regret": 0,
+              "discrepancy_error": 0
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.8373152858527132,
+              "mean_world": 0.8373152858527128,
+              "regret": 3.36186720150544e-21,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.8307291666666666,
+              "mean_world": 0.8307291666666665,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1445,
+              "worlds": 128,
+              "acc": 0.873356401384083,
+              "mean_world": 0.8736446496212117,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 0,
+              "worlds": 0,
+              "acc": null,
+              "mean_world": null,
+              "regret": null,
+              "discrepancy_error": null
+            },
+            {
+              "n": 3457,
+              "worlds": 128,
+              "acc": 0.8617298235464276,
+              "mean_world": 0.8612321922018606,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 7459,
+              "worlds": 128,
+              "acc": 0.14063547392411851,
+              "mean_world": 0.13993288813119287,
+              "regret": 0,
+              "discrepancy_error": 0
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.8373152858527132,
+              "mean_world": 0.8373152858527128,
+              "regret": 3.36186720150544e-21,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.8307291666666666,
+              "mean_world": 0.8307291666666665,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1445,
+              "worlds": 128,
+              "acc": 0.873356401384083,
+              "mean_world": 0.8736446496212117,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 0,
+              "worlds": 0,
+              "acc": null,
+              "mean_world": null,
+              "regret": null,
+              "discrepancy_error": null
+            },
+            {
+              "n": 3457,
+              "worlds": 128,
+              "acc": 0.8617298235464276,
+              "mean_world": 0.8612321922018606,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 7459,
+              "worlds": 128,
+              "acc": 0.14063547392411851,
+              "mean_world": 0.13993288813119287,
+              "regret": 0,
+              "discrepancy_error": 0
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.8373152858527132,
+              "mean_world": 0.8373152858527128,
+              "regret": 3.36186720150544e-21,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.8307291666666666,
+              "mean_world": 0.8307291666666665,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1445,
+              "worlds": 128,
+              "acc": 0.873356401384083,
+              "mean_world": 0.8736446496212117,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 0,
+              "worlds": 0,
+              "acc": null,
+              "mean_world": null,
+              "regret": null,
+              "discrepancy_error": null
+            },
+            {
+              "n": 3457,
+              "worlds": 128,
+              "acc": 0.8617298235464276,
+              "mean_world": 0.8612321922018606,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 7459,
+              "worlds": 128,
+              "acc": 0.14063547392411851,
+              "mean_world": 0.13993288813119287,
+              "regret": 0,
+              "discrepancy_error": 0
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.8373152858527132,
+              "mean_world": 0.8373152858527128,
+              "regret": 3.36186720150544e-21,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.8307291666666666,
+              "mean_world": 0.8307291666666665,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1445,
+              "worlds": 128,
+              "acc": 0.873356401384083,
+              "mean_world": 0.8736446496212117,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 0,
+              "worlds": 0,
+              "acc": null,
+              "mean_world": null,
+              "regret": null,
+              "discrepancy_error": null
+            },
+            {
+              "n": 3457,
+              "worlds": 128,
+              "acc": 0.8617298235464276,
+              "mean_world": 0.8612321922018606,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 7459,
+              "worlds": 128,
+              "acc": 0.14063547392411851,
+              "mean_world": 0.13993288813119287,
+              "regret": 0,
+              "discrepancy_error": 0
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.8373152858527132,
+              "mean_world": 0.8373152858527128,
+              "regret": 3.36186720150544e-21,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.8307291666666666,
+              "mean_world": 0.8307291666666665,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1445,
+              "worlds": 128,
+              "acc": 0.873356401384083,
+              "mean_world": 0.8736446496212117,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 0,
+              "worlds": 0,
+              "acc": null,
+              "mean_world": null,
+              "regret": null,
+              "discrepancy_error": null
+            },
+            {
+              "n": 3457,
+              "worlds": 128,
+              "acc": 0.8617298235464276,
+              "mean_world": 0.8612321922018606,
+              "regret": 0,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 7459,
+              "worlds": 128,
+              "acc": 0.14063547392411851,
+              "mean_world": 0.13993288813119287,
+              "regret": 0,
+              "discrepancy_error": 0
+            }
+          ]
+        ],
+        "contrasts": [
+          {
+            "a": "FULL",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-FIX",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-FIX",
+            "b": "FULL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-01",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-01",
+            "b": "FULL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-01",
+            "b": "MIX-FIX",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "CONF",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "CONF",
+            "b": "FULL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "CONF",
+            "b": "MIX-FIX",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "CONF",
+            "b": "MIX-01",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "FULL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "MIX-FIX",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "MIX-01",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "CONF",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              null,
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          }
+        ],
+        "cal": [
+          {
+            "n": 198144,
+            "expected": 0,
+            "actual": 0,
+            "brier": 0,
+            "logloss": 9.99200722162641e-16,
+            "joint_brier": 0.2374361579389549,
+            "joint_logloss": 0.3825346132205243,
+            "joint_p": [
+              0.494258574530681,
+              0.5057414254693188,
+              0,
+              0
+            ],
+            "joint_actual": [
+              0.48969436369509045,
+              0.5103056363049095,
+              0,
+              0
+            ],
+            "bins": [
+              [
+                198144,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "n": 198144,
+            "expected": 0.017265475759985965,
+            "actual": 0.0174469072997416,
+            "brier": 0.016196562041294296,
+            "logloss": 0.06968255083583069,
+            "joint_brier": 0.2613762394600549,
+            "joint_logloss": 0.45178004743023015,
+            "joint_p": [
+              0.48565047413455503,
+              0.497084050105459,
+              0.008608100396126089,
+              0.008657375363859873
+            ],
+            "joint_actual": [
+              0.4812863372093023,
+              0.5012667554909561,
+              0.008408026485788114,
+              0.009038880813953489
+            ],
+            "bins": [
+              [
+                148709,
+                477.8888286020857,
+                476
+              ],
+              [
+                24301,
+                816.1196392557595,
+                844
+              ],
+              [
+                18918,
+                1307.0507884948972,
+                1283
+              ],
+              [
+                6197,
+                814.9142059409885,
+                850
+              ],
+              [
+                19,
+                5.076966692926812,
+                4
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "n": 198144,
+            "expected": 0.0073333008722231115,
+            "actual": 0.0072926760335917315,
+            "brier": 0.0004256477998408956,
+            "logloss": 0.0016872377429438038,
+            "joint_brier": 0.2376280338553263,
+            "joint_logloss": 0.3835528754760548,
+            "joint_p": [
+              0.4905795810262084,
+              0.5020871181015686,
+              0.003678993504472844,
+              0.003654307367750283
+            ],
+            "joint_actual": [
+              0.48618681363049093,
+              0.5065205103359173,
+              0.0035075500645994832,
+              0.003785125968992248
+            ],
+            "bins": [
+              [
+                196608,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                1536,
+                1453.0495680257761,
+                1445
+              ]
+            ]
+          },
+          {
+            "n": 1536,
+            "expected": 0.9459958125167813,
+            "actual": 0.9407552083333334,
+            "brier": 0.05490856617947553,
+            "logloss": 0.2176536688396272,
+            "joint_brier": 0.2824968806881976,
+            "joint_logloss": 0.5409216902963504,
+            "joint_p": [
+              0.026793811155848876,
+              0.027210376327367756,
+              0.47459016207699684,
+              0.4714056504397865
+            ],
+            "joint_actual": [
+              0.022135416666666668,
+              0.037109375,
+              0.4524739583333333,
+              0.48828125
+            ],
+            "bins": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                1536,
+                1453.0495680257761,
+                1445
+              ]
+            ]
+          }
+        ],
+        "ident": [
+          [
+            0.33333333333333354,
+            0.33333333333333365
+          ],
+          [
+            0.33333333333333354,
+            0.3333333333333336
+          ],
+          [
+            0.33333333333333354,
+            0.3333333333333335
+          ]
+        ],
+        "cost": {
+          "base_ms": 3203,
+          "event_ms": 17011,
+          "select_ms": 39,
+          "maxError": 6.661338147750939e-16,
+          "maxWindow": 10
+        },
+        "distinctChecksums": 128,
+        "feedback_checks": 396288
+      },
+      "risk": {
+        "T": 0,
+        "F": 0,
+        "V": 0,
+        "global": 0,
+        "global_loss": 0
+      },
+      "opportunity_pass": true,
+      "functional": null,
+      "incremental": null,
+      "controlFunctional": null,
+      "elapsed_ms": 23629
+    },
+    {
+      "name": "q25_g3",
+      "g": 0.03,
+      "q": 0.25,
+      "summary": {
+        "metrics": [
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.7136577438630491,
+              "mean_world": 0.7136577438630488,
+              "regret": 0.0019472171346415967,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.7194010416666666,
+              "mean_world": 0.7194010416666662,
+              "regret": 0.0020711879856931043,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1274,
+              "worlds": 128,
+              "acc": 0.8131868131868132,
+              "mean_world": 0.8147346793831166,
+              "regret": 0.0016995669815862919,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 6108,
+              "worlds": 128,
+              "acc": 0.2339554682383759,
+              "mean_world": 0.233475125531966,
+              "regret": 0.005804847100846298,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 2684,
+              "worlds": 128,
+              "acc": 0.7827868852459017,
+              "mean_world": 0.7817392155502095,
+              "regret": 0.0050788910664098155,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 6126,
+              "worlds": 128,
+              "acc": 0.22608553705517467,
+              "mean_world": 0.22605925267696464,
+              "regret": 0.0030936479486522455,
+              "discrepancy_error": 0
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.7152727309431525,
+              "mean_world": 0.7152727309431525,
+              "regret": 0,
+              "discrepancy_error": 0.014973958333333334
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.7122395833333334,
+              "mean_world": 0.7122395833333331,
+              "regret": 0,
+              "discrepancy_error": 0.022786458333333332
+            },
+            {
+              "n": 1274,
+              "worlds": 128,
+              "acc": 0.8100470957613815,
+              "mean_world": 0.8116091157106781,
+              "regret": 0,
+              "discrepancy_error": 0.018838304552590265
+            },
+            {
+              "n": 6108,
+              "worlds": 128,
+              "acc": 0.2596594629993451,
+              "mean_world": 0.2593033176294276,
+              "regret": 0,
+              "discrepancy_error": 0.0343811394891945
+            },
+            {
+              "n": 2684,
+              "worlds": 128,
+              "acc": 0.7570789865871833,
+              "mean_world": 0.7557702457935335,
+              "regret": 0,
+              "discrepancy_error": 0.05178837555886736
+            },
+            {
+              "n": 6126,
+              "worlds": 128,
+              "acc": 0.22151485471759713,
+              "mean_world": 0.221652219383821,
+              "regret": 0,
+              "discrepancy_error": 0.02595494613124388
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.7152727309431525,
+              "mean_world": 0.7152727309431525,
+              "regret": 0,
+              "discrepancy_error": 0.014973958333333334
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.7122395833333334,
+              "mean_world": 0.7122395833333331,
+              "regret": 0,
+              "discrepancy_error": 0.022786458333333332
+            },
+            {
+              "n": 1274,
+              "worlds": 128,
+              "acc": 0.8100470957613815,
+              "mean_world": 0.8116091157106781,
+              "regret": 0,
+              "discrepancy_error": 0.018838304552590265
+            },
+            {
+              "n": 6108,
+              "worlds": 128,
+              "acc": 0.2596594629993451,
+              "mean_world": 0.2593033176294276,
+              "regret": 0,
+              "discrepancy_error": 0.0343811394891945
+            },
+            {
+              "n": 2684,
+              "worlds": 128,
+              "acc": 0.7570789865871833,
+              "mean_world": 0.7557702457935335,
+              "regret": 0,
+              "discrepancy_error": 0.05178837555886736
+            },
+            {
+              "n": 6126,
+              "worlds": 128,
+              "acc": 0.22151485471759713,
+              "mean_world": 0.221652219383821,
+              "regret": 0,
+              "discrepancy_error": 0.02595494613124388
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.7138192425710596,
+              "mean_world": 0.7138192425710594,
+              "regret": 0.0017524954211774382,
+              "discrepancy_error": 0.0014973958333333332
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.7186848958333333,
+              "mean_world": 0.718684895833333,
+              "regret": 0.0018640691871237944,
+              "discrepancy_error": 0.0022786458333333343
+            },
+            {
+              "n": 1274,
+              "worlds": 128,
+              "acc": 0.81287284144427,
+              "mean_world": 0.8144221230158729,
+              "regret": 0.001529610283427663,
+              "discrepancy_error": 0.0018838304552590273
+            },
+            {
+              "n": 6108,
+              "worlds": 128,
+              "acc": 0.23652586771447268,
+              "mean_world": 0.23605794474171227,
+              "regret": 0.005224362390761668,
+              "discrepancy_error": 0.0034381139489194474
+            },
+            {
+              "n": 2684,
+              "worlds": 128,
+              "acc": 0.7802160953800299,
+              "mean_world": 0.779142318574542,
+              "regret": 0.004571001959768834,
+              "discrepancy_error": 0.005178837555886733
+            },
+            {
+              "n": 6126,
+              "worlds": 128,
+              "acc": 0.22562846882141685,
+              "mean_world": 0.22561854934765022,
+              "regret": 0.0027842831537870216,
+              "discrepancy_error": 0.002595494613124384
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.7136577438630491,
+              "mean_world": 0.7136577438630488,
+              "regret": 0.0019472171346415967,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.7194010416666666,
+              "mean_world": 0.7194010416666662,
+              "regret": 0.0020711879856931043,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 1274,
+              "worlds": 128,
+              "acc": 0.8131868131868132,
+              "mean_world": 0.8147346793831166,
+              "regret": 0.0016995669815862919,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 6108,
+              "worlds": 128,
+              "acc": 0.2339554682383759,
+              "mean_world": 0.233475125531966,
+              "regret": 0.005804847100846298,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 2684,
+              "worlds": 128,
+              "acc": 0.7827868852459017,
+              "mean_world": 0.7817392155502095,
+              "regret": 0.0050788910664098155,
+              "discrepancy_error": 0
+            },
+            {
+              "n": 6126,
+              "worlds": 128,
+              "acc": 0.22608553705517467,
+              "mean_world": 0.22605925267696464,
+              "regret": 0.0030936479486522455,
+              "discrepancy_error": 0
+            }
+          ],
+          [
+            {
+              "n": 198144,
+              "worlds": 128,
+              "acc": 0.7152727309431525,
+              "mean_world": 0.7152727309431525,
+              "regret": 0,
+              "discrepancy_error": 0.014973958333333334
+            },
+            {
+              "n": 1536,
+              "worlds": 128,
+              "acc": 0.7122395833333334,
+              "mean_world": 0.7122395833333331,
+              "regret": 0,
+              "discrepancy_error": 0.022786458333333332
+            },
+            {
+              "n": 1274,
+              "worlds": 128,
+              "acc": 0.8100470957613815,
+              "mean_world": 0.8116091157106781,
+              "regret": 0,
+              "discrepancy_error": 0.018838304552590265
+            },
+            {
+              "n": 6108,
+              "worlds": 128,
+              "acc": 0.2596594629993451,
+              "mean_world": 0.2593033176294276,
+              "regret": 0,
+              "discrepancy_error": 0.0343811394891945
+            },
+            {
+              "n": 2684,
+              "worlds": 128,
+              "acc": 0.7570789865871833,
+              "mean_world": 0.7557702457935335,
+              "regret": 0,
+              "discrepancy_error": 0.05178837555886736
+            },
+            {
+              "n": 6126,
+              "worlds": 128,
+              "acc": 0.22151485471759713,
+              "mean_world": 0.221652219383821,
+              "regret": 0,
+              "discrepancy_error": 0.02595494613124388
+            }
+          ]
+        ],
+        "contrasts": [
+          {
+            "a": "FULL",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0.001614987080103359,
+                "mean_world": 0.0016149870801033602,
+                "sd": 0.0055202751997798895,
+                "ic95": [
+                  0.0006586481932971897,
+                  0.0025713259669095283
+                ]
+              },
+              {
+                "theta": -0.007161458333333333,
+                "mean_world": -0.007161458333333335,
+                "sd": 0.054366775280261466,
+                "ic95": [
+                  -0.016580021623953254,
+                  0.002257104957286587
+                ]
+              },
+              {
+                "theta": -0.0031397174254317113,
+                "mean_world": -0.003125563672438673,
+                "sd": 0.05487757586758308,
+                "ic95": [
+                  -0.01264677240303828,
+                  0.006367337552174859
+                ]
+              },
+              {
+                "theta": 0.02570399476096922,
+                "mean_world": 0.02582819209746161,
+                "sd": 0.041419906696415626,
+                "ic95": [
+                  0.018528362020187573,
+                  0.032879627501750865
+                ]
+              },
+              {
+                "theta": -0.02570789865871833,
+                "mean_world": -0.02596896975667584,
+                "sd": 0.06095229691644191,
+                "ic95": [
+                  -0.03626734536595376,
+                  -0.0151484519514829
+                ]
+              },
+              {
+                "theta": -0.004570682337577538,
+                "mean_world": -0.0044070332931435505,
+                "sd": 0.03065493728799262,
+                "ic95": [
+                  -0.009881379275708582,
+                  0.0007400146005535051
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-FIX",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0.001614987080103359,
+                "mean_world": 0.0016149870801033602,
+                "sd": 0.0055202751997798895,
+                "ic95": [
+                  0.0006586481932971897,
+                  0.0025713259669095283
+                ]
+              },
+              {
+                "theta": -0.007161458333333333,
+                "mean_world": -0.007161458333333335,
+                "sd": 0.054366775280261466,
+                "ic95": [
+                  -0.016580021623953254,
+                  0.002257104957286587
+                ]
+              },
+              {
+                "theta": -0.0031397174254317113,
+                "mean_world": -0.003125563672438673,
+                "sd": 0.05487757586758308,
+                "ic95": [
+                  -0.01264677240303828,
+                  0.006367337552174859
+                ]
+              },
+              {
+                "theta": 0.02570399476096922,
+                "mean_world": 0.02582819209746161,
+                "sd": 0.041419906696415626,
+                "ic95": [
+                  0.018528362020187573,
+                  0.032879627501750865
+                ]
+              },
+              {
+                "theta": -0.02570789865871833,
+                "mean_world": -0.02596896975667584,
+                "sd": 0.06095229691644191,
+                "ic95": [
+                  -0.03626734536595376,
+                  -0.0151484519514829
+                ]
+              },
+              {
+                "theta": -0.004570682337577538,
+                "mean_world": -0.0044070332931435505,
+                "sd": 0.03065493728799262,
+                "ic95": [
+                  -0.009881379275708582,
+                  0.0007400146005535051
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-FIX",
+            "b": "FULL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-01",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0.00016149870801033132,
+                "mean_world": 0.00016149870801033137,
+                "sd": 0.0005520275199780293,
+                "ic95": [
+                  0.00006586481932970738,
+                  0.00025713259669095525
+                ]
+              },
+              {
+                "theta": -0.0007161458333333313,
+                "mean_world": -0.0007161458333333314,
+                "sd": 0.005436677528026129,
+                "ic95": [
+                  -0.0016580021623953203,
+                  0.00022571049572865773
+                ]
+              },
+              {
+                "theta": -0.0003139717425431707,
+                "mean_world": -0.0003125563672438668,
+                "sd": 0.005487757586758291,
+                "ic95": [
+                  -0.0012646772403038249,
+                  0.0006367337552174834
+                ]
+              },
+              {
+                "theta": 0.002570399476096916,
+                "mean_world": 0.0025828192097461546,
+                "sd": 0.004141990669641553,
+                "ic95": [
+                  0.001852836202018753,
+                  0.003287962750175079
+                ]
+              },
+              {
+                "theta": -0.002570789865871835,
+                "mean_world": -0.002596896975667583,
+                "sd": 0.006095229691644189,
+                "ic95": [
+                  -0.003626734536595378,
+                  -0.0015148451951482924
+                ]
+              },
+              {
+                "theta": -0.0004570682337577534,
+                "mean_world": -0.00044070332931435484,
+                "sd": 0.003065493728799255,
+                "ic95": [
+                  -0.0009881379275708565,
+                  0.00007400146005534969
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-01",
+            "b": "FULL",
+            "metrics": [
+              {
+                "theta": -0.0014534883720930278,
+                "mean_world": -0.0014534883720930278,
+                "sd": 0.004968247679801861,
+                "ic95": [
+                  -0.0023141933702185732,
+                  -0.0005927833739674822
+                ]
+              },
+              {
+                "theta": 0.006445312500000001,
+                "mean_world": 0.006445312500000003,
+                "sd": 0.04893009775223535,
+                "ic95": [
+                  -0.002031394461557933,
+                  0.014922019461557936
+                ]
+              },
+              {
+                "theta": 0.0028257456828885406,
+                "mean_world": 0.0028130073051948062,
+                "sd": 0.049389818280824824,
+                "ic95": [
+                  -0.005730603796957383,
+                  0.011382095162734463
+                ]
+              },
+              {
+                "theta": -0.02313359528487231,
+                "mean_world": -0.023245372887715447,
+                "sd": 0.03727791602677408,
+                "ic95": [
+                  -0.029591664751575795,
+                  -0.016675525818168824
+                ]
+              },
+              {
+                "theta": 0.023137108792846486,
+                "mean_world": 0.023372072781008252,
+                "sd": 0.05485706722479769,
+                "ic95": [
+                  0.013633606756334604,
+                  0.03264061082935837
+                ]
+              },
+              {
+                "theta": 0.0041136141038197824,
+                "mean_world": 0.003966329963829194,
+                "sd": 0.027589443559193367,
+                "ic95": [
+                  -0.0006660131404981583,
+                  0.008893241348137723
+                ]
+              }
+            ]
+          },
+          {
+            "a": "MIX-01",
+            "b": "MIX-FIX",
+            "metrics": [
+              {
+                "theta": -0.0014534883720930278,
+                "mean_world": -0.0014534883720930278,
+                "sd": 0.004968247679801861,
+                "ic95": [
+                  -0.0023141933702185732,
+                  -0.0005927833739674822
+                ]
+              },
+              {
+                "theta": 0.006445312500000001,
+                "mean_world": 0.006445312500000003,
+                "sd": 0.04893009775223535,
+                "ic95": [
+                  -0.002031394461557933,
+                  0.014922019461557936
+                ]
+              },
+              {
+                "theta": 0.0028257456828885406,
+                "mean_world": 0.0028130073051948062,
+                "sd": 0.049389818280824824,
+                "ic95": [
+                  -0.005730603796957383,
+                  0.011382095162734463
+                ]
+              },
+              {
+                "theta": -0.02313359528487231,
+                "mean_world": -0.023245372887715447,
+                "sd": 0.03727791602677408,
+                "ic95": [
+                  -0.029591664751575795,
+                  -0.016675525818168824
+                ]
+              },
+              {
+                "theta": 0.023137108792846486,
+                "mean_world": 0.023372072781008252,
+                "sd": 0.05485706722479769,
+                "ic95": [
+                  0.013633606756334604,
+                  0.03264061082935837
+                ]
+              },
+              {
+                "theta": 0.0041136141038197824,
+                "mean_world": 0.003966329963829194,
+                "sd": 0.027589443559193367,
+                "ic95": [
+                  -0.0006660131404981583,
+                  0.008893241348137723
+                ]
+              }
+            ]
+          },
+          {
+            "a": "CONF",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "CONF",
+            "b": "FULL",
+            "metrics": [
+              {
+                "theta": -0.001614987080103359,
+                "mean_world": -0.0016149870801033602,
+                "sd": 0.0055202751997798895,
+                "ic95": [
+                  -0.0025713259669095283,
+                  -0.0006586481932971897
+                ]
+              },
+              {
+                "theta": 0.007161458333333333,
+                "mean_world": 0.007161458333333335,
+                "sd": 0.054366775280261466,
+                "ic95": [
+                  -0.002257104957286587,
+                  0.016580021623953254
+                ]
+              },
+              {
+                "theta": 0.0031397174254317113,
+                "mean_world": 0.003125563672438673,
+                "sd": 0.05487757586758308,
+                "ic95": [
+                  -0.006367337552174859,
+                  0.01264677240303828
+                ]
+              },
+              {
+                "theta": -0.02570399476096922,
+                "mean_world": -0.02582819209746161,
+                "sd": 0.041419906696415626,
+                "ic95": [
+                  -0.032879627501750865,
+                  -0.018528362020187573
+                ]
+              },
+              {
+                "theta": 0.02570789865871833,
+                "mean_world": 0.02596896975667584,
+                "sd": 0.06095229691644191,
+                "ic95": [
+                  0.0151484519514829,
+                  0.03626734536595376
+                ]
+              },
+              {
+                "theta": 0.004570682337577538,
+                "mean_world": 0.0044070332931435505,
+                "sd": 0.03065493728799262,
+                "ic95": [
+                  -0.0007400146005535051,
+                  0.009881379275708582
+                ]
+              }
+            ]
+          },
+          {
+            "a": "CONF",
+            "b": "MIX-FIX",
+            "metrics": [
+              {
+                "theta": -0.001614987080103359,
+                "mean_world": -0.0016149870801033602,
+                "sd": 0.0055202751997798895,
+                "ic95": [
+                  -0.0025713259669095283,
+                  -0.0006586481932971897
+                ]
+              },
+              {
+                "theta": 0.007161458333333333,
+                "mean_world": 0.007161458333333335,
+                "sd": 0.054366775280261466,
+                "ic95": [
+                  -0.002257104957286587,
+                  0.016580021623953254
+                ]
+              },
+              {
+                "theta": 0.0031397174254317113,
+                "mean_world": 0.003125563672438673,
+                "sd": 0.05487757586758308,
+                "ic95": [
+                  -0.006367337552174859,
+                  0.01264677240303828
+                ]
+              },
+              {
+                "theta": -0.02570399476096922,
+                "mean_world": -0.02582819209746161,
+                "sd": 0.041419906696415626,
+                "ic95": [
+                  -0.032879627501750865,
+                  -0.018528362020187573
+                ]
+              },
+              {
+                "theta": 0.02570789865871833,
+                "mean_world": 0.02596896975667584,
+                "sd": 0.06095229691644191,
+                "ic95": [
+                  0.0151484519514829,
+                  0.03626734536595376
+                ]
+              },
+              {
+                "theta": 0.004570682337577538,
+                "mean_world": 0.0044070332931435505,
+                "sd": 0.03065493728799262,
+                "ic95": [
+                  -0.0007400146005535051,
+                  0.009881379275708582
+                ]
+              }
+            ]
+          },
+          {
+            "a": "CONF",
+            "b": "MIX-01",
+            "metrics": [
+              {
+                "theta": -0.00016149870801033132,
+                "mean_world": -0.00016149870801033137,
+                "sd": 0.0005520275199780293,
+                "ic95": [
+                  -0.00025713259669095525,
+                  -0.00006586481932970738
+                ]
+              },
+              {
+                "theta": 0.0007161458333333313,
+                "mean_world": 0.0007161458333333314,
+                "sd": 0.005436677528026129,
+                "ic95": [
+                  -0.00022571049572865773,
+                  0.0016580021623953203
+                ]
+              },
+              {
+                "theta": 0.0003139717425431707,
+                "mean_world": 0.0003125563672438668,
+                "sd": 0.005487757586758291,
+                "ic95": [
+                  -0.0006367337552174834,
+                  0.0012646772403038249
+                ]
+              },
+              {
+                "theta": -0.002570399476096916,
+                "mean_world": -0.0025828192097461546,
+                "sd": 0.004141990669641553,
+                "ic95": [
+                  -0.003287962750175079,
+                  -0.001852836202018753
+                ]
+              },
+              {
+                "theta": 0.002570789865871835,
+                "mean_world": 0.002596896975667583,
+                "sd": 0.006095229691644189,
+                "ic95": [
+                  0.0015148451951482924,
+                  0.003626734536595378
+                ]
+              },
+              {
+                "theta": 0.0004570682337577534,
+                "mean_world": 0.00044070332931435484,
+                "sd": 0.003065493728799255,
+                "ic95": [
+                  -0.00007400146005534969,
+                  0.0009881379275708565
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "LOCAL",
+            "metrics": [
+              {
+                "theta": 0.001614987080103359,
+                "mean_world": 0.0016149870801033602,
+                "sd": 0.0055202751997798895,
+                "ic95": [
+                  0.0006586481932971897,
+                  0.0025713259669095283
+                ]
+              },
+              {
+                "theta": -0.007161458333333333,
+                "mean_world": -0.007161458333333335,
+                "sd": 0.054366775280261466,
+                "ic95": [
+                  -0.016580021623953254,
+                  0.002257104957286587
+                ]
+              },
+              {
+                "theta": -0.0031397174254317113,
+                "mean_world": -0.003125563672438673,
+                "sd": 0.05487757586758308,
+                "ic95": [
+                  -0.01264677240303828,
+                  0.006367337552174859
+                ]
+              },
+              {
+                "theta": 0.02570399476096922,
+                "mean_world": 0.02582819209746161,
+                "sd": 0.041419906696415626,
+                "ic95": [
+                  0.018528362020187573,
+                  0.032879627501750865
+                ]
+              },
+              {
+                "theta": -0.02570789865871833,
+                "mean_world": -0.02596896975667584,
+                "sd": 0.06095229691644191,
+                "ic95": [
+                  -0.03626734536595376,
+                  -0.0151484519514829
+                ]
+              },
+              {
+                "theta": -0.004570682337577538,
+                "mean_world": -0.0044070332931435505,
+                "sd": 0.03065493728799262,
+                "ic95": [
+                  -0.009881379275708582,
+                  0.0007400146005535051
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "FULL",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "MIX-FIX",
+            "metrics": [
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "theta": 0,
+                "mean_world": 0,
+                "sd": 0,
+                "ic95": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "MIX-01",
+            "metrics": [
+              {
+                "theta": 0.0014534883720930278,
+                "mean_world": 0.0014534883720930278,
+                "sd": 0.004968247679801861,
+                "ic95": [
+                  0.0005927833739674822,
+                  0.0023141933702185732
+                ]
+              },
+              {
+                "theta": -0.006445312500000001,
+                "mean_world": -0.006445312500000003,
+                "sd": 0.04893009775223535,
+                "ic95": [
+                  -0.014922019461557936,
+                  0.002031394461557933
+                ]
+              },
+              {
+                "theta": -0.0028257456828885406,
+                "mean_world": -0.0028130073051948062,
+                "sd": 0.049389818280824824,
+                "ic95": [
+                  -0.011382095162734463,
+                  0.005730603796957383
+                ]
+              },
+              {
+                "theta": 0.02313359528487231,
+                "mean_world": 0.023245372887715447,
+                "sd": 0.03727791602677408,
+                "ic95": [
+                  0.016675525818168824,
+                  0.029591664751575795
+                ]
+              },
+              {
+                "theta": -0.023137108792846486,
+                "mean_world": -0.023372072781008252,
+                "sd": 0.05485706722479769,
+                "ic95": [
+                  -0.03264061082935837,
+                  -0.013633606756334604
+                ]
+              },
+              {
+                "theta": -0.0041136141038197824,
+                "mean_world": -0.003966329963829194,
+                "sd": 0.027589443559193367,
+                "ic95": [
+                  -0.008893241348137723,
+                  0.0006660131404981583
+                ]
+              }
+            ]
+          },
+          {
+            "a": "RISK",
+            "b": "CONF",
+            "metrics": [
+              {
+                "theta": 0.001614987080103359,
+                "mean_world": 0.0016149870801033602,
+                "sd": 0.0055202751997798895,
+                "ic95": [
+                  0.0006586481932971897,
+                  0.0025713259669095283
+                ]
+              },
+              {
+                "theta": -0.007161458333333333,
+                "mean_world": -0.007161458333333335,
+                "sd": 0.054366775280261466,
+                "ic95": [
+                  -0.016580021623953254,
+                  0.002257104957286587
+                ]
+              },
+              {
+                "theta": -0.0031397174254317113,
+                "mean_world": -0.003125563672438673,
+                "sd": 0.05487757586758308,
+                "ic95": [
+                  -0.01264677240303828,
+                  0.006367337552174859
+                ]
+              },
+              {
+                "theta": 0.02570399476096922,
+                "mean_world": 0.02582819209746161,
+                "sd": 0.041419906696415626,
+                "ic95": [
+                  0.018528362020187573,
+                  0.032879627501750865
+                ]
+              },
+              {
+                "theta": -0.02570789865871833,
+                "mean_world": -0.02596896975667584,
+                "sd": 0.06095229691644191,
+                "ic95": [
+                  -0.03626734536595376,
+                  -0.0151484519514829
+                ]
+              },
+              {
+                "theta": -0.004570682337577538,
+                "mean_world": -0.0044070332931435505,
+                "sd": 0.03065493728799262,
+                "ic95": [
+                  -0.009881379275708582,
+                  0.0007400146005535051
+                ]
+              }
+            ]
+          }
+        ],
+        "cal": [
+          {
+            "n": 198144,
+            "expected": 0.030885344959374304,
+            "actual": 0.030826065891472867,
+            "brier": 0.0259261043847966,
+            "logloss": 0.08874987207275363,
+            "joint_brier": 0.3982110154919853,
+            "joint_logloss": 0.6345743000435115,
+            "joint_p": [
+              0.48090124426664943,
+              0.4882134107739761,
+              0.015428655032955407,
+              0.015456689926418887
+            ],
+            "joint_actual": [
+              0.4817910206718346,
+              0.4873829134366925,
+              0.015302002583979329,
+              0.01552406330749354
+            ],
+            "bins": [
+              [
+                148643,
+                0.12375577241829809,
+                0
+              ],
+              [
+                2910,
+                114.6862742904974,
+                112
+              ],
+              [
+                17737,
+                1367.2398336383242,
+                1322
+              ],
+              [
+                26653,
+                3956.20602489756,
+                3947
+              ],
+              [
+                2191,
+                676.3336278862357,
+                721
+              ],
+              [
+                10,
+                5.156275145223385,
+                6
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "n": 198144,
+            "expected": 0.013237841805724338,
+            "actual": 0.013545704134366924,
+            "brier": 0.012910607716340445,
+            "logloss": 0.059092258193272566,
+            "joint_brier": 0.3936715235146998,
+            "joint_logloss": 0.618093141520723,
+            "joint_p": [
+              0.4897219182381555,
+              0.49704023995611996,
+              0.006607981061449446,
+              0.0066298607442748965
+            ],
+            "joint_actual": [
+              0.4902596091731266,
+              0.49619468669250644,
+              0.006833414082687338,
+              0.006712290051679587
+            ],
+            "bins": [
+              [
+                140859,
+                345.8864321814983,
+                360
+              ],
+              [
+                40996,
+                1182.3198591035837,
+                1203
+              ],
+              [
+                15271,
+                974.257741776058,
+                992
+              ],
+              [
+                1018,
+                120.53489369230624,
+                129
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "n": 198144,
+            "expected": 0.006376139056081791,
+            "actual": 0.006429667312661498,
+            "brier": 0.0010757005723574535,
+            "logloss": 0.0034619523551163876,
+            "joint_brier": 0.3792246972878328,
+            "joint_logloss": 0.5629899151424046,
+            "joint_p": [
+              0.49316857911272466,
+              0.5004552818311937,
+              0.0031613201868803437,
+              0.00321481886920145
+            ],
+            "joint_actual": [
+              0.49386304909560724,
+              0.4997072835917313,
+              0.003229974160206718,
+              0.0031996931524547806
+            ],
+            "bins": [
+              [
+                196608,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                313,
+                221.4805735273484,
+                235
+              ],
+              [
+                1223,
+                1041.9131236009227,
+                1039
+              ]
+            ]
+          },
+          {
+            "n": 1536,
+            "expected": 0.8225219382345511,
+            "actual": 0.8294270833333334,
+            "brier": 0.1387653738341115,
+            "logloss": 0.4465918538098886,
+            "joint_brier": 0.46867110915219407,
+            "joint_logloss": 0.8811666931663781,
+            "joint_p": [
+              0.0892419409696309,
+              0.08823612079581761,
+              0.4078103041075643,
+              0.414711634126987
+            ],
+            "joint_actual": [
+              0.091796875,
+              0.07877604166666667,
+              0.4166666666666667,
+              0.4127604166666667
+            ],
+            "bins": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                313,
+                221.4805735273484,
+                235
+              ],
+              [
+                1223,
+                1041.9131236009227,
+                1039
+              ]
+            ]
+          }
+        ],
+        "ident": [
+          [
+            0.4453125,
+            0.36796013590917526
+          ],
+          [
+            0.609375,
+            0.5001449301381256
+          ],
+          [
+            0.8125,
+            0.7547248045322741
+          ]
+        ],
+        "cost": {
+          "base_ms": 3082,
+          "event_ms": 16920,
+          "select_ms": 212,
+          "maxError": 4.440892098500626e-16,
+          "maxWindow": 10
+        },
+        "distinctChecksums": 128,
+        "feedback_checks": 396288
+      },
+      "risk": {
+        "T": 0.025703994760969212,
+        "F": -0.025707898658718364,
+        "V": -0.0031397174254317317,
+        "global": 0.001614987080103325,
+        "global_loss": 0
+      },
+      "opportunity_pass": true,
+      "functional": true,
+      "incremental": [
+        {
+          "control": "MIX-FIX",
+          "T": 0,
+          "F": 0,
+          "pass": false
+        },
+        {
+          "control": "CONF",
+          "T": 0.025703994760969212,
+          "F": -0.025707898658718364,
+          "pass": false
+        }
+      ],
+      "controlFunctional": [
+        {
+          "control": "MIX-FIX",
+          "pass": true
+        },
+        {
+          "control": "CONF",
+          "pass": false
+        }
+      ],
+      "elapsed_ms": 23536
+    }
+  ],
+  "gate": {
+    "instrument": true,
+    "functional": false,
+    "incremental": false,
+    "cost": "NOT_GATE_EVALUATED_IF_FUNCTIONAL_OR_INCREMENTAL_FAIL",
+    "decision": "STOP"
+  }
+}
