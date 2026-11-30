@@ -190,3 +190,7 @@ Hito conjunto adquirido/reutilizado/conservado, no optimizar capacidades aislada
 
 ## NTR00.1 STOP instrumental (autoverificación)
 Contrato previo a código/datos. Fixture sintético no cumple oportunidad por su construcción periódica, guardia funciona; no confundir fallo del fixture con falta de oportunidad de mundos reales ni fallo hipótesis. Se alcanzó fixture tras condición p.pass, pero catch exterior perdió estadísticas del preflight: no declarar validación íntegra. No restantes fixtures ejecutados, 514ms acumulados, semillas desarrollo/evaluación intactas. Propuesta de corrección única de recorrido y wrapper, aprobación requerida por STOP explícito; conservar gates/semillas/modelos y resultado fallido. Auditoría propia.
+
+
+## NTR00.1 cierre (autoverificación)
+Enmienda previa y causa del fixture corregida, preflight y fixture preservados separados; modelos/gates/rangos desarrollo sin cambios. 16/16 oportunidades, cuatro lotes completos, 720 snapshots longitud/header/checksum verificables; no replay. FIFO9 16KiB cumple hito descriptivo conjunto; no confirmar población ni formación de unidades, almacena ventanas; 4KiB olvida A, auditoría muestra0 ventanas vs576..610 en16KiB. V9 16KiB pierde retención pese a adquisición, efecto específico de solapamiento no demostrado. Costo lógico y tiempo agregado, no RAM física/benchmark aislado. STOP complejidad, no bajar cap ni ejecutar red/evaluación para rescatar. NTR01 propuesta nueva pregunta de persistencia sin registros, requiere autorización. Sin auditor independiente.
