@@ -40,7 +40,7 @@
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "a1060a6fc1f43c8136d6590a071f71d735309c00",
+  "last_confirmed_non_state_write": "989d51d1873d01dd4fda052b34b4d978b724ea3b",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
