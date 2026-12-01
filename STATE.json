@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_NTR02_1_RLS_reference_PASS_stationary_family_closed",
+  "status": "N_STOP_NTR03_0_documentary_complete_NTR03_1_contract_pending",
   "stage": "N_selective_revision_diagnostic",
-  "current_task": "NTR02.1_closed_NTR03_orientation_proposed",
-  "next_action": "Esperar aprobación explícita de orientación NTR03 y diseño documental NTR03.0 (protocols/NTR03.0.md): integrar conservación, adquisición y revisión selectiva de transformaciones reutilizables bajo cambio identificable; revisar alternativas RLS direccional/variable, referencias, causalidad, costo y criterios prospectivos. No ejecutar nuevos modelos/semillas/CI ni reabrir STOP, no extender excepciones .1/.2; confirmación67000..67015 y otras reservas intactas. Nueva campaña requiere aprobación de contrato.",
-  "scientific_next": "NTR03_orientation_approval_then_documentary_design",
+  "current_task": "NTR03.0_documentary_complete_NTR03.1_proposed",
+  "next_action": "Esperar aprobación explícita de contrato NTR03.1 (protocols/NTR03.1.md): transformación multisalida reutilizada, cambio parcial identificable, CLEAN/SHIFT/OUTLIER, NLMS/RLS/GLOBAL/GLOBAL-MATCH/DIR/WINDOW64 y clones causales DIR-OFF/MATCH. Si aprobado, cotejar semillas, congelar fuente/agregador, preflight/fixture/presupuesto antes de abrir71000..71015. Evaluación72000..72015 bloqueada; no extender excepciones ni tocar reservas/evaluaciones anteriores; sin CI/pago. Si referencia suficiente, STOP familia.",
+  "scientific_next": "NTR03.1_selective_revision_contract_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -31,16 +31,16 @@
     "26000..26019"
   ],
   "blockers": [
-    "NTR02.1 cerrado: oportunidad16/16 ambas d, RLS PASS todas condiciones, DIAG/FD8 FAIL funcional; referencia suficiente, STOP familia.",
-    "NTR03 orientación propuesta requiere aprobación para diseño documental, no ejecución autorizada.",
-    "G05/R-ACT-I3c/G09 abiertas, H parcial; auditoría propia y cobertura histórica binaria parcial."
+    "NTR02.1 cerrado RLS referencia PASS, no arquitectura integrada.",
+    "NTR03.0 diseño documental completo; NTR03.1 contrato candidato pendiente aprobación; no ejecución autorizada.",
+    "G05/R-ACT-I3c/G09 abiertas, H parcial, auditoría propia y cobertura histórica parcial."
   ],
-  "future_execution_dependency": "Aprobación de orientación NTR03 para diseño documental; contrato prospectivo y nueva aprobación antes de código/datos.",
+  "future_execution_dependency": "Aprobación explícita de NTR03.1, verificación de exclusividad, fuente congelada, preflight/fixture y presupuesto antes de datos.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "a4ba40d01a8572baafddd7a8b1c54509d100bdee",
+  "last_confirmed_non_state_write": "d62764723eae51ef4989c3b6206c1c8d110cf624",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -269,7 +269,8 @@
     "evidence/NTR02_summary_full.json.gz.b64",
     "evidence/NTR02_execution_ledger.jsonl",
     "evidence/NTR02.1_result.md",
-    "protocols/NTR03.0.md"
+    "protocols/NTR03.0.md",
+    "protocols/NTR03.1.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -622,7 +623,7 @@
     }
   },
   "n_orientation": {
-    "status": "NTR02_1_closed_RLS_PASS_NTR03_proposed",
+    "status": "NTR03_0_documentary_complete_NTR03_1_pending",
     "candidate": "learned_reusable_temporal_units_and_active_retention",
     "delay": "immediate_initially_delayed_credit_separate_extension",
     "baseline_first": true,
@@ -1201,15 +1202,34 @@
         "summary": "evidence/NTR02_summary.json"
       },
       "ntr03": {
-        "status": "orientation_proposed_approval_pending",
-        "orientation_approved": false,
-        "documentary_authorized": false,
+        "status": "documentary_complete_contract_pending",
+        "orientation_approved": true,
+        "documentary_authorized": true,
         "experiments_authorized": false,
         "contract": "protocols/NTR03.0.md",
         "proposal_commit": "9d1567f03c8a9afb39d85602ef5217f03797e025",
         "seeded_runs": 0,
         "neuronal_runs": 0,
-        "ci_jobs": 0
+        "ci_jobs": 0,
+        "documentary_complete": true,
+        "candidate_contract": "protocols/NTR03.1.md",
+        "candidate_commit": "91874412c599502ea8e0e70fb1814d47c21d797d",
+        "candidate_blob": "a9c3a0c5dd770df49eef88f758725aff83736496",
+        "contract_approved": false,
+        "ceiling_exception_approved": false,
+        "proposed_dev": [
+          71000,
+          71015
+        ],
+        "proposed_eval": [
+          72000,
+          72015
+        ],
+        "proposed_preflight": [
+          73000,
+          75047
+        ],
+        "proposed_budget_seconds": 360
       }
     }
   }
