@@ -1,0 +1,38 @@
+{
+  "seed": 71003,
+  "status": "COMPLETE",
+  "source_blob": "63d24e1f0c0edfc58a61d0a9e309c3c5d0256b7f",
+  "original_bytes": 4521470,
+  "original_git_blob": "ee352175f9a11e72ea1342312968a168dad38ac2",
+  "json_sha256": "002440560a7234fc53b8feb40c48889aed8562df771f7c52403b77e971944125",
+  "seconds": 1.5090807910000876,
+  "accounted_seconds": 1.8308762219999153,
+  "transport": "concatenate chunks in order, strip newlines and rewrap to 256 characters + newline; gzip decompress after base64 decode",
+  "parts": [
+    {
+      "path": "evidence/NTR03_world_71003.chunk00.b64",
+      "sha": "f8f6a805fa68c635b3b4018df787200bca810777",
+      "bytes": 961000
+    },
+    {
+      "path": "evidence/NTR03_world_71003.chunk01.b64",
+      "sha": "ce54a06b2b08fb690030a00f96f86f3c43c1620c",
+      "bytes": 961000
+    },
+    {
+      "path": "evidence/NTR03_world_71003.chunk02.b64",
+      "sha": "fd255f02830c33d44eeffe8c4e3cdc4c2e55b493",
+      "bytes": 961000
+    },
+    {
+      "path": "evidence/NTR03_world_71003.chunk03.b64",
+      "sha": "af1bd280000474ebd0ba676d9f852a68bac4380c",
+      "bytes": 961000
+    },
+    {
+      "path": "evidence/NTR03_world_71003.chunk04.b64",
+      "sha": "db0db62855a7478b58468fd879159cb1d970a702",
+      "bytes": 664568
+    }
+  ]
+}
