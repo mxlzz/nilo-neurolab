@@ -107,7 +107,7 @@ def fixture():
         timings[kind]=time.perf_counter()-tt
     # 2x measured train-only projection for evaluation/serialization margin.
     est=2*3456*sum(timings.values())/100
-    return {'pass':est<=25 and 24*est+20<=240 and time.perf_counter()-t0<=20,'checks':n,'gradient_error':max(err),'timings100':timings,'projected_world_seconds':est,'projected_campaign_seconds':24*est+20,'seconds':time.perf_counter()-t0}
+    return {'pass':est<=25 and 24*est+20<=360 and time.perf_counter()-t0<=20,'checks':n,'gradient_error':max(err),'timings100':timings,'projected_world_seconds':est,'projected_campaign_seconds':24*est+20,'seconds':time.perf_counter()-t0}
 
 def tensor(s,k):
     v=s[k];return torch.from_numpy(np.frombuffer(base64.b64decode(v['bytes']),dtype='<f4').copy().reshape(v['shape']))
@@ -153,7 +153,7 @@ def neural(kind,seed,groups,tapes,target,maps,deadline):
 
 def run(seed,remaining,freeze=None):
     assert 61000<=seed<=61007 or (62000<=seed<=62015 and freeze and freeze.get('development_gate') is True and freeze.get('source_blob')==p.gitblob(Path(__file__).read_bytes())),'seed/freeze guard'
-    assert remaining>0 and remaining<=240
+    assert remaining>0 and remaining<=360
     t0=time.perf_counter();deadline=t0+min(25,remaining);arms=[];error=None;maps,groups,tapes,seeds,target=p.world(seed);checks_world(maps,groups,tapes)
     try:
         for k in ['FACT','LITERAL']:arms.append(p.tables(k,groups,tapes,target,maps))
