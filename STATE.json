@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_NTR01_2_instrumental_budget_projection",
+  "status": "N_STOP_NTR01_2_closed_local_composition_shared_dependency_FAIL",
   "stage": "N_selective_revision_diagnostic",
-  "current_task": "NTR01.2_preflight_pass_fixture_budget_stop",
-  "next_action": "Esperar aprobación explícita de enmienda NTR01.2a: cap CPU360s en lugar de240s, mismos 25s/unidad/20s controles, cero CI/pago; conservar preflight/fixture y fallo histórico, comprobar diff/guardias y reevaluar proyección ya registrada, no repetir benchmark ni semillas. Si aprobada y controles/guardias verificados, abrir desarrollo61000..61007 por unidades, evaluación62000..62015 bloqueada hasta todos gates. No tocar reservas ni .1/NTR00 evaluación.",
-  "scientific_next": "NTR01.2a_budget_amendment_approval",
+  "current_task": "NTR01.2_closed_NTR02_orientation_proposed",
+  "next_action": "Esperar aprobación explícita de orientación NTR02 y diseño documental NTR02.0 (protocols/NTR02.0.md): formalizar diagnóstico de interferencia compatible sobre parámetros compartidos, techo, control ortogonal, SGD/RLS/tabla y criterios prospectivos antes de datos. No ejecutar nuevos modelos, semillas o CI; no extender excepción .2 ni reabrir evaluaciones62000..62015,40000..40015,38000..38031 ni reservas. Si control simple resuelve hito, STOP complejidad; nueva campaña/excepción requieren autorización específica.",
+  "scientific_next": "NTR02_orientation_approval_then_NTR02.0_documentary_design",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -31,16 +31,16 @@
     "26000..26019"
   ],
   "blockers": [
-    "NTR01.2 STOP instrumental: proyección293.383926641s supera cap240s; fixture técnico615 checks y preflight332/332 correctos.",
-    "Se requiere aprobar exclusivamente enmienda presupuesto CPU360s; contrato y excepción específicos ya aprobados, no ampliar alcance.",
-    "NTR01.1 STOP y gates históricos intactos; no resultados científicos NTR01.2; auditoría propia y cobertura histórica parcial."
+    "NTR01.2 gate conjunto FAIL por dependencia E/D A0pp y B.694pp (<5pp); realización composicional causal local positiva, no retención compartida general.",
+    "NTR02 orientación propuesta, requiere aprobación para diseño documental; no experimento autorizado.",
+    "G05/R-ACT-I3c/G09 abiertas, H parcial, cobertura histórica binaria parcial; auditoría propia."
   ],
-  "future_execution_dependency": "Aprobación explícita NTR01.2a de presupuesto y verificación de modificación exclusiva de guardias antes de datos; sin nuevo benchmark.",
+  "future_execution_dependency": "Aprobación explícita de orientación NTR02 para diseño NTR02.0 documental; contrato prospectivo y nueva autorización antes de datos/modelos.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "5861556f26ac905ef9953a08644bececa61ad4dd",
+  "last_confirmed_non_state_write": "6f1016ff90bf41be88a61998b8d789c700f6e003",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -225,7 +225,20 @@
     "evidence/NTR01.2_pre_execution.md",
     "evidence/NTR012_preflight.json.gz.b64",
     "evidence/NTR012_fixture.json.gz.b64",
-    "evidence/NTR01.2_instrumental_stop.md"
+    "evidence/NTR01.2_instrumental_stop.md",
+    "protocols/NTR01.2a.md",
+    "evidence/NTR01.2a_guard.md",
+    "evidence/NTR012_world_61000.json.gz.b64",
+    "evidence/NTR012_world_61001.json.gz.b64",
+    "evidence/NTR012_world_61002.json.gz.b64",
+    "evidence/NTR012_world_61003.json.gz.b64",
+    "evidence/NTR012_world_61004.json.gz.b64",
+    "evidence/NTR012_world_61005.json.gz.b64",
+    "evidence/NTR012_world_61006.json.gz.b64",
+    "evidence/NTR012_world_61007.json.gz.b64",
+    "evidence/NTR01.2_summary.json",
+    "evidence/NTR01.2_result.md",
+    "protocols/NTR02.0.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -244,7 +257,7 @@
     "simulation": "documentary_pass",
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "input_preflight": {
     "drive_exe_gen_data_sha256": "exact_match",
     "cd_archive": "verified_exact_in_windows",
@@ -578,7 +591,7 @@
     }
   },
   "n_orientation": {
-    "status": "NTR01_2_instrumental_STOP_budget",
+    "status": "NTR01_2_closed_local_composition_STOP_NTR02_proposed",
     "candidate": "learned_reusable_temporal_units_and_active_retention",
     "delay": "immediate_initially_delayed_credit_separate_extension",
     "baseline_first": true,
@@ -1014,7 +1027,7 @@
         "summary_blob": "31d626275b9097987b53ff94cd77b0e942b04765",
         "ntr01_2_approved": true,
         "ntr01_2": {
-          "status": "instrumental_STOP_budget_projection",
+          "status": "closed_local_composition_PASS_shared_dependency_FAIL_STOP",
           "orientation_approved": true,
           "contract_approved": true,
           "ceiling_exception_approved": true,
@@ -1033,12 +1046,12 @@
             63000,
             65047
           ],
-          "budget_seconds": 240,
-          "seeded_runs": 0,
-          "neuronal_runs": 0,
+          "budget_seconds": 360,
+          "seeded_runs": 8,
+          "neuronal_runs": 32,
           "ci_jobs": 0,
-          "ceiling_exception_scope": "NTR01.2_only",
-          "source_blob": "4d74d3d9f76f5578812d229e06599e903ae8e0d1",
+          "ceiling_exception_scope": "NTR01.2_only_closed",
+          "source_blob": "b42510c7be26c3570c6c7399f6a920201a465425",
           "aggregator_blob": "55ab99b84ecc851ecf0e5aa998a87425f7ab3e0d",
           "preflight_opened": [
             63000,
@@ -1053,14 +1066,55 @@
           "max_gradient_error": 6.127742757655597e-11,
           "projected_world_seconds": 11.390996943363426,
           "projected_campaign_seconds": 293.3839266407222,
-          "spent_calculation_seconds": 0.5715674349999631,
-          "development_opened": false,
+          "spent_calculation_seconds": 49.233619511,
+          "development_opened": true,
           "evaluation_opened": false,
           "proposed_amendment_budget_seconds": 360,
-          "budget_amendment_approved": false,
+          "budget_amendment_approved": true,
           "pre_execution_commit": "d7e49c4e8f515e26e5e41f7bb652c1ae3d8fe979",
-          "report": "evidence/NTR01.2_instrumental_stop.md"
+          "report": "evidence/NTR01.2_result.md",
+          "budget_amendment_commit": "f5fc8e6f95fcc552a8dedc868dac9a21ee292b24",
+          "guard_commit": "7d6ce0ae522f58c1739cbba9373ff992f804ff77",
+          "guard_checks": 9,
+          "fixture_historical_pass": false,
+          "amended_projection_pass": true,
+          "development_complete": true,
+          "development_worlds": 8,
+          "reference_runs": 16,
+          "neural_updates": 110592,
+          "reference_exposures": 55296,
+          "aggregation_checks": 2832,
+          "development_seconds": 48.66132281,
+          "functional_gate": true,
+          "causal_W_gate": true,
+          "shared_dependency_gate": false,
+          "development_gate": false,
+          "decision": "STOP",
+          "local_composition_witness": true,
+          "shared_transfer_accuracy": 1,
+          "isolated_transfer_accuracy": 1,
+          "fact_transfer_accuracy": 1,
+          "fixed_W_transfer_accuracy": 0.1970486111111111,
+          "rnn_transfer_accuracy": 0.1857638888888889,
+          "allW_loss": 0.8480902777777778,
+          "selective_loss": 0.8051215277777778,
+          "position2_loss": 0.8359375,
+          "ED_A_loss": 0,
+          "ED_B_loss": 0.0069444444444444475,
+          "summary_blob": "b68fd25750776db9dc708eb087fa5b0cd1d93cdb",
+          "summary_commit": "8f37f82768a3789f91cf8293a0da72a13fcd44e6"
         }
+      },
+      "ntr02": {
+        "status": "orientation_proposed_approval_pending",
+        "orientation_approved": false,
+        "documentary_authorized": false,
+        "experiments_authorized": false,
+        "contract": "protocols/NTR02.0.md",
+        "proposal_commit": "a84198dddd17a0d5bf11c201bac8438fdead1578",
+        "seeded_runs": 0,
+        "neuronal_runs": 0,
+        "ci_jobs": 0
       }
     }
   }
