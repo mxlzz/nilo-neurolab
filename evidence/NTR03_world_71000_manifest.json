@@ -1,0 +1,104 @@
+{
+  "seed": 71000,
+  "status": "COMPLETE",
+  "source_blob": "63d24e1f0c0edfc58a61d0a9e309c3c5d0256b7f",
+  "original_bytes": 4520667,
+  "original_git_blob": "763747aa2bea14f6faf098eae6b41f347a1d484a",
+  "json_sha256": "e2bb52f0fdeccafce4c356f3cc574bc16fb3e1065cd14b89185b6931d02b9b8e",
+  "seconds": 1.3281205190000946,
+  "accounted_seconds": 1.612247970000226,
+  "transport": "concatenate exactly in part order; gzip decompress after base64 decode",
+  "parts": [
+    {
+      "path": "evidence/NTR03_world_71000.part00.b64",
+      "sha": "3059c8a78d3e970f272807ed88b9c5b141a16f58",
+      "bytes": 257000
+    },
+    {
+      "path": "evidence/NTR03_world_71000.part01.b64",
+      "sha": "81b81504564ce9fead2eddb3c3a823fc36458ffd",
+      "bytes": 257000
+    },
+    {
+      "path": "evidence/NTR03_world_71000.part02.b64",
+      "sha": "715473a6a03833de9b3f16bac3301be88ba9ba64",
+      "bytes": 257000
+    },
+    {
+      "path": "evidence/NTR03_world_71000.part03.b64",
+      "sha": "c56612c0170f4dbb74c6859f97010bc945dfa5e4",
+      "bytes": 257000
+    },
+    {
+      "path": "evidence/NTR03_world_71000.part04.b64",
+      "sha": "5761450ea3283ded7dbd4e4bdecb451a181d0d30",
+      "bytes": 257000
+    },
+    {
+      "path": "evidence/NTR03_world_71000.part05.b64",
+      "sha": "317cdeee197210141b00a72c18c2a9d1954da8fd",
+      "bytes": 257000
+    },
+    {
+      "path": "evidence/NTR03_world_71000.part06.b64",
+      "sha": "382fbe725da930188fe6b053edb30303d432917a",
+      "bytes": 257000
+    },
+    {
+      "path": "evidence/NTR03_world_71000.part07.b64",
+      "sha": "df6584c90747f0adfb1ad3c88a6c9df5915e10a3",
+      "bytes": 257000
+    },
+    {
+      "path": "evidence/NTR03_world_71000.part08.b64",
+      "sha": "78bd268046263bda99dc7e7c847ba3ef7efec5f3",
+      "bytes": 257000
+    },
+    {
+      "path": "evidence/NTR03_world_71000.part09.b64",
+      "sha": "2bb38a99d0a1e1b37f579418bc919bc0b4510fbf",
+      "bytes": 257000
+    },
+    {
+      "path": "evidence/NTR03_world_71000.part10.b64",
+      "sha": "bb9652c7929c55c124655138e731dd4c4efba39d",
+      "bytes": 257000
+    },
+    {
+      "path": "evidence/NTR03_world_71000.part11.b64",
+      "sha": "d1694083baf414e84aa5328de17600982fc714f6",
+      "bytes": 257000
+    },
+    {
+      "path": "evidence/NTR03_world_71000.part12.b64",
+      "sha": "d967505e82a79ec33287a76013e93ad450eff7d5",
+      "bytes": 257000
+    },
+    {
+      "path": "evidence/NTR03_world_71000.part13.b64",
+      "sha": "f0bd5dde58ef9bb7b3d5d1a43e4b5b677ff00406",
+      "bytes": 257000
+    },
+    {
+      "path": "evidence/NTR03_world_71000.part14.b64",
+      "sha": "8a1013ce7ca6be06ab84cf37d7cdd5020081bd17",
+      "bytes": 257000
+    },
+    {
+      "path": "evidence/NTR03_world_71000.part15.b64",
+      "sha": "33085e327fb2409b9c6822b9cbf8949e8f4651ba",
+      "bytes": 257000
+    },
+    {
+      "path": "evidence/NTR03_world_71000.part16.b64",
+      "sha": "e0c3da6aed5c223b4797391f3d90108b7b2e0142",
+      "bytes": 257000
+    },
+    {
+      "path": "evidence/NTR03_world_71000.part17.b64",
+      "sha": "a68263dad1c4294bac46de393a6b4f8317e2d316",
+      "bytes": 151667
+    }
+  ],
+  "transfer_error": "attempt to aggregate full payload through connector returned h2 body error; individual segments all read back exact, no rerun"
+}
