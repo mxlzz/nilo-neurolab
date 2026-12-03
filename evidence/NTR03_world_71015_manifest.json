@@ -1,0 +1,39 @@
+{
+  "seed": 71015,
+  "status": "COMPLETE",
+  "source_blob": "63d24e1f0c0edfc58a61d0a9e309c3c5d0256b7f",
+  "original_bytes": 4521349,
+  "original_git_blob": "d8bf56bce7bab49d968b44dc50278e97c7a96e60",
+  "json_sha256": "c51ea9ca7befdb01a34fe597160067bd54a069e445a3859e6689862adb2f4cd4",
+  "seconds": 1.2265196260000266,
+  "accounted_seconds": null,
+  "accounting_note": "Recovered complete raw; original serialization-inclusive time not present in recovered records. Do not substitute a new measurement for historical time.",
+  "transport": "concatenate chunks in order, strip newlines and rewrap to 256 characters + newline; gzip decompress after base64 decode",
+  "parts": [
+    {
+      "path": "evidence/NTR03_world_71015.chunk00.b64",
+      "sha": "ada89c49a7e3b0427959e9b78d344e713f41c3f8",
+      "bytes": 961000
+    },
+    {
+      "path": "evidence/NTR03_world_71015.chunk01.b64",
+      "sha": "67c112f82ac386cfa999b6a67dbd607d55597dfa",
+      "bytes": 961000
+    },
+    {
+      "path": "evidence/NTR03_world_71015.chunk02.b64",
+      "sha": "974e55977b93d87e9c3d544905df9c1bae12f559",
+      "bytes": 961000
+    },
+    {
+      "path": "evidence/NTR03_world_71015.chunk03.b64",
+      "sha": "34604f4b3781494f7912cb0ada2b8b5822e85c84",
+      "bytes": 961000
+    },
+    {
+      "path": "evidence/NTR03_world_71015.chunk04.b64",
+      "sha": "cd7b2f2674a8da368461d6865a4c1ba56b4b9a80",
+      "bytes": 664448
+    }
+  ]
+}
