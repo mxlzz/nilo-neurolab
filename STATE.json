@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_NTR03_0_documentary_complete_NTR03_1_contract_pending",
-  "stage": "N_selective_revision_diagnostic",
-  "current_task": "NTR03.0_documentary_complete_NTR03.1_proposed",
-  "next_action": "Esperar aprobación explícita de contrato NTR03.1 (protocols/NTR03.1.md): transformación multisalida reutilizada, cambio parcial identificable, CLEAN/SHIFT/OUTLIER, NLMS/RLS/GLOBAL/GLOBAL-MATCH/DIR/WINDOW64 y clones causales DIR-OFF/MATCH. Si aprobado, cotejar semillas, congelar fuente/agregador, preflight/fixture/presupuesto antes de abrir71000..71015. Evaluación72000..72015 bloqueada; no extender excepciones ni tocar reservas/evaluaciones anteriores; sin CI/pago. Si referencia suficiente, STOP familia.",
-  "scientific_next": "NTR03.1_selective_revision_contract_approval",
+  "status": "N_STOP_NTR03_1_closed_reference_sufficient",
+  "stage": "N_strategic_documentary_review",
+  "current_task": "NTR03.1_closed_PASS_reference_STOP",
+  "next_action": "Revisión estratégica documental de NTR00–NTR03 y puertas G05/R-ACT-I3c/G09: identificar capacidad discriminante de alto valor marginal no resuelta por referencias simples, o detener. No nueva campaña, excepción, confirmación, tuning o integración sin aprobación explícita.",
+  "scientific_next": "NTR_strategic_review_documentary",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "active_approved_selective_revision_baseline_diagnostic_only",
+    "N": "STOP_NTR03.1_reference_sufficient",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,16 +31,16 @@
     "26000..26019"
   ],
   "blockers": [
-    "NTR02.1 cerrado RLS referencia PASS, no arquitectura integrada.",
-    "NTR03.0 diseño documental completo; NTR03.1 contrato candidato pendiente aprobación; no ejecución autorizada.",
-    "G05/R-ACT-I3c/G09 abiertas, H parcial, auditoría propia y cobertura histórica parcial."
+    "NTR03.1 hito funcional descriptivo PASS por GLOBAL/GLOBAL-MATCH; STOP familia.",
+    "Tiempo de serialización histórico de 71015 no recuperado; subtotal documentado, no total exacto.",
+    "G05/R-ACT-I3c/G09 abiertas, H parcial, auditoría propia y cobertura histórica parcial. Nueva campaña requiere aprobación."
   ],
-  "future_execution_dependency": "Aprobación explícita de NTR03.1, verificación de exclusividad, fuente congelada, preflight/fixture y presupuesto antes de datos.",
+  "future_execution_dependency": "Revisión estratégica documental; si justifica nueva pregunta, aprobación explícita del contrato y controles antes de datos.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "d62764723eae51ef4989c3b6206c1c8d110cf624",
+  "last_confirmed_non_state_write": "7ce047182f637f21568785b515e13996b6b39fed",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -270,7 +270,14 @@
     "evidence/NTR02_execution_ledger.jsonl",
     "evidence/NTR02.1_result.md",
     "protocols/NTR03.0.md",
-    "protocols/NTR03.1.md"
+    "protocols/NTR03.1.md",
+    "evidence/NTR03.1_pre_execution.md",
+    "evidence/NTR03_preflight.json.gz.b64",
+    "evidence/NTR03_fixture.json.gz.b64",
+    "evidence/NTR03_world_71015_manifest.json",
+    "evidence/NTR03_summary.json",
+    "evidence/NTR03.1_result.md",
+    "experiments/ntr03_recovery_aggregate.py"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -289,7 +296,7 @@
     "simulation": "documentary_pass",
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-03",
   "input_preflight": {
     "drive_exe_gen_data_sha256": "exact_match",
     "cd_archive": "verified_exact_in_windows",
@@ -623,7 +630,7 @@
     }
   },
   "n_orientation": {
-    "status": "NTR03_0_documentary_complete_NTR03_1_pending",
+    "status": "STOP_reference_sufficient_pending_strategic_review",
     "candidate": "learned_reusable_temporal_units_and_active_retention",
     "delay": "immediate_initially_delayed_credit_separate_extension",
     "baseline_first": true,
@@ -1202,20 +1209,20 @@
         "summary": "evidence/NTR02_summary.json"
       },
       "ntr03": {
-        "status": "documentary_complete_contract_pending",
+        "status": "closed_diagnostic_PASS_GLOBAL_GLOBAL_MATCH_STOP_reference",
         "orientation_approved": true,
         "documentary_authorized": true,
         "experiments_authorized": false,
         "contract": "protocols/NTR03.0.md",
         "proposal_commit": "9d1567f03c8a9afb39d85602ef5217f03797e025",
-        "seeded_runs": 0,
+        "seeded_runs": 16,
         "neuronal_runs": 0,
         "ci_jobs": 0,
         "documentary_complete": true,
         "candidate_contract": "protocols/NTR03.1.md",
         "candidate_commit": "91874412c599502ea8e0e70fb1814d47c21d797d",
         "candidate_blob": "a9c3a0c5dd770df49eef88f758725aff83736496",
-        "contract_approved": false,
+        "contract_approved": true,
         "ceiling_exception_approved": false,
         "proposed_dev": [
           71000,
@@ -1229,7 +1236,45 @@
           73000,
           75047
         ],
-        "proposed_budget_seconds": 360
+        "proposed_budget_seconds": 360,
+        "diagnostic_authorized": false,
+        "source_blob": "63d24e1f0c0edfc58a61d0a9e309c3c5d0256b7f",
+        "aggregator_blob": "d58c0c98f933bb42dfa96822c0fb79a33ba32b31",
+        "preflight_pass": true,
+        "preflight_checks": 110,
+        "fixture_pass": true,
+        "fixture_checks": 27,
+        "projected_total_seconds": 211.27723507568237,
+        "development_opened": true,
+        "development_complete": true,
+        "development_worlds": 16,
+        "world_manifests_verified": 16,
+        "aggregation_checks": 14944,
+        "predictor_updates": 294912,
+        "solves": 249856,
+        "budget_seconds": 360,
+        "seconds_internal": 19.73876755100096,
+        "known_accounted_world_seconds": 22.331972416001065,
+        "missing_accounted_worlds": [
+          71015
+        ],
+        "evaluation_opened": false,
+        "opportunity_counts": {
+          "0": 16,
+          "0.7071067811865475": 16
+        },
+        "functional_passes": [
+          "GLOBAL",
+          "GLOBAL-MATCH"
+        ],
+        "DIR_causal_gate": false,
+        "decision": "STOP_REFERENCE_SUFFICIENT",
+        "summary_blob": "ae6e2cd3a80b48d47f22161aa9c6be0854ebd9a2",
+        "summary_commit": "806d0cdf1b09c75b1c590eca525811c64e9f19ac",
+        "report": "evidence/NTR03.1_result.md",
+        "report_commit": "97608104570a7010e34c9117917b4eea863f7fe1",
+        "summary": "evidence/NTR03_summary.json",
+        "recovery_manifest_commit": "bc6c32cf7f5fc8f4dabf9b9d66e68f06096e39a4"
       }
     }
   }
