@@ -166,3 +166,6 @@ HEAD inicial163c835b, STATE obsoleto. Autorización previa recuperada y corrobor
 
 ## 04/12/2026 — paralelización aprobada y cribado inicial
 Usuario aprueba asentar y comenzar método paralelo (máximo tres). HEAD inicial1e23548c; push/PR runs y statuses de HEAD vacíos, PR abiertas0. METHODOLOGY/AGENTS/PROJECT_INSTRUCTIONS actualizados y releídos. Revisión NTR00–03, G05/R-ACT-I3c, NSR04, antecedentes focalizados y cribado P-A/P-B/P-C eb262b30. Frentes documentales independientes; G09 dependiente; no corrida nueva ni código de modelo, sin semillas/CI/pago. Selección del investigador, no aprobación experimental.
+
+## 04/12/2026 — tres diseños documentales P-A/B/C
+HEAD inicial64f67bef, runs push/PR del HEAD vacíos, PR abiertas0, migración verificada, sin duplicado conocido. P-A b30f3b8e STOP aditivo por solución analítica y límite de identificabilidad; P-B 1ddd3496 propuesta selectividad de consolidación activa sin reward y plasticidad ulterior; P-C 5777f488 propuesta aprendizaje de estado predictivo, AALpy MIT en master y Mealy pasivo, HVM sin licencia/API suficiente. Fuentes primarias consultadas, documentos escritos y releídos. No experimentos simultáneos, solo avance documental en frentes independientes. No código de modelo, datos, semillas, gasto o CI. Pendiente decisión del usuario sobre orientaciones B/C; no ampliar gates ni reabrir STOP.
