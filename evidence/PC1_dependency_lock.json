@@ -1,0 +1,207 @@
+{
+  "api": "run_RPNI(data, automaton_type, algorithm='gsm', input_completeness=None, print_info=True); convert_i_o_traces_for_RPNI(sequences, automaton_type='mealy')",
+  "environment": "env -i HOME=/tmp PATH=... PYTHONPATH=/mnt/data/pc1_env PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1; isolated target install --no-deps --no-index; no wheel redistribution",
+  "installed": {
+    "numpy": {
+      "files": null,
+      "manifest_sha256": "b96082c7b18e095c430cc0d6e41f7c926eb1109d865293aa646c7e9a52946f3c",
+      "method": "installed RECORD content verification, not original wheel digest",
+      "record_sha256": "b17edc1ad8c703016d71f37f1f800ea4f745062cea40e0670ee77839335a13fe",
+      "unhashed_entries": 410,
+      "unhashed_non_pyc": [
+        "numpy-2.3.5.dist-info/RECORD"
+      ],
+      "verified_record_entries": 903,
+      "version": "2.3.5"
+    },
+    "pydot": {
+      "files": [
+        [
+          "pydot-4.0.1.dist-info/INSTALLER",
+          "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508"
+        ],
+        [
+          "pydot-4.0.1.dist-info/METADATA",
+          "ccff72ac79446d01743370f6be3b3e4d656e96b5fa0bfff57af8fc30968a4191"
+        ],
+        [
+          "pydot-4.0.1.dist-info/REQUESTED",
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        [
+          "pydot-4.0.1.dist-info/WHEEL",
+          "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b"
+        ],
+        [
+          "pydot-4.0.1.dist-info/licenses/LICENSES/MIT.txt",
+          "b85dcd3e453d05982552c52b5fc9e0bdd6d23c6f8e844b984a88af32570b0cc0"
+        ],
+        [
+          "pydot-4.0.1.dist-info/licenses/LICENSES/Python-2.0.txt",
+          "893c2bafbb8133f7aa97e1f79a3ee3241ebca7025f56278e9e1f72bb98592f9d"
+        ],
+        [
+          "pydot-4.0.1.dist-info/top_level.txt",
+          "80dc4c221b881bb1ccc075af9df3a6c150e234812743559d06fca97f22f4d605"
+        ],
+        [
+          "pydot/__init__.py",
+          "99da8598f0d0c7946bfb8fe177e2385ff441533e4df7d52053102853ef353da6"
+        ],
+        [
+          "pydot/_vendor/__init__.py",
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        [
+          "pydot/_vendor/tempfile.py",
+          "c8568cb2cdff9cbcbc99990fb664480571509870c5c601f163cb4e8576aa97e8"
+        ],
+        [
+          "pydot/classes.py",
+          "06f4d90aaf5e84f628fc21579d1eda927fe686259ffbe04188b31aa933fe1e55"
+        ],
+        [
+          "pydot/core.py",
+          "dfb914f6d162c21bdb0fa72f31914aef4a4634ee50a77b20f1b3df5d7f059e09"
+        ],
+        [
+          "pydot/dot_parser.py",
+          "ee2af37f2857c9779cd7e49328f42ab2ee16fe63311a6174cd8072d67acd5d1f"
+        ],
+        [
+          "pydot/exceptions.py",
+          "bb654783e1301c1dac1e6e1e85225d0a8bf2363b24865f046cbc34b60a053e1f"
+        ],
+        [
+          "pydot/py.typed",
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ]
+      ],
+      "manifest_sha256": "c127d6be4a7d40653cd9a054a1429a0387aabb0661120ab75b5245d6b4ca0df9",
+      "method": "installed RECORD content verification, not original wheel digest",
+      "record_sha256": "a72218f31aab5abd226ad791eaca0f71f77b2b28d0564a7b5fa274d645c7ec1b",
+      "unhashed_entries": 8,
+      "unhashed_non_pyc": [
+        "pydot-4.0.1.dist-info/RECORD"
+      ],
+      "verified_record_entries": 15,
+      "version": "4.0.1"
+    },
+    "pyparsing": {
+      "files": [
+        [
+          "pyparsing-3.3.2.dist-info/INSTALLER",
+          "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508"
+        ],
+        [
+          "pyparsing-3.3.2.dist-info/METADATA",
+          "3311a8b949d70f71a2b9788a9327f11d9d5a6a8012d6c046ca254ad2de877f45"
+        ],
+        [
+          "pyparsing-3.3.2.dist-info/REQUESTED",
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        [
+          "pyparsing-3.3.2.dist-info/WHEEL",
+          "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db"
+        ],
+        [
+          "pyparsing-3.3.2.dist-info/licenses/LICENSE",
+          "a5425f9dc14ac74d4c5f0b679e941f2442e32cca7452a4418d5b1a49893ebe4e"
+        ],
+        [
+          "pyparsing/__init__.py",
+          "08c1cce44cc9489825cfe3c2012bff9395b5e2d46486b09fe86488e0aacf2f6e"
+        ],
+        [
+          "pyparsing/actions.py",
+          "a435badd59168794ea47a00a38cc830a86c8d0917e42e05ce39008fa82240fcc"
+        ],
+        [
+          "pyparsing/ai/__init__.py",
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        [
+          "pyparsing/ai/best_practices.md",
+          "aa53ca4e679311869a005446930477133ba43fe4de2052f3a18389ce85417086"
+        ],
+        [
+          "pyparsing/ai/show_best_practices/__init__.py",
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        [
+          "pyparsing/ai/show_best_practices/__main__.py",
+          "c465da0aa0534d66716dd2cdcf91bdcba70c2b53e99bb6dc8156200f501c2a61"
+        ],
+        [
+          "pyparsing/common.py",
+          "4ac100cd7449ab60f71dd180e5744ffb0c36698d9cb42a52e446ee0da8252b52"
+        ],
+        [
+          "pyparsing/core.py",
+          "bf85898e2fb78559a54cd1d4d2284f463d689afbb74db97bcb4266bb39cf5446"
+        ],
+        [
+          "pyparsing/diagram/__init__.py",
+          "340b69d195a8937ec92754d5444bd9683e02ab3bc84094541ce0051e5fdaba80"
+        ],
+        [
+          "pyparsing/exceptions.py",
+          "66df7ebeb038b9357c2752252550b48254206a4c1104e61c0ec3774dfc2a41ea"
+        ],
+        [
+          "pyparsing/helpers.py",
+          "4d6bd4a3c9a7910cf8fe48e32544e5905fc2c2c853c74bd90e43f3776c855bd2"
+        ],
+        [
+          "pyparsing/py.typed",
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        [
+          "pyparsing/results.py",
+          "944655c903d659aaf39f063f25fff6b7de07bc623b7950f367c812e297f47934"
+        ],
+        [
+          "pyparsing/testing.py",
+          "91cabab0b3f2036de1af00f3074345e57eb5286cf42110e39e139b0badbf98e9"
+        ],
+        [
+          "pyparsing/tools/__init__.py",
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        [
+          "pyparsing/tools/cvt_pyparsing_pep8_names.py",
+          "1fc0281dd62ceeb53c6b4451178ce3bab8c6ff167ca4e2d5061022d3e16054e6"
+        ],
+        [
+          "pyparsing/unicode.py",
+          "8e6b33a519dfca10905a5d9187ff78753fe5c5033a7782a249ff62bd8f5bfe6e"
+        ],
+        [
+          "pyparsing/util.py",
+          "54b22b72a221e70ea7f7eb760b3c11008b3f8f4750eff0166e7d9e688c851f15"
+        ],
+        [
+          "pyparsing/warnings.py",
+          "c1058d33b29a975d0e4011c7706f5281dc1a05e15b51eddf0c41777dc1c11c21"
+        ]
+      ],
+      "manifest_sha256": "1795cacf8f76e74f6ee2d6810f9ae9d6ca25998ff6b1ec40743e59adeac02812",
+      "method": "installed RECORD content verification, not original wheel digest",
+      "record_sha256": "09cc3da2944a64cab9079d12ed330a4317c25ee37514d46fd4a56d721f1f8b38",
+      "unhashed_entries": 18,
+      "unhashed_non_pyc": [
+        "pyparsing-3.3.2.dist-info/RECORD"
+      ],
+      "verified_record_entries": 24,
+      "version": "3.3.2"
+    }
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "wheel": {
+    "bytes": 256620,
+    "filename": "aalpy-2.0.0-py3-none-any.whl",
+    "sha256": "1300a55c430948ab0f2f1a31945cdc50d5bbbc1cef6dbd44b981ebe0f6416557",
+    "verified_installed_files": 110
+  }
+}
