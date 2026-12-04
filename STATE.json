@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_P_B_documentary_reference_sufficient_P_C_1_approval_pending",
-  "stage": "parallel_contractual_design_closed",
-  "current_task": "P_B_1_STOP_P_C_1_candidate",
-  "next_action": "Solicitar aprobación explícita de P-C.1 cribado de referencias (VERSION/LITERAL/SUFFIX/RPNI; 16 mundos, 360s propuestos, no red). Tras aprobación verificar fuentes, dependencias, semillas, caps e instrumento antes de datos. P-A pausada, P-B.1 STOP documental de familia observable; no reabrir por inercia. G09 dependiente.",
-  "scientific_next": "P_C_1_contract_approval",
+  "status": "N_STOP_P_C_1_instrumental_dependency_unavailable",
+  "stage": "P_C_1_pre_preflight_stop",
+  "current_task": "P_C_1_dependency_recovery_required",
+  "next_action": "Obtener wheel oficial AALpy2.0.0 con SHA256 1300a55c430948ab0f2f1a31945cdc50d5bbbc1cef6dbd44b981ebe0f6416557 y fijar/verificar dependencias; luego, si contrato intacto, preflight bajo aprobación ya registrada. No repetir adquisición fallida por inercia ni omitir RPNI. P-A/B pausadas.",
+  "scientific_next": "P_C_1_exact_dependency_recovery",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -36,14 +36,14 @@
     "G05/R-ACT-I3c/G09 abiertas, H parcial, auditoría propia y cobertura histórica parcial. Nueva campaña requiere aprobación.",
     "P-A STOP documental aditivo; nueva pregunta discriminante aún no identificada.",
     "P-B.1 STOP documental: referencia persistente resuelve retención de familia observable; sin prueba causal neuronal.",
-    "P-C.1 contrato candidato pendiente de aprobación, AALpy 2.0.0 versión y hash público identificados pero bytes/API/runtime no verificados, semillas y factibilidad pendientes preflight."
+    "P-C.1 aprobado; STOP instrumental antes de preflight: AALpy2.0.0 no instalado, pip y descarga directa oficial fallaron. Bytes y dependencias no verificados."
   ],
-  "future_execution_dependency": "Aprobación específica de P-C.1 y presupuesto, verificación de integridad y API de AALpy, preflight, fixture y proyección; no ejecutar si algún requisito falla. P-A/B sin ejecución. No excepción al techo.",
+  "future_execution_dependency": "Aporte del wheel exacto o entorno autorizado con acceso normal a PyPI; comprobar hash y dependencias, aislamiento, fuente, semillas y preflight. Enmienda explícita si cambia versión, método o coste/CI.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "c136e49f840cf169fe2fc735a8dfea2c90697ff2",
+  "last_confirmed_non_state_write": "cb54be509c3b76d6397139e9567c30f720dafcac",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -286,7 +286,8 @@
     "evidence/P-B_design_20261204.md",
     "evidence/P-C_design_20261204.md",
     "protocols/P-B.1.md",
-    "protocols/P-C.1.md"
+    "protocols/P-C.1.md",
+    "evidence/P-C.1_instrumental_stop.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1290,7 +1291,7 @@
   "parallel_work": {
     "method_approved": true,
     "max_active_fronts": 3,
-    "experimental_budget_authorized_seconds": 0,
+    "experimental_budget_authorized_seconds": 360,
     "paid_budget_authorized": 0,
     "base_commit": "1e23548cf68681b64979e280308f99403c608504",
     "review_commit": "eb262b30139a65e29ce782e5cb94e0faf0e57dab",
@@ -1330,10 +1331,10 @@
       {
         "id": "P-C",
         "title": "Representaciones adquiridas",
-        "status": "candidate_contract_pending_approval",
+        "status": "STOP_INSTRUMENTAL_DEPENDENCY_UNAVAILABLE",
         "depends_on": [],
-        "next": "Aprobación P-C.1; si aprobada, fuente/congelación, dependencia, exclusividad de semillas, controles y proyección antes de desarrollo.",
-        "experiments_authorized": false,
+        "next": "Recuperar wheel oficial exacto y verificar dependencias; preflight después sin nueva aprobación si contrato intacto.",
+        "experiments_authorized": true,
         "documentary_complete": true,
         "design_commit": "5777f488b9e4071cdd317363d4a86b56e1fa2e1e",
         "design_path": "evidence/P-C_design_20261204.md",
@@ -1343,7 +1344,7 @@
         "contract_commit": "44a8ab0b9eae4ff2fb53bff1efb2269ebd202f67",
         "contract_blob": "41dd1711e4b4c433ea67b66891d6cb4dc3375936",
         "contractual_design_complete": true,
-        "contract_approved": false,
+        "contract_approved": true,
         "proposed_dev": [
           76000,
           76015
@@ -1357,7 +1358,14 @@
           80047
         ],
         "development_opened": false,
-        "evaluation_opened": false
+        "evaluation_opened": false,
+        "execution_blocked": true,
+        "authorized_cpu_seconds": 360,
+        "spent_calculation_seconds": 0,
+        "preflight_opened": false,
+        "worlds_executed": 0,
+        "stop_commit": "b187b25f1cd57c044b417d19b42eb1017633123c",
+        "stop_path": "evidence/P-C.1_instrumental_stop.md"
       }
     ],
     "dependent_synthesis": {
@@ -1371,6 +1379,7 @@
     },
     "concurrent_experimental_runs": 0,
     "documentary_only": true,
-    "proposed_aggregate_cpu_seconds": 360
+    "proposed_aggregate_cpu_seconds": 360,
+    "experimental_budget_spent_seconds": 0
   }
 }
