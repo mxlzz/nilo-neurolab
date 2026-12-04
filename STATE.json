@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_parallel_design_complete_B_C_orientation_approval_pending",
-  "stage": "parallel_documentary_design_closed",
-  "current_task": "P_A_STOP_P_B_P_C_candidate_orientations",
-  "next_action": "Esperar aprobación explícita de orientaciones P-B (consolidación selectiva durante actividad sin reward y plasticidad posterior) y P-C (representaciones predictivas de estado latente, referencia AALpy/RPNI). Después diseñar contratos independientes; no código/datos hasta aprobación específica. P-A STOP documental banco aditivo; G05 abierta. G09 dependiente.",
-  "scientific_next": "P_B_P_C_orientation_approval",
+  "status": "N_STOP_P_B_documentary_reference_sufficient_P_C_1_approval_pending",
+  "stage": "parallel_contractual_design_closed",
+  "current_task": "P_B_1_STOP_P_C_1_candidate",
+  "next_action": "Solicitar aprobación explícita de P-C.1 cribado de referencias (VERSION/LITERAL/SUFFIX/RPNI; 16 mundos, 360s propuestos, no red). Tras aprobación verificar fuentes, dependencias, semillas, caps e instrumento antes de datos. P-A pausada, P-B.1 STOP documental de familia observable; no reabrir por inercia. G09 dependiente.",
+  "scientific_next": "P_C_1_contract_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -35,14 +35,15 @@
     "Tiempo de serialización histórico de 71015 no recuperado; subtotal documentado, no total exacto.",
     "G05/R-ACT-I3c/G09 abiertas, H parcial, auditoría propia y cobertura histórica parcial. Nueva campaña requiere aprobación.",
     "P-A STOP documental aditivo; nueva pregunta discriminante aún no identificada.",
-    "P-B/C orientaciones candidatas pendientes aprobación; HVM licencia/API no verificadas, AALpy ejecución/versión no verificadas."
+    "P-B.1 STOP documental: referencia persistente resuelve retención de familia observable; sin prueba causal neuronal.",
+    "P-C.1 contrato candidato pendiente de aprobación, AALpy 2.0.0 versión y hash público identificados pero bytes/API/runtime no verificados, semillas y factibilidad pendientes preflight."
   ],
-  "future_execution_dependency": "Aprobación de nuevas preguntas B/C y contratos congelados con presupuesto agregado, preflight, semillas exclusivas y controles fuertes; H y STOP anteriores intactos.",
+  "future_execution_dependency": "Aprobación específica de P-C.1 y presupuesto, verificación de integridad y API de AALpy, preflight, fixture y proyección; no ejecutar si algún requisito falla. P-A/B sin ejecución. No excepción al techo.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "d9a2bfd1a79287de6ce3cd7415582ffa62497443",
+  "last_confirmed_non_state_write": "c136e49f840cf169fe2fc735a8dfea2c90697ff2",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -283,7 +284,9 @@
     "evidence/PARALLEL_STRATEGIC_REVIEW_20261204.md",
     "evidence/P-A_design_20261204.md",
     "evidence/P-B_design_20261204.md",
-    "evidence/P-C_design_20261204.md"
+    "evidence/P-C_design_20261204.md",
+    "protocols/P-B.1.md",
+    "protocols/P-C.1.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1309,28 +1312,52 @@
       {
         "id": "P-B",
         "title": "Retención activa",
-        "status": "candidate_orientation_pending_approval",
+        "status": "STOP_DOCUMENTARY_REFERENCE_SUFFICIENT_observable_family",
         "depends_on": [],
-        "next": "Si aprobado, diseño contractual consolidación selectiva/actividad NOREWARD/plasticidad posterior con referencias persistentes.",
+        "next": "Pausa de ejecución; nueva pregunta discriminante solo si existe función independiente que exija interferencia/recursos reales; R-ACT-I3c abierta.",
         "experiments_authorized": false,
         "documentary_complete": true,
         "design_commit": "1ddd3496c6f4d405a543c175b8ab3b2273aeb579",
         "design_path": "evidence/P-B_design_20261204.md",
-        "proposed_cpu_seconds": 360,
-        "orientation_approved": false
+        "proposed_cpu_seconds": 0,
+        "orientation_approved": true,
+        "contract_path": "protocols/P-B.1.md",
+        "contract_commit": "7d670c2afe37435e54fcb19ba76175a70eddbe82",
+        "contract_blob": "be1dab95b1e8ff60cd610c7940e2407721933f76",
+        "contractual_design_complete": true,
+        "contract_approved": false
       },
       {
         "id": "P-C",
         "title": "Representaciones adquiridas",
-        "status": "candidate_orientation_pending_approval",
+        "status": "candidate_contract_pending_approval",
         "depends_on": [],
-        "next": "Si aprobado, diseño contractual equivalencia predictiva Mealy latente y factibilidad AALpy, controles fuertes.",
+        "next": "Aprobación P-C.1; si aprobada, fuente/congelación, dependencia, exclusividad de semillas, controles y proyección antes de desarrollo.",
         "experiments_authorized": false,
         "documentary_complete": true,
         "design_commit": "5777f488b9e4071cdd317363d4a86b56e1fa2e1e",
         "design_path": "evidence/P-C_design_20261204.md",
         "proposed_cpu_seconds": 360,
-        "orientation_approved": false
+        "orientation_approved": true,
+        "contract_path": "protocols/P-C.1.md",
+        "contract_commit": "44a8ab0b9eae4ff2fb53bff1efb2269ebd202f67",
+        "contract_blob": "41dd1711e4b4c433ea67b66891d6cb4dc3375936",
+        "contractual_design_complete": true,
+        "contract_approved": false,
+        "proposed_dev": [
+          76000,
+          76015
+        ],
+        "proposed_eval": [
+          77000,
+          77015
+        ],
+        "proposed_preflight": [
+          78000,
+          80047
+        ],
+        "development_opened": false,
+        "evaluation_opened": false
       }
     ],
     "dependent_synthesis": {
@@ -1344,6 +1371,6 @@
     },
     "concurrent_experimental_runs": 0,
     "documentary_only": true,
-    "proposed_aggregate_cpu_seconds": 720
+    "proposed_aggregate_cpu_seconds": 360
   }
 }
