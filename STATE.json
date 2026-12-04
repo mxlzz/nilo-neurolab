@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_P_D_0_documentary_closed_P_D_1_exception_pending",
-  "stage": "P_D_0_documentary_closed",
-  "current_task": "P_D_1_exception_and_design_approval",
-  "next_action": "Solicitar aprobación explícita para excepción metodológica P-D.1 acotada y diseño de un único diagnóstico causal neuronal de transferencia predictiva→consecuencia inmediata, preservando predicción, incluso si referencia suficiente. Si se aprueba, diseñar contrato concreto sin código/datos hasta aprobación específica; si no, mantener N STOP. A/B pausadas, C cerrado.",
-  "scientific_next": "P_D_1_exception_and_design_approval",
+  "status": "N_STOP_P_D_1_exception_approved_contract_pending",
+  "stage": "P_D_1_contractual_design_complete",
+  "current_task": "P_D_1_contract_and_budget_approval",
+  "next_action": "Solicitar aprobación explícita del contrato protocols/P-D.1.md (632f5eae) y presupuesto600s. Si se aprueba, verificar exclusividad de semillas, dependencias, congelar fuente/lock y ejecutar preflight+fixture/proyección antes de desarrollo; STOP si no viable. A/B pausadas, C cerrado; no tuning ni confirmación.",
+  "scientific_next": "P_D_1_contract_and_budget_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -37,14 +37,14 @@
     "P-A STOP documental aditivo; nueva pregunta discriminante aún no identificada.",
     "P-B.1 STOP documental: referencia persistente resuelve retención de familia observable; sin prueba causal neuronal.",
     "P-C.1 cerrado STOP_REFERENCE_SUFFICIENT; VERSION14/16, prior de familia conocido; sin confirmación ni generalización fuera de familia.",
-    "P-D.0 cerrado documentalmente: casos triviales STOP; P-D.1 excepción de realización causal neuronal y diseño pendientes de aprobación explícita, no contrato ni presupuesto autorizado."
+    "P-D.1 excepción acotada y diseño aprobados, contrato y presupuesto pendientes; compatibilidad/viabilidad instrumental no verificada."
   ],
-  "future_execution_dependency": "Aprobación explícita de excepción de realización causal y diseño P-D.1; después contrato, presupuesto, referencias y preflight específicos antes de ejecución. Ninguna campaña autorizada; no reabrir A/B, C, H ni reservas.",
+  "future_execution_dependency": "Contrato y presupuesto P-D.1 pendientes aprobación; excepción causal aprobada solo para este diseño. Lock de dependencias, fuente, semillas y preflight/fixture/proyección previos a datos. No ejecutar otros frentes, H ni reservas.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "d931a66d8331c4604724c79c1e38a399958f0dee",
+  "last_confirmed_non_state_write": "b7dbd10f2f6847c121c4abc6504c78088adb86b6",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -299,7 +299,8 @@
     "evidence/PC1_summary.json",
     "evidence/PC1_result.md",
     "evidence/POST_PC1_STRATEGIC_REVIEW_20261204.md",
-    "evidence/PD0_documentary_result_20261204.md"
+    "evidence/PD0_documentary_result_20261204.md",
+    "protocols/P-D.1.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1406,7 +1407,7 @@
     },
     "concurrent_experimental_runs": 0,
     "documentary_only": true,
-    "proposed_aggregate_cpu_seconds": 0,
+    "proposed_aggregate_cpu_seconds": 600,
     "experimental_budget_spent_seconds": 3.369748788000038,
     "post_pc1_review": {
       "path": "evidence/POST_PC1_STRATEGIC_REVIEW_20261204.md",
@@ -1419,11 +1420,30 @@
       "documentary_result_commit": "9207f688a5557d4523db494f1a9e28ee1d1d4b24",
       "next_proposal": {
         "id": "P-D.1",
-        "status": "pending_exception_and_design_approval",
-        "exception_approved": false,
+        "status": "contract_candidate_pending_approval",
+        "exception_approved": true,
         "contract_approved": false,
         "experiments_authorized": false,
-        "proposed_budget_seconds": null
+        "proposed_budget_seconds": 600,
+        "design_approved": true,
+        "contract_path": "protocols/P-D.1.md",
+        "contract_commit": "632f5eae227c6cce9ffcc059b2a29beddec21e6f",
+        "contract_blob": "3464c9327dcc5d7d2565b1161863bd120044a87a",
+        "proposed_dev": [
+          81000,
+          81015
+        ],
+        "proposed_eval": [
+          82000,
+          82015
+        ],
+        "proposed_preflight": [
+          83000,
+          85047
+        ],
+        "preflight_opened": false,
+        "development_opened": false,
+        "evaluation_opened": false
       }
     }
   }
