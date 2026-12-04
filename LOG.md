@@ -163,3 +163,6 @@
 
 ## 03/12/2026 — NTR03.1 cierre y recuperación
 HEAD inicial163c835b, STATE obsoleto. Autorización previa recuperada y corroborada por congelación. Recuperados segmentos 2–4 del último mundo71015 de Library, lectura exacta y manifiesto bc6c32cf; 16 manifiestos y 16 archivos originales/JSON cotejados, sin repetir experimentos. Agregador exacto d58c0c98 con adaptador explícito de lectura offline, resumen806d0cdf, adaptador12ea9084, informe97608104. 14944 checks,294912 updates,249856 solves; GLOBAL y GLOBAL-MATCH pasan; DIR falla solapamiento/causalidad. STOP referencia suficiente; 72000..72015 no abiertas. Último tiempo de serialización no recuperado (interno1.226519626s); no inventar total. No CI/pago. Próxima revisión estratégica documental, no nueva campaña sin aprobación.
+
+## 04/12/2026 — paralelización aprobada y cribado inicial
+Usuario aprueba asentar y comenzar método paralelo (máximo tres). HEAD inicial1e23548c; push/PR runs y statuses de HEAD vacíos, PR abiertas0. METHODOLOGY/AGENTS/PROJECT_INSTRUCTIONS actualizados y releídos. Revisión NTR00–03, G05/R-ACT-I3c, NSR04, antecedentes focalizados y cribado P-A/P-B/P-C eb262b30. Frentes documentales independientes; G09 dependiente; no corrida nueva ni código de modelo, sin semillas/CI/pago. Selección del investigador, no aprobación experimental.
