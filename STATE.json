@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_P_C_1_instrumental_dependency_unavailable",
-  "stage": "P_C_1_pre_preflight_stop",
-  "current_task": "P_C_1_dependency_recovery_required",
-  "next_action": "Obtener wheel oficial AALpy2.0.0 con SHA256 1300a55c430948ab0f2f1a31945cdc50d5bbbc1cef6dbd44b981ebe0f6416557 y fijar/verificar dependencias; luego, si contrato intacto, preflight bajo aprobación ya registrada. No repetir adquisición fallida por inercia ni omitir RPNI. P-A/B pausadas.",
-  "scientific_next": "P_C_1_exact_dependency_recovery",
+  "status": "N_STOP_P_C_1_closed_reference_sufficient_P_D_0_proposal_pending",
+  "stage": "post_PC1_strategic_review_closed",
+  "current_task": "P_D_0_documentary_orientation_approval",
+  "next_action": "Solicitar aprobación explícita para P-D.0, revisión documental de reutilización de representación predictiva al aprender consecuencias inmediatas nuevas y conservación de predicción, R-PSR/SF/posterior conjunto/factorizado y controles. No experimento, arquitectura integrada, excepción ni reapertura A/B. Si no se aprueba, mantener N STOP.",
+  "scientific_next": "P_D_0_documentary_orientation_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -36,14 +36,15 @@
     "G05/R-ACT-I3c/G09 abiertas, H parcial, auditoría propia y cobertura histórica parcial. Nueva campaña requiere aprobación.",
     "P-A STOP documental aditivo; nueva pregunta discriminante aún no identificada.",
     "P-B.1 STOP documental: referencia persistente resuelve retención de familia observable; sin prueba causal neuronal.",
-    "P-C.1 aprobado; STOP instrumental antes de preflight: AALpy2.0.0 no instalado, pip y descarga directa oficial fallaron. Bytes y dependencias no verificados."
+    "P-C.1 cerrado STOP_REFERENCE_SUFFICIENT; VERSION14/16, prior de familia conocido; sin confirmación ni generalización fuera de familia.",
+    "P-D.0 propuesta documental pendiente de aprobación; no nueva campaña autorizada."
   ],
-  "future_execution_dependency": "Aporte del wheel exacto o entorno autorizado con acceso normal a PyPI; comprobar hash y dependencias, aislamiento, fuente, semillas y preflight. Enmienda explícita si cambia versión, método o coste/CI.",
+  "future_execution_dependency": "P-D.0 requiere aprobación de orientación documental; cualquier contrato experimental posterior requiere aprobación específica. P-A/B pausadas, G09 dependiente de evidencia o decisión explícita de alcance. P-C.1 cerrado; reservas intactas.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "cb54be509c3b76d6397139e9567c30f720dafcac",
+  "last_confirmed_non_state_write": "83dc5d6b54010378e081385ae0bad7e0d8949470",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -287,7 +288,17 @@
     "evidence/P-C_design_20261204.md",
     "protocols/P-B.1.md",
     "protocols/P-C.1.md",
-    "evidence/P-C.1_instrumental_stop.md"
+    "evidence/P-C.1_instrumental_stop.md",
+    "evidence/PC1_pre_execution.md",
+    "evidence/PC1_dependency_lock.json",
+    "experiments/pc1.py",
+    "evidence/PC1_preflight.json",
+    "evidence/PC1_fixture.json",
+    "evidence/PC1_development_guard.md",
+    "evidence/PC1_world_manifest.json",
+    "evidence/PC1_summary.json",
+    "evidence/PC1_result.md",
+    "evidence/POST_PC1_STRATEGIC_REVIEW_20261204.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1291,7 +1302,7 @@
   "parallel_work": {
     "method_approved": true,
     "max_active_fronts": 3,
-    "experimental_budget_authorized_seconds": 360,
+    "experimental_budget_authorized_seconds": 0,
     "paid_budget_authorized": 0,
     "base_commit": "1e23548cf68681b64979e280308f99403c608504",
     "review_commit": "eb262b30139a65e29ce782e5cb94e0faf0e57dab",
@@ -1331,10 +1342,10 @@
       {
         "id": "P-C",
         "title": "Representaciones adquiridas",
-        "status": "STOP_INSTRUMENTAL_DEPENDENCY_UNAVAILABLE",
+        "status": "STOP_REFERENCE_SUFFICIENT_closed",
         "depends_on": [],
-        "next": "Recuperar wheel oficial exacto y verificar dependencias; preflight después sin nueva aprobación si contrato intacto.",
-        "experiments_authorized": true,
+        "next": "Cerrado; conservar referencias y negativos. No tuning, red o confirmación.",
+        "experiments_authorized": false,
         "documentary_complete": true,
         "design_commit": "5777f488b9e4071cdd317363d4a86b56e1fa2e1e",
         "design_path": "evidence/P-C_design_20261204.md",
@@ -1357,15 +1368,30 @@
           78000,
           80047
         ],
-        "development_opened": false,
+        "development_opened": true,
         "evaluation_opened": false,
-        "execution_blocked": true,
+        "execution_blocked": false,
         "authorized_cpu_seconds": 360,
-        "spent_calculation_seconds": 0,
-        "preflight_opened": false,
-        "worlds_executed": 0,
+        "spent_calculation_seconds": 3.369748788000038,
+        "preflight_opened": true,
+        "worlds_executed": 16,
         "stop_commit": "b187b25f1cd57c044b417d19b42eb1017633123c",
-        "stop_path": "evidence/P-C.1_instrumental_stop.md"
+        "stop_path": "evidence/P-C.1_instrumental_stop.md",
+        "preflight_pass": true,
+        "fixture_pass": true,
+        "development_complete": true,
+        "result_path": "evidence/PC1_result.md",
+        "result_commit": "a9ba53125c0e09122bd1ef0b214ecc7b288df4e4",
+        "summary_path": "evidence/PC1_summary.json",
+        "summary_blob": "c74b5cede14f9c4383a8dea40b96de6d99a31c2f",
+        "manifest_path": "evidence/PC1_world_manifest.json",
+        "manifest_blob": "12f9ddae4bfbaad4e8f192de5b79dd633a16c9f5",
+        "gate_worlds": {
+          "VERSION": 14,
+          "RPNI": 4,
+          "LITERAL": 0,
+          "SUFFIX": 0
+        }
       }
     ],
     "dependent_synthesis": {
@@ -1379,7 +1405,15 @@
     },
     "concurrent_experimental_runs": 0,
     "documentary_only": true,
-    "proposed_aggregate_cpu_seconds": 360,
-    "experimental_budget_spent_seconds": 0
+    "proposed_aggregate_cpu_seconds": 0,
+    "experimental_budget_spent_seconds": 3.369748788000038,
+    "post_pc1_review": {
+      "path": "evidence/POST_PC1_STRATEGIC_REVIEW_20261204.md",
+      "commit": "a0b69e41ba560a240750a4cea0fcc0b9e2a85030",
+      "proposed_front": "P-D.0",
+      "status": "pending_orientation_approval",
+      "orientation_approved": false,
+      "experiments_authorized": false
+    }
   }
 }
