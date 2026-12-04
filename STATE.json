@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_parallel_documentary_review_started",
-  "stage": "parallel_strategic_documentary_review",
-  "current_task": "P_initial_screen_complete",
-  "next_action": "Avanzar hasta tres unidades documentales independientes P-A/P-B/P-C, identificar pregunta falsable, techo, controles existentes y STOP antes de proponer contratos. No ejecutar sin aprobación específica. G09 síntesis dependiente.",
-  "scientific_next": "P_A_P_B_P_C_documentary_design_or_STOP",
+  "status": "N_STOP_parallel_design_complete_B_C_orientation_approval_pending",
+  "stage": "parallel_documentary_design_closed",
+  "current_task": "P_A_STOP_P_B_P_C_candidate_orientations",
+  "next_action": "Esperar aprobación explícita de orientaciones P-B (consolidación selectiva durante actividad sin reward y plasticidad posterior) y P-C (representaciones predictivas de estado latente, referencia AALpy/RPNI). Después diseñar contratos independientes; no código/datos hasta aprobación específica. P-A STOP documental banco aditivo; G05 abierta. G09 dependiente.",
+  "scientific_next": "P_B_P_C_orientation_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -34,14 +34,15 @@
     "NTR03.1 hito funcional descriptivo PASS por GLOBAL/GLOBAL-MATCH; STOP familia.",
     "Tiempo de serialización histórico de 71015 no recuperado; subtotal documentado, no total exacto.",
     "G05/R-ACT-I3c/G09 abiertas, H parcial, auditoría propia y cobertura histórica parcial. Nueva campaña requiere aprobación.",
-    "P-A/B/C solo documentales; ninguna campaña nueva aprobada."
+    "P-A STOP documental aditivo; nueva pregunta discriminante aún no identificada.",
+    "P-B/C orientaciones candidatas pendientes aprobación; HVM licencia/API no verificadas, AALpy ejecución/versión no verificadas."
   ],
-  "future_execution_dependency": "Aprobación explícita de cada nueva pregunta/contrato experimental y presupuesto agregado, controles y semillas exclusivos. Paralelismo aprobado no reabre N/H.",
+  "future_execution_dependency": "Aprobación de nuevas preguntas B/C y contratos congelados con presupuesto agregado, preflight, semillas exclusivas y controles fuertes; H y STOP anteriores intactos.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "23a5b97c39beaee4bc9fa8914084f58baa31c0f3",
+  "last_confirmed_non_state_write": "d9a2bfd1a79287de6ce3cd7415582ffa62497443",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -279,7 +280,10 @@
     "evidence/NTR03_summary.json",
     "evidence/NTR03.1_result.md",
     "experiments/ntr03_recovery_aggregate.py",
-    "evidence/PARALLEL_STRATEGIC_REVIEW_20261204.md"
+    "evidence/PARALLEL_STRATEGIC_REVIEW_20261204.md",
+    "evidence/P-A_design_20261204.md",
+    "evidence/P-B_design_20261204.md",
+    "evidence/P-C_design_20261204.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1292,31 +1296,46 @@
       {
         "id": "P-A",
         "title": "Crédito temporal",
-        "status": "documentary_screen_complete_next_design",
+        "status": "STOP_documentary_additive_family",
         "depends_on": [],
-        "next": "Identificabilidad, efecto causal vs política, referencias fuertes y criterio STOP",
-        "experiments_authorized": false
+        "next": "No avanzar hasta nueva pregunta identificable con margen justificado; G05 abierta.",
+        "experiments_authorized": false,
+        "documentary_complete": true,
+        "design_commit": "b30f3b8ef8eba8f83755bb1272c925b5a3731fbd",
+        "design_path": "evidence/P-A_design_20261204.md",
+        "proposed_cpu_seconds": 0,
+        "orientation_approved": false
       },
       {
         "id": "P-B",
         "title": "Retención activa",
-        "status": "documentary_screen_complete_next_design",
+        "status": "candidate_orientation_pending_approval",
         "depends_on": [],
-        "next": "Separar contenido/acceso/plasticidad y actividad sin refuerzo; referencias y criterio STOP",
-        "experiments_authorized": false
+        "next": "Si aprobado, diseño contractual consolidación selectiva/actividad NOREWARD/plasticidad posterior con referencias persistentes.",
+        "experiments_authorized": false,
+        "documentary_complete": true,
+        "design_commit": "1ddd3496c6f4d405a543c175b8ab3b2273aeb579",
+        "design_path": "evidence/P-B_design_20261204.md",
+        "proposed_cpu_seconds": 360,
+        "orientation_approved": false
       },
       {
         "id": "P-C",
         "title": "Representaciones adquiridas",
-        "status": "documentary_screen_complete_next_design",
+        "status": "candidate_orientation_pending_approval",
         "depends_on": [],
-        "next": "Auditar HVM/alternativas y definir transferencia funcional no literal; criterio STOP",
-        "experiments_authorized": false
+        "next": "Si aprobado, diseño contractual equivalencia predictiva Mealy latente y factibilidad AALpy, controles fuertes.",
+        "experiments_authorized": false,
+        "documentary_complete": true,
+        "design_commit": "5777f488b9e4071cdd317363d4a86b56e1fa2e1e",
+        "design_path": "evidence/P-C_design_20261204.md",
+        "proposed_cpu_seconds": 360,
+        "orientation_approved": false
       }
     ],
     "dependent_synthesis": {
       "id": "G09",
-      "status": "blocked_pending_evidence_and_authorization",
+      "status": "blocked_pending_evidence_or_explicit_scope_decision",
       "depends_on": [
         "P-A",
         "P-B",
@@ -1324,6 +1343,7 @@
       ]
     },
     "concurrent_experimental_runs": 0,
-    "documentary_only": true
+    "documentary_only": true,
+    "proposed_aggregate_cpu_seconds": 720
   }
 }
