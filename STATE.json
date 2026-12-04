@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_NTR03_1_closed_reference_sufficient",
-  "stage": "N_strategic_documentary_review",
-  "current_task": "NTR03.1_closed_PASS_reference_STOP",
-  "next_action": "Revisión estratégica documental de NTR00–NTR03 y puertas G05/R-ACT-I3c/G09: identificar capacidad discriminante de alto valor marginal no resuelta por referencias simples, o detener. No nueva campaña, excepción, confirmación, tuning o integración sin aprobación explícita.",
-  "scientific_next": "NTR_strategic_review_documentary",
+  "status": "N_STOP_parallel_documentary_review_started",
+  "stage": "parallel_strategic_documentary_review",
+  "current_task": "P_initial_screen_complete",
+  "next_action": "Avanzar hasta tres unidades documentales independientes P-A/P-B/P-C, identificar pregunta falsable, techo, controles existentes y STOP antes de proponer contratos. No ejecutar sin aprobación específica. G09 síntesis dependiente.",
+  "scientific_next": "P_A_P_B_P_C_documentary_design_or_STOP",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -33,14 +33,15 @@
   "blockers": [
     "NTR03.1 hito funcional descriptivo PASS por GLOBAL/GLOBAL-MATCH; STOP familia.",
     "Tiempo de serialización histórico de 71015 no recuperado; subtotal documentado, no total exacto.",
-    "G05/R-ACT-I3c/G09 abiertas, H parcial, auditoría propia y cobertura histórica parcial. Nueva campaña requiere aprobación."
+    "G05/R-ACT-I3c/G09 abiertas, H parcial, auditoría propia y cobertura histórica parcial. Nueva campaña requiere aprobación.",
+    "P-A/B/C solo documentales; ninguna campaña nueva aprobada."
   ],
-  "future_execution_dependency": "Revisión estratégica documental; si justifica nueva pregunta, aprobación explícita del contrato y controles antes de datos.",
+  "future_execution_dependency": "Aprobación explícita de cada nueva pregunta/contrato experimental y presupuesto agregado, controles y semillas exclusivos. Paralelismo aprobado no reabre N/H.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "7ce047182f637f21568785b515e13996b6b39fed",
+  "last_confirmed_non_state_write": "23a5b97c39beaee4bc9fa8914084f58baa31c0f3",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -277,7 +278,8 @@
     "evidence/NTR03_world_71015_manifest.json",
     "evidence/NTR03_summary.json",
     "evidence/NTR03.1_result.md",
-    "experiments/ntr03_recovery_aggregate.py"
+    "experiments/ntr03_recovery_aggregate.py",
+    "evidence/PARALLEL_STRATEGIC_REVIEW_20261204.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -296,7 +298,7 @@
     "simulation": "documentary_pass",
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "input_preflight": {
     "drive_exe_gen_data_sha256": "exact_match",
     "cd_archive": "verified_exact_in_windows",
@@ -1277,5 +1279,51 @@
         "recovery_manifest_commit": "bc6c32cf7f5fc8f4dabf9b9d66e68f06096e39a4"
       }
     }
+  },
+  "parallel_work": {
+    "method_approved": true,
+    "max_active_fronts": 3,
+    "experimental_budget_authorized_seconds": 0,
+    "paid_budget_authorized": 0,
+    "base_commit": "1e23548cf68681b64979e280308f99403c608504",
+    "review_commit": "eb262b30139a65e29ce782e5cb94e0faf0e57dab",
+    "coordinator": "canonical_main_single_writer",
+    "fronts": [
+      {
+        "id": "P-A",
+        "title": "Crédito temporal",
+        "status": "documentary_screen_complete_next_design",
+        "depends_on": [],
+        "next": "Identificabilidad, efecto causal vs política, referencias fuertes y criterio STOP",
+        "experiments_authorized": false
+      },
+      {
+        "id": "P-B",
+        "title": "Retención activa",
+        "status": "documentary_screen_complete_next_design",
+        "depends_on": [],
+        "next": "Separar contenido/acceso/plasticidad y actividad sin refuerzo; referencias y criterio STOP",
+        "experiments_authorized": false
+      },
+      {
+        "id": "P-C",
+        "title": "Representaciones adquiridas",
+        "status": "documentary_screen_complete_next_design",
+        "depends_on": [],
+        "next": "Auditar HVM/alternativas y definir transferencia funcional no literal; criterio STOP",
+        "experiments_authorized": false
+      }
+    ],
+    "dependent_synthesis": {
+      "id": "G09",
+      "status": "blocked_pending_evidence_and_authorization",
+      "depends_on": [
+        "P-A",
+        "P-B",
+        "P-C"
+      ]
+    },
+    "concurrent_experimental_runs": 0,
+    "documentary_only": true
   }
 }
