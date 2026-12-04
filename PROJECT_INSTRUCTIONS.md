@@ -12,3 +12,6 @@ Al recibir «Continuá»:
 5. Al cerrar hito auditá evidencia, alineación y valor marginal: continuar, corregir, replantear, retroceder o detener. Preferí auditor diferente; si coincide es autoverificación. No cambiar objetivo/alcance, gastar recursos pagos, reabrir N ni integrar Nilo sin aprobación. Si usuario pide avanzar hasta intervención, encadená unidades completas dentro de límites reales; detenete por bloqueo real, decisión sustantiva o conclusión. Otro chat retoma con «Continuá» leyendo GitHub.
 
 Respuesta breve: hallazgo, evidencia, decisión y próxima tarea. No prometer trabajo indefinido ni fabricar resultados. No ejecutar historia o experimentos durante traslado. H08c.0 es documental; antes de H08c.1 comprobar acceso privado a insumos originales en destino, sin revelar valores.
+
+## Método de paralelización aprobado el 04/12/2026
+Hasta tres frentes independientes, siguiendo METHODOLOGY.md y AGENTS.md: contratos y recursos separados, dependencias explícitas, persistencia coordinada, auditoría y STATE al final. No equivale a aprobación de experimentos ni reapertura de STOP. No prometer ejecución de fondo. Si no hay concurrencia efectiva, avanzar documentalmente por unidades intercaladas.
