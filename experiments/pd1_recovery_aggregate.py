@@ -26,6 +26,12 @@ def check():
  p=np.where(yy==1,1.,0.);m=corrected_metrics(p,tape,p);assert all(abs(v['ll']+math.log(.999))<1e-12 for v in m.values())
  return 12
 
+def plain(v):
+ if isinstance(v,np.generic):return v.item()
+ if isinstance(v,dict):return {k:plain(x) for k,x in v.items()}
+ if isinstance(v,(list,tuple)):return [plain(x) for x in v]
+ return v
+
 def main():
  assert d.sha(Path(d.__file__).read_bytes())==FROZEN_SHA
  start=time.perf_counter();tests=check();rows=[];nmetrics=0;oldnegative=0;ns=0;nt=0;detail=[]
@@ -47,5 +53,5 @@ def main():
      ms[i]=new
    m['gates']=d.gates(m['metrics']);rows.append(m);detail.append({'seed':seed,'gates':m['gates'],'metrics':m['metrics']})
  report=d.aggregate(rows);report['offline_audit']={'source_sha256':FROZEN_SHA,'adapter_sha256':d.sha(Path(__file__).read_bytes()),'metric_records_recomputed':nmetrics,'invalid_negative_ll_original':oldnegative,'state_hash_checks':ns,'tape_hash_checks':nt,'synthetic_ll_checks':tests,'worlds':len(rows),'training_repeated':False,'seconds':time.perf_counter()-start}
- Path('summary_corrected.json').write_bytes(d.enc(report)+b'\n');Path('world_metrics_corrected.json').write_bytes(d.enc(detail)+b'\n');print(report['decision'],report['offline_audit'],flush=True)
+ Path('summary_corrected.json').write_bytes(d.enc(plain(report))+b'\n');Path('world_metrics_corrected.json').write_bytes(d.enc(plain(detail))+b'\n');print(report['decision'],report['offline_audit'],flush=True)
 if __name__=='__main__':main()
