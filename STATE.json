@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_P_E_1_documentary_reference_sufficient_strategic_decision_pending",
-  "stage": "P_E_1_documentary_closed",
-  "current_task": "strategic_inventory_review_approval",
-  "next_action": "Solicitar decisión entre revisión estratégica documental del inventario y arquitectura mínima (recomendada) y nueva excepción causal neuronal explícita; no ejecutar P-E.1 ni reabrir P-D.1. G09 abierta, no integración.",
-  "scientific_next": "strategic_inventory_review_approval",
+  "status": "N_STOP_AM0_documentary_closed_AM1_approval_pending",
+  "stage": "AM0_documentary_closed",
+  "current_task": "AM1_documentary_design_and_optional_causal_exception_approval",
+  "next_action": "Solicitar aprobación del diseño documental AM1: plasticidad recurrente vs recurrente fija con lector adaptativo en flujo continuo, deriva/acceso y retención; si se desea investigar realización neuronal aun con referencia suficiente, excepción causal nueva explícita. Sin ejecución, contrato y presupuesto posteriores.",
+  "scientific_next": "AM1_documentary_design_and_optional_causal_exception_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -38,14 +38,15 @@
     "P-B.1 STOP documental: referencia persistente resuelve retención de familia observable; sin prueba causal neuronal.",
     "P-C.1 cerrado STOP_REFERENCE_SUFFICIENT; VERSION14/16, prior de familia conocido; sin confirmación ni generalización fuera de familia.",
     "P-D.1 LOCAL_CAUSAL_WITNESS: FROZEN14/16 PASS; JOINT10/16 FAIL dependencia temporal O; no retención activa prolongada/reorganización ni confirmación. Error LL original INVALID corregido offline sin fit ni cambio gates.",
-    "P-E.1 STOP_DOCUMENTARY_REFERENCE_SUFFICIENT_IN_EXPECTATION; sin oportunidad/margen de costo justificado ni excepción nueva. Decisión estratégica pendiente."
+    "P-E.1 STOP_DOCUMENTARY_REFERENCE_SUFFICIENT_IN_EXPECTATION; sin oportunidad/margen de costo justificado ni excepción nueva. Decisión estratégica pendiente.",
+    "AM0 revisión cerrada; AM-H no validada, interfaz recurrente/lector pendiente. AM1 requiere aprobación documental y excepción explícita si referencia suficiente."
   ],
-  "future_execution_dependency": "P-E.1 STOP documental por suficiencia Bayes en esperanza bajo familia conocida; ninguna campaña autorizada. Revisión estratégica o excepción nueva pendiente de decisión. A/B pausa, C cerrado, H parcial, G05/R-ACT-I3c/G09 abiertas.",
+  "future_execution_dependency": "AM0 inventario y AM-H candidato documental cerrados. AM1 diseño pendiente, excepción no concedida, sin campaña. G09/G05/R-ACT-I3c abiertas, H parcial, A/B pausa y C cerrado.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "3f102188845e66ca610ddad69079564677e6d96c",
+  "last_confirmed_non_state_write": "ddf678fb4dd5fe345a0d85db66a6eac16ede2e89",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -320,7 +321,8 @@
     "evidence/PD1_manifest_complete.json",
     "evidence/PD1_result.md",
     "evidence/PE0_documentary_result_20261205.md",
-    "protocols/P-E.1.md"
+    "protocols/P-E.1.md",
+    "evidence/ARCH_MIN_REVIEW_20261205.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1509,6 +1511,20 @@
         "result_commit": "b966dda8ddc41c03530ff8c1cb4a670cc09f61d4",
         "next": "strategic_inventory_review_approval"
       }
+    }
+  },
+  "architecture_review": {
+    "id": "AM0",
+    "status": "closed_documentary",
+    "path": "evidence/ARCH_MIN_REVIEW_20261205.md",
+    "commit": "7dbaee3b95a9cd5673dbafbf29736c4a7c9a9b40",
+    "candidate": "AM-H",
+    "validated": false,
+    "next": {
+      "id": "AM1",
+      "status": "pending_approval",
+      "causal_exception_approved": false,
+      "experiments_authorized": false
     }
   }
 }
