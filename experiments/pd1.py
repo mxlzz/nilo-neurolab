@@ -216,14 +216,15 @@ def world(seed,fixture=False):
   for cp in range(65):
    if cp in CPS:
     k=f'{arm}-{cp}';raw=raw_state(m,opt);ps=[predict(m,t) for t in tts];assert raw_state(m,opt)==raw;record(k,ps);a.bytes(k+'_state',raw)
-    if arm=='FROZEN' and cp in (0,64):
-     raw=raw_state(m,opt);sh=clone(restore_weights(raw,copy_state(m)));assert all(torch.equal(v,sh.state_dict()[k]) for k,v in m.state_dict().items());assert all(np.array_equal(p,predict(sh,t)) for p,t in zip(ps,tts))
+    if arm in ('FROZEN','JOINT') and cp in (0,64):
+     raw=raw_state(m,opt);sh=clone(restore_weights(raw,copy_state(m)));assert all(torch.equal(v,sh.state_dict()[k]) for k,v in m.state_dict().items());assert all(np.array_equal(p,predict(sh,t)) for p,t in zip(ps,tts));a.meta.setdefault('sham_checks',{}).setdefault(arm,[]).append(cp)
    if cp==64:break
    tsb=tuple(v[cp:cp+1] for v in bts);bp.append(predict(m,tsb)[0]);loss.append(update(m,opt,tsb,'JOINT' if joint else 'B',mem))
    if not joint:assert all(p.grad is None for p in itertools.chain(m.gru.parameters(),m.o.parameters()))
   after=[subset_hash(m,'gru'),subset_hash(m,'o.')];a.meta.setdefault('hash_checks',{})[arm]={'gru_changed':before[0]!=after[0],'o_changed':before[1]!=after[1]}
   if not joint:assert before==after
-  if arm in ('FROZEN','JOINT'):record(arm+'-hRESET',[predict(m,t,True) for t in tts]);a.meta.setdefault('sham',{})[arm]=True
+  if arm in ('FROZEN','JOINT'):
+   assert a.meta['sham_checks'][arm]==[0,64];record(arm+'-hRESET',[predict(m,t,True) for t in tts]);a.meta.setdefault('sham',{})[arm]=True
   a.add(arm+'_B_pre',bp);a.meta['losses'][arm]=loss;a.meta['updates'][arm]=len(loss);a.meta['seconds_parts'][arm]=time.perf_counter()-start
   assert time.perf_counter()-t0< (60 if fixture else 32)
  for arm in ('BAYES-JOINT','BAYES-BONLY'):
