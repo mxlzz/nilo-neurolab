@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_P_D_1_local_causal_witness_P_E_0_proposal_pending",
-  "stage": "P_D_1_closed_local_causal_witness",
-  "current_task": "P_E_0_documentary_orientation_approval",
-  "next_action": "Solicitar aprobación explícita de orientación documental P-E.0: condiciones mínimas de preservación y reutilización del estado recurrente durante dinámica activa y aprendizaje nuevo, sin congelación por construcción; revisar alternativas y compatibilidad con evidencia NTR02/03 y límites P-B.1, preservar gates originales. P-D.1 excepción cerrada, no tuning/confirmación. A/B pausa, C cerrado.",
-  "scientific_next": "P_E_0_documentary_orientation_approval",
+  "status": "N_STOP_P_E_0_documentary_closed_P_E_1_proposal_pending",
+  "stage": "P_E_0_documentary_closed",
+  "current_task": "P_E_1_documentary_design_approval",
+  "next_action": "Solicitar aprobación de diseño documental P-E.1: diagnóstico discriminante de interferencia funcional y acceso durante flujo continuo; sin protección inmediata, sin tuning P-D.1, sin campaña ni reservas. STOP si referencia suficiente o no hay oportunidad; cualquier excepción, contrato y presupuesto requieren aprobación.",
+  "scientific_next": "P_E_1_documentary_design_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -38,14 +38,14 @@
     "P-B.1 STOP documental: referencia persistente resuelve retención de familia observable; sin prueba causal neuronal.",
     "P-C.1 cerrado STOP_REFERENCE_SUFFICIENT; VERSION14/16, prior de familia conocido; sin confirmación ni generalización fuera de familia.",
     "P-D.1 LOCAL_CAUSAL_WITNESS: FROZEN14/16 PASS; JOINT10/16 FAIL dependencia temporal O; no retención activa prolongada/reorganización ni confirmación. Error LL original INVALID corregido offline sin fit ni cambio gates.",
-    "P-E.0 propuesta documental pendiente de aprobación; ninguna campaña autorizada."
+    "P-E.0 STOP implementación protectora inmediata: JOINT no demuestra olvido; P-E.1 diseño documental pendiente de aprobación."
   ],
-  "future_execution_dependency": "P-E.0 solo propuesta documental, requiere aprobación; cualquier contrato y presupuesto experimental futuro requiere aprobación específica. P-D.1 cerrado con testigo causal local. P-A/B pausadas, H parcial, G05/R-ACT-I3c/G09 abiertas.",
+  "future_execution_dependency": "P-E.0 cerrado; P-E.1 diseño documental pendiente de aprobación. Ninguna campaña autorizada. A/B pausa, C cerrado, H parcial; G05/R-ACT-I3c/G09 abiertas.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "ed0fb88e66c1997a6e2b6f0dfb4def3254871275",
+  "last_confirmed_non_state_write": "81a78fe73a2feae5da1ad570d25c81dbafe0017f",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -318,7 +318,8 @@
     "experiments/pd1_recovery_aggregate.py",
     "evidence/PD1_summary_corrected.json",
     "evidence/PD1_manifest_complete.json",
-    "evidence/PD1_result.md"
+    "evidence/PD1_result.md",
+    "evidence/PE0_documentary_result_20261205.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -337,7 +338,7 @@
     "simulation": "documentary_pass",
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "input_preflight": {
     "drive_exe_gen_data_sha256": "exact_match",
     "cd_archive": "verified_exact_in_windows",
@@ -1491,11 +1492,18 @@
     },
     "post_pd1_review": {
       "proposed_front": "P-E.0",
-      "status": "pending_documentary_orientation_approval",
-      "orientation_approved": false,
+      "status": "P_E_0_documentary_closed",
+      "orientation_approved": true,
       "experiments_authorized": false,
       "path": "evidence/PD1_result.md",
-      "commit": "6dc8c0940270bd7c99fd62892255ba5e7e22faae"
+      "commit": "6dc8c0940270bd7c99fd62892255ba5e7e22faae",
+      "documentary_result_path": "evidence/PE0_documentary_result_20261205.md",
+      "documentary_result_commit": "31e00d6b9e6d7bbfc571747a9c4667b80230ede9",
+      "next_proposal": {
+        "id": "P-E.1",
+        "status": "pending_documentary_design_approval",
+        "experiments_authorized": false
+      }
     }
   }
 }
