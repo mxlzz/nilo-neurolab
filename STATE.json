@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_AM0_documentary_closed_AM1_approval_pending",
-  "stage": "AM0_documentary_closed",
-  "current_task": "AM1_documentary_design_and_optional_causal_exception_approval",
-  "next_action": "Solicitar aprobación del diseño documental AM1: plasticidad recurrente vs recurrente fija con lector adaptativo en flujo continuo, deriva/acceso y retención; si se desea investigar realización neuronal aun con referencia suficiente, excepción causal nueva explícita. Sin ejecución, contrato y presupuesto posteriores.",
-  "scientific_next": "AM1_documentary_design_and_optional_causal_exception_approval",
+  "status": "N_STOP_AM1_exception_approved_contract_pending",
+  "stage": "AM1_contractual_design_complete",
+  "current_task": "AM1_contract_and_budget_approval",
+  "next_action": "Solicitar aprobación explícita de protocols/AM1.md (9db4a180) y presupuesto600s; si se aprueba, verificar exclusividad de semillas, dependencias, congelar fuente/lock/agregador, ejecutar preflight y guardia de proyección antes de desarrollo. STOP si no viable. No confirmación ni tuning.",
+  "scientific_next": "AM1_contract_and_budget_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -39,14 +39,14 @@
     "P-C.1 cerrado STOP_REFERENCE_SUFFICIENT; VERSION14/16, prior de familia conocido; sin confirmación ni generalización fuera de familia.",
     "P-D.1 LOCAL_CAUSAL_WITNESS: FROZEN14/16 PASS; JOINT10/16 FAIL dependencia temporal O; no retención activa prolongada/reorganización ni confirmación. Error LL original INVALID corregido offline sin fit ni cambio gates.",
     "P-E.1 STOP_DOCUMENTARY_REFERENCE_SUFFICIENT_IN_EXPECTATION; sin oportunidad/margen de costo justificado ni excepción nueva. Decisión estratégica pendiente.",
-    "AM0 revisión cerrada; AM-H no validada, interfaz recurrente/lector pendiente. AM1 requiere aprobación documental y excepción explícita si referencia suficiente."
+    "AM1 contrato candidato pendiente de aprobación y verificación instrumental; excepción causal limitada a AM1."
   ],
-  "future_execution_dependency": "AM0 inventario y AM-H candidato documental cerrados. AM1 diseño pendiente, excepción no concedida, sin campaña. G09/G05/R-ACT-I3c abiertas, H parcial, A/B pausa y C cerrado.",
+  "future_execution_dependency": "AM1 diseño y excepción causal aprobados, contrato y presupuesto pendientes. Ninguna campaña autorizada aún. H parcial, G05/R-ACT-I3c/G09 abiertas, A/B pausa, C cerrado.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "ddf678fb4dd5fe345a0d85db66a6eac16ede2e89",
+  "last_confirmed_non_state_write": "c8057a3b705492304ace7939ce8c79bc68341d08",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -322,7 +322,8 @@
     "evidence/PD1_result.md",
     "evidence/PE0_documentary_result_20261205.md",
     "protocols/P-E.1.md",
-    "evidence/ARCH_MIN_REVIEW_20261205.md"
+    "evidence/ARCH_MIN_REVIEW_20261205.md",
+    "protocols/AM1.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1522,9 +1523,30 @@
     "validated": false,
     "next": {
       "id": "AM1",
-      "status": "pending_approval",
-      "causal_exception_approved": false,
-      "experiments_authorized": false
+      "status": "contract_candidate_pending_approval",
+      "causal_exception_approved": true,
+      "experiments_authorized": false,
+      "design_approved": true,
+      "contract_approved": false,
+      "contract_path": "protocols/AM1.md",
+      "contract_commit": "9db4a1805dc5eb845fe57b9408c07c9771e2af3a",
+      "contract_blob": "a91af98aa536264d9d75a0a46424c8d310eb6ccc",
+      "proposed_budget_seconds": 600,
+      "proposed_dev": [
+        86000,
+        86015
+      ],
+      "proposed_eval": [
+        87000,
+        87015
+      ],
+      "proposed_preflight": [
+        88000,
+        90047
+      ],
+      "preflight_opened": false,
+      "development_opened": false,
+      "evaluation_opened": false
     }
   }
 }
