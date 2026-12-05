@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_P_D_1_exception_approved_contract_pending",
-  "stage": "P_D_1_contractual_design_complete",
-  "current_task": "P_D_1_contract_and_budget_approval",
-  "next_action": "Solicitar aprobación explícita del contrato protocols/P-D.1.md (632f5eae) y presupuesto600s. Si se aprueba, verificar exclusividad de semillas, dependencias, congelar fuente/lock y ejecutar preflight+fixture/proyección antes de desarrollo; STOP si no viable. A/B pausadas, C cerrado; no tuning ni confirmación.",
-  "scientific_next": "P_D_1_contract_and_budget_approval",
+  "status": "N_STOP_P_D_1_local_causal_witness_P_E_0_proposal_pending",
+  "stage": "P_D_1_closed_local_causal_witness",
+  "current_task": "P_E_0_documentary_orientation_approval",
+  "next_action": "Solicitar aprobación explícita de orientación documental P-E.0: condiciones mínimas de preservación y reutilización del estado recurrente durante dinámica activa y aprendizaje nuevo, sin congelación por construcción; revisar alternativas y compatibilidad con evidencia NTR02/03 y límites P-B.1, preservar gates originales. P-D.1 excepción cerrada, no tuning/confirmación. A/B pausa, C cerrado.",
+  "scientific_next": "P_E_0_documentary_orientation_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -37,14 +37,15 @@
     "P-A STOP documental aditivo; nueva pregunta discriminante aún no identificada.",
     "P-B.1 STOP documental: referencia persistente resuelve retención de familia observable; sin prueba causal neuronal.",
     "P-C.1 cerrado STOP_REFERENCE_SUFFICIENT; VERSION14/16, prior de familia conocido; sin confirmación ni generalización fuera de familia.",
-    "P-D.1 excepción acotada y diseño aprobados, contrato y presupuesto pendientes; compatibilidad/viabilidad instrumental no verificada."
+    "P-D.1 LOCAL_CAUSAL_WITNESS: FROZEN14/16 PASS; JOINT10/16 FAIL dependencia temporal O; no retención activa prolongada/reorganización ni confirmación. Error LL original INVALID corregido offline sin fit ni cambio gates.",
+    "P-E.0 propuesta documental pendiente de aprobación; ninguna campaña autorizada."
   ],
-  "future_execution_dependency": "Contrato y presupuesto P-D.1 pendientes aprobación; excepción causal aprobada solo para este diseño. Lock de dependencias, fuente, semillas y preflight/fixture/proyección previos a datos. No ejecutar otros frentes, H ni reservas.",
+  "future_execution_dependency": "P-E.0 solo propuesta documental, requiere aprobación; cualquier contrato y presupuesto experimental futuro requiere aprobación específica. P-D.1 cerrado con testigo causal local. P-A/B pausadas, H parcial, G05/R-ACT-I3c/G09 abiertas.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "b7dbd10f2f6847c121c4abc6504c78088adb86b6",
+  "last_confirmed_non_state_write": "ed0fb88e66c1997a6e2b6f0dfb4def3254871275",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -300,7 +301,24 @@
     "evidence/PC1_result.md",
     "evidence/POST_PC1_STRATEGIC_REVIEW_20261204.md",
     "evidence/PD0_documentary_result_20261204.md",
-    "protocols/P-D.1.md"
+    "protocols/P-D.1.md",
+    "experiments/pd1.py",
+    "experiments/pd1_lock.py",
+    "evidence/PD1_dependency_lock.json",
+    "evidence/PD1_pre_execution.md",
+    "evidence/PD1_instrumental_correction.md",
+    "evidence/PD1_preflight_original.json",
+    "evidence/PD1_preflight_corrected.json",
+    "evidence/PD1_fixture_original_manifest.json",
+    "evidence/PD1_fixture_corrected_manifest.json",
+    "evidence/PD1_development_guard.md",
+    "evidence/PD1_summary_INVALID_unsigned_LL.json",
+    "evidence/PD1_logloss_instrumental_correction.md",
+    "evidence/PD1_recovery_serialization_correction.md",
+    "experiments/pd1_recovery_aggregate.py",
+    "evidence/PD1_summary_corrected.json",
+    "evidence/PD1_manifest_complete.json",
+    "evidence/PD1_result.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1407,8 +1425,8 @@
     },
     "concurrent_experimental_runs": 0,
     "documentary_only": true,
-    "proposed_aggregate_cpu_seconds": 600,
-    "experimental_budget_spent_seconds": 3.369748788000038,
+    "proposed_aggregate_cpu_seconds": 0,
+    "experimental_budget_spent_seconds": 130.46151955400006,
     "post_pc1_review": {
       "path": "evidence/POST_PC1_STRATEGIC_REVIEW_20261204.md",
       "commit": "a0b69e41ba560a240750a4cea0fcc0b9e2a85030",
@@ -1420,9 +1438,9 @@
       "documentary_result_commit": "9207f688a5557d4523db494f1a9e28ee1d1d4b24",
       "next_proposal": {
         "id": "P-D.1",
-        "status": "contract_candidate_pending_approval",
+        "status": "closed_LOCAL_CAUSAL_WITNESS",
         "exception_approved": true,
-        "contract_approved": false,
+        "contract_approved": true,
         "experiments_authorized": false,
         "proposed_budget_seconds": 600,
         "design_approved": true,
@@ -1441,10 +1459,43 @@
           83000,
           85047
         ],
-        "preflight_opened": false,
-        "development_opened": false,
-        "evaluation_opened": false
+        "preflight_opened": true,
+        "development_opened": true,
+        "evaluation_opened": false,
+        "exception_closed": true,
+        "authorized_budget_seconds": 600,
+        "spent_accounted_seconds": 127.09177076600002,
+        "preflight_pass": true,
+        "fixture_pass": true,
+        "development_complete": true,
+        "worlds_executed": 16,
+        "neural_updates": 13312,
+        "result_path": "evidence/PD1_result.md",
+        "result_commit": "6dc8c0940270bd7c99fd62892255ba5e7e22faae",
+        "summary_path": "evidence/PD1_summary_corrected.json",
+        "summary_blob": "cd6c59988c13369f8f1b34df4e61f6f50018b29e",
+        "manifest_path": "evidence/PD1_manifest_complete.json",
+        "manifest_blob": "a92fee7abb5785e8aa95c5bd0a88eac02ba2e2f3",
+        "source_blob": "703bf254baaee0e58221e6c6a44c6fe054c21549",
+        "original_summary_invalid": true,
+        "metric_recovery_no_training": true,
+        "gate_worlds": {
+          "opportunity": 16,
+          "information": 16,
+          "acquisition": 16,
+          "FROZEN": 14,
+          "JOINT": 10
+        },
+        "next": "Cerrado. No ejecución adicional."
       }
+    },
+    "post_pd1_review": {
+      "proposed_front": "P-E.0",
+      "status": "pending_documentary_orientation_approval",
+      "orientation_approved": false,
+      "experiments_authorized": false,
+      "path": "evidence/PD1_result.md",
+      "commit": "6dc8c0940270bd7c99fd62892255ba5e7e22faae"
     }
   }
 }
