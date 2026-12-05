@@ -261,3 +261,6 @@ Usuario aprueba orientación. [Resultado](evidence/PE0_documentary_result_202612
 
 ## P-E.1 — cribado documental cerrado (05/12/2026)
 Usuario aprueba diseño documental. [Resultado](protocols/P-E.1.md) b966dda8: extensión HMM continua, posterior exacto conjunto de 256 masas, referencia óptima en riesgo esperado bajo prior/familia conocidos. STOP_DOCUMENTARY_REFERENCE_SUFFICIENT_IN_EXPECTATION; no afirmar gate finito. Diagnóstico causal transferible definido, sin oportunidad justificada ni excepción nueva. Próxima decisión: revisión estratégica de inventario y arquitectura mínima (recomendada), o excepción neuronal explícita. No ejecución, presupuesto ni semillas.
+
+## AM0 — revisión estratégica cerrada (05/12/2026)
+Usuario aprueba revisión y estudio documental. [Inventario/arquitectura AM-H](evidence/ARCH_MIN_REVIEW_20261205.md) 7dbaee3b: recurrente plástica, lectores persistentes, trazas separadas; controles no neuronal y recurrente fija. Interfaz h/W crítica por deriva de coordenadas, no combinar RLS y GRU como PASS heredado. Diferir recableado y protección hasta oportunidad. AM1 propuesta de diseño discriminante bajo flujo continuo, requiere aprobación y excepción causal explícita si referencia suficiente; contrato posterior. G09 abierta, N STOP, sin implementación.
