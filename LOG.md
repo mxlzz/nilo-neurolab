@@ -193,3 +193,6 @@ Orientación documental aprobada. HEAD de entrada 3f8f0e11, revisión de evidenc
 
 ## 05/12/2026 — P-E.1
 Diseño documental aprobado; HEAD faba38d8, runs push/PR del HEAD vacíos y PR abiertas0. Cribado analítico de filtro continuo, referencias NCL/task-free/MESU cotejadas, [informe](protocols/P-E.1.md) b966dda8 releído. STOP por suficiencia Bayes esperada y falta de margen/costo justificado; no prueba empírica de retención ni olvido. 0 experimentos/semillas/CI lanzado/pago. Pendiente decisión estratégica.
+
+## 05/12/2026 — AM0
+Revisión estratégica y arquitectura mínima documental aprobadas. HEAD3838d93b, runs push/PR asociados vacíos, PR abiertas0. Inventario de resultados y matriz de compatibilidad, referencias RFLO/RTRL/e-prop/FORCE y protección condicional; [informe](evidence/ARCH_MIN_REVIEW_20261205.md) 7dbaee3b releído. AM-H hipótesis, AM1 propuesta, no selección final ni experimentos. 0 semillas/CI lanzado/pago. Auditoría propia.
