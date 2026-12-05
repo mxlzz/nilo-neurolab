@@ -196,3 +196,6 @@ Diseño documental aprobado; HEAD faba38d8, runs push/PR del HEAD vacíos y PR a
 
 ## 05/12/2026 — AM0
 Revisión estratégica y arquitectura mínima documental aprobadas. HEAD3838d93b, runs push/PR asociados vacíos, PR abiertas0. Inventario de resultados y matriz de compatibilidad, referencias RFLO/RTRL/e-prop/FORCE y protección condicional; [informe](evidence/ARCH_MIN_REVIEW_20261205.md) 7dbaee3b releído. AM-H hipótesis, AM1 propuesta, no selección final ni experimentos. 0 semillas/CI lanzado/pago. Auditoría propia.
+
+## 05/12/2026 — AM1 diseño contractual
+Excepción de realización causal y diseño aprobados, no ejecución. HEAD acbf3875, push/PR runs de HEAD vacíos, PR abiertas0. Contrato9db4a180 releído exacto. Se elige GRU/TBPTT estándar con RLS común, sin motor nuevo ni protección; 16 mundos, flujo continuo, 16384 updates theta máximos, 600s propuestos. Semillas 86000..86015, 87000..87015 selladas, 88000..90047 controles propuestas, exclusividad pendiente. 0 datos/semillas/instalación/CI/pago. Aprobación contrato/presupuesto pendiente.
