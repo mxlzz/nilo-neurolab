@@ -264,3 +264,6 @@ Usuario aprueba diseño documental. [Resultado](protocols/P-E.1.md) b966dda8: ex
 
 ## AM0 — revisión estratégica cerrada (05/12/2026)
 Usuario aprueba revisión y estudio documental. [Inventario/arquitectura AM-H](evidence/ARCH_MIN_REVIEW_20261205.md) 7dbaee3b: recurrente plástica, lectores persistentes, trazas separadas; controles no neuronal y recurrente fija. Interfaz h/W crítica por deriva de coordenadas, no combinar RLS y GRU como PASS heredado. Diferir recableado y protección hasta oportunidad. AM1 propuesta de diseño discriminante bajo flujo continuo, requiere aprobación y excepción causal explícita si referencia suficiente; contrato posterior. G09 abierta, N STOP, sin implementación.
+
+## AM1 — contrato candidato tras excepción aprobada (05/12/2026)
+Usuario aprueba diseño y excepción causal específica. [Contrato](protocols/AM1.md) 9db4a180: HMM continuo 12288 ticks, 16 mundos, GRU16 y RLS17 por cabeza, PLASTIC/FIXED/FORK-FROZEN/RESET-B/PLASTIC-BRESETOPT, Bayes exacto y referencias simples. Gates de oportunidad, adquisición, retención activa local, ventaja y causalidad; diagnóstico de acceso separado. Cap propuesto600s/64KiB persistentes/1GiB RSS, semillas propuestas no abiertas. Pendiente aprobación del contrato y presupuesto; preflight/lock/freeze antes de datos. Sin implementación, no G05/R-ACT-I3c/G09 ni integración.
