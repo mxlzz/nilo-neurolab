@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_P_E_0_documentary_closed_P_E_1_proposal_pending",
-  "stage": "P_E_0_documentary_closed",
-  "current_task": "P_E_1_documentary_design_approval",
-  "next_action": "Solicitar aprobación de diseño documental P-E.1: diagnóstico discriminante de interferencia funcional y acceso durante flujo continuo; sin protección inmediata, sin tuning P-D.1, sin campaña ni reservas. STOP si referencia suficiente o no hay oportunidad; cualquier excepción, contrato y presupuesto requieren aprobación.",
-  "scientific_next": "P_E_1_documentary_design_approval",
+  "status": "N_STOP_P_E_1_documentary_reference_sufficient_strategic_decision_pending",
+  "stage": "P_E_1_documentary_closed",
+  "current_task": "strategic_inventory_review_approval",
+  "next_action": "Solicitar decisión entre revisión estratégica documental del inventario y arquitectura mínima (recomendada) y nueva excepción causal neuronal explícita; no ejecutar P-E.1 ni reabrir P-D.1. G09 abierta, no integración.",
+  "scientific_next": "strategic_inventory_review_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -38,14 +38,14 @@
     "P-B.1 STOP documental: referencia persistente resuelve retención de familia observable; sin prueba causal neuronal.",
     "P-C.1 cerrado STOP_REFERENCE_SUFFICIENT; VERSION14/16, prior de familia conocido; sin confirmación ni generalización fuera de familia.",
     "P-D.1 LOCAL_CAUSAL_WITNESS: FROZEN14/16 PASS; JOINT10/16 FAIL dependencia temporal O; no retención activa prolongada/reorganización ni confirmación. Error LL original INVALID corregido offline sin fit ni cambio gates.",
-    "P-E.0 STOP implementación protectora inmediata: JOINT no demuestra olvido; P-E.1 diseño documental pendiente de aprobación."
+    "P-E.1 STOP_DOCUMENTARY_REFERENCE_SUFFICIENT_IN_EXPECTATION; sin oportunidad/margen de costo justificado ni excepción nueva. Decisión estratégica pendiente."
   ],
-  "future_execution_dependency": "P-E.0 cerrado; P-E.1 diseño documental pendiente de aprobación. Ninguna campaña autorizada. A/B pausa, C cerrado, H parcial; G05/R-ACT-I3c/G09 abiertas.",
+  "future_execution_dependency": "P-E.1 STOP documental por suficiencia Bayes en esperanza bajo familia conocida; ninguna campaña autorizada. Revisión estratégica o excepción nueva pendiente de decisión. A/B pausa, C cerrado, H parcial, G05/R-ACT-I3c/G09 abiertas.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "81a78fe73a2feae5da1ad570d25c81dbafe0017f",
+  "last_confirmed_non_state_write": "3f102188845e66ca610ddad69079564677e6d96c",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -319,7 +319,8 @@
     "evidence/PD1_summary_corrected.json",
     "evidence/PD1_manifest_complete.json",
     "evidence/PD1_result.md",
-    "evidence/PE0_documentary_result_20261205.md"
+    "evidence/PE0_documentary_result_20261205.md",
+    "protocols/P-E.1.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1501,8 +1502,12 @@
       "documentary_result_commit": "31e00d6b9e6d7bbfc571747a9c4667b80230ede9",
       "next_proposal": {
         "id": "P-E.1",
-        "status": "pending_documentary_design_approval",
-        "experiments_authorized": false
+        "status": "closed_STOP_DOCUMENTARY_REFERENCE_SUFFICIENT_IN_EXPECTATION",
+        "experiments_authorized": false,
+        "design_approved": true,
+        "result_path": "protocols/P-E.1.md",
+        "result_commit": "b966dda8ddc41c03530ff8c1cb4a670cc09f61d4",
+        "next": "strategic_inventory_review_approval"
       }
     }
   }
