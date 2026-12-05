@@ -190,3 +190,6 @@ HEAD de178bce, aprobación explícita contrato y600s, runs push/PR asociados vac
 
 ## 05/12/2026 — P-E.0
 Orientación documental aprobada. HEAD de entrada 3f8f0e11, revisión de evidencia NTR02/03, P-B.1 y P-D.1, antecedentes recurrentes y aprendizaje continuo. [Cierre](evidence/PE0_documentary_result_20261205.md) 31e00d6b verificado por relectura. STOP de implementación protectora sin oportunidad demostrada; P-E.1 propuesta documental pendiente. 0 corridas, semillas, CI lanzado o pago.
+
+## 05/12/2026 — P-E.1
+Diseño documental aprobado; HEAD faba38d8, runs push/PR del HEAD vacíos y PR abiertas0. Cribado analítico de filtro continuo, referencias NCL/task-free/MESU cotejadas, [informe](protocols/P-E.1.md) b966dda8 releído. STOP por suficiencia Bayes esperada y falta de margen/costo justificado; no prueba empírica de retención ni olvido. 0 experimentos/semillas/CI lanzado/pago. Pendiente decisión estratégica.
