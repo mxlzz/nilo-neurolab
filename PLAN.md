@@ -258,3 +258,6 @@ Contrato y 600s aprobados. [Resultado](evidence/PD1_result.md) 6dc8c094, [resume
 
 ## P-E.0 — cierre documental (05/12/2026)
 Usuario aprueba orientación. [Resultado](evidence/PE0_documentary_result_20261205.md) 31e00d6b: JOINT no prueba olvido, protección inmediata STOP; NCL/OGD/EWC/SI/MESU/replay alternativas condicionadas a oportunidad. Propuesta P-E.1 diseño documental discriminante bajo flujo continuo, distinguir pérdida funcional, acceso y dependencia histórica, referencia persistente fuerte. Pendiente aprobación explícita; contrato y presupuesto posteriores. Sin experimentos, reservas ni cambios de gates.
+
+## P-E.1 — cribado documental cerrado (05/12/2026)
+Usuario aprueba diseño documental. [Resultado](protocols/P-E.1.md) b966dda8: extensión HMM continua, posterior exacto conjunto de 256 masas, referencia óptima en riesgo esperado bajo prior/familia conocidos. STOP_DOCUMENTARY_REFERENCE_SUFFICIENT_IN_EXPECTATION; no afirmar gate finito. Diagnóstico causal transferible definido, sin oportunidad justificada ni excepción nueva. Próxima decisión: revisión estratégica de inventario y arquitectura mínima (recomendada), o excepción neuronal explícita. No ejecución, presupuesto ni semillas.
