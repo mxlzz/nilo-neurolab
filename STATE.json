@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_AM2_documentary_closed_AM2_1_proposal_pending",
-  "stage": "AM2_closed_documentary",
-  "current_task": "AM2_1_retrospective_orientation_approval",
-  "next_action": "Solicitar decisión: AM2.1 diagnóstico retrospectivo acotado de alineamiento sin etiquetas de ajuste sobre pares AM1 archivados (orientación, contrato y presupuesto antes de análisis), o detener N con inventario. No nueva campaña, protección, tuning ni reservas.",
-  "scientific_next": "AM2_1_retrospective_orientation_approval",
+  "status": "N_STOP_AM2_1_contract_budget_pending",
+  "stage": "AM2_1_contract_documented",
+  "current_task": "AM2_1_contract_budget_approval",
+  "next_action": "Solicitar aprobación explícita de contrato protocols/AM2.1.md y 60s cálculo local. Después congelar código/lock, verificar acceso e integridad, fixtures y diagnóstico retrospectivo. No nueva campaña, semillas, tuning ni reservas.",
+  "scientific_next": "AM2_1_contract_budget_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -40,14 +40,15 @@
     "P-D.1 LOCAL_CAUSAL_WITNESS: FROZEN14/16 PASS; JOINT10/16 FAIL dependencia temporal O; no retención activa prolongada/reorganización ni confirmación. Error LL original INVALID corregido offline sin fit ni cambio gates.",
     "P-E.1 STOP_DOCUMENTARY_REFERENCE_SUFFICIENT_IN_EXPECTATION; sin oportunidad/margen de costo justificado ni excepción nueva. Decisión estratégica pendiente.",
     "AM1 oportunidad16/16, H1 0/16; adquisición conjunta5/16 y retención relativa conjunta14/16; plasticidad B sin ventaja requerida, recalibración diagnóstica no prueba conservación. Excepción cerrada, AM2 pendiente.",
-    "AM2: transporte exacto condicionado a cambio de coordenadas conocido; AM1 no identifica conservación ni justifica protección; pares archivados permiten propuesta retrospectiva, acceso íntegro pendiente."
+    "AM2: transporte exacto condicionado a cambio de coordenadas conocido; AM1 no identifica conservación ni justifica protección; pares archivados permiten propuesta retrospectiva, acceso íntegro pendiente.",
+    "AM2.1 contrato propuesto; 64/64 metadatos coinciden, descarga/integridad real pendiente. Requiere aprobación de contrato y 60s."
   ],
-  "future_execution_dependency": "AM2 documental cerrado; AM1 excepción cerrada. AM2.1 solo propuesta, requiere aprobación; no ejecución autorizada. A/B pausa, C cerrado.",
+  "future_execution_dependency": "AM2.1 orientación aprobada, contrato candidato completo, presupuesto/contrato pendientes; acceso binario no verificado. N STOP, AM1 excepción cerrada, A/B pausa, C cerrado.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "781c80c3fb8f3a0dcae0ab5d65dde9da1e8c0a1c",
+  "last_confirmed_non_state_write": "442986325dcecc420205eb42655e2bf1a0e1126b",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -340,7 +341,8 @@
     "evidence/AM1_summary.json",
     "evidence/AM1_descriptive.json",
     "evidence/AM1_result.md",
-    "evidence/AM2_documentary_result_20261206.md"
+    "evidence/AM2_documentary_result_20261206.md",
+    "protocols/AM2.1.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1595,12 +1597,20 @@
         "result_blob": "901db15a3f1127cdced0e053330023ed51ff586c",
         "next": {
           "id": "AM2.1",
-          "status": "pending_retrospective_orientation_approval",
+          "status": "contract_documented_pending_approval",
           "experiments_authorized": false,
           "contract_approved": false,
           "budget_approved": false,
           "new_worlds_authorized": false,
-          "raw_access_verified_current_session": false
+          "raw_access_verified_current_session": false,
+          "orientation_approved": true,
+          "contract_path": "protocols/AM2.1.md",
+          "contract_commit": "442986325dcecc420205eb42655e2bf1a0e1126b",
+          "contract_blob": "eec05f75062d4eee6fb675c2dfb661b2e4276bb6",
+          "proposed_budget_seconds": 60,
+          "metadata_files_verified": 64,
+          "archived_worlds": 16,
+          "raw_bytes": 25730222
         }
       }
     }
