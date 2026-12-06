@@ -267,3 +267,6 @@ Usuario aprueba revisión y estudio documental. [Inventario/arquitectura AM-H](e
 
 ## AM1 — contrato candidato tras excepción aprobada (05/12/2026)
 Usuario aprueba diseño y excepción causal específica. [Contrato](protocols/AM1.md) 9db4a180: HMM continuo 12288 ticks, 16 mundos, GRU16 y RLS17 por cabeza, PLASTIC/FIXED/FORK-FROZEN/RESET-B/PLASTIC-BRESETOPT, Bayes exacto y referencias simples. Gates de oportunidad, adquisición, retención activa local, ventaja y causalidad; diagnóstico de acceso separado. Cap propuesto600s/64KiB persistentes/1GiB RSS, semillas propuestas no abiertas. Pendiente aprobación del contrato y presupuesto; preflight/lock/freeze antes de datos. Sin implementación, no G05/R-ACT-I3c/G09 ni integración.
+
+## AM1 — cierre H1_FAIL (06/12/2026)
+Contrato y presupuesto aprobados. [Informe](evidence/AM1_result.md) bbe51eb0, [resumen](evidence/AM1_summary.json) ba5124f6. 16 mundos, oportunidad16/16, H1 0/16; retención relativa conjunta14/16, adquisición conjunta5/16, ambas4/16. Plasticidad B perjudica V temprano frente a fork y aumenta error U; recalibración con nueva evidencia mejora acceso, diagnóstico no prueba conservación. Costo78.677393149s, no reservas ni tuning. Excepción cerrada, AM-H no validada. Propuesta AM2 documental de compatibilidad de representación/lector pendiente de aprobación, o detener N. G05/R-ACT-I3c/G09 abiertas.
