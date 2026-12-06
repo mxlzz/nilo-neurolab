@@ -1,0 +1,104 @@
+name: NeuroLab AM2.1 retrospective archive recovery (one authorized job)
+on:
+  push:
+    branches: [main]
+    paths: ['evidence/AM2_1_CI_RECOVERY_TRIGGER_20261206.txt']
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    if: ${{ github.run_attempt == 1 && github.event.created == false && github.repository == 'mxlzz/nilo-neurolab' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /experiments/am2_1.py
+            /protocols/AM2.1.md
+            /evidence/AM1_batch_86000_manifest.json
+            /evidence/AM1_batch_86004_manifest.json
+            /evidence/AM1_batch_86008_manifest.json
+            /evidence/AM1_batch_86012_manifest.json
+            /evidence/AM1_world_86000/
+            /evidence/AM1_world_86001/
+            /evidence/AM1_world_86002/
+            /evidence/AM1_world_86003/
+            /evidence/AM1_world_86004/
+            /evidence/AM1_world_86005/
+            /evidence/AM1_world_86006/
+            /evidence/AM1_world_86007/
+            /evidence/AM1_world_86008/
+            /evidence/AM1_world_86009/
+            /evidence/AM1_world_86010/
+            /evidence/AM1_world_86011/
+            /evidence/AM1_world_86012/
+            /evidence/AM1_world_86013/
+            /evidence/AM1_world_86014/
+            /evidence/AM1_world_86015/
+            /evidence/AM2_1_CI_RECOVERY_TRIGGER_20261206.txt
+            /evidence/AM2_1_CI_recovery_20261206/
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+          architecture: x64
+      - name: Verify authorization, frozen source and dependency
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git hash-object experiments/am2_1.py)" = 3e7f3cdf5bdbcb23849dd35c8bdd12d235a83ed6
+          test "$(git hash-object protocols/AM2.1.md)" = eec05f75062d4eee6fb675c2dfb661b2e4276bb6
+          echo '7befc2798ca302da642f901cbe60ea3db09c730fa240705a28df1a3de456687b  experiments/am2_1.py' | sha256sum -c -
+          test -z "$(git ls-remote --heads origin refs/heads/am2-1-recovery-20261206)"
+          python -m venv "$RUNNER_TEMP/am2venv"
+          printf '%s\n' 'numpy==2.3.5 --hash=sha256:11e06aa0af8c0f05104d56450d6093ee639e15f24ecf62d417329d06e522e017' > "$RUNNER_TEMP/am2-requirements.txt"
+          "$RUNNER_TEMP/am2venv/bin/python" -m pip install --disable-pip-version-check --no-cache-dir --no-deps --only-binary=:all: --require-hashes -r "$RUNNER_TEMP/am2-requirements.txt"
+          "$RUNNER_TEMP/am2venv/bin/python" -c 'import sys,numpy,platform; assert sys.version_info[:3]==(3,13,5) and numpy.__version__=="2.3.5" and platform.machine()=="x86_64"'
+      - name: Run frozen diagnostic once, preserve output and ledger
+        shell: bash
+        run: |
+          set -euo pipefail
+          export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 BLIS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+          out=evidence/AM2_1_CI_recovery_20261206
+          test ! -e "$out"
+          export AM2_OUT="$out"
+          "$RUNNER_TEMP/am2venv/bin/python" - <<'PY'
+          import hashlib, importlib.metadata as md, json, os, pathlib, platform, subprocess, sys, time
+          p=pathlib.Path(os.environ['AM2_OUT'])
+          prior=1.1083973380000316
+          start=time.monotonic()
+          cmd=['timeout','--kill-after=0.1s','58s',sys.executable,'-u','experiments/am2_1.py','--root','evidence','--out',str(p),'--prior-seconds',str(prior)]
+          rc=subprocess.run(cmd,check=False).returncode
+          elapsed=time.monotonic()-start
+          p.mkdir(parents=True,exist_ok=True)
+          record=md.distribution('numpy').read_text('RECORD')
+          status={'run_id':os.environ['GITHUB_RUN_ID'],'attempt':os.environ['GITHUB_RUN_ATTEMPT'],'head':os.environ['GITHUB_SHA'],'runner_os':os.environ.get('RUNNER_OS'),'image_os':os.environ.get('ImageOS'),'image_version':os.environ.get('ImageVersion'),'python':sys.version,'platform':platform.platform(),'numpy':md.version('numpy'),'numpy_wheel_sha256':'11e06aa0af8c0f05104d56450d6093ee639e15f24ecf62d417329d06e522e017','numpy_record_sha256':hashlib.sha256(record.encode()).hexdigest(),'prior_seconds':prior,'external_wall_seconds':elapsed,'total_conservative_seconds':prior+elapsed,'exit_code':rc,'budget_ok':prior+elapsed<=60}
+          (p/'runner_metadata.json').write_text(json.dumps(status,sort_keys=True,indent=2)+'\n')
+          print(json.dumps(status,sort_keys=True),flush=True)
+          if rc==0 and (p/'summary.json').exists() and status['budget_ok']:
+              s=json.loads((p/'summary.json').read_text()); print(json.dumps({k:v for k,v in s.items() if k!='rows'},sort_keys=True),flush=True)
+          else:
+              print('STOP_INSTRUMENTAL: diagnostic did not finish within verified conditions',flush=True)
+          # Save full summary (including rows) and hash manifest to log before staging.
+          files={q.name:{'sha256':hashlib.sha256(q.read_bytes()).hexdigest(),'bytes':q.stat().st_size} for q in sorted(p.iterdir()) if q.is_file()}
+          (p/'output_manifest.json').write_text(json.dumps(files,sort_keys=True,indent=2)+'\n')
+          print('AM2_RECOVERY_MANIFEST '+json.dumps(files,sort_keys=True),flush=True)
+          if (p/'summary.json').is_file():
+              print('AM2_RECOVERY_FULL_SUMMARY '+(p/'summary.json').read_text().strip(),flush=True)
+          if (p/'ledger.json').is_file():
+              print('AM2_RECOVERY_LEDGER '+(p/'ledger.json').read_text().strip(),flush=True)
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c am2-1-recovery-20261206
+          git add --sparse -- "$out"
+          test "$(git diff --cached --name-only | wc -l)" -eq "$(find "$out" -type f | wc -l)"
+          git diff --cached --name-only
+          git commit -m 'Archive AM2.1 recovery diagnostic outputs'
+          git push origin HEAD:refs/heads/am2-1-recovery-20261206
+          "$RUNNER_TEMP/am2venv/bin/python" -c 'import json,pathlib,sys; p=pathlib.Path(sys.argv[1]); m=json.loads((p/"runner_metadata.json").read_text()); sys.exit(0 if m["exit_code"]==0 and m["budget_ok"] and (p/"summary.json").is_file() else 1)' "$out"
