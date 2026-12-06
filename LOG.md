@@ -234,3 +234,7 @@ HEAD797d20b3, sin runs activos ni PR abiertas. [Cotejo](evidence/AM3_bibliograph
 
 ## 06/12/2026 — AM3.1 diseño documental
 Usuario aprueba memoria episódica/replay como alternativas. HEAD0c944b7e, queued/in_progress0 y PR abiertas0. Fuentes 3RL, replay bajo drift, identificación no lineal revisadas; cribado FACT/HMM, diseño de dinámica contractiva desconocida y revisión selectiva. Contrato AM3.2 candidato: referencias fuertes, SHIFT/OUTLIER/CLEAN, no red entrenable, 16 mundos y600s propuestos. No ejecutar hasta aprobación explícita. 0 datos/semillas/CI/pago, autoverificación.
+
+
+## 06/12/2026 — AM3.2 cribado y cierre
+Usuario aprobó AM3.2/600s. Fuente c50ddc21, fixture3dc2a57d, 15 mundos publicados hasta e3533c9b antes de continuación. Restauración de entorno desde Library, SHA fuente/RECORD iguales; solo 91015 ejecutado (wall13.24s), 2ebb30e7. 160 blobs y tamaños contrastados, 4419 arrays y métricas recomputados desde 16 NPZ; 16 reportes releídos. Oportunidad15/16, FIR/ESN-RECENT15/16; STOP_REFERENCE_SUFFICIENT. Interno162.508855626s, guardia estimada246.65s por outer previos no recuperados, 0 CI/pago/reservas. [Cierre](evidence/AM3_2_closure_20261206.md). N STOP, revisión estratégica opcional pendiente. Actualizada regla de continuidad en AGENTS según instrucción usuario, sin ID de turno.

@@ -298,3 +298,7 @@ Usuario aprueba cierre AM2.1 y revisión. [Informe](evidence/AM3_architecture_re
 
 ## AM3.1 — diseño documental cerrado; AM3.2 cribado candidato (06/12/2026)
 Usuario aprueba AM3.1 y considerar replay. [Diseño](protocols/AM3.1.md): descartar familias FACT/HMM ya resueltas; nueva dinámica no lineal contractiva, revisión local U/V, contraste SHIFT/OUTLIER, prueba mixta no vista descriptiva. Identificabilidad predictiva/ventana efectiva, no ventaja neuronal demostrada. [AM3.2](protocols/AM3.2.md) contrato candidato de referencias fuertes (tabla/sufijo/FIR-RLS/ESN-RLS/KNN episódico), 16 mundos y 600s CPU propuestos, STOP si referencia suficiente o sin oportunidad, si falla factibilidad no inferir superioridad. Pendiente aprobación contrato y presupuesto; no red entrenable, replay de gradientes, excepciones ni CI. N STOP, H parcial y G05/R-ACT-I3c/G09 abiertas.
+
+
+## AM3.2 — cierre STOP_REFERENCE_SUFFICIENT (06/12/2026)
+Contrato y600s aprobados. Fixture12 categorías PASS; 16 mundos91000..91015, 160 partes y 4419 arrays verificados; 89,169,542B conservados. Oportunidad15/16, FIR-RIDGE-RECENT y ESN-RLS-RECENT 15/16 conjunto y medias PASS. Costo interno total162.508855626s, contabilidad conservadora estimada246.65s (outer previos incompletos). [Cierre](evidence/AM3_2_closure_20261206.md). STOP_REFERENCE_SUFFICIENT; conservar referencias; no AM3.3, tuning/replay ni confirmación. N STOP; nueva decisión estratégica de síntesis/pregunta distinta pendiente aprobación; H parcial y G05/R-ACT-I3c/G09 abiertas.
