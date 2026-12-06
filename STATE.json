@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_AM2_1_closed_recovered_STOP_NO_OPPORTUNITY",
-  "stage": "AM2_1_recovery_verified_closed",
-  "current_task": "strategic_decision_pause_N_or_distinct_architecture_question",
-  "next_action": "AM2.1 recuperación exacta cerrada, STOP_NO_OPPORTUNITY confirmado (10/16, conjunción5/16). No rerun ni tuning; recomendar revisión arquitectónica documental de mecanismos alternativos solo con aprobación explícita o pausa N. H parcial, G05/R-ACT-I3c/G09 abiertas.",
-  "scientific_next": "strategic_decision_pause_N_or_distinct_architecture_question",
+  "status": "N_STOP_AM3_documentary_closed_AM3_1_pending",
+  "stage": "AM3_architecture_review_closed",
+  "current_task": "AM3_1_complementary_memory_design_approval",
+  "next_action": "Solicitar aprobación de AM3.1 diseño documental discriminante y consideración de memoria episódica/replay acotado como alternativa AM-C; no ejecución. Cribado identificabilidad, revisión selectiva, composición, presupuesto igual y referencias fuertes; si suficiente STOP salvo excepción explícita posterior. Alternativa pausa N.",
+  "scientific_next": "AM3_1_complementary_memory_design_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -44,14 +44,15 @@
     "AM2.1 contrato propuesto; 64/64 metadatos coinciden, descarga/integridad real pendiente. Requiere aprobación de contrato y 60s.",
     "AM2.1: conector recupera base64 pero contenedor no resuelve GitHub y no hay puente de archivos operativo. STOP_INSTRUMENTAL. Fixture PASS 0.037090269s, 0/16 analizados.",
     "AM2.1 único job cálculo exit0, 16 mundos según fuente/log, oportunidad10/16 y conjunción5/16; STOP_NO_OPPORTUNITY agregado. Fallo propio git add fuera sparse-checkout impidió recuperar 37 archivos; agregado y metadata recuperados del log, no auditoría íntegra. Excepción CI cerrada, no rerun.",
-    "AM2.1 recuperación exacta exit0 y archivo completo de segunda ejecución (38 blobs; 37 SHA256), agregado previo reproducido dentro de redondeo, 10/16 oportunidad y5/16 conjunción. STOP_NO_OPPORTUNITY. Incidencia primera ejecución preservada; no más CI ni ajuste. Revisión arquitectónica alternativa pendiente aprobación."
+    "AM2.1 recuperación exacta exit0 y archivo completo de segunda ejecución (38 blobs; 37 SHA256), agregado previo reproducido dentro de redondeo, 10/16 oportunidad y5/16 conjunción. STOP_NO_OPPORTUNITY. Incidencia primera ejecución preservada; no más CI ni ajuste. Revisión arquitectónica alternativa pendiente aprobación.",
+    "AM3: revisión estratégica cerrada; AM-C candidato de consolidación paramétrica conjunta con memoria episódica acotada. No demostrada oportunidad ni validación, diseño AM3.1 requiere aprobación. N STOP, AM1/AM2.1 cerrados."
   ],
-  "future_execution_dependency": "Excepción de recuperación CI consumida y cerrada. N STOP. Ninguna ejecución adicional autorizada; no reutilizar saldo ni reservas. Nueva pregunta sustantiva requiere aprobación.",
+  "future_execution_dependency": "N STOP, AM-C candidato documental no validado, ninguna campaña ni replay autorizado en ejecución; AM3.1 pendiente aprobación, contrato/presupuesto/posible excepción posteriores; no usar saldo ni reservas.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "a95b8f76ffc38a7a21ab4f925cb4e327746b6dba",
+  "last_confirmed_non_state_write": "fadc7ba148041d20a8c7815d81942dabf675f08d",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -361,7 +362,8 @@
     "evidence/AM2_1_recovery_verification.json",
     "evidence/AM2_1_recovery_closure_20261206.md",
     "evidence/AM2_1_CI_recovery_20261206/summary.json",
-    "evidence/AM2_1_CI_recovery_20261206/output_manifest.json"
+    "evidence/AM2_1_CI_recovery_20261206/output_manifest.json",
+    "evidence/AM3_architecture_review_20261206.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1683,7 +1685,28 @@
           "recovery_report_commit": "a95b8f76ffc38a7a21ab4f925cb4e327746b6dba",
           "recovery_verification_path": "evidence/AM2_1_recovery_verification.json",
           "recovery_summary_path": "evidence/AM2_1_CI_recovery_20261206/summary.json",
-          "recovery_summary_blob": "2cc754d1825b214424c120ce3f9105dd73b0542b"
+          "recovery_summary_blob": "2cc754d1825b214424c120ce3f9105dd73b0542b",
+          "next": {
+            "id": "AM3",
+            "status": "closed_documentary",
+            "orientation_approved": true,
+            "documentary_complete": true,
+            "candidate": "AM-C",
+            "validated": false,
+            "experiments_authorized": false,
+            "result_path": "evidence/AM3_architecture_review_20261206.md",
+            "result_commit": "fadc7ba148041d20a8c7815d81942dabf675f08d",
+            "result_blob": "102e9a755b98201b66eba0dc9feb4f9f7dc5c14a",
+            "next": {
+              "id": "AM3.1",
+              "status": "pending_documentary_design_approval",
+              "replay_consideration_approved": false,
+              "experiments_authorized": false,
+              "contract_approved": false,
+              "budget_approved": false,
+              "causal_exception_approved": false
+            }
+          }
         }
       }
     }
