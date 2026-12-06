@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_AM2_1_instrumental_transfer_blocked",
-  "stage": "AM2_1_preflight_fixture_pass_transfer_blocked",
-  "current_task": "AM2_1_binary_transfer_or_CI_exception_approval",
-  "next_action": "Recuperar corpus AM1 exacto en entorno local mediante ZIP del usuario, o solicitar aprobación explícita de un job GitHub Actions gratuito para AM2.1 (mismo contrato, saldo59.962909731s, verificar runner y permisos antes); no ajuste ni nuevo mundo. STOP_INSTRUMENTAL, no conclusión científica.",
-  "scientific_next": "AM2_1_binary_transfer_or_CI_exception_approval",
+  "status": "N_STOP_AM2_1_closed_partial_archive_failure",
+  "stage": "AM2_1_partial_archive_failure_STOP_NO_OPPORTUNITY_log_witness",
+  "current_task": "strategic_decision_pause_N_or_distinct_question",
+  "next_action": "AM2.1 cerrado parcialmente: agregado del único job 47653001965 STOP_NO_OPPORTUNITY (10/16, conjunción5/16), fallo de archivo posterior. No rerun ni tuning; recomendar pausa de N y conservar inventario AM0/AM1/AM2, nueva pregunta discriminante solo tras aprobación explícita. H parcial, G05/R-ACT-I3c/G09 abiertas.",
+  "scientific_next": "strategic_decision_pause_N_or_distinct_question",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -42,14 +42,15 @@
     "AM1 oportunidad16/16, H1 0/16; adquisición conjunta5/16 y retención relativa conjunta14/16; plasticidad B sin ventaja requerida, recalibración diagnóstica no prueba conservación. Excepción cerrada, AM2 pendiente.",
     "AM2: transporte exacto condicionado a cambio de coordenadas conocido; AM1 no identifica conservación ni justifica protección; pares archivados permiten propuesta retrospectiva, acceso íntegro pendiente.",
     "AM2.1 contrato propuesto; 64/64 metadatos coinciden, descarga/integridad real pendiente. Requiere aprobación de contrato y 60s.",
-    "AM2.1: conector recupera base64 pero contenedor no resuelve GitHub y no hay puente de archivos operativo. STOP_INSTRUMENTAL. Fixture PASS 0.037090269s, 0/16 analizados."
+    "AM2.1: conector recupera base64 pero contenedor no resuelve GitHub y no hay puente de archivos operativo. STOP_INSTRUMENTAL. Fixture PASS 0.037090269s, 0/16 analizados.",
+    "AM2.1 único job cálculo exit0, 16 mundos según fuente/log, oportunidad10/16 y conjunción5/16; STOP_NO_OPPORTUNITY agregado. Fallo propio git add fuera sparse-checkout impidió recuperar 37 archivos; agregado y metadata recuperados del log, no auditoría íntegra. Excepción CI cerrada, no rerun."
   ],
-  "future_execution_dependency": "AM2.1 contrato y60s aprobados, código y fixture PASS; no puente binario al runtime local. CI prohibido sin excepción. 0/16 mundos analizados. N STOP, AM1 excepción cerrada, A/B pausa, C cerrado.",
+  "future_execution_dependency": "Excepción CI única consumida y cerrada. N STOP. Ninguna ejecución adicional autorizada. No reutilizar saldo AM2.1 ni abrir reservas. Cualquier nueva línea requiere aprobación.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "9d65b97b2c628723770bd85b2fbe8277dea15bd2",
+  "last_confirmed_non_state_write": "b3158857a4d4da30024c405a1e2467e328b921fe",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -348,7 +349,12 @@
     "evidence/AM2_1_fixture.json",
     "evidence/AM2_1_fixture_ledger.json",
     "evidence/AM2_1_environment_lock.json",
-    "evidence/AM2_1_instrumental_stop_20261206.md"
+    "evidence/AM2_1_instrumental_stop_20261206.md",
+    ".github/workflows/neurolab-am2-1-once.yml",
+    "evidence/AM2_1_CI_authorization_20261206.md",
+    "evidence/AM2_1_CI_aggregate_from_log.json",
+    "evidence/AM2_1_CI_selected_log.txt",
+    "evidence/AM2_1_CI_result_20261206.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1603,7 +1609,7 @@
         "result_blob": "901db15a3f1127cdced0e053330023ed51ff586c",
         "next": {
           "id": "AM2.1",
-          "status": "STOP_INSTRUMENTAL_binary_transfer",
+          "status": "closed_partial_archive_failure_STOP_NO_OPPORTUNITY_log_witness",
           "experiments_authorized": false,
           "contract_approved": true,
           "budget_approved": true,
@@ -1618,18 +1624,39 @@
           "archived_worlds": 16,
           "raw_bytes": 25730222,
           "authorized_budget_seconds": 60,
-          "spent_accounted_seconds": 0.037090269000032094,
-          "remaining_budget_seconds": 59.96290973099997,
+          "spent_accounted_seconds": 1.1083973380000316,
+          "remaining_budget_seconds": 58.89160266199997,
           "source_path": "experiments/am2_1.py",
           "source_commit": "40c4593a2c056014a37db2ed96c5453b8b6ada8e",
           "source_blob": "3e7f3cdf5bdbcb23849dd35c8bdd12d235a83ed6",
           "fixture_pass": true,
           "fixture_categories": 9,
-          "worlds_analyzed": 0,
+          "worlds_analyzed": 16,
           "connector_binary_probe": true,
           "ci_authorized": false,
           "stop_path": "evidence/AM2_1_instrumental_stop_20261206.md",
-          "stop_commit": "9d65b97b2c628723770bd85b2fbe8277dea15bd2"
+          "stop_commit": "9d65b97b2c628723770bd85b2fbe8277dea15bd2",
+          "ci_exception_approved": true,
+          "ci_exception_closed": true,
+          "ci_jobs_authorized": 1,
+          "ci_jobs_consumed": 1,
+          "ci_run_id": 47653001965,
+          "ci_job_id": 146093036676,
+          "ci_attempt": 1,
+          "ci_conclusion": "failure_post_calculation_archival",
+          "ci_trigger_commit": "cef2a83a8fbef3e8ccbbc0b873a3eecb0818e1dd",
+          "worlds_analyzed_provenance": "exit0 and emitted aggregate from frozen source; raw outputs not independently verified",
+          "raw_access_verified_in_runner": true,
+          "budget_closed": true,
+          "opportunity_worlds": 10,
+          "hit_worlds": 5,
+          "emitted_decision": "STOP_NO_OPPORTUNITY",
+          "archive_complete": false,
+          "output_files_unrecovered": 37,
+          "report_path": "evidence/AM2_1_CI_result_20261206.md",
+          "report_commit": "b3158857a4d4da30024c405a1e2467e328b921fe",
+          "aggregate_path": "evidence/AM2_1_CI_aggregate_from_log.json",
+          "aggregate_blob": "a7a7822b7a09fc8e3e0aa82cd55525bd3818d86f"
         }
       }
     }
