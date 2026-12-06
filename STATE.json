@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_AM5_0_closed_documentary_AM5_1_pending_approval",
-  "stage": "AM5_0_verified_documentary_closed",
-  "current_task": "AM5_1_reference_screen_approval",
-  "next_action": "AM5.0 cerrada. Aprobar AM5.1 cribado de referencias y presupuesto propuesto 300s CPU; antes de datos completar y congelar contrato, exclusividad de rangos, entorno y fuente. No red/CI/confirmación; STOP si no oportunidad o referencia suficiente.",
-  "scientific_next": "AM5_1_reference_screen_approval",
+  "status": "N_STOP_AM5_1_closed_reference_not_sufficient_AM5_2_pending_approval",
+  "stage": "AM5_1_verified_closed",
+  "current_task": "AM5_2_documentary_orientation_or_pause_approval",
+  "next_action": "AM5.1 cerrado STOP_REFERENCE_NOT_SUFFICIENT_DIAGNOSTIC. Aprobar AM5.2 revisión documental de identificabilidad y selección calibrada de prior compartido frente a ambiente, o pausa N. No tuning ni nueva ejecución.",
+  "scientific_next": "AM5_2_documentary_orientation_or_pause_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -49,14 +49,15 @@
     "AM3.1 cerrada documentalmente. AM3.2 referencia no ejecutada: falta aprobación de contrato/600s; rango 91000..91015 candidato, inventario completo por verificar. Factibilidad y ventaja de AM-C no demostradas.",
     "AM3.2 16/16 archivados, 160 partes y 4419 arrays verificados, dos referencias 15/16 conjunta, STOP_REFERENCE_SUFFICIENT. No evidencia de ventaja AM-C; replay neuronal no ensayado. Decisión estratégica pendiente. Outer previo incompleto, contabilidad estimada.",
     "AM4 documental cerrada: nueva pregunta AM5.0 candidata, oportunidad/identificabilidad y ventaja aún no demostradas; requiere aprobación de orientación. Auditoría propia y cobertura CI global no comprobada.",
-    "AM5.0 cerrada documentalmente: oportunidad condicional analítica, no comprobada empíricamente frente a mejor referencia. AM5.1 pendiente aprobación de cribado/300s y contrato definitivo; inventario global de CI y semillas no comprobado; auditoría propia."
+    "AM5.0 cerrada documentalmente: oportunidad condicional analítica, no comprobada empíricamente frente a mejor referencia. AM5.1 pendiente aprobación de cribado/300s y contrato definitivo; inventario global de CI y semillas no comprobado; auditoría propia.",
+    "AM5.1 cerrado: oportunidad14/16; hito0/16 LF/LL/LOCK por transferencia negativa NULL. AM5.2 documental propuesta pendiente aprobación. Dos fallos de arranque previos a datos corregidos, sin rerun científico. Auditoría propia, cobertura histórica y CI global parciales."
   ],
-  "future_execution_dependency": "N STOP. AM5.1 requiere aprobación y contrato definitivo verificable; H parcial, G05/R-ACT-I3c/G09 abiertas. No excepción causal neuronal ni uso de reservas.",
+  "future_execution_dependency": "N STOP. AM5.2 requiere aprobación documental; no autoriza ensayo, red, CI o confirmación. H parcial; G05/R-ACT-I3c/G09 abiertas.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "3a9ffb32ba23789357d00efe6470c988f88d9cbe",
+  "last_confirmed_non_state_write": "9f4e59d10f605e9122b664366d2f8549dc29afd4",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -377,7 +378,13 @@
     "evidence/AM3_2_pre_execution_20261206.md",
     "evidence/AM3_2_fixture_gate.md",
     "evidence/AM4_strategic_synthesis_20261206.md",
-    "evidence/AM5_0_documentary_result_20261206.md"
+    "evidence/AM5_0_documentary_result_20261206.md",
+    "protocols/AM5.1.md",
+    "experiments/am5_1.py",
+    "evidence/AM5_1/fixture/manifest.json",
+    "evidence/AM5_1/summary.json",
+    "evidence/AM5_1/transport_manifest.json",
+    "evidence/AM5_1_closure_20261206.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1787,11 +1794,11 @@
                     "result_blob": "b4e207da40deab7946546e0be29807e1ae9a4825",
                     "next": {
                       "id": "AM5.1",
-                      "status": "pending_screening_contract_and_budget_approval",
+                      "status": "closed_STOP_REFERENCE_NOT_SUFFICIENT_DIAGNOSTIC",
                       "candidate": "shared_predictive_covariance_reference_screen",
-                      "orientation_approved": false,
-                      "contract_approved": false,
-                      "budget_approved": false,
+                      "orientation_approved": true,
+                      "contract_approved": true,
+                      "budget_approved": true,
                       "experiments_authorized": false,
                       "neural_training_authorized": false,
                       "ci_authorized": false,
@@ -1801,12 +1808,65 @@
                         92000,
                         92015
                       ],
-                      "full_seed_inventory_verified": false,
+                      "full_seed_inventory_verified": true,
                       "conditions": [
                         "EXPAND",
                         "STABLE",
                         "NULL"
-                      ]
+                      ],
+                      "contract_path": "protocols/AM5.1.md",
+                      "contract_commit": "9f37eb2c669fa11408992d0891b43111bb3000cf",
+                      "contract_blob": "b7975634ac25e9b19c5eb67658fffea63c506698",
+                      "authorized_budget_seconds": 300,
+                      "spent_accounted_seconds": 40.03,
+                      "budget_closed": true,
+                      "seed_inventory_scope": "canonical declared ranges and preceding inventory; historical archive partial",
+                      "development_range": [
+                        92000,
+                        92015
+                      ],
+                      "preflight_range": [
+                        93000,
+                        93031
+                      ],
+                      "fixture_seed": 93999,
+                      "preflight_pass": true,
+                      "fixture_pass": true,
+                      "development_opened": true,
+                      "development_complete": true,
+                      "evaluation_opened": false,
+                      "worlds_completed": 16,
+                      "worlds_archived": 16,
+                      "parts_verified_at_creation": 64,
+                      "parts_reverified_by_path": 8,
+                      "arrays_verified": 592,
+                      "archived_bytes": 30942701,
+                      "opportunity_worlds": 14,
+                      "gate_worlds": {
+                        "LEARN-FULL": 0,
+                        "LEARN-LOWRANK": 0,
+                        "LOCK-LOWRANK": 0
+                      },
+                      "decision": "STOP_REFERENCE_NOT_SUFFICIENT_DIAGNOSTIC",
+                      "source_commit": "c26fee774808769220118ad917d95651ac1a0ca6",
+                      "source_blob": "14b0a99cbf63e37ef43157139e9a61224be91cba",
+                      "fixture_commit": "79b010b0c7d1a62828ac4cc60618417e991a0683",
+                      "archive_commit": "eb201027a833ad8971c1e1bb393bb4805337984b",
+                      "summary_path": "evidence/AM5_1/summary.json",
+                      "summary_blob": "5f34158f801afa4766916fa38dd588b574424e10",
+                      "manifest_path": "evidence/AM5_1/transport_manifest.json",
+                      "manifest_blob": "2df0d4a27c66e8403bf6cf9b67e83278bd1f34ad",
+                      "result_path": "evidence/AM5_1_closure_20261206.md",
+                      "result_commit": "b89e99fef01224357e166aa60d0f2809b08cd5d9",
+                      "result_blob": "47e71c426e1f39633db060db0139768036fed2e7",
+                      "next": {
+                        "id": "AM5.2",
+                        "status": "pending_documentary_orientation_approval",
+                        "candidate": "identify_when_shared_predictive_prior_is_beneficial",
+                        "orientation_approved": false,
+                        "documentary_authorized": false,
+                        "experiments_authorized": false
+                      }
                     }
                   }
                 }
