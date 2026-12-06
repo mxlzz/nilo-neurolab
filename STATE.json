@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_AM5_1_closed_reference_not_sufficient_AM5_2_pending_approval",
-  "stage": "AM5_1_verified_closed",
-  "current_task": "AM5_2_documentary_orientation_or_pause_approval",
-  "next_action": "AM5.1 cerrado STOP_REFERENCE_NOT_SUFFICIENT_DIAGNOSTIC. Aprobar AM5.2 revisión documental de identificabilidad y selección calibrada de prior compartido frente a ambiente, o pausa N. No tuning ni nueva ejecución.",
-  "scientific_next": "AM5_2_documentary_orientation_or_pause_approval",
+  "status": "N_STOP_AM5_2_documentary_closed_AM5_3_pending_approval",
+  "stage": "AM5_2_verified_documentary_closed",
+  "current_task": "AM5_3_design_or_pause_approval",
+  "next_action": "AM5.2 cerrado. Aprobar AM5.3 diseño contractual de cribado de referencias selectivas (evidencia poblacional y mezcla local), o pausa N. Contrato y presupuesto requieren aprobación antes de ejecución. No tuning AM5.1 ni red.",
+  "scientific_next": "AM5_3_design_or_pause_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -50,14 +50,15 @@
     "AM3.2 16/16 archivados, 160 partes y 4419 arrays verificados, dos referencias 15/16 conjunta, STOP_REFERENCE_SUFFICIENT. No evidencia de ventaja AM-C; replay neuronal no ensayado. Decisión estratégica pendiente. Outer previo incompleto, contabilidad estimada.",
     "AM4 documental cerrada: nueva pregunta AM5.0 candidata, oportunidad/identificabilidad y ventaja aún no demostradas; requiere aprobación de orientación. Auditoría propia y cobertura CI global no comprobada.",
     "AM5.0 cerrada documentalmente: oportunidad condicional analítica, no comprobada empíricamente frente a mejor referencia. AM5.1 pendiente aprobación de cribado/300s y contrato definitivo; inventario global de CI y semillas no comprobado; auditoría propia.",
-    "AM5.1 cerrado: oportunidad14/16; hito0/16 LF/LL/LOCK por transferencia negativa NULL. AM5.2 documental propuesta pendiente aprobación. Dos fallos de arranque previos a datos corregidos, sin rerun científico. Auditoría propia, cobertura histórica y CI global parciales."
+    "AM5.1 cerrado: oportunidad14/16; hito0/16 LF/LL/LOCK por transferencia negativa NULL. AM5.2 documental propuesta pendiente aprobación. Dos fallos de arranque previos a datos corregidos, sin rerun científico. Auditoría propia, cobertura histórica y CI global parciales.",
+    "AM5.2: selección por evidencia poblacional y mezcla local con cota logloss condicional, no garantía MSE/seguridad ni identificación de target antes de feedback. AM5.3 diseño/contrato/presupuesto pendientes, auditoría propia y cobertura CI global parcial."
   ],
-  "future_execution_dependency": "N STOP. AM5.2 requiere aprobación documental; no autoriza ensayo, red, CI o confirmación. H parcial; G05/R-ACT-I3c/G09 abiertas.",
+  "future_execution_dependency": "N STOP. AM5.3 requiere aprobación de diseño, contrato y presupuesto antes de ensayo. No red, CI, confirmación ni reservas. H parcial; G05/R-ACT-I3c/G09 abiertas.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "9f4e59d10f605e9122b664366d2f8549dc29afd4",
+  "last_confirmed_non_state_write": "dea831d1bf3564b61a3d6a9915057546f1ad5517",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -384,7 +385,8 @@
     "evidence/AM5_1/fixture/manifest.json",
     "evidence/AM5_1/summary.json",
     "evidence/AM5_1/transport_manifest.json",
-    "evidence/AM5_1_closure_20261206.md"
+    "evidence/AM5_1_closure_20261206.md",
+    "evidence/AM5_2_documentary_result_20261206.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1861,11 +1863,24 @@
                       "result_blob": "47e71c426e1f39633db060db0139768036fed2e7",
                       "next": {
                         "id": "AM5.2",
-                        "status": "pending_documentary_orientation_approval",
+                        "status": "closed_DOCUMENTARY_COMPLETE_CONDITIONAL_IDENTIFIABILITY",
                         "candidate": "identify_when_shared_predictive_prior_is_beneficial",
-                        "orientation_approved": false,
-                        "documentary_authorized": false,
-                        "experiments_authorized": false
+                        "orientation_approved": true,
+                        "documentary_authorized": true,
+                        "experiments_authorized": false,
+                        "documentary_complete": true,
+                        "result_path": "evidence/AM5_2_documentary_result_20261206.md",
+                        "result_commit": "4c3ae001d93e978cfeeaef177af097bbcfb54a6a",
+                        "result_blob": "0fe92e8b8befdcfb8696347076c728629694c22d",
+                        "next": {
+                          "id": "AM5.3",
+                          "status": "pending_design_approval",
+                          "candidate": "selective_transfer_reference_screen_population_and_local_conflict",
+                          "orientation_approved": false,
+                          "contract_approved": false,
+                          "budget_approved": false,
+                          "experiments_authorized": false
+                        }
                       }
                     }
                   }
