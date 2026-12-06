@@ -286,3 +286,7 @@ Contrato y60s aprobados. Fuente40c4593a congelada, fixture9 categorías PASS .03
 
 ## AM2.1 — ejecución única y cierre parcial (06/12/2026)
 Excepción CI aprobada, job47653001965/146093036676, commit cef2a83a, cálculo exit0 con agregado 16 mundos: oportunidad10/16, conjunción5/16, decisión emitida STOP_NO_OPPORTUNITY. Costo conservador1.108397338s/60. [Informe](evidence/AM2_1_CI_result_20261206.md), [agregado del log](evidence/AM2_1_CI_aggregate_from_log.json). Error staging sparse-checkout impidió conservar 37 archivos de salida; CI failure, agregado recuperado pero no auditoría íntegra. Cierre parcial, excepción consumida; no repetir, no tuning ni protección. N STOP, próxima decisión estratégica solo nueva pregunta discriminante aprobada o pausa. H parcial y G05/R-ACT-I3c/G09 abiertas.
+
+
+## AM2.1 — recuperación exacta y cierre (06/12/2026)
+Usuario aprobó único job adicional; run47658023783 success, rama616d3952. 38 salidas, 37 SHA256 y manifiesto blob cotejados, 16 métricas/gates recalculados; agregado anterior coincide (max abs1.39e-16). STOP_NO_OPPORTUNITY,10/16 oportunidad,5/16 conjunción; reducción score MSE99.45% asistida. Total cálculo1.743768145s/60. [Cierre](evidence/AM2_1_recovery_closure_20261206.md). No rerun ni tuning, recuperación no confirmación. N STOP; propuesta revisión arquitectónica documental distinta pendiente de decisión. H parcial, G05/R-ACT-I3c/G09 abiertas.

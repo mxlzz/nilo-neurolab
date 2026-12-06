@@ -218,3 +218,7 @@ Usuario aprueba contrato y60s. HEAD1a71f393, runs queued/in_progress0, PR abiert
 
 ## 06/12/2026 — AM2.1 único job CI y cierre parcial
 Usuario aprueba excepción; HEAD49509961, queued/in_progress0 y PR abiertas0, repo público. Workflow/marker/autorización cef2a83a releídos exactos, run47653001965 job146093036676 intento1. Checkout y lock PASS, script congelado exit0, 16 mundos según flujo, oportunidad10/16 y conjunción5/16, STOP_NO_OPPORTUNITY emitido, Brier ID .2019313 AFFINE .1965821; discrepancia scores -99.45% ratio medias. Subtotal cálculo1.108397338s/60. git add fuera sparse falló, 37 salidas no archivadas; error propio de wrapper. Resumen y metadata recuperados de log, no filas/fit/eval/ledger detallados. Cierre parcial y STOP implementación, no rerun; excepción cerrada. Sin semillas nuevas, no pago. Autoverificación.
+
+
+## 06/12/2026 — AM2.1 recuperación exacta
+Usuario autoriza único job gratuito adicional. HEAD98dca37c, CI queued/in_progress0, PR abiertas0. Workflow corregido ba93174f, run47658023783/job146108891100 attempt1 success. Código/contrato originales, runner y wheel lock iguales; 38 archivos rama616d3952, 37 SHA256 verificados y manifiesto fijado, 16 filas recomputadas, 6368 hashes de arrays verificados en runner, agregado anterior max abs1.39e-16. Total cálculo1.743768145s, sin nuevos mundos/semillas/entrenamiento/pago. STOP_NO_OPPORTUNITY 10/16 y5/16, cierre recuperado; primer archivo perdido preservado como incidencia. Excepción consumida, N STOP, revisión arquitectónica documental opcional pendiente aprobación.

@@ -1,0 +1,18 @@
+{
+  "attempt": "1",
+  "budget_ok": true,
+  "exit_code": 0,
+  "external_wall_seconds": 0.635370807000001,
+  "head": "ba93174fec07c1b05338151d32df7b60b50ef6e3",
+  "image_os": "ubuntu24",
+  "image_version": "20261129.29.1",
+  "numpy": "2.3.5",
+  "numpy_record_sha256": "7bf1311f8a4c43e174b842957d34b6fd3f33c16d2bbdffab19539b5f35531a7b",
+  "numpy_wheel_sha256": "11e06aa0af8c0f05104d56450d6093ee639e15f24ecf62d417329d06e522e017",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "prior_seconds": 1.1083973380000316,
+  "python": "3.13.5 (main, Jun 12 2025, 03:51:07) [GCC 13.3.0]",
+  "run_id": "47658023783",
+  "runner_os": "Linux",
+  "total_conservative_seconds": 1.7437681450000326
+}

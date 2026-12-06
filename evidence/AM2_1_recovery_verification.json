@@ -1,0 +1,215 @@
+{
+  "run": 47658023783,
+  "job": 146108891100,
+  "trigger_commit": "ba93174fec07c1b05338151d32df7b60b50ef6e3",
+  "result_branch_commit": "616d3952f7fe5a486c67087c23973cab6499518b",
+  "source_blob": "3e7f3cdf5bdbcb23849dd35c8bdd12d235a83ed6",
+  "manifest_blob": "66380f3a7feeacb179d4d882ac1f800075910f96",
+  "file_count": 38,
+  "sha256_verified_count": 37,
+  "manifest_self_reference_excluded": true,
+  "git_blobs": [
+    {
+      "name": "eval_86000.json",
+      "sha": "73883bcb6fde81a28879d41c148001525a26acab",
+      "bytes": 122437
+    },
+    {
+      "name": "eval_86001.json",
+      "sha": "d3c92dad596d51cec13f7e4983069730cbbdeb8a",
+      "bytes": 122413
+    },
+    {
+      "name": "eval_86002.json",
+      "sha": "55191b3bc9ac2f343193178d41e5b6387ab4d25e",
+      "bytes": 121962
+    },
+    {
+      "name": "eval_86003.json",
+      "sha": "25dfcd26ecf6ebadb1e14b1ce7751c5f5c51b496",
+      "bytes": 121943
+    },
+    {
+      "name": "eval_86004.json",
+      "sha": "b129076d57fc629e8ae5bd32e6da65fa8346ae4e",
+      "bytes": 122401
+    },
+    {
+      "name": "eval_86005.json",
+      "sha": "9fc92510952acacef9900b4c18b821c46d11c216",
+      "bytes": 121300
+    },
+    {
+      "name": "eval_86006.json",
+      "sha": "648054277af3983b5898a0a77e9599bb17471185",
+      "bytes": 121428
+    },
+    {
+      "name": "eval_86007.json",
+      "sha": "bdb5d93baad1f2ed5f8cfb61fe5b7eae301b609d",
+      "bytes": 121930
+    },
+    {
+      "name": "eval_86008.json",
+      "sha": "d93e536f0d58ae19adc56415f57601f4bfda500b",
+      "bytes": 121596
+    },
+    {
+      "name": "eval_86009.json",
+      "sha": "59a401189e22ca546b3049b03bb67e1b17273023",
+      "bytes": 121422
+    },
+    {
+      "name": "eval_86010.json",
+      "sha": "b790b59443fc25ddaa36c6a17faec4ca6951de0b",
+      "bytes": 119938
+    },
+    {
+      "name": "eval_86011.json",
+      "sha": "33f56b7ec2ef50e6cf6061513041b3c97d408689",
+      "bytes": 122099
+    },
+    {
+      "name": "eval_86012.json",
+      "sha": "825e8e783a14fb1d513c9c2b2a153e0a56d1af9d",
+      "bytes": 122350
+    },
+    {
+      "name": "eval_86013.json",
+      "sha": "f67775b17a4df17720767f5e722d4ddc14b8f331",
+      "bytes": 121359
+    },
+    {
+      "name": "eval_86014.json",
+      "sha": "68f458eafada160be53b1e2338b893c9b16e1db0",
+      "bytes": 121447
+    },
+    {
+      "name": "eval_86015.json",
+      "sha": "222fa8d3e2e74853acc3b52779c0c65885fd29f5",
+      "bytes": 122214
+    },
+    {
+      "name": "fit_86000.json",
+      "sha": "05205da4aaed9de3d7649cd35ebf36f10d50501f",
+      "bytes": 18732
+    },
+    {
+      "name": "fit_86001.json",
+      "sha": "4ad6fe946a41f6109a55ab7777c19746d43f3f8d",
+      "bytes": 18775
+    },
+    {
+      "name": "fit_86002.json",
+      "sha": "666960c4f5645e6ca29c07e1785e645dcfcf13e3",
+      "bytes": 18795
+    },
+    {
+      "name": "fit_86003.json",
+      "sha": "14ac2b94f57362fb2c28f638fa2bd077e01d132d",
+      "bytes": 18814
+    },
+    {
+      "name": "fit_86004.json",
+      "sha": "3497e32632dce714c90d958bd1b37cf3b224af76",
+      "bytes": 18712
+    },
+    {
+      "name": "fit_86005.json",
+      "sha": "aee31ef69c1a5e1990c97a677edd39b7310e5d8c",
+      "bytes": 18750
+    },
+    {
+      "name": "fit_86006.json",
+      "sha": "2676bf7b2909845172baf6a14fdb49a2cc17c347",
+      "bytes": 18718
+    },
+    {
+      "name": "fit_86007.json",
+      "sha": "12c88f753471ac1abf4012960ca7f4965f1c9c39",
+      "bytes": 18624
+    },
+    {
+      "name": "fit_86008.json",
+      "sha": "2fdedfc8bbe1d148babe3b7d0f1dd6791726b7de",
+      "bytes": 18709
+    },
+    {
+      "name": "fit_86009.json",
+      "sha": "b639ceb45b176387d57c729f078c989f680d4f89",
+      "bytes": 18780
+    },
+    {
+      "name": "fit_86010.json",
+      "sha": "615de82d08ca1577750a2ea83ad714168789ce48",
+      "bytes": 18727
+    },
+    {
+      "name": "fit_86011.json",
+      "sha": "78c7d8ba4bf3c362fbc1827bdb497951d3c43eb1",
+      "bytes": 18706
+    },
+    {
+      "name": "fit_86012.json",
+      "sha": "ee368a04a5c09b0895c92c96e8e2a137e757c7f3",
+      "bytes": 18743
+    },
+    {
+      "name": "fit_86013.json",
+      "sha": "342c871edd07cdc80245d74fbea908422dcb7fc4",
+      "bytes": 18734
+    },
+    {
+      "name": "fit_86014.json",
+      "sha": "32aab2ccf60459d862953b026bb8cb66ad0c3498",
+      "bytes": 18732
+    },
+    {
+      "name": "fit_86015.json",
+      "sha": "463e4bea471e5b3979503b340f4cb212df8ad946",
+      "bytes": 18831
+    },
+    {
+      "name": "fixtures.json",
+      "sha": "ab9d359b0d12a9e71a7e2ce1f94db6b0d4131fb6",
+      "bytes": 342
+    },
+    {
+      "name": "ledger.json",
+      "sha": "b2471b40555da8aa779848dff90f043db6491b83",
+      "bytes": 1799
+    },
+    {
+      "name": "output_manifest.json",
+      "sha": "66380f3a7feeacb179d4d882ac1f800075910f96",
+      "bytes": 4764
+    },
+    {
+      "name": "projection.json",
+      "sha": "dce7e526ec379555573963700e510d943bc6bf08",
+      "bytes": 31
+    },
+    {
+      "name": "runner_metadata.json",
+      "sha": "9fa07e2365480023274dd199f1c0cbec0da4dcef",
+      "bytes": 696
+    },
+    {
+      "name": "summary.json",
+      "sha": "2cc754d1825b214424c120ce3f9105dd73b0542b",
+      "bytes": 14217
+    }
+  ],
+  "source_array_hashes_verified_by_runner": 6368,
+  "coordinator_recomputed_worlds": 16,
+  "coordinator_recomputed_scores": 49152,
+  "coordinator_recomputed_metrics_max_abs_diff": 3.885780586188048e-16,
+  "aggregate_compare_max_abs_diff": 1.3877787807814457e-16,
+  "aggregate_compare_tolerance": "atol=1e-10, rtol=1e-8",
+  "opportunity_worlds": 10,
+  "hit_worlds": 5,
+  "decision": "STOP_NO_OPPORTUNITY",
+  "accounted_diagnostic_seconds": 1.7437681450000326,
+  "remaining_closed_seconds": 58.25623185499997,
+  "limitations": "Recalibrated Brier and feature residuals verified as archived row values, not recomputed from scores; recalibrated scores and raw features are not in eval JSON. Inputs verified by runner, not independently transferred to coordinator. Connector tool-call limit required split reads; no further CI. Same executor self-check, not independent scientific replication. Coordinator read/verification elapsed not metered; reported budget is diagnostic calculation conservative wall, not full task duration."
+}
