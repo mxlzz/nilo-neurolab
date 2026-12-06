@@ -1,0 +1,120 @@
+{
+  "provenance": {
+    "run": 47653001965,
+    "job": 146093036676,
+    "head": "cef2a83a8fbef3e8ccbbc0b873a3eecb0818e1dd",
+    "source": "exact JSON emitted to job log, summary rows omitted by workflow, not recovered output file",
+    "metadata_log_timestamp": "2026-12-06T13:06:46.2259515Z",
+    "summary_log_timestamp": "2026-12-06T13:06:46.2266041Z",
+    "workflow_run_conclusion": "failure",
+    "job_conclusion": "failure",
+    "job_steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify authorization, frozen source and dependency",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run frozen diagnostic once, preserve output and ledger",
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "name": "Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+        "status": "completed",
+        "conclusion": "skipped"
+      },
+      {
+        "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "archive": "git add refused out-of-sparse paths; branch not created remotely; 37 output paths listed, files not recovered"
+  },
+  "runner_metadata": {
+    "attempt": "1",
+    "budget_ok": true,
+    "exit_code": 0,
+    "external_wall_seconds": 1.0713070689999995,
+    "head": "cef2a83a8fbef3e8ccbbc0b873a3eecb0818e1dd",
+    "image_os": "ubuntu24",
+    "image_version": "20261129.29.1",
+    "numpy": "2.3.5",
+    "numpy_record_sha256": "7bf1311f8a4c43e174b842957d34b6fd3f33c16d2bbdffab19539b5f35531a7b",
+    "numpy_wheel_sha256": "11e06aa0af8c0f05104d56450d6093ee639e15f24ecf62d417329d06e522e017",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "prior_seconds": 0.037090269000032094,
+    "python": "3.13.5 (main, Jun 12 2025, 03:51:07) [GCC 13.3.0]",
+    "run_id": "47653001965",
+    "runner_os": "Linux",
+    "total_conservative_seconds": 1.1083973380000316
+  },
+  "aggregate": {
+    "CI95_t_descriptive": {
+      "g": [
+        0.00041813099234524077,
+        0.009096778884358763
+      ],
+      "gain": [
+        0.0011263578113652438,
+        0.009572041830631092
+      ],
+      "sham_gain": [
+        0.05035312359994554,
+        0.06543316458753713
+      ],
+      "shift_gain": [
+        -0.0015637346461659534,
+        0.0034277102697428626
+      ]
+    },
+    "contrasts": {
+      "g": 0.0047574549383520015,
+      "gain": 0.005349199820998168,
+      "sham_gain": 0.057893144093741335,
+      "shift_gain": 0.0009319878117884546
+    },
+    "decision": "STOP_NO_OPPORTUNITY",
+    "hit_worlds": 5,
+    "mean_B": {
+      "AFFINE": 0.1965821221527077,
+      "FORK": 0.19717386703535386,
+      "ID": 0.20193132197370584,
+      "ORTHO": 0.19581040713948056,
+      "RECAL_FORK": 0.19477728701389202,
+      "RECAL_PLASTIC": 0.19127183897082864,
+      "SHAM": 0.25447526624644906,
+      "SHIFT": 0.19751410996449614
+    },
+    "mean_E": {
+      "AFFINE": 0.00017861837576386606,
+      "FORK": 0,
+      "ID": 0.032638505936010725,
+      "ORTHO": 0.008675895649661305,
+      "SHAM": 0.22029237925848263,
+      "SHIFT": 0.01815543502978732
+    },
+    "opportunity_worlds": 10
+  }
+}

@@ -214,3 +214,7 @@ Usuario aprueba orientación. HEAD d1f551a1, runs queued/in_progress0 y PR abier
 
 ## 06/12/2026 — AM2.1 preparación y bloqueo
 Usuario aprueba contrato y60s. HEAD1a71f393, runs queued/in_progress0, PR abiertas0. Fuente local SHA2567befc2798ca302da642f901cbe60ea3db09c730fa240705a28df1a3de456687b, commit40c4593a, blob3e7f3cdf, lock/fixture/ledger releídos exactos; 9 categorías PASS, .037090269s y RSS101199872B. curl GitHub DNS fallo; descarga protocolo no disponible; conector part00.bin 800000 chars base64 y SHA informado coincide, no transferencia local ni SHA256 verificado. 0/16 diagnósticos, sin nuevos mundos, CI/pago/semillas. STOP_INSTRUMENTAL; recuperar acceso o aprobar excepción infraestructura. Autoverificación.
+
+
+## 06/12/2026 — AM2.1 único job CI y cierre parcial
+Usuario aprueba excepción; HEAD49509961, queued/in_progress0 y PR abiertas0, repo público. Workflow/marker/autorización cef2a83a releídos exactos, run47653001965 job146093036676 intento1. Checkout y lock PASS, script congelado exit0, 16 mundos según flujo, oportunidad10/16 y conjunción5/16, STOP_NO_OPPORTUNITY emitido, Brier ID .2019313 AFFINE .1965821; discrepancia scores -99.45% ratio medias. Subtotal cálculo1.108397338s/60. git add fuera sparse falló, 37 salidas no archivadas; error propio de wrapper. Resumen y metadata recuperados de log, no filas/fit/eval/ledger detallados. Cierre parcial y STOP implementación, no rerun; excepción cerrada. Sin semillas nuevas, no pago. Autoverificación.

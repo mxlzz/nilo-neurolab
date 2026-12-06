@@ -282,3 +282,7 @@ Orientación aprobada. [Contrato](protocols/AM2.1.md): 16 mundos AM1 ya existent
 
 ## AM2.1 — preparación PASS, STOP instrumental (06/12/2026)
 Contrato y60s aprobados. Fuente40c4593a congelada, fixture9 categorías PASS .037090269s, lock metadata verificado. [Bloqueo](evidence/AM2_1_instrumental_stop_20261206.md): conector recupera base64, contenedor sin acceso de red/puente binario; 0/16 analizados, sin datos de resultados. Pendiente traslado autorizado de corpus intacto o aprobación explícita de excepción de infraestructura de un job CI gratuito, sin ampliar cálculo. No cambio gates ni semillas.
+
+
+## AM2.1 — ejecución única y cierre parcial (06/12/2026)
+Excepción CI aprobada, job47653001965/146093036676, commit cef2a83a, cálculo exit0 con agregado 16 mundos: oportunidad10/16, conjunción5/16, decisión emitida STOP_NO_OPPORTUNITY. Costo conservador1.108397338s/60. [Informe](evidence/AM2_1_CI_result_20261206.md), [agregado del log](evidence/AM2_1_CI_aggregate_from_log.json). Error staging sparse-checkout impidió conservar 37 archivos de salida; CI failure, agregado recuperado pero no auditoría íntegra. Cierre parcial, excepción consumida; no repetir, no tuning ni protección. N STOP, próxima decisión estratégica solo nueva pregunta discriminante aprobada o pausa. H parcial y G05/R-ACT-I3c/G09 abiertas.
