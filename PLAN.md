@@ -290,3 +290,7 @@ Excepción CI aprobada, job47653001965/146093036676, commit cef2a83a, cálculo e
 
 ## AM2.1 — recuperación exacta y cierre (06/12/2026)
 Usuario aprobó único job adicional; run47658023783 success, rama616d3952. 38 salidas, 37 SHA256 y manifiesto blob cotejados, 16 métricas/gates recalculados; agregado anterior coincide (max abs1.39e-16). STOP_NO_OPPORTUNITY,10/16 oportunidad,5/16 conjunción; reducción score MSE99.45% asistida. Total cálculo1.743768145s/60. [Cierre](evidence/AM2_1_recovery_closure_20261206.md). No rerun ni tuning, recuperación no confirmación. N STOP; propuesta revisión arquitectónica documental distinta pendiente de decisión. H parcial, G05/R-ACT-I3c/G09 abiertas.
+
+
+## AM3 — revisión arquitectónica cerrada (06/12/2026)
+Usuario aprueba cierre AM2.1 y revisión. [Informe](evidence/AM3_architecture_review_20261206.md): coordenadas fijas control fuerte, protección/renovación diferidas, módulos y pesos rápidos alternativas; AM-C candidato provisional de memoria episódica acotada y consolidación paramétrica recurrente/lector conjunta. No replay en ejecución ni arquitectura validada. AM3.1 propuesta documental: identificabilidad, revisión selectiva, composición nueva, purga diagnóstica y referencias fuertes con mismo costo/información; STOP si referencia suficiente, contrato y excepción posteriores si justificado. Pendiente aprobación explícita de orientación y consideración de replay. 0 experimentos/semillas/CI/pago. N STOP, H parcial, G05/R-ACT-I3c/G09 abiertas.

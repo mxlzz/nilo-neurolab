@@ -222,3 +222,7 @@ Usuario aprueba excepción; HEAD49509961, queued/in_progress0 y PR abiertas0, re
 
 ## 06/12/2026 — AM2.1 recuperación exacta
 Usuario autoriza único job gratuito adicional. HEAD98dca37c, CI queued/in_progress0, PR abiertas0. Workflow corregido ba93174f, run47658023783/job146108891100 attempt1 success. Código/contrato originales, runner y wheel lock iguales; 38 archivos rama616d3952, 37 SHA256 verificados y manifiesto fijado, 16 filas recomputadas, 6368 hashes de arrays verificados en runner, agregado anterior max abs1.39e-16. Total cálculo1.743768145s, sin nuevos mundos/semillas/entrenamiento/pago. STOP_NO_OPPORTUNITY 10/16 y5/16, cierre recuperado; primer archivo perdido preservado como incidencia. Excepción consumida, N STOP, revisión arquitectónica documental opcional pendiente aprobación.
+
+
+## 06/12/2026 — AM3 revisión arquitectónica
+Usuario aprueba cierre AM2.1 y revisión. HEADa53ed78d, queued/in_progress0, PR abiertas0. Cotejo AM0/AM1/AM2.1/NTR/PE y literatura RanDumb/RanPAC, LMC/TAME, CLS-ER/CLEAR/3RL/R2D2, fast weights y pérdida plasticidad. [Informe](evidence/AM3_architecture_review_20261206.md): AM-C candidato mínimo, no importar frameworks ni presuponer beneficio. Cribado de indistinguibilidad y replay contradictorio; próximo diseño AM3.1 pendiente aprobación. Sin ejecución/CI/semillas/pago, autoverificación.
