@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_AM1_exception_approved_contract_pending",
-  "stage": "AM1_contractual_design_complete",
-  "current_task": "AM1_contract_and_budget_approval",
-  "next_action": "Solicitar aprobación explícita de protocols/AM1.md (9db4a180) y presupuesto600s; si se aprueba, verificar exclusividad de semillas, dependencias, congelar fuente/lock/agregador, ejecutar preflight y guardia de proyección antes de desarrollo. STOP si no viable. No confirmación ni tuning.",
-  "scientific_next": "AM1_contract_and_budget_approval",
+  "status": "N_STOP_AM1_H1_FAIL_AM2_proposal_pending",
+  "stage": "AM1_closed_H1_FAIL",
+  "current_task": "AM2_documentary_orientation_approval",
+  "next_action": "Solicitar decisión: AM2 revisión documental de transporte/compatibilidad de lector y representación cambiante (sin nueva campaña ni protección por defecto), o detener N con inventario. AM1 H1_FAIL, no tuning ni confirmación. H parcial y G05/R-ACT-I3c/G09 abiertas.",
+  "scientific_next": "AM2_documentary_orientation_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -39,14 +39,14 @@
     "P-C.1 cerrado STOP_REFERENCE_SUFFICIENT; VERSION14/16, prior de familia conocido; sin confirmación ni generalización fuera de familia.",
     "P-D.1 LOCAL_CAUSAL_WITNESS: FROZEN14/16 PASS; JOINT10/16 FAIL dependencia temporal O; no retención activa prolongada/reorganización ni confirmación. Error LL original INVALID corregido offline sin fit ni cambio gates.",
     "P-E.1 STOP_DOCUMENTARY_REFERENCE_SUFFICIENT_IN_EXPECTATION; sin oportunidad/margen de costo justificado ni excepción nueva. Decisión estratégica pendiente.",
-    "AM1 contrato candidato pendiente de aprobación y verificación instrumental; excepción causal limitada a AM1."
+    "AM1 oportunidad16/16, H1 0/16; adquisición conjunta5/16 y retención relativa conjunta14/16; plasticidad B sin ventaja requerida, recalibración diagnóstica no prueba conservación. Excepción cerrada, AM2 pendiente."
   ],
-  "future_execution_dependency": "AM1 diseño y excepción causal aprobados, contrato y presupuesto pendientes. Ninguna campaña autorizada aún. H parcial, G05/R-ACT-I3c/G09 abiertas, A/B pausa, C cerrado.",
+  "future_execution_dependency": "AM1 cerrado negativo, excepción específica cerrada. AM2 propuesta documental pendiente de aprobación, no ejecución autorizada. A/B pausa, C cerrado.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "c8057a3b705492304ace7939ce8c79bc68341d08",
+  "last_confirmed_non_state_write": "c14d883021959aa35577dce924a09e2c37b7479c",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -323,7 +323,22 @@
     "evidence/PE0_documentary_result_20261205.md",
     "protocols/P-E.1.md",
     "evidence/ARCH_MIN_REVIEW_20261205.md",
-    "protocols/AM1.md"
+    "protocols/AM1.md",
+    "experiments/am1.py",
+    "experiments/am1_lock.py",
+    "experiments/am1_batch.py",
+    "evidence/AM1_dependency_lock.json",
+    "evidence/AM1_pre_execution.md",
+    "evidence/AM1_preflight.json",
+    "evidence/AM1_fixture/meta.json",
+    "evidence/AM1_development_guard.md",
+    "evidence/AM1_batch_86000_manifest.json",
+    "evidence/AM1_batch_86004_manifest.json",
+    "evidence/AM1_batch_86008_manifest.json",
+    "evidence/AM1_batch_86012_manifest.json",
+    "evidence/AM1_summary.json",
+    "evidence/AM1_descriptive.json",
+    "evidence/AM1_result.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -342,7 +357,7 @@
     "simulation": "documentary_pass",
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "input_preflight": {
     "drive_exe_gen_data_sha256": "exact_match",
     "cd_archive": "verified_exact_in_windows",
@@ -1523,11 +1538,11 @@
     "validated": false,
     "next": {
       "id": "AM1",
-      "status": "contract_candidate_pending_approval",
+      "status": "closed_H1_FAIL",
       "causal_exception_approved": true,
       "experiments_authorized": false,
       "design_approved": true,
-      "contract_approved": false,
+      "contract_approved": true,
       "contract_path": "protocols/AM1.md",
       "contract_commit": "9db4a1805dc5eb845fe57b9408c07c9771e2af3a",
       "contract_blob": "a91af98aa536264d9d75a0a46424c8d310eb6ccc",
@@ -1544,9 +1559,34 @@
         88000,
         90047
       ],
-      "preflight_opened": false,
-      "development_opened": false,
-      "evaluation_opened": false
+      "preflight_opened": true,
+      "development_opened": true,
+      "evaluation_opened": false,
+      "exception_closed": true,
+      "authorized_budget_seconds": 600,
+      "spent_accounted_seconds": 78.67739314900024,
+      "preflight_pass": true,
+      "fixture_pass": true,
+      "development_complete": true,
+      "worlds_executed": 16,
+      "neural_updates": 16384,
+      "sham_updates": 64,
+      "result_path": "evidence/AM1_result.md",
+      "result_commit": "bbe51eb0462d729005114173dbf992aabc1614e7",
+      "summary_path": "evidence/AM1_summary.json",
+      "summary_blob": "18acbe7ecd610240c062971774f78c881ba98ec2",
+      "gate_worlds": {
+        "opportunity": 16,
+        "H1": 0,
+        "acquisition_joint": 5,
+        "retention_relative_joint": 14,
+        "acquisition_and_retention": 4
+      },
+      "next": {
+        "id": "AM2",
+        "status": "pending_documentary_orientation_approval",
+        "experiments_authorized": false
+      }
     }
   }
 }
