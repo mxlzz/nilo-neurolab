@@ -230,3 +230,7 @@ Usuario aprueba cierre AM2.1 y revisión. HEADa53ed78d, queued/in_progress0, PR 
 
 ## 06/12/2026 — AM3 cotejo bibliográfico
 HEAD797d20b3, sin runs activos ni PR abiertas. [Cotejo](evidence/AM3_bibliographic_check_20261206.md): corregida atribución CLS (O'Reilly et al.2014/online2011; Kumaran/Hassabis/McClelland2016), fuentes primarias principales confirmadas. Sin cambio de candidato/criterios ni nueva ejecución; AM3.1 pendiente aprobación.
+
+
+## 06/12/2026 — AM3.1 diseño documental
+Usuario aprueba memoria episódica/replay como alternativas. HEAD0c944b7e, queued/in_progress0 y PR abiertas0. Fuentes 3RL, replay bajo drift, identificación no lineal revisadas; cribado FACT/HMM, diseño de dinámica contractiva desconocida y revisión selectiva. Contrato AM3.2 candidato: referencias fuertes, SHIFT/OUTLIER/CLEAN, no red entrenable, 16 mundos y600s propuestos. No ejecutar hasta aprobación explícita. 0 datos/semillas/CI/pago, autoverificación.

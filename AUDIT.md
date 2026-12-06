@@ -296,3 +296,7 @@ HEADa53ed78d, runs queued/in_progress0, PR abiertas0, no inventario exhaustivo. 
 
 ## 06/12/2026 — AM3 errata bibliográfica (autoverificación)
 Cotejo de referencias focalizado, no exhaustivo. Atribución CLS previa errónea; referencias correctas en evidence/AM3_bibliographic_check_20261206.md, informe original conservado. No afecta resultados ni decisión. Licencias/runtime sin verificar. Sin experimentos; AM3.1 pendiente aprobación explícita.
+
+
+## 06/12/2026 — AM3.1 diseño (autoverificación)
+Corte0c944b7e, queued/in_progress0 y PR abiertas0. Contracción .75, L32 cota, oracle solo evaluador, identificabilidad de función no parámetros. No inferir necesidad de recurrencia o margen de cómputo por posterior continuo; factibilidad por referencias y STOP. Mezcla de estímulos fuera soporte descriptiva, no composición adquirida; purga E si no inferencia es invariancia estructural, causalidad requiere controles de entrenamiento. Cambio/outlier indistinguibles primer evento, no fase. Igual información, costo explícito, referencias no restringidas artificialmente. AM3.2 diseño, parámetros/márgenes/600s decisiones prospectivas no calibradas, rango candidato verificado solo STATE/PLAN (inventario completo pendiente). Fuentes resúmenes/páginas, no runtime/licencia/bench. Cero ejecución/semillas, N STOP, no auditor independiente.
