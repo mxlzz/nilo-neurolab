@@ -278,3 +278,7 @@ Orientación aprobada. [Informe](evidence/AM2_documentary_result_20261206.md): t
 
 ## AM2.1 — contrato retrospectivo candidato (06/12/2026)
 Orientación aprobada. [Contrato](protocols/AM2.1.md): 16 mundos AM1 ya existentes, 512 pares fit/512 evaluación cronológica, sin etiquetas reales en fit; ID, SHIFT, ORTHO, AFFINE/TEACHER (equivalentes), SHAM y FORK. Gates de oportunidad, incremento funcional y acceso, sin rescatar AM1; 60s cálculo propuestos, 0 semillas nuevas/CI/pago. Metadatos de 64 archivos cotejados con manifiestos, acceso binario pendiente. Pendiente aprobación explícita de contrato y presupuesto antes de código/lectura raw.
+
+
+## AM2.1 — preparación PASS, STOP instrumental (06/12/2026)
+Contrato y60s aprobados. Fuente40c4593a congelada, fixture9 categorías PASS .037090269s, lock metadata verificado. [Bloqueo](evidence/AM2_1_instrumental_stop_20261206.md): conector recupera base64, contenedor sin acceso de red/puente binario; 0/16 analizados, sin datos de resultados. Pendiente traslado autorizado de corpus intacto o aprobación explícita de excepción de infraestructura de un job CI gratuito, sin ampliar cálculo. No cambio gates ni semillas.

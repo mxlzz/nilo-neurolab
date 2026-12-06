@@ -210,3 +210,7 @@ Usuario aprueba orientación. HEAD9ea9de2f, runs queued/in_progress0 y PR abiert
 
 ## 06/12/2026 — AM2.1 diseño contractual
 Usuario aprueba orientación. HEAD d1f551a1, runs queued/in_progress0 y PR abiertas0. Cuatro manifiestos y 16 directorios cotejados: 48 partes y16 metas exactos por blob/tamaño, 25730222B NPZ; sin descargar bytes. Fuente AM1 confirma fork y máscaras U; igualdad w/P a verificar. [Contrato](protocols/AM2.1.md): affine y teacher equivalentes, control SHIFT y sham fijo, gates prospectivos, 60s propuestos. Antecedentes Anthes/SDC/LDC y Procrustes cotejados; sin código externo ni nuevos datos. Pendiente aprobación contrato/presupuesto. Autoverificación.
+
+
+## 06/12/2026 — AM2.1 preparación y bloqueo
+Usuario aprueba contrato y60s. HEAD1a71f393, runs queued/in_progress0, PR abiertas0. Fuente local SHA2567befc2798ca302da642f901cbe60ea3db09c730fa240705a28df1a3de456687b, commit40c4593a, blob3e7f3cdf, lock/fixture/ledger releídos exactos; 9 categorías PASS, .037090269s y RSS101199872B. curl GitHub DNS fallo; descarga protocolo no disponible; conector part00.bin 800000 chars base64 y SHA informado coincide, no transferencia local ni SHA256 verificado. 0/16 diagnósticos, sin nuevos mundos, CI/pago/semillas. STOP_INSTRUMENTAL; recuperar acceso o aprobar excepción infraestructura. Autoverificación.
