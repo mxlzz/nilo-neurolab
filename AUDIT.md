@@ -272,3 +272,7 @@ HEAD8d73b101, runs push/PR asociados vacíos, PR abiertas0; no inventario de CI 
 
 ## 06/12/2026 — AM2 (autoverificación)
 Corte9ea9de2f, runs queued/in_progress0 y PR abiertas0, no inventario exhaustivo. Identidad RLS exacta con regularizador transportado no prueba deriva natural. Contraejemplo de colisión, rango/soporte y clipping limitan inferencias; teacher/pares información extra y costo explícitos. AM1 fuente y cierre revisados, no NPZ ni reanálisis. Referencias públicas páginas/resúmenes/README, sin runtime/licencia verificados. AM2.1 propuesta del investigador, retrospectiva y no confirmatoria; no autorización experimental, no rescate de H1. H parcial, G05/R-ACT-I3c/G09 abiertas, reservas intactas. No auditor independiente, sin experimentos ni gasto.
+
+
+## 06/12/2026 — AM2.1 diseño (autoverificación)
+HEAD d1f551a1, runs queued/in_progress0 y PR abiertas0, sin inventario exhaustivo. Metadatos GitHub 64/64 coinciden; no prueba de recuperación binaria ni hashes SHA256 en esta sesión. AM1 U compartido por diseño, verificar exacto; pares misma entrada no equivalencia semántica ni estado. AFFINE y destilación lineal equivalentes con mismo SVD/intercepto, no brazos independientes; rank/condición y sham temporal limitado. Teacher información adicional; retrospectivo, split no confirmación; márgenes y 60s decisiones prospectivas del investigador sin calibración. Fuentes públicas verificadas por páginas/resúmenes, no runtime. No código/fit, nuevos mundos, seeds, CI ni gasto. AM1 STOP, H parcial, G05/R-ACT-I3c/G09 abiertas, auditoría propia.

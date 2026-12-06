@@ -274,3 +274,7 @@ Contrato y presupuesto aprobados. [Informe](evidence/AM1_result.md) bbe51eb0, [r
 
 ## AM2 — cierre documental (06/12/2026)
 Orientación aprobada. [Informe](evidence/AM2_documentary_result_20261206.md): transporte exacto solo bajo cambio de coordenadas y regularizador coherentes; acceso lineal no equivale a memoria retenida. AM1 no justifica transporte/protección en vivo. Propuesta AM2.1 diagnóstico retrospectivo sin etiquetas de ajuste usando activaciones pareadas archivadas, sin GRU ni nuevas semillas; pendiente aprobación de orientación/contrato/presupuesto. Alternativa detener N. No ejecución; H parcial, G05/R-ACT-I3c/G09 abiertas.
+
+
+## AM2.1 — contrato retrospectivo candidato (06/12/2026)
+Orientación aprobada. [Contrato](protocols/AM2.1.md): 16 mundos AM1 ya existentes, 512 pares fit/512 evaluación cronológica, sin etiquetas reales en fit; ID, SHIFT, ORTHO, AFFINE/TEACHER (equivalentes), SHAM y FORK. Gates de oportunidad, incremento funcional y acceso, sin rescatar AM1; 60s cálculo propuestos, 0 semillas nuevas/CI/pago. Metadatos de 64 archivos cotejados con manifiestos, acceso binario pendiente. Pendiente aprobación explícita de contrato y presupuesto antes de código/lectura raw.

@@ -206,3 +206,7 @@ Usuario aprueba contrato y600s; HEAD8d73b101, CI push/PR asociados vacíos, PR a
 
 ## 06/12/2026 — AM2 cierre documental
 Usuario aprueba orientación. HEAD9ea9de2f, runs queued/in_progress0 y PR abiertas0. [Informe](evidence/AM2_documentary_result_20261206.md): compatibilidad algebraica RLS y límite de identificación, antecedentes SDC/LDC/Procrustes/RDAC/SPLiT; inspección fuente AM1 confirma pares diagnósticos archivados, no relectura de NPZ. STOP implementación; AM2.1 propuesta retrospectiva opcional pendiente aprobación, no nueva campaña. 0 experimentos/semillas/CI lanzado/pago. Autoverificación.
+
+
+## 06/12/2026 — AM2.1 diseño contractual
+Usuario aprueba orientación. HEAD d1f551a1, runs queued/in_progress0 y PR abiertas0. Cuatro manifiestos y 16 directorios cotejados: 48 partes y16 metas exactos por blob/tamaño, 25730222B NPZ; sin descargar bytes. Fuente AM1 confirma fork y máscaras U; igualdad w/P a verificar. [Contrato](protocols/AM2.1.md): affine y teacher equivalentes, control SHIFT y sham fijo, gates prospectivos, 60s propuestos. Antecedentes Anthes/SDC/LDC y Procrustes cotejados; sin código externo ni nuevos datos. Pendiente aprobación contrato/presupuesto. Autoverificación.
