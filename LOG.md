@@ -199,3 +199,6 @@ Revisión estratégica y arquitectura mínima documental aprobadas. HEAD3838d93b
 
 ## 05/12/2026 — AM1 diseño contractual
 Excepción de realización causal y diseño aprobados, no ejecución. HEAD acbf3875, push/PR runs de HEAD vacíos, PR abiertas0. Contrato9db4a180 releído exacto. Se elige GRU/TBPTT estándar con RLS común, sin motor nuevo ni protección; 16 mundos, flujo continuo, 16384 updates theta máximos, 600s propuestos. Semillas 86000..86015, 87000..87015 selladas, 88000..90047 controles propuestas, exclusividad pendiente. 0 datos/semillas/instalación/CI/pago. Aprobación contrato/presupuesto pendiente.
+
+## 06/12/2026 — AM1 ejecución y cierre
+Usuario aprueba contrato y600s; HEAD8d73b101, CI push/PR asociados vacíos, PR abiertas0. Lock e54ba149/87544ed2, fuente congelada cd9e8511, preejecución eca42cb7, preflight10/10 y fixture completos b064ce2c; guardia131641e2 proyección167.778s PASS, wrapper57dbe56c. Lotes4 commits830f2a1a/3868e558/44d1ffc2/b7230db5, 16 mundos, 48 partes y16 metas exactas releídas. Agregador congelado 6368 hashes, resumen ba5124f6, descriptivos50be7b88, informe bbe51eb0. Oportunidad16/16, H1 0/16, retención relativa14/16, adquisición ambas5/16, adquisición+retención4/16. 78.677393149s cálculo contabilizado, no pago/CI, confirmación cerrada. H1_FAIL, excepción cerrada. AM2 documental propuesto, requiere aprobación.
