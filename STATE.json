@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_AM3_1_documentary_closed_AM3_2_contract_pending",
-  "stage": "AM3_1_documentary_design_closed",
-  "current_task": "AM3_2_reference_screen_contract_budget_approval",
-  "next_action": "Solicitar aprobación explícita de AM3.2 cribado de referencias fuertes y presupuesto600s CPU local. Verificar inventario completo semillas, entorno, fuente/fixtures y persistencia antes de datos; STOP referencia suficiente o sin oportunidad, no red entrenable ni replay de gradientes. Si cribado inconcluso evaluar factibilidad y decisión nueva.",
-  "scientific_next": "AM3_2_reference_screen_contract_budget_approval",
+  "status": "N_STOP_AM3_2_closed_reference_sufficient",
+  "stage": "AM3_2_verified_closed",
+  "current_task": "strategic_synthesis_or_pause_N_approval",
+  "next_action": "AM3.2 STOP_REFERENCE_SUFFICIENT; conservar FIR/ESN recientes como referencias locales. Recomendar síntesis estratégica documental de mecanismos validados, límites y nueva pregunta discriminante sobre representaciones compartidas o pausa N; requiere aprobación, no AM3.3/replay/tuning/confirmación.",
+  "scientific_next": "strategic_synthesis_or_pause_N_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -46,14 +46,15 @@
     "AM2.1 único job cálculo exit0, 16 mundos según fuente/log, oportunidad10/16 y conjunción5/16; STOP_NO_OPPORTUNITY agregado. Fallo propio git add fuera sparse-checkout impidió recuperar 37 archivos; agregado y metadata recuperados del log, no auditoría íntegra. Excepción CI cerrada, no rerun.",
     "AM2.1 recuperación exacta exit0 y archivo completo de segunda ejecución (38 blobs; 37 SHA256), agregado previo reproducido dentro de redondeo, 10/16 oportunidad y5/16 conjunción. STOP_NO_OPPORTUNITY. Incidencia primera ejecución preservada; no más CI ni ajuste. Revisión arquitectónica alternativa pendiente aprobación.",
     "AM3: revisión estratégica cerrada; AM-C candidato de consolidación paramétrica conjunta con memoria episódica acotada. No demostrada oportunidad ni validación, diseño AM3.1 requiere aprobación. N STOP, AM1/AM2.1 cerrados.",
-    "AM3.1 cerrada documentalmente. AM3.2 referencia no ejecutada: falta aprobación de contrato/600s; rango 91000..91015 candidato, inventario completo por verificar. Factibilidad y ventaja de AM-C no demostradas."
+    "AM3.1 cerrada documentalmente. AM3.2 referencia no ejecutada: falta aprobación de contrato/600s; rango 91000..91015 candidato, inventario completo por verificar. Factibilidad y ventaja de AM-C no demostradas.",
+    "AM3.2 16/16 archivados, 160 partes y 4419 arrays verificados, dos referencias 15/16 conjunta, STOP_REFERENCE_SUFFICIENT. No evidencia de ventaja AM-C; replay neuronal no ensayado. Decisión estratégica pendiente. Outer previo incompleto, contabilidad estimada."
   ],
-  "future_execution_dependency": "AM3.1 orientación/replay documental aprobada y completada; AM3.2 contrato y presupuesto pendientes. N STOP fuera de cribado, no CI, no excepciones neuronales, no reservas, no reutilizar saldos previos.",
+  "future_execution_dependency": "AM3.2 cerrado, presupuesto cerrado; N STOP, sin campaña, CI, replay o confirmación autorizados. H parcial, G05/R-ACT-I3c/G09 abiertas.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "adaa3a716f7cf35dbe32e629f2ad4ace2efe4e79",
+  "last_confirmed_non_state_write": "dcbef87a58d5556b20bd9b645998625b6a8e3db6",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -367,7 +368,12 @@
     "evidence/AM3_architecture_review_20261206.md",
     "evidence/AM3_bibliographic_check_20261206.md",
     "protocols/AM3.1.md",
-    "protocols/AM3.2.md"
+    "protocols/AM3.2.md",
+    "evidence/AM3_2_summary.json",
+    "evidence/AM3_2_reconstructed_manifest.json",
+    "evidence/AM3_2_closure_20261206.md",
+    "evidence/AM3_2_pre_execution_20261206.md",
+    "evidence/AM3_2_fixture_gate.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1716,7 +1722,7 @@
               "result_blob": "ea368827f305f56e4cc8aca575c7d27b3338133f",
               "next": {
                 "id": "AM3.2",
-                "status": "pending_reference_screen_contract_budget_approval",
+                "status": "closed_STOP_REFERENCE_SUFFICIENT",
                 "contract_path": "protocols/AM3.2.md",
                 "contract_commit": "adaa3a716f7cf35dbe32e629f2ad4ace2efe4e79",
                 "contract_blob": "6c98223706a2d9c5403f893c5101e509e7c87039",
@@ -1726,13 +1732,42 @@
                   91000,
                   91015
                 ],
-                "full_seed_inventory_verified": false,
-                "contract_approved": false,
-                "budget_approved": false,
+                "full_seed_inventory_verified": true,
+                "contract_approved": true,
+                "budget_approved": true,
                 "experiments_authorized": false,
                 "neural_training_authorized": false,
                 "ci_authorized": false,
-                "causal_exception_approved": false
+                "causal_exception_approved": false,
+                "seed_inventory_scope": "declared canonical ranges and preserved historic contracts; historic archive partial",
+                "worlds_completed": 16,
+                "worlds_archived": 16,
+                "parts_verified": 160,
+                "arrays_verified": 4419,
+                "archived_bytes": 89169542,
+                "opportunity_worlds": 15,
+                "passing": [
+                  "FIR-RIDGE-RECENT",
+                  "ESN-RLS-RECENT"
+                ],
+                "passing_joint_worlds": 15,
+                "decision": "STOP_REFERENCE_SUFFICIENT",
+                "internal_seconds": 162.508855626,
+                "estimated_guard_seconds": 246.65,
+                "outer_wall_exact": false,
+                "budget_closed": true,
+                "source_commit": "c50ddc21a152132becbfdbcd5d2544d8a6539fea",
+                "source_blob": "094f2cfe0d7caedf139f12fa926a8b2ed6ef9b56",
+                "result_path": "evidence/AM3_2_closure_20261206.md",
+                "result_commit": "dcbef87a58d5556b20bd9b645998625b6a8e3db6",
+                "result_blob": "e4a08f8f826d91e00036c4e3041f2900a154cfcc",
+                "summary_path": "evidence/AM3_2_summary.json",
+                "summary_blob": "91f1222bb9dfa69a65ce25c463c38f87a50f649c",
+                "next": {
+                  "id": "AM4",
+                  "status": "pending_strategic_synthesis_approval",
+                  "experiments_authorized": false
+                }
               }
             },
             "bibliographic_check": {
