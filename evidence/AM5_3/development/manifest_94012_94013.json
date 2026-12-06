@@ -1,0 +1,146 @@
+{
+  "files": [
+    {
+      "file": "world_94012.npz",
+      "bytes": 4527180,
+      "sha256": "e6bc4ef0665aa2bfc0ce4bfd5eb74442e0606f7e9395a8b2c49c117dc41ea2d6",
+      "parts": [
+        {
+          "name": "world_94012_00.b64.txt",
+          "path": "world_94012/part_00.bin",
+          "bytes": 599040,
+          "sha256": "50281cdfc78d74d756b98bee14491153c72877b580e6054138edadc750c3576d",
+          "git": "8ff89c4a0f3622f964b4866248d390a63be3b7ad",
+          "lines": 195
+        },
+        {
+          "name": "world_94012_01.b64.txt",
+          "path": "world_94012/part_01.bin",
+          "bytes": 599040,
+          "sha256": "492be39c4b84c7953f37653c9a855350502c88e8d8a695db5afa263935577019",
+          "git": "8461c1666f4c5ce3fdafd4eb270b2fdc992b8626",
+          "lines": 195
+        },
+        {
+          "name": "world_94012_02.b64.txt",
+          "path": "world_94012/part_02.bin",
+          "bytes": 599040,
+          "sha256": "ae6758511066ef92cde8140a24948a2bc56b8d72a7b382a77c3c42d487ea00d3",
+          "git": "6fcb4058c3fc584d7c178ea1e6180023bbc8e406",
+          "lines": 195
+        },
+        {
+          "name": "world_94012_03.b64.txt",
+          "path": "world_94012/part_03.bin",
+          "bytes": 599040,
+          "sha256": "214520548191758b920d2cd5de3d9eadefe935a55910177be4f185238f593be6",
+          "git": "8d5c72c8df9d4246cf2c9d85754350e5b5dc1aa4",
+          "lines": 195
+        },
+        {
+          "name": "world_94012_04.b64.txt",
+          "path": "world_94012/part_04.bin",
+          "bytes": 599040,
+          "sha256": "038de6383a01f4177e3fcc2f3395aeed1383456a7a34e0c9f90307fb33c7c6dd",
+          "git": "1b5d22882ea9d782955f44c32787fb0b5bbcc344",
+          "lines": 195
+        },
+        {
+          "name": "world_94012_05.b64.txt",
+          "path": "world_94012/part_05.bin",
+          "bytes": 599040,
+          "sha256": "1ef0f5b7462465580f4a627375a17ac48aac52513ba544cfa8813ba4fe62123a",
+          "git": "ee00fa3e562f3d5ee5e9c25c169dbab1b32ee0d7",
+          "lines": 195
+        },
+        {
+          "name": "world_94012_06.b64.txt",
+          "path": "world_94012/part_06.bin",
+          "bytes": 599040,
+          "sha256": "83511cf92a4d0fe332652fb4d7f7e0146e55f192ee6f7310aeda49676923a982",
+          "git": "5b47356efbde1cec4d4aa030137bc3225b560229",
+          "lines": 195
+        },
+        {
+          "name": "world_94012_07.b64.txt",
+          "path": "world_94012/part_07.bin",
+          "bytes": 333900,
+          "sha256": "fb2a11c489b16d5887840299289a982909f953921ff0b01ea9d1fc6db01d61c7",
+          "git": "72e42ff66a68d8f716bdea157d342623fba41c49",
+          "lines": 109
+        }
+      ]
+    },
+    {
+      "file": "world_94013.npz",
+      "bytes": 4554602,
+      "sha256": "5538855dbe65c7e29e45bbfb8ef60038b22d4517787f4e1da96a7d9f865b62ae",
+      "parts": [
+        {
+          "name": "world_94013_00.b64.txt",
+          "path": "world_94013/part_00.bin",
+          "bytes": 599040,
+          "sha256": "657036fb48d38d1a22352d7aefe86ceb16a5839a40c1df4ebedcb2e83f6b2c3f",
+          "git": "2e86ccf7ff0598f23360eb115fc7f8eea18e4c48",
+          "lines": 195
+        },
+        {
+          "name": "world_94013_01.b64.txt",
+          "path": "world_94013/part_01.bin",
+          "bytes": 599040,
+          "sha256": "e3d7384026792a3b72329b73ed44599e2d6e5ac23c48404842399aeddb252c0a",
+          "git": "e498ae55f764d842613d3ff0386957028efa1af8",
+          "lines": 195
+        },
+        {
+          "name": "world_94013_02.b64.txt",
+          "path": "world_94013/part_02.bin",
+          "bytes": 599040,
+          "sha256": "003edfde7d0e3af852925d6e42fc05aea1868977fa9222a7946a3b6a1d56bb37",
+          "git": "87e2baf103b7d0e6d2cb1c9252b9f7011dea5b0d",
+          "lines": 195
+        },
+        {
+          "name": "world_94013_03.b64.txt",
+          "path": "world_94013/part_03.bin",
+          "bytes": 599040,
+          "sha256": "d610c34cef0c03dffe555e6d6c91f136c539ade5c05279d740f532e7aabc517a",
+          "git": "3a286638c12850da0ca8ba1a8a2e60f24a9ee8e5",
+          "lines": 195
+        },
+        {
+          "name": "world_94013_04.b64.txt",
+          "path": "world_94013/part_04.bin",
+          "bytes": 599040,
+          "sha256": "f8f7feff4015c391f9e414c41e561caa625f514ac62c358b75c9ff106b1ffce5",
+          "git": "066a93f0572818f878cb65ffe6cb2ba879cee00d",
+          "lines": 195
+        },
+        {
+          "name": "world_94013_05.b64.txt",
+          "path": "world_94013/part_05.bin",
+          "bytes": 599040,
+          "sha256": "f2d47e3c2564726a614e5a2526f71f4caa7be8ced80b5e67842561120c0e0542",
+          "git": "10270a76e69abba42cc0ac7b9b8bcb4f1fa7927c",
+          "lines": 195
+        },
+        {
+          "name": "world_94013_06.b64.txt",
+          "path": "world_94013/part_06.bin",
+          "bytes": 599040,
+          "sha256": "a5494309c9cb5ea2c0923e832fc2b854006e88654841dfaad58aa222d0dd82c8",
+          "git": "54f88a3a35d3e2f32d86584236ec5a30c7885d41",
+          "lines": 195
+        },
+        {
+          "name": "world_94013_07.b64.txt",
+          "path": "world_94013/part_07.bin",
+          "bytes": 361322,
+          "sha256": "04e99b8fa2ffe91c3c577dc2f52bc8407b94632c7ab2bbdb9ab62ea7d2b228be",
+          "git": "13724abf1172d6cd0eb12b509cd497985a06351e",
+          "lines": 118
+        }
+      ]
+    }
+  ]
+}
