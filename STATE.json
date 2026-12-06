@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_AM5_3_closed_AM5_4_pending_approval",
-  "stage": "AM5_3_verified_closed",
-  "current_task": "AM5_4_documentary_orientation_or_pause_approval",
-  "next_action": "AM5.3 cerrado. Aprobar AM5.4 investigación documental de incertidumbre del prior compartido y conflicto local, o pausa. No tuning ni experimento.",
-  "scientific_next": "AM5_4_documentary_orientation_or_pause_approval",
+  "status": "N_STOP_AM5_4_documentary_closed_AM5_4a_pending_approval",
+  "stage": "AM5_4_verified_documentary_closed",
+  "current_task": "AM5_4a_diagnostic_design_contract_budget_or_pause_approval",
+  "next_action": "AM5.4 cerrado documentalmente. Aprobar AM5.4a diagnóstico retrospectivo factorial estimación × piso (contrato definitivo y 90s), o cerrar línea. No nuevas semillas, no tuning AM5.3, no CI ni red.",
+  "scientific_next": "AM5_4a_diagnostic_design_contract_budget_or_pause_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -53,14 +53,15 @@
     "AM5.1 cerrado: oportunidad14/16; hito0/16 LF/LL/LOCK por transferencia negativa NULL. AM5.2 documental propuesta pendiente aprobación. Dos fallos de arranque previos a datos corregidos, sin rerun científico. Auditoría propia, cobertura histórica y CI global parciales.",
     "AM5.2: selección por evidencia poblacional y mezcla local con cota logloss condicional, no garantía MSE/seguridad ni identificación de target antes de feedback. AM5.3 diseño/contrato/presupuesto pendientes, auditoría propia y cobertura CI global parcial.",
     "AM5.3 contrato candidato completo; oportunidad local y factibilidad no demostradas, parámetros y presupuesto prospectivos; falta aprobación explícita de contrato/600s e inventario/lock/preflight/fixture. Auditoría propia, CI global parcial.",
-    "AM5.3: original/local oportunidad15/16; GLOBAL y COMBINED réplica PASS, ninguna conjunción; oracle local16/16 con información privilegiada. AM5.4 propuesta documental pendiente aprobación. STATE rezagado reconciliado sin rerun, auditoría propia."
+    "AM5.3: original/local oportunidad15/16; GLOBAL y COMBINED réplica PASS, ninguna conjunción; oracle local16/16 con información privilegiada. AM5.4 propuesta documental pendiente aprobación. STATE rezagado reconciliado sin rerun, auditoría propia.",
+    "AM5.4: comparación LOCAL/oráculo confunde calidad de C y piso isotrópico; análisis KL condicionado no prueba riesgo realizado. AM5.4a candidato retrospectivo, acceso íntegro y factibilidad pendientes, requiere aprobación de contrato/90s. Auditoría propia."
   ],
-  "future_execution_dependency": "N STOP; AM5.4 requiere aprobación documental. No red, CI, confirmación ni reservas; H parcial, G05/R-ACT-I3c/G09 abiertas.",
+  "future_execution_dependency": "N STOP; AM5.4a requiere aprobación explícita de contrato y presupuesto, recuperación íntegra y lock antes de cálculo. H parcial, G05/R-ACT-I3c/G09 abiertas.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "ef9386dc00c336bf4672aedd538062c6b9e46c50",
+  "last_confirmed_non_state_write": "0cb36984ac2156961d6a0bdb97f149770ff4382d",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -390,7 +391,8 @@
     "evidence/AM5_1_closure_20261206.md",
     "evidence/AM5_2_documentary_result_20261206.md",
     "protocols/AM5.3.md",
-    "evidence/AM5_3_closure_20261206.md"
+    "evidence/AM5_3_closure_20261206.md",
+    "evidence/AM5_4_documentary_result_20261206.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1996,10 +1998,28 @@
                           "result_blob": "0507cdb8aa548bf985d6e36cae34982018275da5",
                           "next": {
                             "id": "AM5.4",
-                            "status": "pending_documentary_orientation_approval",
+                            "status": "closed_DOCUMENTARY_COMPLETE_DIAGNOSTIC_JUSTIFIED",
                             "candidate": "uncertainty_in_shared_prior_vs_local_conflict",
-                            "orientation_approved": false,
-                            "experiments_authorized": false
+                            "orientation_approved": true,
+                            "experiments_authorized": false,
+                            "documentary_complete": true,
+                            "result_path": "evidence/AM5_4_documentary_result_20261206.md",
+                            "result_commit": "7538ec0d3155542c16b6f6a52e14113171f1296b",
+                            "result_blob": "ead9eb65e8a645744a52825a5fd05b3523335b9b",
+                            "next": {
+                              "id": "AM5.4a",
+                              "status": "pending_design_contract_budget_approval",
+                              "candidate": "retrospective_covariance_estimation_x_isotropic_floor_factorial",
+                              "orientation_approved": false,
+                              "contract_approved": false,
+                              "budget_approved": false,
+                              "experiments_authorized": false,
+                              "proposed_budget_seconds": 90,
+                              "archived_worlds": 16,
+                              "new_worlds_authorized": false,
+                              "ci_authorized": false,
+                              "neural_training_authorized": false
+                            }
                           }
                         }
                       }
