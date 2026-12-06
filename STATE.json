@@ -52,7 +52,7 @@
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "fadc7ba148041d20a8c7815d81942dabf675f08d",
+  "last_confirmed_non_state_write": "358f970d77f033d6e8c62d9c6fe8a782c016e900",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -363,7 +363,8 @@
     "evidence/AM2_1_recovery_closure_20261206.md",
     "evidence/AM2_1_CI_recovery_20261206/summary.json",
     "evidence/AM2_1_CI_recovery_20261206/output_manifest.json",
-    "evidence/AM3_architecture_review_20261206.md"
+    "evidence/AM3_architecture_review_20261206.md",
+    "evidence/AM3_bibliographic_check_20261206.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1705,6 +1706,12 @@
               "contract_approved": false,
               "budget_approved": false,
               "causal_exception_approved": false
+            },
+            "bibliographic_check": {
+              "path": "evidence/AM3_bibliographic_check_20261206.md",
+              "commit": "358f970d77f033d6e8c62d9c6fe8a782c016e900",
+              "blob": "40d41bf24dddcb49194db9d57b6656dd8968e92b",
+              "status": "checked_erratum_recorded"
             }
           }
         }
