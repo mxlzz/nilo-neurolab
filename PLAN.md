@@ -270,3 +270,7 @@ Usuario aprueba diseño y excepción causal específica. [Contrato](protocols/AM
 
 ## AM1 — cierre H1_FAIL (06/12/2026)
 Contrato y presupuesto aprobados. [Informe](evidence/AM1_result.md) bbe51eb0, [resumen](evidence/AM1_summary.json) ba5124f6. 16 mundos, oportunidad16/16, H1 0/16; retención relativa conjunta14/16, adquisición conjunta5/16, ambas4/16. Plasticidad B perjudica V temprano frente a fork y aumenta error U; recalibración con nueva evidencia mejora acceso, diagnóstico no prueba conservación. Costo78.677393149s, no reservas ni tuning. Excepción cerrada, AM-H no validada. Propuesta AM2 documental de compatibilidad de representación/lector pendiente de aprobación, o detener N. G05/R-ACT-I3c/G09 abiertas.
+
+
+## AM2 — cierre documental (06/12/2026)
+Orientación aprobada. [Informe](evidence/AM2_documentary_result_20261206.md): transporte exacto solo bajo cambio de coordenadas y regularizador coherentes; acceso lineal no equivale a memoria retenida. AM1 no justifica transporte/protección en vivo. Propuesta AM2.1 diagnóstico retrospectivo sin etiquetas de ajuste usando activaciones pareadas archivadas, sin GRU ni nuevas semillas; pendiente aprobación de orientación/contrato/presupuesto. Alternativa detener N. No ejecución; H parcial, G05/R-ACT-I3c/G09 abiertas.

@@ -202,3 +202,7 @@ Excepción de realización causal y diseño aprobados, no ejecución. HEAD acbf3
 
 ## 06/12/2026 — AM1 ejecución y cierre
 Usuario aprueba contrato y600s; HEAD8d73b101, CI push/PR asociados vacíos, PR abiertas0. Lock e54ba149/87544ed2, fuente congelada cd9e8511, preejecución eca42cb7, preflight10/10 y fixture completos b064ce2c; guardia131641e2 proyección167.778s PASS, wrapper57dbe56c. Lotes4 commits830f2a1a/3868e558/44d1ffc2/b7230db5, 16 mundos, 48 partes y16 metas exactas releídas. Agregador congelado 6368 hashes, resumen ba5124f6, descriptivos50be7b88, informe bbe51eb0. Oportunidad16/16, H1 0/16, retención relativa14/16, adquisición ambas5/16, adquisición+retención4/16. 78.677393149s cálculo contabilizado, no pago/CI, confirmación cerrada. H1_FAIL, excepción cerrada. AM2 documental propuesto, requiere aprobación.
+
+
+## 06/12/2026 — AM2 cierre documental
+Usuario aprueba orientación. HEAD9ea9de2f, runs queued/in_progress0 y PR abiertas0. [Informe](evidence/AM2_documentary_result_20261206.md): compatibilidad algebraica RLS y límite de identificación, antecedentes SDC/LDC/Procrustes/RDAC/SPLiT; inspección fuente AM1 confirma pares diagnósticos archivados, no relectura de NPZ. STOP implementación; AM2.1 propuesta retrospectiva opcional pendiente aprobación, no nueva campaña. 0 experimentos/semillas/CI lanzado/pago. Autoverificación.
