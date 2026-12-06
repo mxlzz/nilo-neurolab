@@ -1,0 +1,9 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "numpy_installed_RECORD_sha256": "54d42d8b30f975a36b67c23ccc2856fb8829a81f62f70bdb92d8c5ff1e7710ec",
+  "source_sha256": "7befc2798ca302da642f901cbe60ea3db09c730fa240705a28df1a3de456687b",
+  "source_git_blob": "3e7f3cdf5bdbcb23849dd35c8bdd12d235a83ed6",
+  "thread_limit": 1,
+  "lock_scope": "metadata RECORD hash, not wheel or installed-file verification; local runtime fixture only"
+}

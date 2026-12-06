@@ -1,0 +1,1 @@
+{"cases":["identity","permutation_translation","affine","rank_deficiency_collision","intercept_clipping","hash","Brier","sham","split"],"numpy":"2.3.5","passed":true,"python":"3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]","seconds":0.03641395599998987,"source_sha256":"7befc2798ca302da642f901cbe60ea3db09c730fa240705a28df1a3de456687b"}
