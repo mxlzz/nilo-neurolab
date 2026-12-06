@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_AM2_1_contract_budget_pending",
-  "stage": "AM2_1_contract_documented",
-  "current_task": "AM2_1_contract_budget_approval",
-  "next_action": "Solicitar aprobación explícita de contrato protocols/AM2.1.md y 60s cálculo local. Después congelar código/lock, verificar acceso e integridad, fixtures y diagnóstico retrospectivo. No nueva campaña, semillas, tuning ni reservas.",
-  "scientific_next": "AM2_1_contract_budget_approval",
+  "status": "N_STOP_AM2_1_instrumental_transfer_blocked",
+  "stage": "AM2_1_preflight_fixture_pass_transfer_blocked",
+  "current_task": "AM2_1_binary_transfer_or_CI_exception_approval",
+  "next_action": "Recuperar corpus AM1 exacto en entorno local mediante ZIP del usuario, o solicitar aprobación explícita de un job GitHub Actions gratuito para AM2.1 (mismo contrato, saldo59.962909731s, verificar runner y permisos antes); no ajuste ni nuevo mundo. STOP_INSTRUMENTAL, no conclusión científica.",
+  "scientific_next": "AM2_1_binary_transfer_or_CI_exception_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -41,14 +41,15 @@
     "P-E.1 STOP_DOCUMENTARY_REFERENCE_SUFFICIENT_IN_EXPECTATION; sin oportunidad/margen de costo justificado ni excepción nueva. Decisión estratégica pendiente.",
     "AM1 oportunidad16/16, H1 0/16; adquisición conjunta5/16 y retención relativa conjunta14/16; plasticidad B sin ventaja requerida, recalibración diagnóstica no prueba conservación. Excepción cerrada, AM2 pendiente.",
     "AM2: transporte exacto condicionado a cambio de coordenadas conocido; AM1 no identifica conservación ni justifica protección; pares archivados permiten propuesta retrospectiva, acceso íntegro pendiente.",
-    "AM2.1 contrato propuesto; 64/64 metadatos coinciden, descarga/integridad real pendiente. Requiere aprobación de contrato y 60s."
+    "AM2.1 contrato propuesto; 64/64 metadatos coinciden, descarga/integridad real pendiente. Requiere aprobación de contrato y 60s.",
+    "AM2.1: conector recupera base64 pero contenedor no resuelve GitHub y no hay puente de archivos operativo. STOP_INSTRUMENTAL. Fixture PASS 0.037090269s, 0/16 analizados."
   ],
-  "future_execution_dependency": "AM2.1 orientación aprobada, contrato candidato completo, presupuesto/contrato pendientes; acceso binario no verificado. N STOP, AM1 excepción cerrada, A/B pausa, C cerrado.",
+  "future_execution_dependency": "AM2.1 contrato y60s aprobados, código y fixture PASS; no puente binario al runtime local. CI prohibido sin excepción. 0/16 mundos analizados. N STOP, AM1 excepción cerrada, A/B pausa, C cerrado.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "442986325dcecc420205eb42655e2bf1a0e1126b",
+  "last_confirmed_non_state_write": "9d65b97b2c628723770bd85b2fbe8277dea15bd2",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -342,7 +343,12 @@
     "evidence/AM1_descriptive.json",
     "evidence/AM1_result.md",
     "evidence/AM2_documentary_result_20261206.md",
-    "protocols/AM2.1.md"
+    "protocols/AM2.1.md",
+    "experiments/am2_1.py",
+    "evidence/AM2_1_fixture.json",
+    "evidence/AM2_1_fixture_ledger.json",
+    "evidence/AM2_1_environment_lock.json",
+    "evidence/AM2_1_instrumental_stop_20261206.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1597,10 +1603,10 @@
         "result_blob": "901db15a3f1127cdced0e053330023ed51ff586c",
         "next": {
           "id": "AM2.1",
-          "status": "contract_documented_pending_approval",
+          "status": "STOP_INSTRUMENTAL_binary_transfer",
           "experiments_authorized": false,
-          "contract_approved": false,
-          "budget_approved": false,
+          "contract_approved": true,
+          "budget_approved": true,
           "new_worlds_authorized": false,
           "raw_access_verified_current_session": false,
           "orientation_approved": true,
@@ -1610,7 +1616,20 @@
           "proposed_budget_seconds": 60,
           "metadata_files_verified": 64,
           "archived_worlds": 16,
-          "raw_bytes": 25730222
+          "raw_bytes": 25730222,
+          "authorized_budget_seconds": 60,
+          "spent_accounted_seconds": 0.037090269000032094,
+          "remaining_budget_seconds": 59.96290973099997,
+          "source_path": "experiments/am2_1.py",
+          "source_commit": "40c4593a2c056014a37db2ed96c5453b8b6ada8e",
+          "source_blob": "3e7f3cdf5bdbcb23849dd35c8bdd12d235a83ed6",
+          "fixture_pass": true,
+          "fixture_categories": 9,
+          "worlds_analyzed": 0,
+          "connector_binary_probe": true,
+          "ci_authorized": false,
+          "stop_path": "evidence/AM2_1_instrumental_stop_20261206.md",
+          "stop_commit": "9d65b97b2c628723770bd85b2fbe8277dea15bd2"
         }
       }
     }
