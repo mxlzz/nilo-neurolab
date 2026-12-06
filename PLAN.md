@@ -302,3 +302,7 @@ Usuario aprueba AM3.1 y considerar replay. [Diseño](protocols/AM3.1.md): descar
 
 ## AM3.2 — cierre STOP_REFERENCE_SUFFICIENT (06/12/2026)
 Contrato y600s aprobados. Fixture12 categorías PASS; 16 mundos91000..91015, 160 partes y 4419 arrays verificados; 89,169,542B conservados. Oportunidad15/16, FIR-RIDGE-RECENT y ESN-RLS-RECENT 15/16 conjunto y medias PASS. Costo interno total162.508855626s, contabilidad conservadora estimada246.65s (outer previos incompletos). [Cierre](evidence/AM3_2_closure_20261206.md). STOP_REFERENCE_SUFFICIENT; conservar referencias; no AM3.3, tuning/replay ni confirmación. N STOP; nueva decisión estratégica de síntesis/pregunta distinta pendiente aprobación; H parcial y G05/R-ACT-I3c/G09 abiertas.
+
+
+## AM4 — síntesis estratégica cerrada (06/12/2026)
+Usuario aprueba AM4. [Informe](evidence/AM4_strategic_synthesis_20261206.md) 03718e53: inventario por capacidad y límite, FIR/ESN recientes y RLS como referencias locales, AM-H/AM-C no validadas. AM5.0 propuesta documental: adquisición de subespacio predictivo común a partir de diversidad de funciones, transferencia con pocas etiquetas y modificación ante nueva dirección conservando funciones anteriores; comparar RLS ambiente, base fija, momentos/SVD incremental y ELLA, sin restringir referencias. Cribado de identificabilidad/oportunidad antes de contrato; STOP si referencia suficiente o sin oportunidad. Pendiente aprobación explícita de AM5.0 o pausa N. Sin ejecución, CI, presupuesto, reservas, integración ni cambio gates. H parcial, G05/R-ACT-I3c/G09 abiertas.
