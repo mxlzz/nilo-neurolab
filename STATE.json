@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_AM5_3_contract_candidate_pending_execution_approval",
-  "stage": "AM5_3_design_verified",
-  "current_task": "AM5_3_contract_and_budget_approval",
-  "next_action": "Aprobar contrato AM5.3 (14deef75) y 600s wall de cálculo local para cribado único de referencias. Después inventario de semillas, lock/fuente congelada y preflight/fixture antes de datos. No red ni CI ni confirmación.",
-  "scientific_next": "AM5_3_contract_and_budget_approval",
+  "status": "AM5_3_approved_development_in_progress",
+  "stage": "AM5_3_partial_archived_4_of_16",
+  "current_task": "AM5_3_finish_development",
+  "next_action": "AM5.3 contrato y 600s aprobados; preflight y fixture PASS; 4 mundos archivados, ejecutar únicamente faltantes 94004..94015 tras reconciliar árbol, Library y ledger; no repetir datos. Agregar y auditar al final.",
+  "scientific_next": "AM5_3_finish_development",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -54,12 +54,12 @@
     "AM5.2: selección por evidencia poblacional y mezcla local con cota logloss condicional, no garantía MSE/seguridad ni identificación de target antes de feedback. AM5.3 diseño/contrato/presupuesto pendientes, auditoría propia y cobertura CI global parcial.",
     "AM5.3 contrato candidato completo; oportunidad local y factibilidad no demostradas, parámetros y presupuesto prospectivos; falta aprobación explícita de contrato/600s e inventario/lock/preflight/fixture. Auditoría propia, CI global parcial."
   ],
-  "future_execution_dependency": "N STOP. AM5.3 diseño aprobado; ejecución requiere aprobación explícita del contrato y 600s, inventario/lock/fixture. Sin red, CI, pago ni reservas. H parcial; G05/R-ACT-I3c/G09 abiertas.",
+  "future_execution_dependency": "Solo AM5.3 referencias autorizadas, sin red, CI, pago, confirmación o reservas; completar guardias y verificar archivo.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "b74a7974c98fe315e731e8abfe3ced7a89ed86b6",
+  "last_confirmed_non_state_write": "ca4370ac732726a2b5efeacc96894cafaae5661f",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -1876,12 +1876,12 @@
                         "result_blob": "0fe92e8b8befdcfb8696347076c728629694c22d",
                         "next": {
                           "id": "AM5.3",
-                          "status": "contract_candidate_pending_execution_approval",
+                          "status": "approved_development_in_progress",
                           "candidate": "selective_transfer_reference_screen_population_and_local_conflict",
                           "orientation_approved": true,
-                          "contract_approved": false,
-                          "budget_approved": false,
-                          "experiments_authorized": false,
+                          "contract_approved": true,
+                          "budget_approved": true,
+                          "experiments_authorized": true,
                           "design_approved": true,
                           "documentary_complete": true,
                           "neural_training_authorized": false,
@@ -1902,16 +1902,42 @@
                             95031
                           ],
                           "candidate_fixture_seed": 95999,
-                          "full_seed_inventory_verified": false,
+                          "full_seed_inventory_verified": true,
                           "conditions": [
                             "EXPAND",
                             "STABLE",
                             "NULL",
                             "SHIFT"
                           ],
-                          "development_opened": false,
-                          "preflight_opened": false,
-                          "evaluation_opened": false
+                          "development_opened": true,
+                          "preflight_opened": true,
+                          "evaluation_opened": false,
+                          "authorized_budget_seconds": 600,
+                          "seed_inventory_scope": "declared canonical ranges and archived historical inventory; historical archive partial",
+                          "source_commit": "3ad1f12fded68cea3773a57cf42c9b6ae1afcec4",
+                          "source_blob": "5ee0c044bd521e4e7f4c8d2d5c18d8f2c31d2b0f",
+                          "source_sha256": "041df970daa4cb72b71f1dec7752d7bc4e741cdce19f1d550fe56b82bbd28055",
+                          "pre_execution_path": "evidence/AM5_3_pre_execution_20261206.md",
+                          "pre_execution_commit": "f4ebef69171ad7eeddc7e97183f551d3060beac7",
+                          "fixture_commit": "8fd6e70375ecfe3d8a1edcf6b12a933ee7d7545f",
+                          "preflight_pass": true,
+                          "fixture_pass": true,
+                          "worlds_completed": 4,
+                          "worlds_archived": 4,
+                          "archived_development_range": [
+                            94000,
+                            94003
+                          ],
+                          "spent_accounted_seconds": 65.73,
+                          "last_archive_commit": "ca4370ac732726a2b5efeacc96894cafaae5661f",
+                          "outer_ledger": [
+                            "preflight 1.08 111640 0",
+                            "fixture 12.86 146164 0",
+                            "world_94000 13.13 145184 0",
+                            "world_94001 13.30 145560 0",
+                            "world_94002 12.87 145448 0",
+                            "world_94003 12.43 145316 0"
+                          ]
                         }
                       }
                     }
