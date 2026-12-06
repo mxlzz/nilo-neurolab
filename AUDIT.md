@@ -292,3 +292,7 @@ Corte49509961; único run/job/attempt comprobado, fuente/contrato verificados en
 
 ## 06/12/2026 — AM3 (autoverificación)
 HEADa53ed78d, runs queued/in_progress0, PR abiertas0, no inventario exhaustivo. AM1 adquisición insuficiente, no inferir olvido como causa única; AM2.1 recuperado no memoria autónoma. Revisión por síntesis de evidencia, no raws nuevos; fuentes públicas resúmenes/páginas/README, no runtime/licencias verificados. AM-C elección provisional del investigador; replay acotado cambia condición de hipótesis respecto NTR01, requiere aprobación para diseño, no modificar resultados históricos. Identificabilidad, revisiones contradictorias, igualdad de información/costo y retención activa sin replay/forcing exigidas; no nueva familia definida ni oportunidad probada. N STOP; no seeds, CI/pago ni experimento. No auditor independiente.
+
+
+## 06/12/2026 — AM3 errata bibliográfica (autoverificación)
+Cotejo de referencias focalizado, no exhaustivo. Atribución CLS previa errónea; referencias correctas en evidence/AM3_bibliographic_check_20261206.md, informe original conservado. No afecta resultados ni decisión. Licencias/runtime sin verificar. Sin experimentos; AM3.1 pendiente aprobación explícita.

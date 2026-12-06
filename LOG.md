@@ -226,3 +226,7 @@ Usuario autoriza único job gratuito adicional. HEAD98dca37c, CI queued/in_progr
 
 ## 06/12/2026 — AM3 revisión arquitectónica
 Usuario aprueba cierre AM2.1 y revisión. HEADa53ed78d, queued/in_progress0, PR abiertas0. Cotejo AM0/AM1/AM2.1/NTR/PE y literatura RanDumb/RanPAC, LMC/TAME, CLS-ER/CLEAR/3RL/R2D2, fast weights y pérdida plasticidad. [Informe](evidence/AM3_architecture_review_20261206.md): AM-C candidato mínimo, no importar frameworks ni presuponer beneficio. Cribado de indistinguibilidad y replay contradictorio; próximo diseño AM3.1 pendiente aprobación. Sin ejecución/CI/semillas/pago, autoverificación.
+
+
+## 06/12/2026 — AM3 cotejo bibliográfico
+HEAD797d20b3, sin runs activos ni PR abiertas. [Cotejo](evidence/AM3_bibliographic_check_20261206.md): corregida atribución CLS (O'Reilly et al.2014/online2011; Kumaran/Hassabis/McClelland2016), fuentes primarias principales confirmadas. Sin cambio de candidato/criterios ni nueva ejecución; AM3.1 pendiente aprobación.
