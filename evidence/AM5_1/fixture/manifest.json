@@ -1,0 +1,60 @@
+{
+  "seed": 93999,
+  "bytes": 1934257,
+  "sha256": "61e55be908c170df87355ed0e722cfac1db03f47efe939b670732fb1ff00ceac",
+  "parts": [
+    {
+      "path": "part0.bin",
+      "git_blob": "10da51b83fba4fa6a6c0301b845a87edf3c41e70",
+      "bytes": 599040
+    },
+    {
+      "path": "part1.bin",
+      "git_blob": "5a1d3a698b5352b4173b28a7e7b36669f14d1c9e",
+      "bytes": 599040
+    },
+    {
+      "path": "part2.bin",
+      "git_blob": "62ea17b3e050c2e595e38598a37d169226879a8e",
+      "bytes": 599040
+    },
+    {
+      "path": "part3.bin",
+      "git_blob": "d1ab0ebecd31177cc90863ac3ee9e4b369f54096",
+      "bytes": 137137
+    }
+  ],
+  "source": "48331190bf276950b10bab03614d1ab2c662edf875df1039214ccf2b9b3a9ab0",
+  "status": "PASS",
+  "initial_failures": "two processes rejected thread count before seed generation; outer 0.89+0.63s; corrected by environment before startup, no code change",
+  "outer": {
+    "preflight": 0.92,
+    "fixture": 2.05,
+    "initial_failures": 1.52
+  },
+  "preflight": {
+    "status": "PASS",
+    "n": 32,
+    "x_mean_var": [
+      0.00013234583542268418,
+      0.9993243154725031
+    ],
+    "noise_mean_var": [
+      0.0004993909176440836,
+      0.06244384929736656
+    ],
+    "b_mean_norm2": [
+      1.0240964652848341,
+      1.012446344093465,
+      1.0099190371516054
+    ],
+    "seconds": 0.240706928
+  },
+  "fixture": {
+    "status": "PASS",
+    "categories": 12,
+    "seconds": 1.448220859,
+    "rss": 111226880
+  },
+  "projection_seconds": 75.41
+}
