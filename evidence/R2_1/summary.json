@@ -1,0 +1,65 @@
+{
+  "status": "VERIFIED_OFFLINE_NO_REPLAY",
+  "raw_sha256": "1556810c60c3455d9de6b28d41e0f8ff02cfffadf6748cc66b1c724b86c7fdd2",
+  "raw_bytes": 384197,
+  "counts": {
+    "Q90": {
+      "F": 16,
+      "probes_pass": 1280,
+      "probe_n": 1280,
+      "training_reward": 17740,
+      "lesion_root_fail_cases": 16,
+      "array_bytes": 192,
+      "snapshot_range": [
+        631,
+        635
+      ],
+      "decisions": 51712
+    },
+    "Q00": {
+      "F": 0,
+      "probes_pass": 640,
+      "probe_n": 1280,
+      "training_reward": 10541,
+      "lesion_root_fail_cases": 16,
+      "array_bytes": 192,
+      "snapshot_range": [
+        582,
+        585
+      ],
+      "decisions": 51712
+    },
+    "MC90": {
+      "F": 16,
+      "probes_pass": 1280,
+      "probe_n": 1280,
+      "training_reward": 17908,
+      "lesion_root_fail_cases": 16,
+      "array_bytes": 192,
+      "snapshot_range": [
+        629,
+        636
+      ],
+      "decisions": 51712
+    },
+    "MODEL90": {
+      "F": 16,
+      "probes_pass": 1280,
+      "probe_n": 1280,
+      "training_reward": 17896,
+      "lesion_root_fail_cases": 16,
+      "array_bytes": 204,
+      "snapshot_range": [
+        624,
+        632
+      ],
+      "decisions": 51712
+    }
+  },
+  "checkpoints": 192,
+  "aggregation_seconds": 0.012853643000198645,
+  "outer_run_seconds": 2.85,
+  "internal_run_seconds": 1.921787889999905,
+  "projection_seconds": 22.8098105590052,
+  "rss_bytes": 101076992
+}
