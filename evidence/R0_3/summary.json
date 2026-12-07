@@ -1,0 +1,60 @@
+{
+  "overall": {
+    "ticks": 1622016,
+    "tie": 246210,
+    "negative": 685821,
+    "positive": 689985,
+    "historical": 6238,
+    "historical_reward": 26,
+    "historical_no_reward": 6212,
+    "v2_q_mismatch": 0,
+    "max_error": 2.220446049250313e-16,
+    "max_abs_p_mismatch": 5.5487345378263735e-17,
+    "max_abs_q_mismatch": 5.5487345378263735e-17
+  },
+  "by_model": {
+    "FIR-SHARED-RECENT": {
+      "ticks": 811008,
+      "tie": 123105,
+      "negative": 342880,
+      "positive": 345023,
+      "historical": 6238,
+      "historical_reward": 26,
+      "historical_no_reward": 6212,
+      "v2_q_mismatch": 0,
+      "max_error": 2.220446049250313e-16,
+      "max_abs_p_mismatch": 5.5487345378263735e-17,
+      "max_abs_q_mismatch": 5.5487345378263735e-17
+    },
+    "CTX-RECENT": {
+      "ticks": 811008,
+      "tie": 123105,
+      "negative": 342941,
+      "positive": 344962,
+      "historical": 0,
+      "historical_reward": 0,
+      "historical_no_reward": 0,
+      "v2_q_mismatch": 0,
+      "max_error": 1.1102230246251565e-16,
+      "max_abs_p_mismatch": 0.0,
+      "max_abs_q_mismatch": 0.0
+    }
+  },
+  "checkpoints": 960,
+  "max_w_abs": 0.0,
+  "max_P_abs": 0.0,
+  "arrays": 18800,
+  "parts": 80,
+  "worlds": 16,
+  "raw_sha256": "1e36aaad33cb0552835c13827f50bd9ae470e6325a8c1fd8a80c04607bfaf23f",
+  "raw_blob": "984f00a830868330eb5c227d57f469937474ab60",
+  "raw_bytes": 301866,
+  "time": {
+    "preflight_inner": 1.3964272109999456,
+    "preflight_outer": 2.45,
+    "parts_inner": 0.7435906020000402,
+    "test_inner": 26.218244867000067,
+    "test_outer": 27.12,
+    "aggregation_inner": 0.005093403000046237
+  }
+}
