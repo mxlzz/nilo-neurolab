@@ -5,7 +5,7 @@
   "status": "N_STOP_AM7_0_closed_pause_recommended",
   "stage": "AM7_0_verified_documentary_closed",
   "current_task": "strategic_pause_no_authorized_next_unit",
-  "next_action": "AM7.0 cerrado. Mantener N STOP y pausa operativa recomendada; no nueva unidad pendiente. Reabrir únicamente por nueva pregunta discriminante/evidencia y aprobación explícita. Conservar inventario AM6 y referencias; objetivo global no cumplido.",
+  "next_action": "AM7.0 cerrado; N STOP. Auditoría integral registrada, dictamen REVISAR. Propuesta pendiente de decisión: P0 correcciones operativas, P1 diseño documental de un hito conjunto de aprendizaje mínimo, o mantener pausa. Sin nuevos experimentos ni cambios de alcance/permisos autorizados.",
   "scientific_next": "strategic_pause_no_authorized_next_unit",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
@@ -64,7 +64,7 @@
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "fa3ba8db6eb03170023b4f25512183ba35f0a0e5",
+  "last_confirmed_non_state_write": "8394329955b7bfbc586bee105d4ca2ccf31e04aa",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -398,7 +398,8 @@
     "evidence/AM5_4_documentary_result_20261206.md",
     "evidence/AM5_4a_closure_20261206.md",
     "evidence/AM6_strategic_synthesis_20261206.md",
-    "evidence/AM7_0_documentary_result_20261206.md"
+    "evidence/AM7_0_documentary_result_20261206.md",
+    "evidence/PROJECT_INTEGRAL_AUDIT_20261206.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2113,5 +2114,20 @@
         }
       }
     }
+  },
+  "project_integral_audit": {
+    "date": "2026-12-06",
+    "audited_commit": "9e80e58a314191ddcefe11702f33faa93c385570",
+    "report_path": "evidence/PROJECT_INTEGRAL_AUDIT_20261206.md",
+    "report_commit": "1f7288155d072e7762c491fd579ddaa809dee555",
+    "report_blob": "47f72626c25f0d395303051898d8051ae51576dd",
+    "decision": "REVISAR",
+    "independent": false,
+    "findings": 10,
+    "experiments_authorized": false,
+    "operational_remediation_proposed": true,
+    "scientific_design_proposed": "P1_joint_minimal_learning_milestone_documentary_design",
+    "scientific_design_approved": false,
+    "permission_changes_authorized": false
   }
 }
