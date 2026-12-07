@@ -1,4 +1,4 @@
-"""R0.1 candidate: P1.1 FIR/CTX recurrence-free readout, causal streaming API."""
+"""R0.3 candidate: P1.1 FIR/CTX recurrence-free readout, causal streaming API."""
 import hashlib
 import json
 import math
@@ -8,6 +8,8 @@ import numpy as np
 MODELS = ('FIR-SHARED-RECENT', 'CTX-RECENT')
 LIMIT = 2**63-1
 LAMBDA = .995
+DELTA = 1e-10
+POLICY = "numerical_tie_plus_v2"
 
 
 def _require(ok, message):
@@ -25,6 +27,11 @@ def _json(v):
 
 def _sha(b):
     return hashlib.sha256(b).hexdigest()
+
+
+def action_for_score(p):
+    """Finite clipped score; explicit numerical tie selects +1."""
+    return -1 if p < -DELTA else 1
 
 
 class Reference:
@@ -75,7 +82,7 @@ class Reference:
         raw = float(self._w[j]@self._phi)
         _require(math.isfinite(raw), 'nonfinite prediction')
         p = max(-1., min(1., raw))
-        self._a = 1 if p>=0. else -1
+        self._a = action_for_score(p)
         self._phase = 'DECIDED'
         return self._t, p, self._a
 
@@ -102,8 +109,8 @@ class Reference:
         self._phase, self._phi, self._c, self._a = 'READY', None, 0, 0
 
     def _payload(self):
-        return dict(schema='neurocore.reference',version=1,model=self._model,dtype='float64/int64',
-                    config={'lambda':LAMBDA,'initial_precision':10.},t=self._t,prev_s=self._prev,
+        return dict(schema='neurocore.reference',version=2,model=self._model,dtype='float64/int64',
+                    config={'lambda':LAMBDA,'initial_precision':10.,'delta':DELTA,'policy':POLICY},t=self._t,prev_s=self._prev,
                     phase=self._phase,w=self._w.tolist(),P=self._P.tolist(),n=self._n.tolist())
 
     def snapshot(self):
@@ -142,4 +149,4 @@ class Reference:
 
     def logical_bytes(self):
         """Explicit numeric arrays + logical scalar layout, not Python RAM."""
-        return self._w.nbytes+self._P.nbytes+self._n.nbytes+19+(self._phi.nbytes+2 if self._phi is not None else 0)
+        return self._w.nbytes+self._P.nbytes+self._n.nbytes+27+(self._phi.nbytes+2 if self._phi is not None else 0)
