@@ -295,3 +295,6 @@ Solicitud del usuario. HEAD d613e259, programa Nilo fijado 4f69bcb3; PR0, sin ru
 
 ## 07/12/2026 — replanteo aprobado y R0 documental
 Usuario aprueba trayectoria R y R0 exclusivamente documental. HEAD 7013db86, PR0, CI asociada HEAD vacía (global no comprobada). [Contrato](protocols/R0.md) 819a7cc7: referencia FIR/CTX y especificación autocontenida, estado lógico estimado, snapshots versionados, pruebas de no fuga/orden/retención sin feedback y paridad técnica sobre evidencia existente. R0.1 propuesta 300s, no aprobada, acceso NPZ/entorno pendientes. Sin código, pruebas, nuevos mundos/semillas, instalaciones, CI/pago ni integración. Autoverificación.
+
+## 07/12/2026 — R0.1 autorización, ejecución y cierre técnico
+Usuario aprobó R0.1 y300s; fuente/16 archivos NPZ+summary exactos, entorno original. Código candidato y harness congelados antes de tests. T01/T02 PASS ambos, T03 STOP_ACTION_PARITY en sexto tick FIR/COMPAT (sin feedback), diferencia de signo ante cero numérico; 1175 arrays y5 partes primer mundo verificados, 0 mundos completos. [Cierre](evidence/R0_1_closure_20261207.md) 17d8b894; resultado original 1216dcee. Subtotal interno medido1.235937019s (no total wall exacto), sin nuevos mundos, CI, gasto ni integración. No adopción del candidato. R0.2 documental propuesta, aprobación pendiente.
