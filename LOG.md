@@ -298,3 +298,6 @@ Usuario aprueba trayectoria R y R0 exclusivamente documental. HEAD 7013db86, PR0
 
 ## 07/12/2026 — R0.1 autorización, ejecución y cierre técnico
 Usuario aprobó R0.1 y300s; fuente/16 archivos NPZ+summary exactos, entorno original. Código candidato y harness congelados antes de tests. T01/T02 PASS ambos, T03 STOP_ACTION_PARITY en sexto tick FIR/COMPAT (sin feedback), diferencia de signo ante cero numérico; 1175 arrays y5 partes primer mundo verificados, 0 mundos completos. [Cierre](evidence/R0_1_closure_20261207.md) 17d8b894; resultado original 1216dcee. Subtotal interno medido1.235937019s (no total wall exacto), sin nuevos mundos, CI, gasto ni integración. No adopción del candidato. R0.2 documental propuesta, aprobación pendiente.
+
+## 07/12/2026 — R0.2 documental
+Usuario aprueba revisión de decisión numérica. HEAD 2da0d69e, PR0, CI asociada al HEAD vacía, global no comprobada. Fuente P1.1 y R0.1 confirma rutas de score escalar/vectorizado y signo discontinuo; [diseño](protocols/R0.2.md) c3c74c77. Margen fijo 1e-10 y nueva política explícita; derivación de límite de divergencias históricas, conservar score/RLS y STOP. R0.3 propuesta 300s, no autorizada. Sin código, pruebas, semillas, cálculo experimental, CI ni integración. Autoverificación.
