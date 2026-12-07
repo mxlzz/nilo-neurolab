@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "P1_0_documentary_closed_P1_1_contract_approval_pending",
-  "stage": "P1_0_verified_documentary_closed",
-  "current_task": "P1.1_pending_contract_budget_approval",
-  "next_action": "Solicitar aprobación del contrato candidato protocols/P1.0.md y 600s de cálculo local; antes de fuente/datos, revisar diseño, asignar y verificar semillas exclusivas, lock/fixtures/guardia. No iniciar P1.1 sin autorización explícita.",
-  "scientific_next": "P1.1_pending_contract_budget_approval",
+  "status": "P1_1_development_authorized_fixture_pass",
+  "stage": "P1_1_fixture_verified",
+  "current_task": "P1.1_development_and_archive",
+  "next_action": "Ejecutar exclusivamente mundos 2026120601000..2026120601015 no archivados/no ejecutados previamente, fuente congelada, 600s wall acumulados incl fixture6s; verificar evidencia y ledger por lote. Reconciliar antes de repetir cualquier corrida. Sin confirmación ni CI.",
+  "scientific_next": "P1.1_development_and_archive",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_P1_0_documentary_closed_P1_1_pending",
+    "N": "historical_campaigns_STOP_P1_1_development_authorized",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,16 +31,16 @@
     "26000..26019"
   ],
   "blockers": [
-    "P1.1 pendiente aprobación explícita del contrato candidato y 600s; revisión previa, exclusividad de semillas y factibilidad aún no comprobadas.",
-    "G05/R-ACT-I3c/G09 y fidelidad H siguen abiertas; H parcial; campañas históricas STOP; reservas intactas.",
-    "Auditoría no independiente, cobertura histórica parcial; P0 amplio y cambios de permisos/licencia/archivado no autorizados."
+    "P1.1 aún sin resultados de desarrollo; guardia fixture PASS, archivo y costo por verificar.",
+    "G05/R-ACT-I3c/G09 abiertas, H parcial, STOP históricos y reservas intactas.",
+    "Auditoría no independiente, cobertura histórica parcial; P0 amplio no autorizado."
   ],
-  "future_execution_dependency": "P1.1 requiere aprobación explícita del contrato y presupuesto; revisión previa, semillas exclusivas, lock/fixture/guardia antes de datos. Sin reapertura de STOP, confirmación, CI/pago ni integración.",
+  "future_execution_dependency": "P1.1 desarrollo autorizado 600s; confirmación y siguientes campañas requieren autorización.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "81e695e51ea29f1d823fb4622efe5289d5bd14a3",
+  "last_confirmed_non_state_write": "2754f3317bc7ea1e424ec77e795b5fa1553db378",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -376,7 +376,11 @@
     "evidence/AM6_strategic_synthesis_20261206.md",
     "evidence/AM7_0_documentary_result_20261206.md",
     "evidence/PROJECT_INTEGRAL_AUDIT_20261206.md",
-    "protocols/P1.0.md"
+    "protocols/P1.0.md",
+    "evidence/P1_1_pre_execution.md",
+    "evidence/P1_1/fixture.json",
+    "evidence/P1_1/fixture_gate.md",
+    "experiments/p1_1.py"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1476,12 +1480,24 @@
         "title": "Núcleo mínimo conjunto de aprendizaje",
         "status": "closed_documentary_complete",
         "depends_on": [],
-        "next": "Solicitar aprobación del contrato candidato protocols/P1.0.md y 600s de cálculo local; antes de fuente/datos, revisar diseño, asignar y verificar semillas exclusivas, lock/fixtures/guardia. No iniciar P1.1 sin autorización explícita.",
+        "next": "P1.1 autorizado",
         "experiments_authorized": false,
         "orientation_approved": true,
         "documentary_complete": true,
         "result_path": "protocols/P1.0.md",
         "result_commit": "81e695e51ea29f1d823fb4622efe5289d5bd14a3"
+      },
+      {
+        "id": "P1.1",
+        "title": "Hito conjunto núcleo mínimo",
+        "status": "authorized_fixture_pass",
+        "depends_on": [
+          "P1.0"
+        ],
+        "experiments_authorized": true,
+        "contract_approved": true,
+        "budget_authorized_seconds": 600,
+        "next": "Ejecutar exclusivamente mundos 2026120601000..2026120601015 no archivados/no ejecutados previamente, fuente congelada, 600s wall acumulados incl fixture6s; verificar evidencia y ledger por lote. Reconciliar antes de repetir cualquier corrida. Sin confirmación ni CI."
       }
     ],
     "dependent_synthesis": {
@@ -2177,21 +2193,35 @@
       "documentary_result_blob": "b17e85987fb589b3eb6dc24686e074254f34ad21",
       "next": {
         "id": "P1.1",
-        "status": "pending_contract_budget_approval",
+        "status": "authorized_fixture_pass",
         "candidate": "ESN_SHARED_RECENT_single_readout_active_joint_learning",
         "contract_path": "protocols/P1.0.md",
         "contract_commit": "81e695e51ea29f1d823fb4622efe5289d5bd14a3",
         "contract_blob": "b17e85987fb589b3eb6dc24686e074254f34ad21",
         "proposed_wall_seconds": 600,
         "proposed_worlds": 16,
-        "seed_ranges_assigned": false,
-        "contract_approved": false,
-        "experiments_authorized": false,
-        "budget_authorized_seconds": 0,
+        "seed_ranges_assigned": true,
+        "contract_approved": true,
+        "experiments_authorized": true,
+        "budget_authorized_seconds": 600,
         "ci_authorized": false,
-        "neural_training_authorized": false,
+        "neural_training_authorized": "readout_RLS_only_fixed_recurrent",
         "reserves_authorized": false,
-        "integration_authorized": false
+        "integration_authorized": false,
+        "development_seeds": [
+          2026120601000,
+          2026120601015
+        ],
+        "fixture_seed": 2026120600999,
+        "source_commit": "010d197dda779b21cb3bd42a6be92e4c277188fb",
+        "source_blob": "1f18726e064f4b101c0fe233e77e6f23ea531a66",
+        "source_sha256": "ba6fda15a9d3eb1546270b4264848fffb024bc7f91bbaad55b4d10e316ce8fb7",
+        "fixture_commit": "2754f3317bc7ea1e424ec77e795b5fa1553db378",
+        "fixture_pass": true,
+        "fixture_seconds_outer": 6,
+        "spent_accounted_seconds": 6,
+        "worlds_executed": 0,
+        "development_opened": false
       }
     },
     "historical_stops_preserved": true,
