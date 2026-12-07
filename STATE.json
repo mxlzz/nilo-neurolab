@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "R0_3_PASS_reference_v2_adopted_R2_0_pending",
-  "stage": "R0_3_technical_closed",
-  "current_task": "R2.0_documentary_approval_pending",
-  "next_action": "Solicitar aprobación R2.0 exclusivamente documental sobre acciones causales y crédito temporal abstractos; revisar antecedentes P-A/NX01 y TD/Sarsa, definir oportunidad y contrato solo si justificado. R1 diferida condicional. Sin implementación, nuevas semillas, experimentos ni integración.",
-  "scientific_next": "R2.0_documentary_approval_pending",
+  "status": "R2_0_documentary_closed_R2_1_pending",
+  "stage": "R2_0_documentary_closed",
+  "current_task": "R2.1_contract_budget_approval_pending",
+  "next_action": "Solicitar aprobación R2.1 y300s de cálculo local: referencia Q90, controles Q00/MC90/MODEL90, 16 casos factoriales de transición causal con recompensa terminal; preregistro de semillas y freeze antes de datos. No superioridad neuronal ni G05. R0 intacto, R1 diferida, R3/R4 condicionales.",
+  "scientific_next": "R2.1_contract_budget_approval_pending",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_3_technical_reference_v2_adopted_R2_0_pending",
+    "N": "historical_campaigns_STOP_R0_v2_adopted_R2_0_documentary_closed_R2_1_pending",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,18 +31,18 @@
     "26000..26019"
   ],
   "blockers": [
-    "R2.0 requiere aprobación de orientación documental; cualquier nueva campaña requiere contrato y presupuesto separados.",
-    "Referencia v2 validada técnicamente solo en P1.1; no causalidad de acciones, crédito temporal ni estabilidad indefinida demostrados.",
+    "R2.1 requiere aprobación explícita de contrato y presupuesto 300s; no implementación ni semillas autorizadas.",
+    "R0 v2 validada solo en P1.1; R2.1 capacidad causal propuesta no ejecutada.",
     "G05/R-ACT-I3c/G09 abiertas; H parcial, STOP y reservas intactos.",
-    "Auditoría propia, archivo histórico y CI global parciales; P0 licencia/gobernanza separado."
+    "Auditoría propia, archivo histórico y CI global parciales; P0 separado."
   ],
-  "future_execution_dependency": "Aprobación explícita R2.0 documental; posteriormente contrato y presupuesto nuevos si hay oportunidad discriminante. R1 condicional, R3/R4 posteriores.",
+  "future_execution_dependency": "Aprobación R2.1 y300s; inventario y freeze de semillas/código/entorno antes de datos. R1 condicional, R3/R4 no autorizadas.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
     "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md"
   ],
-  "last_confirmed_non_state_write": "f62ced26dbaf33e04292eee3bed897e13c2c4cad",
+  "last_confirmed_non_state_write": "a3b648001104c22af108af3af6c5a3960bc7b401",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -400,7 +400,8 @@
     "evidence/R0_3/summary.json",
     "evidence/R0_3/preflight.json",
     "evidence/R0_3/parts.json",
-    "neurocore/README.md"
+    "neurocore/README.md",
+    "protocols/R2.0.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2337,7 +2338,7 @@
   },
   "reference_first": {
     "id": "R",
-    "status": "R0_3_PASS_reference_v2_adopted_R2_0_pending",
+    "status": "R2_0_documentary_closed_R2_1_pending",
     "orientation_approved": true,
     "objective_unchanged": true,
     "experimental_budget_authorized_seconds": 0,
@@ -2443,12 +2444,32 @@
           "guide_blob": "2738b82d17542adf4db863873b022bd4e9711e41",
           "next": {
             "id": "R2.0",
-            "status": "pending_documentary_orientation_approval",
+            "status": "closed_DOCUMENTARY_COMPLETE_PROPOSE_STANDARD_CAUSAL_REFERENCE_R2_1_PENDING",
             "question": "causal_action_consequences_and_delayed_credit_abstract_transition",
-            "documentary_authorized": false,
+            "documentary_authorized": true,
             "implementation_authorized": false,
             "experiments_authorized": false,
-            "budget_authorized_seconds": 0
+            "budget_authorized_seconds": 0,
+            "documentary_complete": true,
+            "contract_path": "protocols/R2.0.md",
+            "contract_commit": "83a2b17f33b255ab68b042d34640d51b59786141",
+            "contract_blob": "d73c914f35d5c7c2966eb7b197d75d697bd4e936",
+            "next": {
+              "id": "R2.1",
+              "status": "pending_contract_budget_approval",
+              "proposed_budget_seconds": 300,
+              "authorized_budget_seconds": 0,
+              "implementation_authorized": false,
+              "experiments_authorized": false,
+              "seeds_assigned": false,
+              "primary": "Q90",
+              "controls": [
+                "Q00",
+                "MC90",
+                "MODEL90"
+              ],
+              "factorial_cases": 16
+            }
           }
         }
       }
