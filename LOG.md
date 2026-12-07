@@ -307,3 +307,6 @@ Usuario aprobó contrato R0.2 y300s. Código v2 y harness fijados antes de prueb
 
 ## 07/12/2026 — R2.0 documental
 Usuario aprobó orientación consecuencias causales. Corte33437c4c, PR0, runs asociados HEAD0, CI global no comprobada. Revisados P-A/NX01/g.7/g.10b/c/I3c.7h/AM7 y Q-learning/TD/MC/planificación/Gymnasium. [Diseño](protocols/R2.0.md) 83a2b17f: referencia Q90, controles fuertes y Q00, oportunidad analítica, familia factorial mínima deliberadamente resoluble, no pregunta de superioridad neuronal. R2.1 propuesto 300s, sin implementación, datos, semillas, ejecución ni integración. Autoverificación.
+
+## 07/12/2026 — autorización delegada de bajo riesgo
+Usuario pide aprobar automáticamente las aprobaciones no críticas. AGENTS/PROJECT_INSTRUCTIONS actualizados; decisión propia de clasificación: R2.1 no crítica porque implementa la orientación R2.0 ya aprobada, contrato prospectivo, 300s locales sin pago, 16 casos de desarrollo, control estándar y preservación de evidencia y reservas. Autorizada por delegación, no por aprobación individual textual del contrato. Preparación/freeze pendientes, sin ejecución ni semillas asignadas en este turno. Límites críticos intactos.
