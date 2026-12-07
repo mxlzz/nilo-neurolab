@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "R2_1_authorized_delegated_preparation_pending",
-  "stage": "R2_1_preparation",
-  "current_task": "R2.1_preflight_and_freeze",
-  "next_action": "Ejecutar R2.1 autorizado por delegación de bajo riesgo (300s locales): inventario exclusivo de semillas, comprobación de duplicados y CI, código y contrato fijados antes de datos; fixtures y guardias, luego ensayo factorial Q90/Q00/MC90/MODEL90, cierre verificable. Sin reservas, pago, cambios de gates ni integración.",
-  "scientific_next": "R2.1_preflight_and_freeze",
+  "status": "R2_1_PASS_reference_adopted_R2_2_documentary_authorized",
+  "stage": "R2_1_functional_closed",
+  "current_task": "R2.2_documentary_deficit_screen",
+  "next_action": "Ejecutar R2.2 documental autorizada por delegación: evaluar déficit concreto de referencia causal ante alias temporal/estado no Markov y antecedentes PC1/NTR/PD1, PSR/historia finita/TD; solo justificar nueva prueba si valor marginal, no repetir banco saturado ni reabrir STOP. Sin implementación, semillas ni ejecución nuevas en esta unidad.",
+  "scientific_next": "R2.2_documentary_deficit_screen",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_v2_adopted_R2_1_authorized_delegated",
+    "N": "historical_campaigns_STOP_R0_and_R2_local_references_adopted_R2_2_authorized",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,18 +31,18 @@
     "26000..26019"
   ],
   "blockers": [
-    "Preparación técnica y preregistro de semillas pendientes; no intervención humana de aprobación rutinaria.",
-    "R0 v2 validada solo en P1.1; R2.1 capacidad causal todavía no ejecutada.",
+    "R2.2 requiere cribado documental, no aprobación rutinaria.",
+    "R2.1 referencia local de dos decisiones Markov, no crédito neuronal ni representación adquirida.",
     "G05/R-ACT-I3c/G09 abiertas; H parcial, STOP y reservas intactos.",
     "Auditoría propia, archivo histórico y CI global parciales; P0 separado."
   ],
-  "future_execution_dependency": "Preflight, inventario exclusivo y freeze técnico antes de ejecutar R2.1 dentro del presupuesto delegado. Solo decisiones críticas requieren aprobación individual.",
+  "future_execution_dependency": "Completar R2.2 documental y evaluar valor marginal. Aprobación delegada para unidades no críticas, decisión sustantiva requiere usuario.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
     "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md"
   ],
-  "last_confirmed_non_state_write": "a9b0f353ba6e2c5e1ad183882b432d51c640ba25",
+  "last_confirmed_non_state_write": "6afe53c34f260f8a75ccb905fb115c04916687fd",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -401,7 +401,13 @@
     "evidence/R0_3/preflight.json",
     "evidence/R0_3/parts.json",
     "neurocore/README.md",
-    "protocols/R2.0.md"
+    "protocols/R2.0.md",
+    "evidence/R2_1_closure_20261207.md",
+    "evidence/R2_1/result.json",
+    "evidence/R2_1/summary.json",
+    "evidence/R2_1/execution.log",
+    "evidence/R2_1_preflight_20261207.md",
+    "neurocore/TRANSITION_REFERENCE.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2338,7 +2344,7 @@
   },
   "reference_first": {
     "id": "R",
-    "status": "R2_1_authorized_delegated_preparation_pending",
+    "status": "R2_1_PASS_reference_adopted_R2_2_documentary_authorized",
     "orientation_approved": true,
     "objective_unchanged": true,
     "experimental_budget_authorized_seconds": 0,
@@ -2456,12 +2462,12 @@
             "contract_blob": "d73c914f35d5c7c2966eb7b197d75d697bd4e936",
             "next": {
               "id": "R2.1",
-              "status": "authorized_delegated_low_risk_preparation_pending",
+              "status": "closed_PASS_LOCAL_STANDARD_CAUSAL_REFERENCE",
               "proposed_budget_seconds": 300,
               "authorized_budget_seconds": 300,
               "implementation_authorized": true,
               "experiments_authorized": true,
-              "seeds_assigned": false,
+              "seeds_assigned": true,
               "primary": "Q90",
               "controls": [
                 "Q00",
@@ -2472,7 +2478,46 @@
               "authorization_type": "user_delegated_noncritical_approval",
               "authorization_date": "2026-12-07",
               "authorization_basis": "approved R2.0 orientation, fixed R2.1 contract, local bounded 300s, no paid resources or new access, no gates/STOP/reserve/integration changes",
-              "executed": false
+              "executed": true,
+              "development_seed_range": [
+                2026120702100,
+                2026120702115
+              ],
+              "implementation_complete": true,
+              "adopted": true,
+              "F": {
+                "Q90": 16,
+                "Q00": 0,
+                "MC90": 16,
+                "MODEL90": 16
+              },
+              "cases_completed": 16,
+              "decisions": 206848,
+              "checkpoints": 192,
+              "outer_test_seconds": 2.85,
+              "internal_test_seconds": 1.921787889999905,
+              "exact_wall_total_verified": false,
+              "source_blob": "27c794b399bd79b54eb9238b0d36d374a91c6b63",
+              "runner_blob": "812f94155c872c97ac9b995750a9c95cc95d9138",
+              "result_path": "evidence/R2_1/result.json",
+              "result_blob": "ad69eff4f6e86c5602236f1b3bec01fee47950bc",
+              "summary_path": "evidence/R2_1/summary.json",
+              "summary_blob": "de864d4456a439925c5433b81a2937984225c822",
+              "closure_path": "evidence/R2_1_closure_20261207.md",
+              "closure_blob": "4cff7c60eb734af5b4c22f33f0b82164dd1a9625",
+              "closure_commit": "6b138dbbf5dfa16dc633d059d3063eabb56c06f3",
+              "guide_path": "neurocore/TRANSITION_REFERENCE.md",
+              "guide_blob": "0fa4246f157c963a83250835ef0a159dd9e93269",
+              "next": {
+                "id": "R2.2",
+                "status": "authorized_delegated_documentary_screen",
+                "authorization_type": "user_delegated_noncritical_approval",
+                "documentary_authorized": true,
+                "implementation_authorized": false,
+                "experiments_authorized": false,
+                "budget_authorized_seconds": 0,
+                "question": "value of discriminating deficit of causal reference with non-Markov observations/temporal aliasing, review existing mechanisms and strong history controls"
+              }
             }
           }
         }
