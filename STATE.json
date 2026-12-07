@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "R2_0_documentary_closed_R2_1_pending",
-  "stage": "R2_0_documentary_closed",
-  "current_task": "R2.1_contract_budget_approval_pending",
-  "next_action": "Solicitar aprobación R2.1 y300s de cálculo local: referencia Q90, controles Q00/MC90/MODEL90, 16 casos factoriales de transición causal con recompensa terminal; preregistro de semillas y freeze antes de datos. No superioridad neuronal ni G05. R0 intacto, R1 diferida, R3/R4 condicionales.",
-  "scientific_next": "R2.1_contract_budget_approval_pending",
+  "status": "R2_1_authorized_delegated_preparation_pending",
+  "stage": "R2_1_preparation",
+  "current_task": "R2.1_preflight_and_freeze",
+  "next_action": "Ejecutar R2.1 autorizado por delegación de bajo riesgo (300s locales): inventario exclusivo de semillas, comprobación de duplicados y CI, código y contrato fijados antes de datos; fixtures y guardias, luego ensayo factorial Q90/Q00/MC90/MODEL90, cierre verificable. Sin reservas, pago, cambios de gates ni integración.",
+  "scientific_next": "R2.1_preflight_and_freeze",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_v2_adopted_R2_0_documentary_closed_R2_1_pending",
+    "N": "historical_campaigns_STOP_R0_v2_adopted_R2_1_authorized_delegated",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,18 +31,18 @@
     "26000..26019"
   ],
   "blockers": [
-    "R2.1 requiere aprobación explícita de contrato y presupuesto 300s; no implementación ni semillas autorizadas.",
-    "R0 v2 validada solo en P1.1; R2.1 capacidad causal propuesta no ejecutada.",
+    "Preparación técnica y preregistro de semillas pendientes; no intervención humana de aprobación rutinaria.",
+    "R0 v2 validada solo en P1.1; R2.1 capacidad causal todavía no ejecutada.",
     "G05/R-ACT-I3c/G09 abiertas; H parcial, STOP y reservas intactos.",
     "Auditoría propia, archivo histórico y CI global parciales; P0 separado."
   ],
-  "future_execution_dependency": "Aprobación R2.1 y300s; inventario y freeze de semillas/código/entorno antes de datos. R1 condicional, R3/R4 no autorizadas.",
+  "future_execution_dependency": "Preflight, inventario exclusivo y freeze técnico antes de ejecutar R2.1 dentro del presupuesto delegado. Solo decisiones críticas requieren aprobación individual.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
     "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md"
   ],
-  "last_confirmed_non_state_write": "a3b648001104c22af108af3af6c5a3960bc7b401",
+  "last_confirmed_non_state_write": "a9b0f353ba6e2c5e1ad183882b432d51c640ba25",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -2338,7 +2338,7 @@
   },
   "reference_first": {
     "id": "R",
-    "status": "R2_0_documentary_closed_R2_1_pending",
+    "status": "R2_1_authorized_delegated_preparation_pending",
     "orientation_approved": true,
     "objective_unchanged": true,
     "experimental_budget_authorized_seconds": 0,
@@ -2456,11 +2456,11 @@
             "contract_blob": "d73c914f35d5c7c2966eb7b197d75d697bd4e936",
             "next": {
               "id": "R2.1",
-              "status": "pending_contract_budget_approval",
+              "status": "authorized_delegated_low_risk_preparation_pending",
               "proposed_budget_seconds": 300,
-              "authorized_budget_seconds": 0,
-              "implementation_authorized": false,
-              "experiments_authorized": false,
+              "authorized_budget_seconds": 300,
+              "implementation_authorized": true,
+              "experiments_authorized": true,
               "seeds_assigned": false,
               "primary": "Q90",
               "controls": [
@@ -2468,7 +2468,11 @@
                 "MC90",
                 "MODEL90"
               ],
-              "factorial_cases": 16
+              "factorial_cases": 16,
+              "authorization_type": "user_delegated_noncritical_approval",
+              "authorization_date": "2026-12-07",
+              "authorization_basis": "approved R2.0 orientation, fixed R2.1 contract, local bounded 300s, no paid resources or new access, no gates/STOP/reserve/integration changes",
+              "executed": false
             }
           }
         }
@@ -2484,5 +2488,14 @@
       "status": "deferred_conditional_not_passed",
       "reason": "prioritize causal consequences; revisit if specific robustness deficit changes design"
     }
+  },
+  "delegated_approvals": {
+    "enabled": true,
+    "authorized_by_user": true,
+    "date": "2026-12-07",
+    "policy_path": "AGENTS.md",
+    "policy_commit": "3f920cf76b89f9352a38dba68ab5e80b61894efc",
+    "scope": "noncritical units within approved orientations, prospective contracts and bounded local calculation without paid costs",
+    "critical_requires_explicit_user_approval": true
   }
 }
