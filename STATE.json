@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "R0_2_documentary_closed_R0_3_pending",
-  "stage": "R0_2_documentary_closed",
-  "current_task": "R0.3_technical_approval_pending",
-  "next_action": "Solicitar aprobación R0.3: política v2 de empate numérico y verificación técnica con 16 cintas existentes, 300s nuevos. Preservar R0.1 STOP, sin modificar ecuaciones, nuevas semillas, experimentos ni integración.",
-  "scientific_next": "R0.3_technical_approval_pending",
+  "status": "R0_3_PASS_reference_v2_adopted_R2_0_pending",
+  "stage": "R0_3_technical_closed",
+  "current_task": "R2.0_documentary_approval_pending",
+  "next_action": "Solicitar aprobación R2.0 exclusivamente documental sobre acciones causales y crédito temporal abstractos; revisar antecedentes P-A/NX01 y TD/Sarsa, definir oportunidad y contrato solo si justificado. R1 diferida condicional. Sin implementación, nuevas semillas, experimentos ni integración.",
+  "scientific_next": "R2.0_documentary_approval_pending",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_2_documentary_closed_R0_3_pending",
+    "N": "historical_campaigns_STOP_R0_3_technical_reference_v2_adopted_R2_0_pending",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,18 +31,18 @@
     "26000..26019"
   ],
   "blockers": [
-    "R0.3 pendiente aprobación técnica y presupuesto 300s propuesto; sin ejecución autorizada.",
-    "R0.1 STOP preservado; candidato todavía no adoptado; política v2 no verificada.",
+    "R2.0 requiere aprobación de orientación documental; cualquier nueva campaña requiere contrato y presupuesto separados.",
+    "Referencia v2 validada técnicamente solo en P1.1; no causalidad de acciones, crédito temporal ni estabilidad indefinida demostrados.",
     "G05/R-ACT-I3c/G09 abiertas; H parcial, STOP y reservas intactos.",
-    "Auditoría propia, archivo histórico y CI global parciales; P0 separado."
+    "Auditoría propia, archivo histórico y CI global parciales; P0 licencia/gobernanza separado."
   ],
-  "future_execution_dependency": "Aprobación explícita de R0.3 y 300s nuevos; verificar acceso archivado y entorno, congelar código y harness antes de pruebas. R1–R4 condicionales.",
+  "future_execution_dependency": "Aprobación explícita R2.0 documental; posteriormente contrato y presupuesto nuevos si hay oportunidad discriminante. R1 condicional, R3/R4 posteriores.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
     "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md"
   ],
-  "last_confirmed_non_state_write": "d49688124aaeb71b3aaf446eaf0b828c4a47ee78",
+  "last_confirmed_non_state_write": "f62ced26dbaf33e04292eee3bed897e13c2c4cad",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -394,7 +394,13 @@
     "evidence/R0_1/result.json",
     "evidence/R0_1/preflight.json",
     "evidence/R0_1_preflight_20261207.md",
-    "protocols/R0.2.md"
+    "protocols/R0.2.md",
+    "evidence/R0_3_closure_20261207.md",
+    "evidence/R0_3/result.json",
+    "evidence/R0_3/summary.json",
+    "evidence/R0_3/preflight.json",
+    "evidence/R0_3/parts.json",
+    "neurocore/README.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2331,7 +2337,7 @@
   },
   "reference_first": {
     "id": "R",
-    "status": "R0_2_documentary_closed_R0_3_pending",
+    "status": "R0_3_PASS_reference_v2_adopted_R2_0_pending",
     "orientation_approved": true,
     "objective_unchanged": true,
     "experimental_budget_authorized_seconds": 0,
@@ -2393,12 +2399,57 @@
         "delta": 1e-10,
         "next": {
           "id": "R0.3",
-          "status": "pending_technical_approval",
+          "status": "closed_PASS_TECHNICAL_REFERENCE_V2",
           "proposed_budget_seconds": 300,
-          "authorized_budget_seconds": 0,
-          "implementation_authorized": false,
+          "authorized_budget_seconds": 300,
+          "implementation_authorized": true,
           "archived_replay_only": true,
-          "new_scientific_worlds_authorized": false
+          "new_scientific_worlds_authorized": false,
+          "implementation_complete": true,
+          "archive_access_verified": true,
+          "runtime_verified": true,
+          "executed": true,
+          "adopted": true,
+          "adoption_scope": "P1.1_functional_reference_not_neuronal_generalization",
+          "fixture_T01_T02": "PASS_both",
+          "T03": "PASS_16_of_16",
+          "T04": "PASS",
+          "worlds_passed": 16,
+          "decisions_checked": 1622016,
+          "checkpoints": 960,
+          "verified_arrays": 18800,
+          "verified_parts": 80,
+          "historical_action_mismatches": 6238,
+          "historical_reward_mismatches": 26,
+          "v2_q_action_mismatches": 0,
+          "max_pred_abs": 2.220446049250313e-16,
+          "max_checkpoint_w_abs": 0,
+          "max_checkpoint_P_abs": 0,
+          "measured_outer_test_seconds": 27.12,
+          "accounted_subtotal_seconds": 30.318684005,
+          "exact_wall_total_verified": false,
+          "result_path": "evidence/R0_3/result.json",
+          "result_blob": "984f00a830868330eb5c227d57f469937474ab60",
+          "result_commit": "138d7e6c41acc5b8ff8d0c4bc508d5a978c236c0",
+          "summary_path": "evidence/R0_3/summary.json",
+          "summary_blob": "e365ced7d15e313eb7e7e16361726470afda424b",
+          "closure_path": "evidence/R0_3_closure_20261207.md",
+          "closure_blob": "d65d43eda30a12632d12de34c2578ef13a7508dd",
+          "closure_commit": "5bcc69f4d4f192d9dab3949b63bb5294eb6f9583",
+          "source_blob": "acb35c9fb11ff1e06db96fb460d9c2bbcfc0bf40",
+          "source_commit": "e882d00fefbff73d3355f976e5dad049f4d738c4",
+          "harness_blob": "8687e51c688e104a8f4a3f2c5787b481386e7ed7",
+          "guide_path": "neurocore/README.md",
+          "guide_blob": "2738b82d17542adf4db863873b022bd4e9711e41",
+          "next": {
+            "id": "R2.0",
+            "status": "pending_documentary_orientation_approval",
+            "question": "causal_action_consequences_and_delayed_credit_abstract_transition",
+            "documentary_authorized": false,
+            "implementation_authorized": false,
+            "experiments_authorized": false,
+            "budget_authorized_seconds": 0
+          }
         }
       }
     },
@@ -2407,6 +2458,10 @@
       "R2",
       "R3",
       "R4"
-    ]
+    ],
+    "R1": {
+      "status": "deferred_conditional_not_passed",
+      "reason": "prioritize causal consequences; revisit if specific robustness deficit changes design"
+    }
   }
 }
