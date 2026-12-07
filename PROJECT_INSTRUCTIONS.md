@@ -18,3 +18,6 @@ Hasta tres frentes independientes, siguiendo METHODOLOGY.md y AGENTS.md: contrat
 
 ## Replanteo aprobado 06/12/2026
 Priorizar P1.0: diseño documental de núcleo mínimo conjunto, según PLAN.md y METHODOLOGY.md. Separar suficiencia funcional, causalidad del estado adquirido y ventaja competitiva cuando pertinente. Reutilizar implementaciones y no abrir familias por inercia. Mantener objetivos, gates y STOP históricos; no autoriza experimentos, presupuesto, permisos ni integración Nilo.
+
+## Replanteo aprobado 07/12/2026
+Trayectoria R: consolidar referencia funcional reutilizable antes de nuevas campañas. R0 documental cerrado en protocols/R0.md; R0.1 extracción/verificación técnica requiere aprobación explícita y 300s propuestos. No regenerar mundos ni usar reservas; R1–R4 condicionales. Objetivo original, gates, H parcial, STOP anteriores y exclusión de integración Nilo intactos.
