@@ -376,3 +376,6 @@ Corte 7013db86, PR0 y CI asociada al HEAD vacía, global no comprobada. [Especif
 
 ## 07/12/2026 — evaluación de riesgo de autorización delegada
 R2.1: orientación R2.0 aprobada, contrato d73c914f, prueba de referencia estándar (no nuevo gate ni superioridad), cálculo acotado300s sin pago ni integración, reversible y sin acceso nuevo/reservas. Clasificación no crítica del investigador bajo nueva instrucción del usuario; no implica aprobación de cambios sustantivos ni ejecución sin freeze. Conservar STOP previos y R0 v2. Estado anterior de aprobación pendiente se sustituye por delegada; cero datos nuevos en este turno. Autoverificación.
+
+## 07/12/2026 — R2.1 (autoverificación)
+[Informe](evidence/R2_1_closure_20261207.md) 4cff7c60. Fuente/criterios/semillas fijados antes de prueba, raw384197B SHA Git exacto, recuento offline de acciones/rewards y192 snapshots; F16/16 tres referencias, Q00 F0/16. 16 casos factoriales y una trayectoria RNG cada uno; no inferencia por ticks ni atribuir diferencia entrenamiento exclusivamente al bootstrap. Fixture gamma0 intervención computacional, no neuronal; estados Markov y horizonte diseñados; no cerrar G05/R-ACT-I3c/G09. CI global e inventario histórico no exhaustivos, no auditor independiente, contabilidad wall parcial. Selección Q90 propia por simplicidad; R2.2 documental no crítica, no nuevo ensayo autorizado.
