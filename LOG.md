@@ -310,3 +310,6 @@ Usuario aprobó orientación consecuencias causales. Corte33437c4c, PR0, runs as
 
 ## 07/12/2026 — autorización delegada de bajo riesgo
 Usuario pide aprobar automáticamente las aprobaciones no críticas. AGENTS/PROJECT_INSTRUCTIONS actualizados; decisión propia de clasificación: R2.1 no crítica porque implementa la orientación R2.0 ya aprobada, contrato prospectivo, 300s locales sin pago, 16 casos de desarrollo, control estándar y preservación de evidencia y reservas. Autorizada por delegación, no por aprobación individual textual del contrato. Preparación/freeze pendientes, sin ejecución ni semillas asignadas en este turno. Límites críticos intactos.
+
+## 07/12/2026 — R2.1 ejecución funcional por delegación
+Preflight ecf87c46, semillas desarrollo2026120702100..2115, fuente/runner congelados antes de datos. Fixture PASS cuatro brazos, 16 casos,206848 decisiones; Q90/MC90/MODEL90 F16/16, Q00 F0/16. Raw ad69eff4, resumen de864d44, recuento offline192 checkpoints, prueba2.85s outer, [cierre](evidence/R2_1_closure_20261207.md) 6b138dbb. Q90 referencia primaria, sin superioridad neuronal, R0 intacta; R2.2 documental de déficit concreto aprobada por delegación. Sin gasto, CI, reservas ni integración. Autoverificación.
