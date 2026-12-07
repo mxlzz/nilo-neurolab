@@ -301,3 +301,6 @@ Usuario aprobó R0.1 y300s; fuente/16 archivos NPZ+summary exactos, entorno orig
 
 ## 07/12/2026 — R0.2 documental
 Usuario aprueba revisión de decisión numérica. HEAD 2da0d69e, PR0, CI asociada al HEAD vacía, global no comprobada. Fuente P1.1 y R0.1 confirma rutas de score escalar/vectorizado y signo discontinuo; [diseño](protocols/R0.2.md) c3c74c77. Margen fijo 1e-10 y nueva política explícita; derivación de límite de divergencias históricas, conservar score/RLS y STOP. R0.3 propuesta 300s, no autorizada. Sin código, pruebas, semillas, cálculo experimental, CI ni integración. Autoverificación.
+
+## 07/12/2026 — R0.3 ejecución y PASS técnico
+Usuario aprobó contrato R0.2 y300s. Código v2 y harness fijados antes de prueba; verificación integral de16 archivos,80 partes y18,800 arrays. T01–T04 PASS,1,622,016 decisiones y960 checkpoints,6238 diferencias históricas admisibles,0 diferencias vs regla v2 sobre q. Raw984f00a8, resumen e365ced7, [cierre](evidence/R0_3_closure_20261207.md) 5bcc69f4 y guía neurocore/README.md. Prueba27.12s outer; subtotal observado30.318684005s (mezcla de outer/inner, no total exacto). Sin nuevos mundos ni integración. R1 diferida condicional, R2 documental recomendada pendiente aprobación. Autoverificación.
