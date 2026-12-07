@@ -373,3 +373,6 @@ Corte 7013db86, PR0 y CI asociada al HEAD vacía, global no comprobada. [Especif
 
 ## 07/12/2026 — R2.0 (autoverificación)
 [Contrato](protocols/R2.0.md) d73c914f. Antecedentes STOP no reabiertos; contraste con transición dependiente de acción y retorno no invertible, no reclamo de novedad universal. Criterio funcional de referencia, no G05; seis estados Markov/terminal y horizonte diseñados, no representación adquirida. Oportunidad exacta Q* .72/0 y Q00 raíz0, sin garantía finita. Caso factorial no población ni réplica RNG; experiencias distintas por política, sin atribuir diferencias de F solo a bootstrap. Sin código/prueba ni semillas; revisión fuentes públicas focal no runtime/licencias; auditoría propia. R2.1 pendiente aprobación técnica y presupuesto.
+
+## 07/12/2026 — evaluación de riesgo de autorización delegada
+R2.1: orientación R2.0 aprobada, contrato d73c914f, prueba de referencia estándar (no nuevo gate ni superioridad), cálculo acotado300s sin pago ni integración, reversible y sin acceso nuevo/reservas. Clasificación no crítica del investigador bajo nueva instrucción del usuario; no implica aprobación de cambios sustantivos ni ejecución sin freeze. Conservar STOP previos y R0 v2. Estado anterior de aprobación pendiente se sustituye por delegada; cero datos nuevos en este turno. Autoverificación.
