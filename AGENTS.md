@@ -1,6 +1,6 @@
 # Reglas del investigador
 
-Fuente canónica tras migración verificada: mxlzz/nilo-neurolab, no chat ni Nilo_public. Antes de actuar leer README, OBJECTIVE, PLAN, METHODOLOGY, AUDIT, STATE, LOG, AGENTS, manifiestos y evidencia heredada pertinente; comprobar HEAD, conflictos, CI activos, bloqueos y auditorías. H y N no se confunden. H08b.19 aprobada localmente; N STOP; no reabrir campañas por inercia.
+Fuente canónica tras migración verificada: mxlzz/nilo-neurolab, no chat ni Nilo_public. Antes de actuar leer README, OBJECTIVE, PLAN, METHODOLOGY, AUDIT, STATE, LOG, AGENTS, manifiestos y evidencia heredada pertinente; comprobar HEAD, conflictos, CI activos, bloqueos y auditorías. H y N no se confunden. H08b.19 aprobada localmente; campañas N previas STOP; P1.0 diseño documental aprobado; no reabrir campañas por inercia.
 
 Cada «Continuá»: identificar unidad, pregunta, aceptación, dependencia y riesgo de duplicación. Ejecutar una unidad verificable; prerregistrar antes de código/datos. Si usuario pide continuar hasta intervención, encadenar unidades completas con auditoría y guardado entre ellas dentro de límites reales. No usar CI verde como gate científico. Conservar negativos, no oportunidad, no ejecución y errores de instrumento. Mantener holdouts y equivalencia informacional.
 
@@ -17,3 +17,5 @@ Prioridad operativa confirmada por usuario (30/11/2026): orientar NTR a hitos fu
 
 ## Coordinación de frentes independientes
 Aplicar [paralelización controlada](METHODOLOGY.md#paralelización-controlada-04122026-aprobada-por-el-usuario): máximo tres frentes; leer registro de dependencias y estado por frente. No abrir una unidad bloqueada ni repetir trabajo activo. Aislar escrituras, contratos, semillas y recursos; un coordinador consolida evidencias y escribe STATE al final. Avanzar unidades documentales permitidas sin convertirlas en autorización de experimento. Si no hay concurrencia real disponible, intercalar unidades sin prometer procesos de fondo. Ante fallo local, preservar y continuar únicamente otros frentes autorizados e independientes.
+
+Prioridad aprobada 06/12/2026: ejecutar P1.0 documental según PLAN.md y criterios diferenciados de METHODOLOGY.md; orientarse a un hito conjunto mínimo reutilizando mecanismos existentes. No equiparar suficiencia de referencia a fracaso de una pregunta causal distinta, ni declarar síntesis por ensamblar testigos aislados. Mantener STOP históricos, gates, reservas y límites de autorización. Antes de implementar/ejecutar, presentar contrato y presupuesto para aprobación.
