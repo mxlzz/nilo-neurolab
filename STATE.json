@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "R0_1_closed_STOP_ACTION_PARITY_R0_2_pending",
-  "stage": "R0_1_technical_closed",
-  "current_task": "R0.2_documentary_approval_pending",
-  "next_action": "Solicitar aprobación R0.2 exclusivamente documental: semántica de decisión online reproducible ante cero numérico, evaluar desempate/criterios prospectivos sin redefinir R0.1. No cambiar código, repetir pruebas ni gastar saldo. R1–R4 dependientes bloqueadas.",
-  "scientific_next": "R0.2_documentary_approval_pending",
+  "status": "R0_2_documentary_closed_R0_3_pending",
+  "stage": "R0_2_documentary_closed",
+  "current_task": "R0.3_technical_approval_pending",
+  "next_action": "Solicitar aprobación R0.3: política v2 de empate numérico y verificación técnica con 16 cintas existentes, 300s nuevos. Preservar R0.1 STOP, sin modificar ecuaciones, nuevas semillas, experimentos ni integración.",
+  "scientific_next": "R0.3_technical_approval_pending",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_1_candidate_not_adopted",
+    "N": "historical_campaigns_STOP_R0_2_documentary_closed_R0_3_pending",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,18 +31,18 @@
     "26000..26019"
   ],
   "blockers": [
-    "R0.1 STOP por discrepancia de acción en primer mundo; candidato no adoptado, paridad no certificada.",
-    "R0.2 requiere aprobación documental; cualquier nueva prueba/cambio de contrato requiere aprobación separada.",
+    "R0.3 pendiente aprobación técnica y presupuesto 300s propuesto; sin ejecución autorizada.",
+    "R0.1 STOP preservado; candidato todavía no adoptado; política v2 no verificada.",
     "G05/R-ACT-I3c/G09 abiertas; H parcial, STOP y reservas intactos.",
     "Auditoría propia, archivo histórico y CI global parciales; P0 separado."
   ],
-  "future_execution_dependency": "Aprobación R0.2 documental; después contrato técnico y presupuesto nuevos si corresponde. No usar saldo R0.1, cambiar umbral post hoc, repetir mundos ni integrar Nilo.",
+  "future_execution_dependency": "Aprobación explícita de R0.3 y 300s nuevos; verificar acceso archivado y entorno, congelar código y harness antes de pruebas. R1–R4 condicionales.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
     "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md"
   ],
-  "last_confirmed_non_state_write": "0f2cf1439b729bc5245887b12fcbc39d4e5312ec",
+  "last_confirmed_non_state_write": "d49688124aaeb71b3aaf446eaf0b828c4a47ee78",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -393,7 +393,8 @@
     "evidence/R0_1_closure_20261207.md",
     "evidence/R0_1/result.json",
     "evidence/R0_1/preflight.json",
-    "evidence/R0_1_preflight_20261207.md"
+    "evidence/R0_1_preflight_20261207.md",
+    "protocols/R0.2.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2330,7 +2331,7 @@
   },
   "reference_first": {
     "id": "R",
-    "status": "R0_1_closed_STOP_ACTION_PARITY_R0_2_pending",
+    "status": "R0_2_documentary_closed_R0_3_pending",
     "orientation_approved": true,
     "objective_unchanged": true,
     "experimental_budget_authorized_seconds": 0,
@@ -2378,12 +2379,27 @@
       "harness_blob": "f783f332fcd651cc92100b1896e603bef0109334",
       "next": {
         "id": "R0.2",
-        "status": "pending_documentary_orientation_approval",
+        "status": "closed_DOCUMENTARY_COMPLETE_CANONICAL_TIE_POLICY_R0_3_PENDING",
         "question": "canonical_online_action_semantics_at_numerical_zero",
-        "documentary_authorized": false,
+        "documentary_authorized": true,
         "implementation_authorized": false,
         "experiments_authorized": false,
-        "budget_authorized_seconds": 0
+        "budget_authorized_seconds": 0,
+        "documentary_complete": true,
+        "contract_path": "protocols/R0.2.md",
+        "contract_commit": "c3c74c77a30010e13a50a00a9c9f2df6e43a34d8",
+        "contract_blob": "954c86078a9f35f4964b6bf315fede086ef79cd3",
+        "decision": "explicit_numerical_tie_policy_v2",
+        "delta": 1e-10,
+        "next": {
+          "id": "R0.3",
+          "status": "pending_technical_approval",
+          "proposed_budget_seconds": 300,
+          "authorized_budget_seconds": 0,
+          "implementation_authorized": false,
+          "archived_replay_only": true,
+          "new_scientific_worlds_authorized": false
+        }
       }
     },
     "conditional_later": [
