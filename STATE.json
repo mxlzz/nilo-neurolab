@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_AM6_closed_AM7_0_pending_approval",
-  "stage": "AM6_verified_documentary_closed",
-  "current_task": "AM7_0_documentary_orientation_or_pause_approval",
-  "next_action": "AM6 cerrado. Aprobar AM7.0 evaluación documental de adquisición interactiva de regularidades predictivas, identificabilidad y oportunidad frente a referencias activas/fijas, o pausa N. Sin nueva campaña, tuning ni integración.",
-  "scientific_next": "AM7_0_documentary_orientation_or_pause_approval",
+  "status": "N_STOP_AM7_0_closed_pause_recommended",
+  "stage": "AM7_0_verified_documentary_closed",
+  "current_task": "strategic_pause_no_authorized_next_unit",
+  "next_action": "AM7.0 cerrado. Mantener N STOP y pausa operativa recomendada; no nueva unidad pendiente. Reabrir únicamente por nueva pregunta discriminante/evidencia y aprobación explícita. Conservar inventario AM6 y referencias; objetivo global no cumplido.",
+  "scientific_next": "strategic_pause_no_authorized_next_unit",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -56,14 +56,15 @@
     "AM5.3: original/local oportunidad15/16; GLOBAL y COMBINED réplica PASS, ninguna conjunción; oracle local16/16 con información privilegiada. AM5.4 propuesta documental pendiente aprobación. STATE rezagado reconciliado sin rerun, auditoría propia.",
     "AM5.4: comparación LOCAL/oráculo confunde calidad de C y piso isotrópico; análisis KL condicionado no prueba riesgo realizado. AM5.4a candidato retrospectivo, acceso íntegro y factibilidad pendientes, requiere aprobación de contrato/90s. Auditoría propia.",
     "AM5.4a ningún brazo supera margen diagnóstico conjunto (EST-SUPPORT/TRUE-SUPPORT5/16), pese a seguridad local B15/16 retrospectiva. AM5 cerrada, AM6 propuesta documental pendiente. Auditoría propia.",
-    "AM6: mecanismos locales no acreditan arquitectura conjunta; AM5 cerrado, G05/R-ACT-I3c/G09 abiertas. AM7.0 orientación documental propuesta, oportunidad finita y no redundancia pendientes; requiere aprobación o pausa N. Auditoría propia."
+    "AM6: mecanismos locales no acreditan arquitectura conjunta; AM5 cerrado, G05/R-ACT-I3c/G09 abiertas. AM7.0 orientación documental propuesta, oportunidad finita y no redundancia pendientes; requiere aprobación o pausa N. Auditoría propia.",
+    "AM7.0: familia gaussiana fija sin ventaja adaptativa óptima en esperanza bajo supuestos; otras familias sin margen/decisión arquitectónica justificados. STOP documental y pausa recomendada; no auditoría independiente."
   ],
-  "future_execution_dependency": "N STOP; AM7.0 requiere aprobación documental; contrato/presupuesto posteriores solo si contraste discriminante. H parcial, G05/R-ACT-I3c/G09 abiertas. Sin red, CI, pago ni reservas.",
+  "future_execution_dependency": "Sin unidades experimentales autorizadas. H parcial, N STOP, G05/R-ACT-I3c/G09 abiertas; no red, CI, pago, reservas ni integración. Nueva pregunta justificada y aprobación explícita antes de cualquier reapertura.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "676616baca891160f6e997369be1fafd0e071497",
+  "last_confirmed_non_state_write": "fa3ba8db6eb03170023b4f25512183ba35f0a0e5",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -396,7 +397,8 @@
     "evidence/AM5_3_closure_20261206.md",
     "evidence/AM5_4_documentary_result_20261206.md",
     "evidence/AM5_4a_closure_20261206.md",
-    "evidence/AM6_strategic_synthesis_20261206.md"
+    "evidence/AM6_strategic_synthesis_20261206.md",
+    "evidence/AM7_0_documentary_result_20261206.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2077,13 +2079,19 @@
                                 "result_blob": "4aefdffd2a90973684b442548527b497906b146c",
                                 "next": {
                                   "id": "AM7.0",
-                                  "status": "pending_documentary_orientation_approval",
+                                  "status": "closed_STOP_DOCUMENTARY_NO_JUSTIFIED_DISCRIMINATING_CAMPAIGN",
                                   "candidate": "interactive_acquisition_of_predictive_knowledge_under_equal_intervention_budget",
-                                  "orientation_approved": false,
-                                  "documentary_authorized": false,
+                                  "orientation_approved": true,
+                                  "documentary_authorized": true,
                                   "experiments_authorized": false,
                                   "neural_training_authorized": false,
-                                  "ci_authorized": false
+                                  "ci_authorized": false,
+                                  "documentary_complete": true,
+                                  "result_path": "evidence/AM7_0_documentary_result_20261206.md",
+                                  "result_commit": "7460c1377a906202a003eff0885119f9a514e0c9",
+                                  "result_blob": "92edbbefebdefa86ac905d3eace5821aa9c09fc0",
+                                  "decision": "maintain_N_STOP_recommend_operational_pause",
+                                  "reopening_requires": "new discriminating question or evidence, scope approval, and justified opportunity against strong references"
                                 }
                               }
                             }
