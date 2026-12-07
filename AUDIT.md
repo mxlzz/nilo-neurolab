@@ -367,3 +367,6 @@ Corte 7013db86, PR0 y CI asociada al HEAD vacía, global no comprobada. [Especif
 
 ## 07/12/2026 — R0.2 (autoverificación)
 [Contrato](protocols/R0.2.md) 954c8607. No atribuir causa exclusiva a BLAS ni afirmar paridad global. Delta de atol previo, no cota universal; decisión propia cambia política, no criterio retrospectivo. D derivada de tolerancia fija; discrepancias históricas diagnósticas, exactitud de regla v2 y estado exigidas. No prueba empírica ni garantía en frontera; P1.1 exógeno/invertible, no transferir argumento a R2. R0.1 STOP preservado. R0.3 pendiente nueva aprobación técnica y presupuesto, auditor independiente no disponible.
+
+## 07/12/2026 — R0.3 (autoverificación)
+[Informe](evidence/R0_3_closure_20261207.md) d65d43ed. Freeze previo, 16/16 archivo íntegro, raw301866B cotejado por SHA Git. Criterios v2 satisfechos, no retroactividad R0.1: 6238 diferencias históricas (26 reward) ambas magnitudes <=5.5487345378263735e-17; cero diferencias vs regla v2 aplicada a q; max error score2.22e-16 y w/P exactas solo checkpoints. No concluir estabilidad frontera/indefinida, aprendizaje causal o generalización. Fixture no seguridad exhaustiva. CI global y auditor independiente no comprobados. Adopción técnica limitada P1.1, licencia/P0 separados. Recomendación R2 documental y R1 condicional no aprobadas.
