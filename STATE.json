@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_AM5_4_documentary_closed_AM5_4a_pending_approval",
-  "stage": "AM5_4_verified_documentary_closed",
-  "current_task": "AM5_4a_diagnostic_design_contract_budget_or_pause_approval",
-  "next_action": "AM5.4 cerrado documentalmente. Aprobar AM5.4a diagnóstico retrospectivo factorial estimación × piso (contrato definitivo y 90s), o cerrar línea. No nuevas semillas, no tuning AM5.3, no CI ni red.",
-  "scientific_next": "AM5_4a_diagnostic_design_contract_budget_or_pause_approval",
+  "status": "N_STOP_AM5_closed_AM6_pending_approval",
+  "stage": "AM5_4a_verified_closed",
+  "current_task": "AM6_strategic_review_or_pause_approval",
+  "next_action": "AM5 cerrada: AM5.4a STOP_NO_DIAGNOSTIC_MARGIN, conservar EST-SUPPORT hallazgo retrospectivo local. Aprobar AM6 revisión estratégica integral documental o pausa N. No tuning ni nueva campaña.",
+  "scientific_next": "AM6_strategic_review_or_pause_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -54,14 +54,15 @@
     "AM5.2: selección por evidencia poblacional y mezcla local con cota logloss condicional, no garantía MSE/seguridad ni identificación de target antes de feedback. AM5.3 diseño/contrato/presupuesto pendientes, auditoría propia y cobertura CI global parcial.",
     "AM5.3 contrato candidato completo; oportunidad local y factibilidad no demostradas, parámetros y presupuesto prospectivos; falta aprobación explícita de contrato/600s e inventario/lock/preflight/fixture. Auditoría propia, CI global parcial.",
     "AM5.3: original/local oportunidad15/16; GLOBAL y COMBINED réplica PASS, ninguna conjunción; oracle local16/16 con información privilegiada. AM5.4 propuesta documental pendiente aprobación. STATE rezagado reconciliado sin rerun, auditoría propia.",
-    "AM5.4: comparación LOCAL/oráculo confunde calidad de C y piso isotrópico; análisis KL condicionado no prueba riesgo realizado. AM5.4a candidato retrospectivo, acceso íntegro y factibilidad pendientes, requiere aprobación de contrato/90s. Auditoría propia."
+    "AM5.4: comparación LOCAL/oráculo confunde calidad de C y piso isotrópico; análisis KL condicionado no prueba riesgo realizado. AM5.4a candidato retrospectivo, acceso íntegro y factibilidad pendientes, requiere aprobación de contrato/90s. Auditoría propia.",
+    "AM5.4a ningún brazo supera margen diagnóstico conjunto (EST-SUPPORT/TRUE-SUPPORT5/16), pese a seguridad local B15/16 retrospectiva. AM5 cerrada, AM6 propuesta documental pendiente. Auditoría propia."
   ],
-  "future_execution_dependency": "N STOP; AM5.4a requiere aprobación explícita de contrato y presupuesto, recuperación íntegra y lock antes de cálculo. H parcial, G05/R-ACT-I3c/G09 abiertas.",
+  "future_execution_dependency": "N STOP. AM6 requiere aprobación documental. H parcial; G05/R-ACT-I3c/G09 abiertas. Sin red, CI, pago, reservas ni integración.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "0cb36984ac2156961d6a0bdb97f149770ff4382d",
+  "last_confirmed_non_state_write": "6985ae44030a279428ab54fcae1c3b191443cdcc",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -392,7 +393,8 @@
     "evidence/AM5_2_documentary_result_20261206.md",
     "protocols/AM5.3.md",
     "evidence/AM5_3_closure_20261206.md",
-    "evidence/AM5_4_documentary_result_20261206.md"
+    "evidence/AM5_4_documentary_result_20261206.md",
+    "evidence/AM5_4a_closure_20261206.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2008,17 +2010,66 @@
                             "result_blob": "ead9eb65e8a645744a52825a5fd05b3523335b9b",
                             "next": {
                               "id": "AM5.4a",
-                              "status": "pending_design_contract_budget_approval",
+                              "status": "closed_STOP_NO_DIAGNOSTIC_MARGIN",
                               "candidate": "retrospective_covariance_estimation_x_isotropic_floor_factorial",
-                              "orientation_approved": false,
-                              "contract_approved": false,
-                              "budget_approved": false,
+                              "orientation_approved": true,
+                              "contract_approved": true,
+                              "budget_approved": true,
                               "experiments_authorized": false,
                               "proposed_budget_seconds": 90,
                               "archived_worlds": 16,
                               "new_worlds_authorized": false,
                               "ci_authorized": false,
-                              "neural_training_authorized": false
+                              "neural_training_authorized": false,
+                              "contract_path": "protocols/AM5.4a.md",
+                              "contract_commit": "bbcb60d3150e1344284dc9fef32c2edf3dedead1",
+                              "contract_blob": "607b7f7568889fad112eeb68285459f59ab0a544",
+                              "source_commit": "58f371323123ee17afc756040cc4aca62ab6821b",
+                              "source_blob": "154af800f521a7113081f4d0114b074006d7dbc3",
+                              "source_sha256": "63b93b5fa661f6ac8558348bbc0a467a8673b0308fbc36c5d26b1192dc71f7e5",
+                              "fixture_pass": true,
+                              "worlds_reanalyzed": 16,
+                              "arrays_verified": 1568,
+                              "max_mean_parity_error": 0,
+                              "authorized_budget_seconds": 90,
+                              "accounted_seconds": 6.03,
+                              "measured_rounded_seconds": 4.03,
+                              "estimated_seconds": 2,
+                              "budget_closed": true,
+                              "archive_commit": "36f8fda13f996544b61b8376dfa14c241d8b8f04",
+                              "result_json": "evidence/AM5_4a/result.json",
+                              "result_json_blob": "b1b47418585a7dd88cee8c5fb69b5fda95222971",
+                              "summary_path": "evidence/AM5_4a/summary.json",
+                              "summary_blob": "8916ef88b0bd392e6bbd713648e2a1e900311b11",
+                              "gate_worlds": {
+                                "EST_FLOOR": {
+                                  "local_B": 9,
+                                  "diagnostic": 0
+                                },
+                                "EST_SUPPORT": {
+                                  "local_B": 15,
+                                  "diagnostic": 5
+                                },
+                                "TRUE_FLOOR": {
+                                  "local_B": 12,
+                                  "diagnostic": 0
+                                },
+                                "TRUE_SUPPORT": {
+                                  "local_B": 16,
+                                  "diagnostic": 5
+                                }
+                              },
+                              "decision": "STOP_NO_DIAGNOSTIC_MARGIN",
+                              "result_path": "evidence/AM5_4a_closure_20261206.md",
+                              "result_commit": "fe810e1d9e842eba4bb310c46c8041d970c03d39",
+                              "result_blob": "e7bcc50a23a09a92c5663bca991c0f886d7853b5",
+                              "next": {
+                                "id": "AM6",
+                                "status": "pending_documentary_orientation_approval",
+                                "candidate": "strategic_synthesis_after_AM5_and_marginal_value",
+                                "orientation_approved": false,
+                                "experiments_authorized": false
+                              }
                             }
                           }
                         }
