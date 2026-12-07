@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "N_STOP_AM5_closed_AM6_pending_approval",
-  "stage": "AM5_4a_verified_closed",
-  "current_task": "AM6_strategic_review_or_pause_approval",
-  "next_action": "AM5 cerrada: AM5.4a STOP_NO_DIAGNOSTIC_MARGIN, conservar EST-SUPPORT hallazgo retrospectivo local. Aprobar AM6 revisión estratégica integral documental o pausa N. No tuning ni nueva campaña.",
-  "scientific_next": "AM6_strategic_review_or_pause_approval",
+  "status": "N_STOP_AM6_closed_AM7_0_pending_approval",
+  "stage": "AM6_verified_documentary_closed",
+  "current_task": "AM7_0_documentary_orientation_or_pause_approval",
+  "next_action": "AM6 cerrado. Aprobar AM7.0 evaluación documental de adquisición interactiva de regularidades predictivas, identificabilidad y oportunidad frente a referencias activas/fijas, o pausa N. Sin nueva campaña, tuning ni integración.",
+  "scientific_next": "AM7_0_documentary_orientation_or_pause_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -55,14 +55,15 @@
     "AM5.3 contrato candidato completo; oportunidad local y factibilidad no demostradas, parámetros y presupuesto prospectivos; falta aprobación explícita de contrato/600s e inventario/lock/preflight/fixture. Auditoría propia, CI global parcial.",
     "AM5.3: original/local oportunidad15/16; GLOBAL y COMBINED réplica PASS, ninguna conjunción; oracle local16/16 con información privilegiada. AM5.4 propuesta documental pendiente aprobación. STATE rezagado reconciliado sin rerun, auditoría propia.",
     "AM5.4: comparación LOCAL/oráculo confunde calidad de C y piso isotrópico; análisis KL condicionado no prueba riesgo realizado. AM5.4a candidato retrospectivo, acceso íntegro y factibilidad pendientes, requiere aprobación de contrato/90s. Auditoría propia.",
-    "AM5.4a ningún brazo supera margen diagnóstico conjunto (EST-SUPPORT/TRUE-SUPPORT5/16), pese a seguridad local B15/16 retrospectiva. AM5 cerrada, AM6 propuesta documental pendiente. Auditoría propia."
+    "AM5.4a ningún brazo supera margen diagnóstico conjunto (EST-SUPPORT/TRUE-SUPPORT5/16), pese a seguridad local B15/16 retrospectiva. AM5 cerrada, AM6 propuesta documental pendiente. Auditoría propia.",
+    "AM6: mecanismos locales no acreditan arquitectura conjunta; AM5 cerrado, G05/R-ACT-I3c/G09 abiertas. AM7.0 orientación documental propuesta, oportunidad finita y no redundancia pendientes; requiere aprobación o pausa N. Auditoría propia."
   ],
-  "future_execution_dependency": "N STOP. AM6 requiere aprobación documental. H parcial; G05/R-ACT-I3c/G09 abiertas. Sin red, CI, pago, reservas ni integración.",
+  "future_execution_dependency": "N STOP; AM7.0 requiere aprobación documental; contrato/presupuesto posteriores solo si contraste discriminante. H parcial, G05/R-ACT-I3c/G09 abiertas. Sin red, CI, pago ni reservas.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "6985ae44030a279428ab54fcae1c3b191443cdcc",
+  "last_confirmed_non_state_write": "676616baca891160f6e997369be1fafd0e071497",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -394,7 +395,8 @@
     "protocols/AM5.3.md",
     "evidence/AM5_3_closure_20261206.md",
     "evidence/AM5_4_documentary_result_20261206.md",
-    "evidence/AM5_4a_closure_20261206.md"
+    "evidence/AM5_4a_closure_20261206.md",
+    "evidence/AM6_strategic_synthesis_20261206.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2065,10 +2067,24 @@
                               "result_blob": "e7bcc50a23a09a92c5663bca991c0f886d7853b5",
                               "next": {
                                 "id": "AM6",
-                                "status": "pending_documentary_orientation_approval",
+                                "status": "closed_DOCUMENTARY_COMPLETE_REORIENT_OR_PAUSE",
                                 "candidate": "strategic_synthesis_after_AM5_and_marginal_value",
-                                "orientation_approved": false,
-                                "experiments_authorized": false
+                                "orientation_approved": true,
+                                "experiments_authorized": false,
+                                "documentary_complete": true,
+                                "result_path": "evidence/AM6_strategic_synthesis_20261206.md",
+                                "result_commit": "715ed64b889400fab46af7822003ad7aef3c8f08",
+                                "result_blob": "4aefdffd2a90973684b442548527b497906b146c",
+                                "next": {
+                                  "id": "AM7.0",
+                                  "status": "pending_documentary_orientation_approval",
+                                  "candidate": "interactive_acquisition_of_predictive_knowledge_under_equal_intervention_budget",
+                                  "orientation_approved": false,
+                                  "documentary_authorized": false,
+                                  "experiments_authorized": false,
+                                  "neural_training_authorized": false,
+                                  "ci_authorized": false
+                                }
                               }
                             }
                           }
