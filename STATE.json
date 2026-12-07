@@ -5,7 +5,7 @@
   "status": "P1_3_closed_STOP_DOCUMENTARY_ALIAS_NONIDENTIFIABILITY_AND_REDUNDANCY",
   "stage": "P1_3_documentary_closed",
   "current_task": "strategic_decision_pending",
-  "next_action": "Solicitar decisión estratégica: aceptar pausa N conservando referencias funcionales FIR/CTX y testigos parciales, o replanteo explícito con nueva pregunta discriminante/evidencia. No contrato P1.3 justificado, no nueva unidad automática ni integración.",
+  "next_action": "Decisión estratégica pendiente: aprobar R0 exclusivamente documental (núcleo funcional de referencia reutilizable FIR/CTX, interfaz causal y plan de verificación técnica), o pausa. P1.3 STOP; no código, experimentos, presupuesto ni integración autorizados.",
   "scientific_next": "strategic_decision_pending",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
@@ -37,12 +37,13 @@
     "G05/R-ACT-I3c/G09 abiertas; H parcial; STOP previos, reservas intactas.",
     "Auditoría propia, cobertura histórica y CI global parciales; P0 amplio no autorizado."
   ],
-  "future_execution_dependency": "Decisión estratégica explícita del usuario y nueva pregunta discriminante con contrato/presupuesto posterior si procede. No abrir nuevos experimentos por inercia.",
+  "future_execution_dependency": "Aprobación explícita R0 documental o pausa; aprobación técnica posterior y contrato/presupuesto separados si procede. Mantener objetivo/gates y STOP.",
   "audit_refs": [
     "AUDIT.md",
-    "evidence/MIGRATION_VERIFICATION.md"
+    "evidence/MIGRATION_VERIFICATION.md",
+    "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md"
   ],
-  "last_confirmed_non_state_write": "ce052db614553a00798509059d51b2f495c30c2f",
+  "last_confirmed_non_state_write": "fcfe44461158b565977c7abb21916965ff007cf3",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -387,7 +388,8 @@
     "evidence/P1_1/aggregate_verified.json",
     "evidence/P1_1/recovery_manifest.json",
     "evidence/P1_2_documentary_result_20261207.md",
-    "evidence/P1_3_documentary_result_20261207.md"
+    "evidence/P1_3_documentary_result_20261207.md",
+    "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2308,5 +2310,18 @@
     "original_gates_preserved": true,
     "independent_audit": false,
     "p0_broad_remediation_approved": false
+  },
+  "strategic_alignment_audit": {
+    "status": "closed_documentary_proposal_pending",
+    "audited_head": "d613e25992cc0a5a86dab4b882a0d0a80a5a08c4",
+    "nilo_program_head": "4f69bcb3e0629bcd91ae77f3536a7c534f1c2baa",
+    "path": "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md",
+    "commit": "5412ea1343ccc4aa1f589ab4affd0445d9af4c90",
+    "blob": "c319c14cb5999fc35a45f38a091e59a1e0821f71",
+    "decision": "recommend_reference_first_R0_documentary_or_pause",
+    "orientation_approved": false,
+    "experiments_authorized": false,
+    "budget_authorized_seconds": 0,
+    "independent_audit": false
   }
 }
