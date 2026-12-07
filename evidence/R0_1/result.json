@@ -1,0 +1,64 @@
+{
+  "status": "STOP",
+  "fixture": [
+    {
+      "model": "FIR-SHARED-RECENT",
+      "logical_ready": 187,
+      "snapshot_bytes": 561,
+      "T01": "PASS",
+      "T02": "PASS"
+    },
+    {
+      "model": "CTX-RECENT",
+      "logical_ready": 131,
+      "snapshot_bytes": 439,
+      "T01": "PASS",
+      "T02": "PASS"
+    }
+  ],
+  "worlds": [
+    {
+      "seed": 2026120601000,
+      "arms": [
+        {
+          "model": "FIR-SHARED-RECENT",
+          "condition": "COMPAT",
+          "ticks": 6,
+          "max_pred_abs": 2.678714789541346e-17,
+          "max_w_abs": 0.0,
+          "max_P_abs": 0.0,
+          "checkpoints": 0,
+          "action_mismatch": 1,
+          "first_failure": {
+            "message": "action mismatch",
+            "branch": "PREFIX",
+            "tick": 5,
+            "p": -2.678714789541346e-17,
+            "expected": 0.0,
+            "a": -1,
+            "expected_a": 1
+          }
+        }
+      ],
+      "parts": [
+        "0454a41764c186a5668b717d4c8433a270d2cfd4",
+        "b593096a868ac8c1631adc0a43128333f669d473",
+        "dea7a489a7378ab878f9f3a996a37fdee83a5508",
+        "6455f1d0669bb20a1069ca03735e88312bbe0643",
+        "5b7a18baa7a8090df0f9cab28cbded697b5bc3ef"
+      ],
+      "status": "RUNNING",
+      "verified_arrays": 1175,
+      "seconds": 0.2777160120000417
+    }
+  ],
+  "module_sha256": "2ec86f17b3cf17412d6db8088905a01eb6fc0f2d1169960f2fa071fece2bfc04",
+  "harness_sha256": "961692e16809eaf1b58f681784854d682441dd81696d65fa702a097111340dd5",
+  "budget_seconds": 290,
+  "preflight_allowance_seconds": 10,
+  "error": "ParityError: action mismatch",
+  "elapsed_seconds": 0.28729690699992716,
+  "rss_bytes": 126369792,
+  "decisions": 6,
+  "worlds_passed": 0
+}
