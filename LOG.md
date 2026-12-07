@@ -292,3 +292,6 @@ Usuario aprueba revisión de reutilización y contrato solo si justificado. HEAD
 
 ## 07/12/2026 — auditoría integral de alineación NeuroLab/Nilo
 Solicitud del usuario. HEAD d613e259, programa Nilo fijado 4f69bcb3; PR0, sin runs asociados al HEAD, CI global no comprobada. [Informe](evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md) 5412ea13. Mantener objetivos y STOP, replantear trayectoria: referencia funcional reutilizable antes de otra campaña, P1.1 positivo local, brecha API streaming/snapshot y costos completos, faltan confirmación selectiva/independencia. R0 documental propuesto, no aprobado. P0 pendiente. 0 experimentos, semillas, instalaciones, CI/pago. Autoverificación; no escritura en Nilo_public.
+
+## 07/12/2026 — replanteo aprobado y R0 documental
+Usuario aprueba trayectoria R y R0 exclusivamente documental. HEAD 7013db86, PR0, CI asociada HEAD vacía (global no comprobada). [Contrato](protocols/R0.md) 819a7cc7: referencia FIR/CTX y especificación autocontenida, estado lógico estimado, snapshots versionados, pruebas de no fuga/orden/retención sin feedback y paridad técnica sobre evidencia existente. R0.1 propuesta 300s, no aprobada, acceso NPZ/entorno pendientes. Sin código, pruebas, nuevos mundos/semillas, instalaciones, CI/pago ni integración. Autoverificación.
