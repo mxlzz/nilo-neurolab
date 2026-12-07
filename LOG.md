@@ -304,3 +304,6 @@ Usuario aprueba revisión de decisión numérica. HEAD 2da0d69e, PR0, CI asociad
 
 ## 07/12/2026 — R0.3 ejecución y PASS técnico
 Usuario aprobó contrato R0.2 y300s. Código v2 y harness fijados antes de prueba; verificación integral de16 archivos,80 partes y18,800 arrays. T01–T04 PASS,1,622,016 decisiones y960 checkpoints,6238 diferencias históricas admisibles,0 diferencias vs regla v2 sobre q. Raw984f00a8, resumen e365ced7, [cierre](evidence/R0_3_closure_20261207.md) 5bcc69f4 y guía neurocore/README.md. Prueba27.12s outer; subtotal observado30.318684005s (mezcla de outer/inner, no total exacto). Sin nuevos mundos ni integración. R1 diferida condicional, R2 documental recomendada pendiente aprobación. Autoverificación.
+
+## 07/12/2026 — R2.0 documental
+Usuario aprobó orientación consecuencias causales. Corte33437c4c, PR0, runs asociados HEAD0, CI global no comprobada. Revisados P-A/NX01/g.7/g.10b/c/I3c.7h/AM7 y Q-learning/TD/MC/planificación/Gymnasium. [Diseño](protocols/R2.0.md) 83a2b17f: referencia Q90, controles fuertes y Q00, oportunidad analítica, familia factorial mínima deliberadamente resoluble, no pregunta de superioridad neuronal. R2.1 propuesto 300s, sin implementación, datos, semillas, ejecución ni integración. Autoverificación.
