@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "P1_0_documentary_design_approved_historical_N_STOP",
-  "stage": "P1_strategic_reorientation_registered",
-  "current_task": "P1.0_joint_minimal_learning_milestone_documentary_design",
-  "next_action": "Ejecutar P1.0 exclusivamente documental según PLAN.md: matriz trazable de requisitos/evidencia/interfaces, reutilización de mecanismos existentes, contraste no redundante y contrato candidato de hito conjunto A/reutilizar A/B/conservar A/revisar A/conservar B bajo actividad continua; separar suficiencia funcional, atribución causal y valor incremental. Presentar contrato, controles, métricas, oportunidad y presupuesto propuesto para aprobación antes de implementar o ejecutar.",
-  "scientific_next": "P1.0_joint_minimal_learning_milestone_documentary_design",
+  "status": "P1_0_documentary_closed_P1_1_contract_approval_pending",
+  "stage": "P1_0_verified_documentary_closed",
+  "current_task": "P1.1_pending_contract_budget_approval",
+  "next_action": "Solicitar aprobación del contrato candidato protocols/P1.0.md y 600s de cálculo local; antes de fuente/datos, revisar diseño, asignar y verificar semillas exclusivas, lock/fixtures/guardia. No iniciar P1.1 sin autorización explícita.",
+  "scientific_next": "P1.1_pending_contract_budget_approval",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_P1_0_documentary_design_authorized",
+    "N": "historical_campaigns_STOP_P1_0_documentary_closed_P1_1_pending",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,16 +31,16 @@
     "26000..26019"
   ],
   "blockers": [
-    "P1.0 documental autorizado; contrato, presupuesto y oportunidad experimental aún no establecidos; no implementación ni ejecución autorizadas.",
-    "G05/R-ACT-I3c/G09 y fidelidad H siguen abiertas; H parcial; campañas N históricas STOP; reservas intactas.",
-    "Auditoría no independiente; cobertura histórica parcial; P0 remediación operativa más amplia y cambios de permisos/licencia/archivado no autorizados."
+    "P1.1 pendiente aprobación explícita del contrato candidato y 600s; revisión previa, exclusividad de semillas y factibilidad aún no comprobadas.",
+    "G05/R-ACT-I3c/G09 y fidelidad H siguen abiertas; H parcial; campañas históricas STOP; reservas intactas.",
+    "Auditoría no independiente, cobertura histórica parcial; P0 amplio y cambios de permisos/licencia/archivado no autorizados."
   ],
-  "future_execution_dependency": "P1.0 documental puede avanzar. P1.1 y cualquier experimento requieren pregunta discriminante, contrato, presupuesto y autorización explícitos; no reabrir STOP, usar reservas, CI/pago ni integrar Nilo por esta aprobación.",
+  "future_execution_dependency": "P1.1 requiere aprobación explícita del contrato y presupuesto; revisión previa, semillas exclusivas, lock/fixture/guardia antes de datos. Sin reapertura de STOP, confirmación, CI/pago ni integración.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "61dbc53151730593ce945e82b4445d404f9b6687",
+  "last_confirmed_non_state_write": "81e695e51ea29f1d823fb4622efe5289d5bd14a3",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -375,7 +375,8 @@
     "evidence/AM5_4a_closure_20261206.md",
     "evidence/AM6_strategic_synthesis_20261206.md",
     "evidence/AM7_0_documentary_result_20261206.md",
-    "evidence/PROJECT_INTEGRAL_AUDIT_20261206.md"
+    "evidence/PROJECT_INTEGRAL_AUDIT_20261206.md",
+    "protocols/P1.0.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1473,12 +1474,14 @@
       {
         "id": "P1.0",
         "title": "Núcleo mínimo conjunto de aprendizaje",
-        "status": "authorized_documentary_pending",
+        "status": "closed_documentary_complete",
         "depends_on": [],
-        "next": "Ejecutar P1.0 exclusivamente documental según PLAN.md: matriz trazable de requisitos/evidencia/interfaces, reutilización de mecanismos existentes, contraste no redundante y contrato candidato de hito conjunto A/reutilizar A/B/conservar A/revisar A/conservar B bajo actividad continua; separar suficiencia funcional, atribución causal y valor incremental. Presentar contrato, controles, métricas, oportunidad y presupuesto propuesto para aprobación antes de implementar o ejecutar.",
+        "next": "Solicitar aprobación del contrato candidato protocols/P1.0.md y 600s de cálculo local; antes de fuente/datos, revisar diseño, asignar y verificar semillas exclusivas, lock/fixtures/guardia. No iniciar P1.1 sin autorización explícita.",
         "experiments_authorized": false,
         "orientation_approved": true,
-        "documentary_complete": false
+        "documentary_complete": true,
+        "result_path": "protocols/P1.0.md",
+        "result_commit": "81e695e51ea29f1d823fb4622efe5289d5bd14a3"
       }
     ],
     "dependent_synthesis": {
@@ -2158,7 +2161,7 @@
     "methodology_blob": "959c0a18d07df08b6d9c106347435f7190bfa145",
     "next": {
       "id": "P1.0",
-      "status": "authorized_documentary_pending",
+      "status": "closed_documentary_complete",
       "documentary_authorized": true,
       "contract_approved": false,
       "experiments_authorized": false,
@@ -2167,7 +2170,29 @@
       "budget_authorized_seconds": 0,
       "paid_budget_authorized": 0,
       "reserves_authorized": false,
-      "integration_authorized": false
+      "integration_authorized": false,
+      "documentary_complete": true,
+      "documentary_result_path": "protocols/P1.0.md",
+      "documentary_result_commit": "81e695e51ea29f1d823fb4622efe5289d5bd14a3",
+      "documentary_result_blob": "b17e85987fb589b3eb6dc24686e074254f34ad21",
+      "next": {
+        "id": "P1.1",
+        "status": "pending_contract_budget_approval",
+        "candidate": "ESN_SHARED_RECENT_single_readout_active_joint_learning",
+        "contract_path": "protocols/P1.0.md",
+        "contract_commit": "81e695e51ea29f1d823fb4622efe5289d5bd14a3",
+        "contract_blob": "b17e85987fb589b3eb6dc24686e074254f34ad21",
+        "proposed_wall_seconds": 600,
+        "proposed_worlds": 16,
+        "seed_ranges_assigned": false,
+        "contract_approved": false,
+        "experiments_authorized": false,
+        "budget_authorized_seconds": 0,
+        "ci_authorized": false,
+        "neural_training_authorized": false,
+        "reserves_authorized": false,
+        "integration_authorized": false
+      }
     },
     "historical_stops_preserved": true,
     "original_gates_preserved": true,
