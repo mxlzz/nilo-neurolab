@@ -289,3 +289,6 @@ Usuario aprueba orientación documental. HEAD entrada e5915351, PR abiertas0, si
 
 ## 07/12/2026 — P1.3 cierre documental
 Usuario aprueba revisión de reutilización y contrato solo si justificado. HEAD entrada e8498dcb, PR abiertas0, sin runs asociados al HEAD (CI global no comprobada). [Informe](evidence/P1_3_documentary_result_20261207.md) 658b2184: revisión estática LCNet 89a0bb80 y MIT, contratos NSR03/04; simulaciones no trasladables directamente, límite analítico de alias global/local, ninguna nueva oportunidad discriminante justificada. STOP, no contrato ni nueva unidad propuesta por inercia; decisión estratégica pausa/replanteo pendiente. 0 experimentos/semillas/cálculo experimental/instalaciones/CI/pago. Autoverificación.
+
+## 07/12/2026 — auditoría integral de alineación NeuroLab/Nilo
+Solicitud del usuario. HEAD d613e259, programa Nilo fijado 4f69bcb3; PR0, sin runs asociados al HEAD, CI global no comprobada. [Informe](evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md) 5412ea13. Mantener objetivos y STOP, replantear trayectoria: referencia funcional reutilizable antes de otra campaña, P1.1 positivo local, brecha API streaming/snapshot y costos completos, faltan confirmación selectiva/independencia. R0 documental propuesto, no aprobado. P0 pendiente. 0 experimentos, semillas, instalaciones, CI/pago. Autoverificación; no escritura en Nilo_public.
