@@ -1,0 +1,1 @@
+Fixture completo local, 1.175 arrays y métricas releídas; NPZ SHA256 6c7c87232fca7ed9efe82b25a6ccd20a6c7665abb569f7665bb9428a41158e4b, 9815786B, copia privada Library registrada y local preservada. Tiempo proceso externo 6.00s, exit0, RSS125088KiB, proyección conservadora 134.3927s. Fixture no es evidencia científica. No usar semilla fixture como mundo de desarrollo.\n
