@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "P1_2_closed_DOCUMENTARY_COMPLETE_EXISTING_LCNET_PRIORITY_CONDITIONAL_DESIGN",
-  "stage": "P1_2_documentary_closed",
-  "current_task": "P1.3_orientation_approval_pending",
-  "next_action": "Solicitar aprobación de P1.3 exclusivamente documental: inspección fuente/licencia/interfaz de LCNet y referencias fuertes, evaluar redundancia NSR04 y oportunidad de revisión selectiva por alias; contrato solo si justificado, STOP si suficiente evidencia existente. No experimentos, instalación, entrenamiento ni presupuesto.",
-  "scientific_next": "P1.3_orientation_approval_pending",
+  "status": "P1_3_closed_STOP_DOCUMENTARY_ALIAS_NONIDENTIFIABILITY_AND_REDUNDANCY",
+  "stage": "P1_3_documentary_closed",
+  "current_task": "strategic_decision_pending",
+  "next_action": "Solicitar decisión estratégica: aceptar pausa N conservando referencias funcionales FIR/CTX y testigos parciales, o replanteo explícito con nueva pregunta discriminante/evidencia. No contrato P1.3 justificado, no nueva unidad automática ni integración.",
+  "scientific_next": "strategic_decision_pending",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_P1_2_documentary_closed_P1_3_pending",
+    "N": "historical_campaigns_STOP_P1_3_documentary_closed_recommend_pause",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,17 +31,18 @@
     "26000..26019"
   ],
   "blockers": [
-    "P1.3 orientación documental pendiente aprobación explícita; no contrato ni nuevos experimentos autorizados.",
-    "Oportunidad finita y no redundancia con NSR04 no demostradas; LCNet runtime, dependencias y licencia transitiva no verificados.",
-    "G05/R-ACT-I3c/G09 abiertas; H parcial; campañas anteriores STOP; reservas intactas.",
-    "Auditoría propia, no independiente; cobertura histórica y CI global parciales; tiempos externos originales incompletos; P0 amplio no autorizado."
+    "No nueva campaña justificada: alias global/local no identificable antes de evidencia discriminante; solapamiento NSR03/04.",
+    "LCNet no trasladable directamente a flujo P1; componentes posibles, runtime y licencias transitivas no verificados.",
+    "Decisión estratégica del usuario pendiente; cero experimentos autorizados.",
+    "G05/R-ACT-I3c/G09 abiertas; H parcial; STOP previos, reservas intactas.",
+    "Auditoría propia, cobertura histórica y CI global parciales; P0 amplio no autorizado."
   ],
-  "future_execution_dependency": "Aprobar orientación P1.3 exclusivamente documental; contrato y presupuesto posterior solo si contraste no redundante y factible. P1.1 presupuesto cerrado, sin saldo reutilizable.",
+  "future_execution_dependency": "Decisión estratégica explícita del usuario y nueva pregunta discriminante con contrato/presupuesto posterior si procede. No abrir nuevos experimentos por inercia.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "dd98a30a3c0cf8a6f9414ba40f42257dc9468643",
+  "last_confirmed_non_state_write": "ce052db614553a00798509059d51b2f495c30c2f",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -385,7 +386,8 @@
     "evidence/P1_1_closure_20261207.md",
     "evidence/P1_1/aggregate_verified.json",
     "evidence/P1_1/recovery_manifest.json",
-    "evidence/P1_2_documentary_result_20261207.md"
+    "evidence/P1_2_documentary_result_20261207.md",
+    "evidence/P1_3_documentary_result_20261207.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2280,11 +2282,24 @@
           "result_blob": "dd7c2245510f8d4c8e82239e7b853973adaa6ced",
           "next": {
             "id": "P1.3",
-            "status": "pending_orientation_approval",
+            "status": "closed_STOP_DOCUMENTARY_ALIAS_NONIDENTIFIABILITY_AND_REDUNDANCY",
             "candidate": "LCNet_reuse_and_acquired_context_routing_contract_design",
-            "documentary_authorized": false,
+            "documentary_authorized": true,
             "experiments_authorized": false,
-            "budget_authorized_seconds": 0
+            "budget_authorized_seconds": 0,
+            "orientation_approved": true,
+            "documentary_complete": true,
+            "contract_justified": false,
+            "result_path": "evidence/P1_3_documentary_result_20261207.md",
+            "result_commit": "658b2184fba6b8137319c7d31206fbbbc142e61f",
+            "result_blob": "2699cdf0dc7ad65e7e17d4542199b9d6f5ef86ba",
+            "decision": "recommend_pause_or_explicit_strategic_reorientation",
+            "next": {
+              "id": "strategic_decision",
+              "status": "pending_user_decision",
+              "experiments_authorized": false,
+              "budget_authorized_seconds": 0
+            }
           }
         }
       }
