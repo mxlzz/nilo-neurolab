@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "P1_1_development_authorized_fixture_pass",
-  "stage": "P1_1_fixture_verified",
-  "current_task": "P1.1_development_and_archive",
-  "next_action": "Ejecutar exclusivamente mundos 2026120601000..2026120601015 no archivados/no ejecutados previamente, fuente congelada, 600s wall acumulados incl fixture6s; verificar evidencia y ledger por lote. Reconciliar antes de repetir cualquier corrida. Sin confirmación ni CI.",
-  "scientific_next": "P1.1_development_and_archive",
+  "status": "P1_1_closed_STOP_ESN_FUNCTIONAL_FAIL_REFERENCE_SUFFICIENT",
+  "stage": "P1_1_verified_development_closed",
+  "current_task": "P1.2_orientation_approval_pending",
+  "next_action": "P1.1 cerrada: conservar FIR-SHARED-RECENT y CTX como referencias funcionales locales, no tuning ESN ni confirmación. Solicitar aprobación de orientación exclusivamente documental P1.2: separación funcional de contextos adquirida mediante experiencia; revisar antecedentes y alternativas fuertes, STOP si no existe pregunta discriminante. Sin nuevos experimentos ni presupuesto.",
+  "scientific_next": "P1.2_orientation_approval_pending",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_P1_1_development_authorized",
+    "N": "historical_campaigns_STOP_P1_1_closed_reference_sufficient_P1_2_pending",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,16 +31,16 @@
     "26000..26019"
   ],
   "blockers": [
-    "P1.1 aún sin resultados de desarrollo; guardia fixture PASS, archivo y costo por verificar.",
-    "G05/R-ACT-I3c/G09 abiertas, H parcial, STOP históricos y reservas intactas.",
-    "Auditoría no independiente, cobertura histórica parcial; P0 amplio no autorizado."
+    "P1.2 orientación documental pendiente aprobación explícita; no contrato ni nuevos experimentos autorizados.",
+    "G05/R-ACT-I3c/G09 abiertas; H parcial; campañas anteriores STOP; reservas intactas.",
+    "Auditoría propia, no independiente; cobertura histórica parcial; tiempos externos originales incompletos; P0 amplio no autorizado."
   ],
-  "future_execution_dependency": "P1.1 desarrollo autorizado 600s; confirmación y siguientes campañas requieren autorización.",
+  "future_execution_dependency": "Aprobar orientación P1.2 exclusivamente documental; no reapertura de STOP ni experimentos sin contrato/presupuesto posterior. P1.1 presupuesto cerrado, sin saldo reutilizable.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md"
   ],
-  "last_confirmed_non_state_write": "2754f3317bc7ea1e424ec77e795b5fa1553db378",
+  "last_confirmed_non_state_write": "19ddefc3daa393c4fbd966e5737e943dcedfe40d",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -380,7 +380,10 @@
     "evidence/P1_1_pre_execution.md",
     "evidence/P1_1/fixture.json",
     "evidence/P1_1/fixture_gate.md",
-    "experiments/p1_1.py"
+    "experiments/p1_1.py",
+    "evidence/P1_1_closure_20261207.md",
+    "evidence/P1_1/aggregate_verified.json",
+    "evidence/P1_1/recovery_manifest.json"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -399,7 +402,7 @@
     "simulation": "documentary_pass",
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "input_preflight": {
     "drive_exe_gen_data_sha256": "exact_match",
     "cd_archive": "verified_exact_in_windows",
@@ -1490,14 +1493,18 @@
       {
         "id": "P1.1",
         "title": "Hito conjunto núcleo mínimo",
-        "status": "authorized_fixture_pass",
+        "status": "closed_STOP_ESN_FUNCTIONAL_FAIL_REFERENCE_SUFFICIENT",
         "depends_on": [
           "P1.0"
         ],
-        "experiments_authorized": true,
+        "experiments_authorized": false,
         "contract_approved": true,
         "budget_authorized_seconds": 600,
-        "next": "Ejecutar exclusivamente mundos 2026120601000..2026120601015 no archivados/no ejecutados previamente, fuente congelada, 600s wall acumulados incl fixture6s; verificar evidencia y ledger por lote. Reconciliar antes de repetir cualquier corrida. Sin confirmación ni CI."
+        "next": "P1.1 cerrada: conservar FIR-SHARED-RECENT y CTX como referencias funcionales locales, no tuning ESN ni confirmación. Solicitar aprobación de orientación exclusivamente documental P1.2: separación funcional de contextos adquirida mediante experiencia; revisar antecedentes y alternativas fuertes, STOP si no existe pregunta discriminante. Sin nuevos experimentos ni presupuesto.",
+        "development_complete": true,
+        "worlds_executed": 16,
+        "result_path": "evidence/P1_1_closure_20261207.md",
+        "result_commit": "9479b7f972c0a8d6908c3ac2293d7e3d198405bf"
       }
     ],
     "dependent_synthesis": {
@@ -2193,7 +2200,7 @@
       "documentary_result_blob": "b17e85987fb589b3eb6dc24686e074254f34ad21",
       "next": {
         "id": "P1.1",
-        "status": "authorized_fixture_pass",
+        "status": "closed_STOP_ESN_FUNCTIONAL_FAIL_REFERENCE_SUFFICIENT",
         "candidate": "ESN_SHARED_RECENT_single_readout_active_joint_learning",
         "contract_path": "protocols/P1.0.md",
         "contract_commit": "81e695e51ea29f1d823fb4622efe5289d5bd14a3",
@@ -2202,10 +2209,10 @@
         "proposed_worlds": 16,
         "seed_ranges_assigned": true,
         "contract_approved": true,
-        "experiments_authorized": true,
+        "experiments_authorized": false,
         "budget_authorized_seconds": 600,
         "ci_authorized": false,
-        "neural_training_authorized": "readout_RLS_only_fixed_recurrent",
+        "neural_training_authorized": false,
         "reserves_authorized": false,
         "integration_authorized": false,
         "development_seeds": [
@@ -2219,9 +2226,52 @@
         "fixture_commit": "2754f3317bc7ea1e424ec77e795b5fa1553db378",
         "fixture_pass": true,
         "fixture_seconds_outer": 6,
-        "spent_accounted_seconds": 6,
-        "worlds_executed": 0,
-        "development_opened": false
+        "spent_accounted_seconds": 87.912068326,
+        "worlds_executed": 16,
+        "development_opened": true,
+        "worlds_archived": 16,
+        "development_complete": true,
+        "confirmation_opened": false,
+        "verified_arrays": 18800,
+        "verified_parts": 80,
+        "archive_bytes": 157011266,
+        "archive_commit": "c2d879e03c1d0f6d9352f1c7c11a9949de8eca59",
+        "aggregate_commit": "13271d460391301af26cfaf54030323a2ee602d1",
+        "aggregate_path": "evidence/P1_1/aggregate_verified.json",
+        "aggregate_blob": "9f92feb7a6bfcf925c124c2173423c34ba024b37",
+        "manifest_path": "evidence/P1_1/recovery_manifest.json",
+        "manifest_blob": "5e45c23a7af2a0c9f9e4e51e6db4b4c7b05e5ff7",
+        "result_path": "evidence/P1_1_closure_20261207.md",
+        "result_commit": "9479b7f972c0a8d6908c3ac2293d7e3d198405bf",
+        "result_blob": "cbe9c586f52511b7f67d952edb918f3cd118c71a",
+        "opportunity": {
+          "COMPAT": 16,
+          "CONFLICT": 16
+        },
+        "primary_joint_F": 0,
+        "primary_joint_C": 0,
+        "primary_joint_causal_opportunity": {
+          "COMPAT": 16,
+          "CONFLICT": 8
+        },
+        "functional_references": {
+          "FIR-SHARED-RECENT": 16,
+          "CTX-RECENT": 16,
+          "CTX-WINDOW128": 16
+        },
+        "spent_measured_subtotal_seconds": 87.912068326,
+        "budget_accounting_exact": false,
+        "budget_closed": true,
+        "diagnostic_path": "evidence/P1_1/descriptive.json",
+        "diagnostic_blob": "87a7c3cbee0fbf0a1417a7f4a1743874641b2c0e",
+        "next": {
+          "id": "P1.2",
+          "status": "pending_orientation_approval",
+          "candidate": "experience_acquired_context_separation_documentary",
+          "documentary_authorized": false,
+          "experiments_authorized": false,
+          "budget_authorized_seconds": 0
+        }
       }
     },
     "historical_stops_preserved": true,
