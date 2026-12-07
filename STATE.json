@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "P1_3_closed_STOP_DOCUMENTARY_ALIAS_NONIDENTIFIABILITY_AND_REDUNDANCY",
-  "stage": "P1_3_documentary_closed",
-  "current_task": "strategic_decision_pending",
-  "next_action": "Decisión estratégica pendiente: aprobar R0 exclusivamente documental (núcleo funcional de referencia reutilizable FIR/CTX, interfaz causal y plan de verificación técnica), o pausa. P1.3 STOP; no código, experimentos, presupuesto ni integración autorizados.",
-  "scientific_next": "strategic_decision_pending",
+  "status": "R0_documentary_closed_R0_1_approval_pending",
+  "stage": "R0_documentary_closed",
+  "current_task": "R0.1_technical_approval_pending",
+  "next_action": "Solicitar aprobación de R0.1: extracción mínima FIR/CTX, fixtures manuales y paridad técnica con 16 cintas P1.1 archivadas; 300s wall local nuevos, sin nuevos experimentos, semillas, regeneración ni integración. Verificar acceso NPZ y runtime antes de ejecutar.",
+  "scientific_next": "R0.1_technical_approval_pending",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_P1_3_documentary_closed_recommend_pause",
+    "N": "historical_campaigns_STOP_R0_documentary_closed_R0_1_pending",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,19 +31,18 @@
     "26000..26019"
   ],
   "blockers": [
-    "No nueva campaña justificada: alias global/local no identificable antes de evidencia discriminante; solapamiento NSR03/04.",
-    "LCNet no trasladable directamente a flujo P1; componentes posibles, runtime y licencias transitivas no verificados.",
-    "Decisión estratégica del usuario pendiente; cero experimentos autorizados.",
-    "G05/R-ACT-I3c/G09 abiertas; H parcial; STOP previos, reservas intactas.",
-    "Auditoría propia, cobertura histórica y CI global parciales; P0 amplio no autorizado."
+    "R0.1 requiere aprobación técnica explícita y presupuesto 300s propuesto; no ejecución autorizada.",
+    "Recuperación de bytes NPZ y entorno original no verificados; si falla, STOP técnico sin regenerar cintas.",
+    "G05/R-ACT-I3c/G09 abiertas, H parcial, campañas anteriores STOP, reservas intactas.",
+    "Auditoría propia, CI global y archivo histórico parciales, P0 gobernanza/licencia separado."
   ],
-  "future_execution_dependency": "Aprobación explícita R0 documental o pausa; aprobación técnica posterior y contrato/presupuesto separados si procede. Mantener objetivo/gates y STOP.",
+  "future_execution_dependency": "Aprobación explícita R0.1 y 300s técnicos; comprobar acceso archivado, entorno y ausencia de duplicación. R1–R4 condicionales, no autorización experimental.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
     "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md"
   ],
-  "last_confirmed_non_state_write": "fcfe44461158b565977c7abb21916965ff007cf3",
+  "last_confirmed_non_state_write": "4b4df7185fea5b8d3f8cc734fa69d4bae8a0b5cf",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -389,7 +388,8 @@
     "evidence/P1_1/recovery_manifest.json",
     "evidence/P1_2_documentary_result_20261207.md",
     "evidence/P1_3_documentary_result_20261207.md",
-    "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md"
+    "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md",
+    "protocols/R0.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2312,16 +2312,53 @@
     "p0_broad_remediation_approved": false
   },
   "strategic_alignment_audit": {
-    "status": "closed_documentary_proposal_pending",
+    "status": "closed_documentary_R_approved",
     "audited_head": "d613e25992cc0a5a86dab4b882a0d0a80a5a08c4",
     "nilo_program_head": "4f69bcb3e0629bcd91ae77f3536a7c534f1c2baa",
     "path": "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md",
     "commit": "5412ea1343ccc4aa1f589ab4affd0445d9af4c90",
     "blob": "c319c14cb5999fc35a45f38a091e59a1e0821f71",
     "decision": "recommend_reference_first_R0_documentary_or_pause",
-    "orientation_approved": false,
+    "orientation_approved": true,
     "experiments_authorized": false,
     "budget_authorized_seconds": 0,
     "independent_audit": false
+  },
+  "reference_first": {
+    "id": "R",
+    "status": "R0_documentary_closed_R0_1_approval_pending",
+    "orientation_approved": true,
+    "objective_unchanged": true,
+    "experimental_budget_authorized_seconds": 0,
+    "active_experiments": 0,
+    "R0": {
+      "status": "DOCUMENTARY_COMPLETE_REFERENCE_INTERFACE_DEFINED_R0_1_PENDING",
+      "documentary_authorized": true,
+      "documentary_complete": true,
+      "contract_path": "protocols/R0.md",
+      "contract_commit": "819a7cc7b4c4b01bda88d15c84f8ecccac7dbdfb",
+      "contract_blob": "3b962745e98477a53203e12ad4cda021ffaf0506",
+      "primary": "FIR-SHARED-RECENT",
+      "control": "CTX-RECENT",
+      "implementation_authorized": false,
+      "executed": false
+    },
+    "next": {
+      "id": "R0.1",
+      "status": "pending_technical_approval",
+      "proposed_budget_seconds": 300,
+      "authorized_budget_seconds": 0,
+      "archived_replay_only": true,
+      "new_scientific_worlds_authorized": false,
+      "implementation_authorized": false,
+      "archive_access_verified": false,
+      "runtime_verified": false
+    },
+    "conditional_later": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ]
   }
 }
