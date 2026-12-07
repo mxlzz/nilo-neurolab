@@ -1,4 +1,4 @@
-"""R0.1 technical parity only; no generator, RNG, new worlds or scientific gates."""
+"""R0.3 technical parity only; no generator, RNG, new worlds or scientific gates."""
 import base64
 import hashlib
 import io
@@ -9,7 +9,7 @@ import time
 from pathlib import Path
 import numpy as np
 from threadpoolctl import threadpool_info
-from neurocore.reference import Reference, MODELS, LIMIT, LAMBDA
+from neurocore.reference import Reference, MODELS, LIMIT, LAMBDA, DELTA, action_for_score
 
 
 def require(ok, msg):
@@ -63,6 +63,8 @@ def rehash(doc):
 
 def fixtures():
     checks=[]
+    for v in [-1.,1.,0.,-0.,DELTA,-DELTA,np.nextafter(0.,1.),np.nextafter(0.,-1.),np.nextafter(DELTA,1.),np.nextafter(DELTA,0.),np.nextafter(-DELTA,-1.),np.nextafter(-DELTA,0.)]:
+        require(action_for_score(v)==(-1 if v < -1e-10 else 1),'boundary policy')
     for name in MODELS:
         m=Reference(name); peer=Reference(name)
         empty=m.snapshot(); peer.restore(empty); require(peer.snapshot()==empty,'empty restore')
@@ -102,6 +104,25 @@ def fixtures():
         bad=Reference(name); bad.warmup((1,1,0,1)); bad.observe((-1,1,0,1)); t,_,_=bad.decide(); bad._P[0]=-np.eye(bad._P.shape[-1])*10
         reject(bad,lambda:bad.finish(t,.5))
         require(np.min(np.linalg.eigvalsh(peer._P))>0,'fixture SPD')
+        # Controlled cancellation and unrounded score; independent update for both action signs.
+        for value in (-.5, .5, -1e-12, 1e-12):
+            sample=Reference(name); sample.warmup((1,1,0,1)); sample.observe((-1,1,0,1))
+            sample._w[0,0]=value/sample._phi[0]
+            expected=float(sample._w[0]@sample._phi); t,p,a=sample.decide()
+            require(p==expected and a==(-1 if p < -1e-10 else 1),'unrounded policy')
+            z=.25; r=a*z; require(a*r==z,'target invariance')
+            w=sample._w[0].copy(); P=sample._P[0].copy(); f=sample._phi.copy(); v=P@f; k=v/(.995+f@v)
+            sample.finish(t,r); require(np.array_equal(sample._w[0],w+k*(z-w@f)),'action update')
+        if name==MODELS[0]:
+            sample=Reference(name); sample.warmup((1,1,0,1)); sample.observe((-1,1,0,1)); sample._w[0]=[.25,0,-.25,0]
+            t,p,a=sample.decide(); require(abs(p)<=DELTA and a==1,'cancellation tie'); sample.finish(t,None)
+        for version in (1,2):
+            doc=json.loads(peer.snapshot())
+            if version==1: doc['payload']['version']=1; doc['payload']['config']={'lambda':.995,'initial_precision':10.}
+            else: doc['payload']['config']['delta']=2e-10
+            reject(peer,lambda doc=doc:peer.restore(rehash(doc)))
+        bad=Reference(name); bad.warmup((1,1,0,1)); bad.observe((-1,1,0,1)); t,_,_=bad.decide(); bad._n[0]=LIMIT
+        reject(bad,lambda:bad.finish(t,.5))
         checks.append(dict(model=name,logical_ready=peer.logical_bytes(),snapshot_bytes=len(peer.snapshot()),T01='PASS',T02='PASS'))
     return checks
 
@@ -133,7 +154,7 @@ def world(z,sm,deadline,report):
     x=z['x']; c=z['c']; mask=z['mask']; require(x.shape==(8193,4),'x shape')
     for name in MODELS:
         for cond in ('COMPAT','CONFLICT','NULL'):
-            root=cond+'/'+name; stat=dict(model=name,condition=cond,ticks=0,max_pred_abs=0.,max_w_abs=0.,max_P_abs=0.,checkpoints=0,action_mismatch=0)
+            root=cond+'/'+name; stat=dict(model=name,condition=cond,ticks=0,max_pred_abs=0.,max_w_abs=0.,max_P_abs=0.,checkpoints=0,action_mismatch=0,branches={})
             report['arms'].append(stat)
             def fail(msg,**kw):
                 stat['first_failure']={'message':msg,**kw}
@@ -149,15 +170,28 @@ def world(z,sm,deadline,report):
                 stat['checkpoints']+=1
             def trace(m,lo,hi,br,offset,truth,events):
                 ref=z[root+'/pred/'+br]; target=z[cond+'/z/'+truth]; before=state(m)
+                bs=stat['branches'].setdefault(br,dict(ticks=0,max_error=0.,tie=0,negative=0,positive=0,historical=0,historical_reward=0,historical_no_reward=0,v2_q_mismatch=0,max_abs_p_mismatch=0.,max_abs_q_mismatch=0.,first=[]))
                 for i in range(lo,hi):
                     if i%256==0:guard(deadline)
                     m.observe(x[i+1]); t,p,a=m.decide(); q=float(ref[i-offset]); e=abs(p-q)
                     stat['ticks']+=1; stat['max_pred_abs']=max(stat['max_pred_abs'],e)
                     if m.observed_context!=int(c[i]):fail('context mismatch',branch=br,tick=i)
                     if e>1e-10+1e-9*abs(q):fail('prediction mismatch',branch=br,tick=i,p=p,expected=q)
-                    if a!=(1 if q>=0 else -1):
-                        stat['action_mismatch']+=1; fail('action mismatch',branch=br,tick=i,p=p,expected=q,a=a,expected_a=1 if q>=0 else -1)
-                    if events and mask[i]:m.finish(t,float(a*target[i]))
+                    if not np.isfinite(p) or not np.isfinite(q):fail('nonfinite prediction',branch=br,tick=i)
+                    bs['ticks']+=1; bs['max_error']=max(bs['max_error'],e)
+                    bs['negative' if p < -1e-10 else ('positive' if p > 1e-10 else 'tie')]+=1
+                    b=1 if q>=0 else -1; cq=-1 if q < -1e-10 else 1; ev=bool(events and mask[i])
+                    if a!=(-1 if p < -1e-10 else 1):fail('v2 rule mismatch',branch=br,tick=i,p=p,a=a)
+                    if a!=b:
+                        stat['action_mismatch']+=1; bs['historical']+=1; bs['historical_reward' if ev else 'historical_no_reward']+=1
+                        bs['max_abs_p_mismatch']=max(bs['max_abs_p_mismatch'],abs(p)); bs['max_abs_q_mismatch']=max(bs['max_abs_q_mismatch'],abs(q))
+                        if max(abs(p),abs(q))>(2e-10)/(1-1e-9):fail('historical action outside margin',branch=br,tick=i,p=p,q=q,a=a,b=b)
+                    if a!=cq:
+                        bs['v2_q_mismatch']+=1
+                        if not ((p < -1e-10) != (q < -1e-10)) or max(abs(p+1e-10),abs(q+1e-10))>e:fail('v2 boundary mismatch',branch=br,tick=i,p=p,q=q)
+                    if (a!=b or a!=cq) and len(bs['first'])<3:bs['first'].append(dict(i=i,p=p,q=q,a=a,b=b,canonical_q=cq,reward=ev))
+                    if ev:
+                        r=float(a*target[i]); require(a*r==target[i],'target invariance'); m.finish(t,r)
                     else:m.finish(t,None)
                 if not events or not mask[lo:hi].any():require(state(m)==before,'no feedback mutation')
             m=Reference(name); m.warmup(x[0]); snap={}
@@ -174,15 +208,19 @@ def world(z,sm,deadline,report):
 
 
 def main():
-    start=time.monotonic(); deadline=start+290.; out=Path('results/R0_1_result.json')
+    start=time.monotonic(); deadline=start+290.; out=Path('results/R0_3_result.json')
     require(not out.exists(),'no repeat'); require(np.__version__=='2.3.5' and all(t['num_threads']==1 for t in threadpool_info()),'runtime')
     report=dict(status='RUNNING',fixture=None,worlds=[],module_sha256=sha(Path('neurocore/reference.py').read_bytes()),harness_sha256=sha(Path(__file__).read_bytes()),budget_seconds=290,preflight_allowance_seconds=10)
     try:
         report['fixture']=fixtures(); controls=time.monotonic()-start; guard(deadline)
+        expected_parts=json.loads(Path('parts.json').read_text()); require(len(expected_parts)==16,'manifest parts')
         for row in Path('manifest.tsv').read_text().splitlines():
             wstart=time.monotonic(); seed,z,sm,parts=load(row,Path('archive'))
             item=dict(seed=seed,arms=[],parts=parts,status='RUNNING');report['worlds'].append(item)
-            try:world(z,sm,deadline,item);item['status']='PASS'
+            try:
+                require(parts==expected_parts[str(seed)],'archive parts'); world(z,sm,deadline,item);item['status']='PASS'
+            except Exception:
+                item['status']='STOP'; raise
             finally:z.close();item['seconds']=time.monotonic()-wstart
             if len(report['worlds'])==1:
                 report['projection_seconds']=controls+item['seconds']*24+20
