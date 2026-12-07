@@ -21,3 +21,6 @@ Priorizar P1.0: diseño documental de núcleo mínimo conjunto, según PLAN.md y
 
 ## Replanteo aprobado 07/12/2026
 Trayectoria R: consolidar referencia funcional reutilizable antes de nuevas campañas. R0 documental cerrado en protocols/R0.md; R0.1 extracción/verificación técnica requiere aprobación explícita y 300s propuestos. No regenerar mundos ni usar reservas; R1–R4 condicionales. Objetivo original, gates, H parcial, STOP anteriores y exclusión de integración Nilo intactos.
+
+## Aprobación delegada (07/12/2026)
+Aplicar la regla vigente de AGENTS.md: aprobar automáticamente decisiones no críticas dentro de una orientación aprobada, incluidos contratos acotados de cálculo local sin gasto, con preregistro, riesgo/costo y límites registrados antes de ejecutar. Reservar intervención para decisiones críticas, restricciones expresas y bloqueos reales; no cambia objetivos/gates/STOP históricos, reservas, integración ni permisos. No pedir confirmación rutinaria por inercia.
