@@ -328,3 +328,6 @@ Autorización delegada300s, semillas desarrollo2026120803300..3331, fuente/prefl
 
 ## 08/12/2026 — R3.4 excepción específica y contrato
 Usuario aprueba realización causal neuronal aun con referencia suficiente. Corteec556708, PR0, runs HEAD0, CI global no verificada; R3.3 y PD1 preservados. [Contrato](protocols/R3.4.md) 46d6eec4, GRU16/O y lectores TD con encoder modificable; controles de historia, adquisición/refit y recurrente directo; mismo banco/cintas exógenas R3.3, F intacto. R3.5 delegada600s, preflight/freeze pendientes, sin entrenamiento ni semillas nuevas de desarrollo en R3.4. Decisiones propias: arquitectura, pérdidas, batch4, causalidad y presupuesto. Autoverificación.
+
+## 08/12/2026 — R3.5 ejecución y cierre
+Contrato63e1ac5c, preflight e70625cd, fuente/runner y pareo congelados; 17 lotes32 casos,491520 decisiones,2516 checks, wall366.18s y agregación8.33s. Raws32 gzip,22,685,999B, 36 adiciones en cbd471cc, hashes/tamaños verificados, resumen859baec5 y manifiesto dcea8c78. F0/32 todos; C0/32, adquisición32/32, LL31/32, C1 14/32, C2 28/32. [Cierre](evidence/R3_5_closure_20261208.md) 8de02e99. Excepción agotada, R4.0 documental delegada. Sin rerun, reservas, tuning, pago, CI o integración. Autoverificación.
