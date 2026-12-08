@@ -319,3 +319,6 @@ Corte eec14224, PR0, runs asociados HEAD0, CI global no comprobada. Revisados PC
 
 ## 08/12/2026 — R3.0 alineación y R3.1 oportunidad
 Usuario pide continuar si orientación alineada; R3.0 afirmativa y documentada c7c493fa. Corte3deb89fe, PR0, runs HEAD0, global CI no comprobada. R3.1 delegada 60s, fuente09166ef0 fijada antes de cálculo, raw c1da7bd2 y log05e823d8 exactos. Enumeración16 configuraciones señal y16 NULL, 8192 historias por theta/condición, min gap .069113, media .097667, señal/NULL16/16, wall .97s. [Cierre](evidence/R3_1_closure_20261208.md) aa4a4b30. No aprendizaje ni experimento neuronal. R3.2 documental autorizada por delegación. Sin gasto, semillas, CI, integración. Autoverificación.
+
+## 08/12/2026 — R3.2 documental y delegación R3.3
+Corte5784adae, PR0/runs HEAD0, global CI no verificada. [Contrato](protocols/R3.2.md) cd02b2a4, posterior aprendido sobre theta/etaA/etaB, prior de cambio .01 por episodio de tarea activa, control LAST restringe política no aprendizaje, RESET-P diagnóstico. R3.3 32 casos, presupuesto300s local delegado, adquisición/revisión y sondas exactas sobre8192 historias. Decisión propia por valor de composición y referencia fuerte. No código/semillas/datos/ejecución en R3.2; no excepción neuronal. Autoverificación.
