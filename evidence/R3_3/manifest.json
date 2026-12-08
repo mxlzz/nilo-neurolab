@@ -1,0 +1,50 @@
+[
+  {
+    "path": "evidence/R3_3/batch00.json.gz.b64",
+    "raw_bytes": 18521,
+    "raw_sha256": "6879156842da82c164d9c00f13e05999977d7731e6a783daa0cf50976f9f075a",
+    "gzip_sha256": "92cc696cc56193e778cac64e26c8b680f3a773506ee10d088212a7741d1d16bb",
+    "blob": "62cee66dbaaa4adcf6bd1f177ce3de969b9be22f",
+    "text_bytes": 5597
+  },
+  {
+    "path": "evidence/R3_3/batch01.json.gz.b64",
+    "raw_bytes": 104191,
+    "raw_sha256": "95cc85b59551b5ccfb33758c3fb20e9e849b0e71e30584c623fed497bfe3f7db",
+    "gzip_sha256": "4f041c66345083c69a6c5c79321ce6ecb49c1d4e7aa3c0fe1cdd6a7901135cf1",
+    "blob": "22ceef773bb963475131df8960896a27a1ecc284",
+    "text_bytes": 28268
+  },
+  {
+    "path": "evidence/R3_3/batch02.json.gz.b64",
+    "raw_bytes": 102671,
+    "raw_sha256": "d38caf682754daca11224d96767951a4f6f898fe9b8c12bca55827325242da7c",
+    "gzip_sha256": "98a54bc38d030b5c56566d264169fa951ef93b5aa353d4a31963d85fcaac15f7",
+    "blob": "60d0937079bc5df8e666fd49c96c40d2480520e2",
+    "text_bytes": 29123
+  },
+  {
+    "path": "evidence/R3_3/batch03.json.gz.b64",
+    "raw_bytes": 102859,
+    "raw_sha256": "0b94836f6b506f4b8731e2352c2f100da9d9039f457fd3260e5fcfb958844e29",
+    "gzip_sha256": "3aa6aae012bbc859fbe163bcfd79ee2d7b76e748c616304ac0fc88bcb02b0418",
+    "blob": "8070f854bfd8fe0a72356fe20c692b3e539a9c23",
+    "text_bytes": 26768
+  },
+  {
+    "path": "evidence/R3_3/batch04.json.gz.b64",
+    "raw_bytes": 101786,
+    "raw_sha256": "12fa31a62e3c5ea567bd06d73bd926e43dab95288d736a8e7efba75f0b796832",
+    "gzip_sha256": "515441409deb5488acf57fc4b3010b5340cde599cfae2cbf4ed1e2ce0402feac",
+    "blob": "b7c4b68161b980b190192a30feaea4f172b9ac27",
+    "text_bytes": 28033
+  },
+  {
+    "path": "evidence/R3_3/batch05.json.gz.b64",
+    "raw_bytes": 120403,
+    "raw_sha256": "46d831e54364c67cea1cdd4f73ef5aac624c5331ee4b1490917262194ff0c5c1",
+    "gzip_sha256": "83f34485f90d69297243b8e7921ddaab9273f2696e2ed5586858425311a53a6e",
+    "blob": "15162622d55a9a53407a7f38676b67454af15feb",
+    "text_bytes": 33139
+  }
+]
