@@ -397,3 +397,6 @@ R2.1: orientación R2.0 aprobada, contrato d73c914f, prueba de referencia están
 
 ## 08/12/2026 — R3.5 (autoverificación)
 [Informe](evidence/R3_5_closure_20261208.md) 52900320. Freeze previo, pareo de desarrollo abierto, 32/32 raw y 640 hashes de parámetros verificados, 128 RNG finales; agregador offline recuenta gates, no auditor independiente ni verificación integral de cada decisión. F/C negativos, positivos parciales no rescatan. DIRECT tiene lector mayor y sin pretraining, trayectorias distintas; no aislar causa del déficit revisión. BPTT/reset por episodio, familia y cabezas diseñadas, NULL diagnóstico, no retención prolongada ni G05/R-ACT-I3c/G09. Costo wall subtotal, no exactitud integral; CI global/archivo histórico parciales. Excepción agotada, R4 documental no crítica, nueva orientación requiere decisión sustantiva.
+
+## 08/12/2026 — R4.0 (autoverificación)
+[Informe](evidence/R4_0_synthesis_20261208.md) f4bbba79. Referencias suficientes localmente, realización neuronal conjunta no validada; F/C de R3.5 negativos, causa específica no identificada. No confundir paridad técnica, sondas sin feedback o congelación con retención activa original. G05/R-ACT-I3c/G09 no superadas. No reproducción de raws, auditor independiente ni CI global exhaustiva. Recomendación PAUSE_N y decisión crítica pendiente; no nueva ejecución, integración o cambio de gates.
