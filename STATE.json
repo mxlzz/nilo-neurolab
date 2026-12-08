@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "R3_4_contract_closed_R3_5_neuronal_authorized",
-  "stage": "R3_4_documentary_closed",
-  "current_task": "R3.5_neuronal_preflight_and_freeze",
-  "next_action": "R3.5 autorizada por delegación dentro de excepción explícita: verificar archivo R3.3, pareo cintas, entorno y duplicados; preparar módulo GRU/lectores TD, controles y evaluador, congelar fuente antes de fixtures; ejecución 32 casos con guardias600s y criterios protocols/R3.4.md. No ampliar excepción, tuning, reservas ni integración.",
-  "scientific_next": "R3.5_neuronal_preflight_and_freeze",
+  "status": "R3_5_negative_closed_R4_0_documentary_authorized",
+  "stage": "R3_5_closed",
+  "current_task": "R4.0_documentary_synthesis_and_limits",
+  "next_action": "R4.0 síntesis documental autorizada por delegación: cotejar referencias R0/R2/R3.3, testigos neuronales y negativos R3.5 contra objetivo y G09 original, evaluar límites y valor marginal, proponer pausa o decisión crítica justificada. Sin ejecución, tuning, reservas, nuevas excepciones ni integración.",
+  "scientific_next": "R4.0_documentary_synthesis_and_limits",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_R2_R3_references_adopted_R3_4_exception_approved_R3_5_authorized",
+    "N": "historical_campaigns_STOP_R0_R2_R3_references_adopted_R3_5_negative_exception_exhausted_R4_0_authorized",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,18 +31,18 @@
     "26000..26019"
   ],
   "blockers": [
-    "R3.5 preflight, implementación, freeze y ejecución pendientes, sin nueva aprobación rutinaria.",
-    "Referencia probabilística suficiente; composición neuronal y dependencia de parámetros adquiridos todavía no demostradas.",
+    "R3.5 F/C negativos; excepción neuronal agotada. No nueva ejecución autorizada.",
+    "R4.0 síntesis documental pendiente, sin aprobación rutinaria necesaria.",
     "G05/R-ACT-I3c/G09 abiertas; H parcial, STOP y reservas intactos.",
     "Autoverificación, archivo histórico y CI global parciales; P0 separado."
   ],
-  "future_execution_dependency": "R3.5 autorizada dentro de excepción específica; comprobar presupuesto/entorno/archivo, ejecutar contrato fijo. Excepción se agota tras ensayo, no rescate por tuning.",
+  "future_execution_dependency": "Completar R4.0 documental; toda nueva orientación sustantiva, excepción o reapertura requiere decisión crítica explícita.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
     "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md"
   ],
-  "last_confirmed_non_state_write": "7524dea76518fb6d45d15391eb89652b52a0fa05",
+  "last_confirmed_non_state_write": "ba853aec01783b59f3d880f38ccf9e7d96d7f6a9",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -424,7 +424,16 @@
     "evidence/R3_3/summary.json",
     "experiments/r3_3_aggregate.py",
     "evidence/R3_3_closure_20261208.md",
-    "protocols/R3.4.md"
+    "protocols/R3.4.md",
+    "evidence/R3_5_preflight_20261208.md",
+    "neurocore/predictive_value_reference.py",
+    "experiments/r3_5.py",
+    "evidence/R3_5/paired_manifest.json",
+    "evidence/R3_5/manifest.json",
+    "evidence/R3_5/summary.json",
+    "evidence/R3_5/lot_metadata.json",
+    "experiments/r3_5_aggregate.py",
+    "evidence/R3_5_closure_20261208.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2361,7 +2370,7 @@
   },
   "reference_first": {
     "id": "R",
-    "status": "R3_4_contract_closed_R3_5_neuronal_authorized",
+    "status": "R3_5_negative_closed_R4_0_documentary_authorized",
     "orientation_approved": true,
     "objective_unchanged": true,
     "experimental_budget_authorized_seconds": 0,
@@ -2651,10 +2660,10 @@
                           "contract_commit": "46d6eec49f8fecf8245c87b6f7ba73b71024bc84",
                           "next": {
                             "id": "R3.5",
-                            "status": "authorized_delegated_neuronal_preparation",
+                            "status": "closed_FAIL_FUNCTIONAL_AND_CAUSAL_EXCEPTION_EXHAUSTED",
                             "authorization_type": "user_delegated_noncritical_approval_within_explicit_exception",
                             "implementation_authorized": true,
-                            "experiments_authorized": true,
+                            "experiments_authorized": false,
                             "authorized_budget_seconds": 600,
                             "primary": "PRED-JOINT",
                             "controls": [
@@ -2670,8 +2679,54 @@
                               7,
                               8
                             ],
-                            "seeds_frozen_for_execution": false,
-                            "executed": false
+                            "seeds_frozen_for_execution": true,
+                            "executed": true,
+                            "implementation_complete": true,
+                            "budget_closed": true,
+                            "cases_completed": 32,
+                            "decisions": 491520,
+                            "fixtures_checks": 2516,
+                            "F": {
+                              "PRED-JOINT": 0,
+                              "RESET-P": 0,
+                              "PERM-P": 0,
+                              "DIRECT-JOINT": 0,
+                              "HISTORY-TD": 0
+                            },
+                            "C": 0,
+                            "acquisition_pass": 32,
+                            "LL_preservation_pass": 31,
+                            "C1_pass": 14,
+                            "C2_pass": 28,
+                            "adopted": false,
+                            "exception_exhausted": true,
+                            "observed_outer_seconds": 366.18,
+                            "offline_aggregation_outer_seconds": 8.33,
+                            "accounted_subtotal_seconds": 374.51,
+                            "exact_wall_total_verified": false,
+                            "raw_cases_verified": 32,
+                            "state_hashes_verified": 640,
+                            "rng_hashes_verified": 128,
+                            "source_blob": "a858e42f125fd23635ba4edb188012455c22d580",
+                            "runner_blob": "3074fee80500ebbb0c2d08724bb12acbcc333b69",
+                            "archive_commit": "cbd471ccd9be1ae2030152a37883a5bc88b0a274",
+                            "manifest_path": "evidence/R3_5/manifest.json",
+                            "manifest_blob": "dcea8c78b1a548ae4a9f9f12e0b9f9b2737246b6",
+                            "summary_path": "evidence/R3_5/summary.json",
+                            "summary_blob": "859baec59cb4ca593d6e7aab99a067a95c85f868",
+                            "closure_path": "evidence/R3_5_closure_20261208.md",
+                            "closure_blob": "529003201948bf721195e31fa4466399bc30c7d3",
+                            "closure_commit": "8de02e998c2491e75afaf6ac1cf961b293595ecc",
+                            "next": {
+                              "id": "R4.0",
+                              "status": "authorized_delegated_documentary_synthesis",
+                              "authorization_type": "user_delegated_noncritical_approval",
+                              "documentary_authorized": true,
+                              "implementation_authorized": false,
+                              "experiments_authorized": false,
+                              "budget_authorized_seconds": 0,
+                              "question": "synthesize verified references and neural local witnesses, compare original G09 and objective, assess marginal value and identify critical decision or pause; no new execution"
+                            }
                           }
                         }
                       }
