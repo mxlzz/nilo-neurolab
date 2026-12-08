@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "R2_2_documentary_closed_R3_0_orientation_pending",
-  "stage": "R2_2_documentary_closed",
-  "current_task": "R3.0_substantive_orientation_approval_pending",
-  "next_action": "Solicitar aprobación de nueva orientación R3.0 exclusivamente documental: composición de representación temporal adquirida, decisiones causales y conservación/revisión en el mismo sistema; contrastar mecanismos existentes y detener si no hay valor marginal. No contrato experimental, excepción neuronal, semillas ni integración autorizadas.",
-  "scientific_next": "R3.0_substantive_orientation_approval_pending",
+  "status": "R3_0_aligned_R3_1_opportunity_PASS_R3_2_documentary_authorized",
+  "stage": "R3_1_opportunity_closed",
+  "current_task": "R3.2_documentary_composition_contract",
+  "next_action": "R3.2 documental autorizada por delegación: diseñar contrato mínimo de representación predictiva adquirida y valor causal con conservación/revisión en encoder modificable, referencias fuertes, oportunidad verificada R3.1, coste y controles. No ejecutar ni asignar semillas; excepción neuronal si techo/realización específica requiere aprobación crítica. STOP si no cambia decisión.",
+  "scientific_next": "R3.2_documentary_composition_contract",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_and_R2_local_references_adopted_R2_2_documentary_closed_R3_0_pending",
+    "N": "historical_campaigns_STOP_R0_R2_references_adopted_R3_1_analytic_PASS_R3_2_authorized",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,18 +31,18 @@
     "26000..26019"
   ],
   "blockers": [
-    "R3.0 decisión sustantiva de orientación requiere aprobación explícita, no trámite rutinario.",
-    "R0 y R2 referencias locales separadas, sin evidencia de composición adquirida ni crédito neuronal general.",
+    "R3.2 diseño documental pendiente, sin aprobación rutinaria requerida.",
+    "R3.1 oportunidad de oráculos demostrada, no aprendizaje neuronal ni suficiencia finita de referencia.",
     "G05/R-ACT-I3c/G09 abiertas; H parcial, STOP y reservas intactos.",
     "Auditoría propia, archivo histórico y CI global parciales; P0 separado."
   ],
-  "future_execution_dependency": "Aprobación de orientación R3.0 o pausa; cualquier excepción neuronal o cambio sustantivo posterior exige aprobación explícita. R1 condicional y R4 posterior.",
+  "future_execution_dependency": "Completar contrato R3.2 y decidir si existe contraste justificado. Cualquier excepción crítica explícita requiere usuario; no integración ni reapertura de STOP.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
     "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md"
   ],
-  "last_confirmed_non_state_write": "80e91291e4dfe3ca188a5c1398464ad24fa8b727",
+  "last_confirmed_non_state_write": "dc2b9b09bf985e47e06e5f516b9d57aed52f9e99",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -408,7 +408,12 @@
     "evidence/R2_1/execution.log",
     "evidence/R2_1_preflight_20261207.md",
     "neurocore/TRANSITION_REFERENCE.md",
-    "evidence/R2_2_documentary_result_20261208.md"
+    "evidence/R2_2_documentary_result_20261208.md",
+    "protocols/R3.0.md",
+    "experiments/r3_1_opportunity.py",
+    "evidence/R3_1_opportunity_20261208.json",
+    "evidence/R3_1_execution_20261208.log",
+    "evidence/R3_1_closure_20261208.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2345,7 +2350,7 @@
   },
   "reference_first": {
     "id": "R",
-    "status": "R2_2_documentary_closed_R3_0_orientation_pending",
+    "status": "R3_0_aligned_R3_1_opportunity_PASS_R3_2_documentary_authorized",
     "orientation_approved": true,
     "objective_unchanged": true,
     "experimental_budget_authorized_seconds": 0,
@@ -2533,14 +2538,50 @@
                 "result_commit": "277ba49c79ea48540adb6789afc2440f6748019b",
                 "next": {
                   "id": "R3.0",
-                  "status": "pending_substantive_orientation_approval",
+                  "status": "closed_DOCUMENTARY_COMPLETE_ALIGNED",
                   "question": "composition of acquired temporal representation with causal action consequences and preservation/selective revision within one active system",
                   "critical": true,
                   "reason": "new scientific question and possible specific neuronal realization exception, not routine execution within R2",
-                  "documentary_authorized": false,
+                  "documentary_authorized": true,
                   "implementation_authorized": false,
                   "experiments_authorized": false,
-                  "budget_authorized_seconds": 0
+                  "budget_authorized_seconds": 0,
+                  "documentary_complete": true,
+                  "approval_basis": "user conditionally authorizes continuation if aligned; condition satisfied with original objective and R3 conditional trajectory",
+                  "alignment_verified": true,
+                  "contract_path": "protocols/R3.0.md",
+                  "contract_blob": "6b75b26a0cecab07fa585ac1175cd2bbaf731b43",
+                  "contract_commit": "c7c493fa560310050d7bb73095869de0cb5e62d2",
+                  "next": {
+                    "id": "R3.1",
+                    "status": "closed_PASS_OPPORTUNITY",
+                    "authorization_type": "user_delegated_noncritical_approval",
+                    "authorized_budget_seconds": 60,
+                    "executed": true,
+                    "mathematical_enumeration_only": true,
+                    "training_executed": false,
+                    "signal_pass": 16,
+                    "null_pass": 16,
+                    "normalized_gap_min": 0.06911290151328742,
+                    "normalized_gap_max": 0.1304196421382402,
+                    "normalized_gap_mean": 0.09766742302992264,
+                    "outer_seconds": 0.97,
+                    "source_blob": "422ab81ed3cec158d57378bf5b92c70e6199500e",
+                    "result_blob": "c1da7bd2619b9e608007b13107d9c753dce8622b",
+                    "result_path": "evidence/R3_1_opportunity_20261208.json",
+                    "closure_blob": "7b383d4a1199f49d44d1474b1936c4da11eae2b0",
+                    "closure_path": "evidence/R3_1_closure_20261208.md",
+                    "next": {
+                      "id": "R3.2",
+                      "status": "authorized_delegated_documentary_contract_design",
+                      "authorization_type": "user_delegated_noncritical_approval",
+                      "documentary_authorized": true,
+                      "implementation_authorized": false,
+                      "experiments_authorized": false,
+                      "budget_authorized_seconds": 0,
+                      "question": "minimal composition of acquired predictive state with causal delayed action value and selective preservation; evaluate learned predictive output interface and strong history/belief/recurrent controls; explicit exception only if needed"
+                    }
+                  }
                 }
               }
             }
