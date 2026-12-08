@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "R3_5_negative_closed_R4_0_documentary_authorized",
-  "stage": "R3_5_closed",
-  "current_task": "R4.0_documentary_synthesis_and_limits",
-  "next_action": "R4.0 síntesis documental autorizada por delegación: cotejar referencias R0/R2/R3.3, testigos neuronales y negativos R3.5 contra objetivo y G09 original, evaluar límites y valor marginal, proponer pausa o decisión crítica justificada. Sin ejecución, tuning, reservas, nuevas excepciones ni integración.",
-  "scientific_next": "R4.0_documentary_synthesis_and_limits",
+  "status": "R4_0_closed_decision_required",
+  "stage": "R4_0_closed",
+  "current_task": "await_user_scientific_orientation",
+  "next_action": "Decisión crítica: aceptar pausa científica N recomendada o autorizar nuevo estudio documental discriminante del déficit de revisión; sin ejecución ni excepción automática.",
+  "scientific_next": "user_decision_pause_or_new_documentary_orientation",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_R2_R3_references_adopted_R3_5_negative_exception_exhausted_R4_0_authorized",
+    "N": "historical_campaigns_STOP_R0_R2_R3_references_adopted_R3_5_negative_exception_exhausted_R4_0_closed_pause_recommended",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -32,17 +32,18 @@
   ],
   "blockers": [
     "R3.5 F/C negativos; excepción neuronal agotada. No nueva ejecución autorizada.",
-    "R4.0 síntesis documental pendiente, sin aprobación rutinaria necesaria.",
+    "R4.0 cerrada; decisión crítica del usuario sobre pausa recomendada o nueva orientación documental.",
     "G05/R-ACT-I3c/G09 abiertas; H parcial, STOP y reservas intactos.",
     "Autoverificación, archivo histórico y CI global parciales; P0 separado."
   ],
-  "future_execution_dependency": "Completar R4.0 documental; toda nueva orientación sustantiva, excepción o reapertura requiere decisión crítica explícita.",
+  "future_execution_dependency": "Aprobación explícita de nueva orientación sustantiva; pausa recomendada. Sin nuevos experimentos autorizados.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
-    "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md"
+    "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md",
+    "evidence/R4_0_synthesis_20261208.md"
   ],
-  "last_confirmed_non_state_write": "ba853aec01783b59f3d880f38ccf9e7d96d7f6a9",
+  "last_confirmed_non_state_write": "c84a28f022f50032326322035dd8aaef968c1ac9",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -433,7 +434,8 @@
     "evidence/R3_5/summary.json",
     "evidence/R3_5/lot_metadata.json",
     "experiments/r3_5_aggregate.py",
-    "evidence/R3_5_closure_20261208.md"
+    "evidence/R3_5_closure_20261208.md",
+    "evidence/R4_0_synthesis_20261208.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2719,13 +2721,23 @@
                             "closure_commit": "8de02e998c2491e75afaf6ac1cf961b293595ecc",
                             "next": {
                               "id": "R4.0",
-                              "status": "authorized_delegated_documentary_synthesis",
+                              "status": "closed_DOCUMENTARY_COMPLETE_PAUSE_RECOMMENDED",
                               "authorization_type": "user_delegated_noncritical_approval",
                               "documentary_authorized": true,
                               "implementation_authorized": false,
                               "experiments_authorized": false,
                               "budget_authorized_seconds": 0,
-                              "question": "synthesize verified references and neural local witnesses, compare original G09 and objective, assess marginal value and identify critical decision or pause; no new execution"
+                              "question": "synthesize verified references and neural local witnesses, compare original G09 and objective, assess marginal value and identify critical decision or pause; no new execution",
+                              "documentary_complete": true,
+                              "executed": false,
+                              "decision": "PAUSE_N_RECOMMENDED",
+                              "closure_path": "evidence/R4_0_synthesis_20261208.md",
+                              "closure_blob": "f4bbba7963ca13f4d9c12bf517190de05707f305",
+                              "closure_commit": "019b169813c3179dc6b9548e471dad93729b4f1b",
+                              "next": {
+                                "status": "critical_user_decision_required",
+                                "experiments_authorized": false
+                              }
                             }
                           }
                         }
