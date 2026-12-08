@@ -399,3 +399,6 @@ Usuario aprueba excepción específica. [Contrato](protocols/R3.4.md) 63e1ac5c: 
 
 ## R3.5 — cierre negativo conjunto; excepción agotada (08/12/2026)
 [Cierre](evidence/R3_5_closure_20261208.md) 52900320: 32/32 casos, F0/32 cinco brazos, C0/32 primaria; adquisición32/32, conservación LL31/32, C1 14/32, C2 28/32. Déficit mayor de revisión A y adquisición inicial, no inferir olvido global. Bayes R3.3 suficiente; R0/R2/R3.3 preservadas. No tuning, rerun ni nueva campaña bajo excepción agotada. R4.0 síntesis documental de evidencia, correspondencia con G09 original y límites, autorizada por delegación no crítica; nueva orientación sustantiva requiere usuario. H parcial, gates y reservas intactos.
+
+## R4.0 — síntesis documental cerrada (08/12/2026)
+[Informe](evidence/R4_0_synthesis_20261208.md) f4bbba79. Referencias funcionales y testigos locales preservados, G05/R-ACT-I3c/G09 abiertas, excepción R3 agotada. Recomendación PAUSE_N por ausencia de hipótesis causal discriminante autorizada; alternativa requiere aprobación explícita de nuevo estudio documental sobre déficit de revisión, sin ejecución. R1 diferida, P0 separado, H parcial, STOP y reservas intactos.
