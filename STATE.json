@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "R2_1_PASS_reference_adopted_R2_2_documentary_authorized",
-  "stage": "R2_1_functional_closed",
-  "current_task": "R2.2_documentary_deficit_screen",
-  "next_action": "Ejecutar R2.2 documental autorizada por delegación: evaluar déficit concreto de referencia causal ante alias temporal/estado no Markov y antecedentes PC1/NTR/PD1, PSR/historia finita/TD; solo justificar nueva prueba si valor marginal, no repetir banco saturado ni reabrir STOP. Sin implementación, semillas ni ejecución nuevas en esta unidad.",
-  "scientific_next": "R2.2_documentary_deficit_screen",
+  "status": "R2_2_documentary_closed_R3_0_orientation_pending",
+  "stage": "R2_2_documentary_closed",
+  "current_task": "R3.0_substantive_orientation_approval_pending",
+  "next_action": "Solicitar aprobación de nueva orientación R3.0 exclusivamente documental: composición de representación temporal adquirida, decisiones causales y conservación/revisión en el mismo sistema; contrastar mecanismos existentes y detener si no hay valor marginal. No contrato experimental, excepción neuronal, semillas ni integración autorizadas.",
+  "scientific_next": "R3.0_substantive_orientation_approval_pending",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_and_R2_local_references_adopted_R2_2_authorized",
+    "N": "historical_campaigns_STOP_R0_and_R2_local_references_adopted_R2_2_documentary_closed_R3_0_pending",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,18 +31,18 @@
     "26000..26019"
   ],
   "blockers": [
-    "R2.2 requiere cribado documental, no aprobación rutinaria.",
-    "R2.1 referencia local de dos decisiones Markov, no crédito neuronal ni representación adquirida.",
+    "R3.0 decisión sustantiva de orientación requiere aprobación explícita, no trámite rutinario.",
+    "R0 y R2 referencias locales separadas, sin evidencia de composición adquirida ni crédito neuronal general.",
     "G05/R-ACT-I3c/G09 abiertas; H parcial, STOP y reservas intactos.",
     "Auditoría propia, archivo histórico y CI global parciales; P0 separado."
   ],
-  "future_execution_dependency": "Completar R2.2 documental y evaluar valor marginal. Aprobación delegada para unidades no críticas, decisión sustantiva requiere usuario.",
+  "future_execution_dependency": "Aprobación de orientación R3.0 o pausa; cualquier excepción neuronal o cambio sustantivo posterior exige aprobación explícita. R1 condicional y R4 posterior.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
     "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md"
   ],
-  "last_confirmed_non_state_write": "6afe53c34f260f8a75ccb905fb115c04916687fd",
+  "last_confirmed_non_state_write": "80e91291e4dfe3ca188a5c1398464ad24fa8b727",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -407,7 +407,8 @@
     "evidence/R2_1/summary.json",
     "evidence/R2_1/execution.log",
     "evidence/R2_1_preflight_20261207.md",
-    "neurocore/TRANSITION_REFERENCE.md"
+    "neurocore/TRANSITION_REFERENCE.md",
+    "evidence/R2_2_documentary_result_20261208.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -426,7 +427,7 @@
     "simulation": "documentary_pass",
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "input_preflight": {
     "drive_exe_gen_data_sha256": "exact_match",
     "cd_archive": "verified_exact_in_windows",
@@ -2344,7 +2345,7 @@
   },
   "reference_first": {
     "id": "R",
-    "status": "R2_1_PASS_reference_adopted_R2_2_documentary_authorized",
+    "status": "R2_2_documentary_closed_R3_0_orientation_pending",
     "orientation_approved": true,
     "objective_unchanged": true,
     "experimental_budget_authorized_seconds": 0,
@@ -2510,13 +2511,37 @@
               "guide_blob": "0fa4246f157c963a83250835ef0a159dd9e93269",
               "next": {
                 "id": "R2.2",
-                "status": "authorized_delegated_documentary_screen",
+                "status": "closed_STOP_R2_SIMPLE_ALIAS_REFERENCE_SUFFICIENT_ANALYTIC",
                 "authorization_type": "user_delegated_noncritical_approval",
                 "documentary_authorized": true,
                 "implementation_authorized": false,
                 "experiments_authorized": false,
                 "budget_authorized_seconds": 0,
-                "question": "value of discriminating deficit of causal reference with non-Markov observations/temporal aliasing, review existing mechanisms and strong history controls"
+                "question": "value of discriminating deficit of causal reference with non-Markov observations/temporal aliasing, review existing mechanisms and strong history controls",
+                "documentary_complete": true,
+                "executed": false,
+                "analytic_example": {
+                  "reactive_success_ceiling": 0.5,
+                  "history_success_ceiling": 1,
+                  "reactive_discounted_return_ceiling": 0.36,
+                  "history_discounted_return_ceiling": 0.72,
+                  "transient_memory_bits_sufficient": 1,
+                  "empirical": false
+                },
+                "result_path": "evidence/R2_2_documentary_result_20261208.md",
+                "result_blob": "2a78236460c2c0a25613f432858203cc30f16fc5",
+                "result_commit": "277ba49c79ea48540adb6789afc2440f6748019b",
+                "next": {
+                  "id": "R3.0",
+                  "status": "pending_substantive_orientation_approval",
+                  "question": "composition of acquired temporal representation with causal action consequences and preservation/selective revision within one active system",
+                  "critical": true,
+                  "reason": "new scientific question and possible specific neuronal realization exception, not routine execution within R2",
+                  "documentary_authorized": false,
+                  "implementation_authorized": false,
+                  "experiments_authorized": false,
+                  "budget_authorized_seconds": 0
+                }
               }
             }
           }
