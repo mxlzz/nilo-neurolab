@@ -316,3 +316,6 @@ Preflight ecf87c46, semillas desarrollo2026120702100..2115, fuente/runner congel
 
 ## 08/12/2026 — R2.2 cierre documental por delegación
 Corte eec14224, PR0, runs asociados HEAD0, CI global no comprobada. Revisados PC1/PD1/NTR/AM6/AM7 y literatura historia finita/PSR/RL recurrente. [Informe](evidence/R2_2_documentary_result_20261208.md) 277ba49c: límite reactivo .5 éxito vs1 con bit de memoria, retorno .36/.72 analítico bajo supuestos, no ensayo. STOP de banco simple por referencia suficiente; recomendar R3.0 documental de representación adquirida + consecuencias, decisión sustantiva pendiente. Sin datos/código/semillas/cálculo experimental/CI/gasto/integración. Autoverificación.
+
+## 08/12/2026 — R3.0 alineación y R3.1 oportunidad
+Usuario pide continuar si orientación alineada; R3.0 afirmativa y documentada c7c493fa. Corte3deb89fe, PR0, runs HEAD0, global CI no comprobada. R3.1 delegada 60s, fuente09166ef0 fijada antes de cálculo, raw c1da7bd2 y log05e823d8 exactos. Enumeración16 configuraciones señal y16 NULL, 8192 historias por theta/condición, min gap .069113, media .097667, señal/NULL16/16, wall .97s. [Cierre](evidence/R3_1_closure_20261208.md) aa4a4b30. No aprendizaje ni experimento neuronal. R3.2 documental autorizada por delegación. Sin gasto, semillas, CI, integración. Autoverificación.
