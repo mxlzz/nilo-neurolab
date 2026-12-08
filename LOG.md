@@ -331,3 +331,6 @@ Usuario aprueba realización causal neuronal aun con referencia suficiente. Cort
 
 ## 08/12/2026 — R3.5 ejecución y cierre
 Contrato63e1ac5c, preflight e70625cd, fuente/runner y pareo congelados; 17 lotes32 casos,491520 decisiones,2516 checks, wall366.18s y agregación8.33s. Raws32 gzip,22,685,999B, 36 adiciones en cbd471cc, hashes/tamaños verificados, resumen859baec5 y manifiesto dcea8c78. F0/32 todos; C0/32, adquisición32/32, LL31/32, C1 14/32, C2 28/32. [Cierre](evidence/R3_5_closure_20261208.md) 8de02e99. Excepción agotada, R4.0 documental delegada. Sin rerun, reservas, tuning, pago, CI o integración. Autoverificación.
+
+## 08/12/2026 — R4.0 síntesis documental
+Corte f3cd2010; PR0, runs asociados HEAD0 en cuatro eventos consultados, CI global no exhaustiva. [Informe](evidence/R4_0_synthesis_20261208.md) commit019b1698 blobf4bbba79, contenido releído exacto. Cotejo R0/R2/R3, PD1/AM1, H y errata G09. Decisión propia recomendada PAUSE_N; nueva orientación documental requiere aprobación crítica. Cero ejecución, gasto, nuevas semillas, tuning o integración. Autoverificación.
