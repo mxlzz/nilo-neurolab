@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "R3_2_documentary_closed_R3_3_reference_authorized",
-  "stage": "R3_2_documentary_closed",
-  "current_task": "R3.3_reference_preflight_and_freeze",
-  "next_action": "R3.3 autorizada por delegación: preparar inventario de semillas exclusivo, congelar fuente y entorno antes de datos, ejecutar fixtures y 32 casos factoriales de posterior aprendido+planificación causal, con cap300s y criterios de protocols/R3.2.md. Guardar y verificar cierre. Sin arquitectura neuronal, excepción, integración ni uso de reservas.",
-  "scientific_next": "R3.3_reference_preflight_and_freeze",
+  "status": "R3_3_reference_PASS_R3_4_critical_exception_pending",
+  "stage": "R3_3_closed",
+  "current_task": "R3.4_critical_neuronal_realization_exception_decision",
+  "next_action": "Intervención crítica: decidir excepción específica de realización causal neuronal R3.4 (solo diseño documental inicial) aun con referencia suficiente, o cerrar R3 y realizar síntesis R4 de límites. No ejecutar, asignar semillas ni reabrir STOP.",
+  "scientific_next": "R3.4_critical_neuronal_realization_exception_decision",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_R2_references_adopted_R3_2_contract_closed_R3_3_reference_authorized",
+    "N": "historical_campaigns_STOP_R0_R2_R3_local_references_adopted_R3_4_exception_pending",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,18 +31,18 @@
     "26000..26019"
   ],
   "blockers": [
-    "R3.3 preflight, freeze y ejecución pendientes, no requiere aprobación rutinaria.",
-    "R3.1 oportunidad de oráculos demostrada; suficiencia finita y composición neuronal pendientes.",
+    "Excepción metodológica específica para realización neuronal requiere aprobación explícita; no es decisión rutinaria delegada.",
+    "Referencia de composición suficiente en familia diseñada; no evidencia de composición neuronal con encoder modificable.",
     "G05/R-ACT-I3c/G09 abiertas; H parcial, STOP y reservas intactos.",
-    "Auditoría propia, archivo histórico y CI global parciales; P0 separado."
+    "Autoverificación, archivo histórico y CI global parciales; P0 separado."
   ],
-  "future_execution_dependency": "R3.3 preflight y ejecución autorizada por delegación. Si referencia suficiente, excepción específica neuronal requiere intervención crítica; no declarar superioridad o reabrir STOP.",
+  "future_execution_dependency": "Decisión crítica del usuario sobre excepción específica R3.4 exclusivamente documental. Sin entrenamiento neuronal ni presupuesto autorizado; contrato y justificación antes de eventual ejecución.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
     "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md"
   ],
-  "last_confirmed_non_state_write": "60ae298b030d8dc1b0a11d72094dc9a630922e35",
+  "last_confirmed_non_state_write": "8ba1de9f226951647bbd5340e1d9c38b3011f8f2",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -414,7 +414,16 @@
     "evidence/R3_1_opportunity_20261208.json",
     "evidence/R3_1_execution_20261208.log",
     "evidence/R3_1_closure_20261208.md",
-    "protocols/R3.2.md"
+    "protocols/R3.2.md",
+    "evidence/R3_3_preflight_20261208.md",
+    "neurocore/belief_reference.py",
+    "experiments/r3_3.py",
+    "evidence/R3_3_transport_stop_20261208.md",
+    "experiments/r3_3_resume_batches.py",
+    "evidence/R3_3/manifest.json",
+    "evidence/R3_3/summary.json",
+    "experiments/r3_3_aggregate.py",
+    "evidence/R3_3_closure_20261208.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2351,7 +2360,7 @@
   },
   "reference_first": {
     "id": "R",
-    "status": "R3_2_documentary_closed_R3_3_reference_authorized",
+    "status": "R3_3_reference_PASS_R3_4_critical_exception_pending",
     "orientation_approved": true,
     "objective_unchanged": true,
     "experimental_budget_authorized_seconds": 0,
@@ -2587,7 +2596,7 @@
                       "contract_commit": "cd02b2a49a414bf6b5595a0ee0dd87faa9ec5e36",
                       "next": {
                         "id": "R3.3",
-                        "status": "authorized_delegated_reference_preparation",
+                        "status": "closed_PASS_REFERENCE_functional_composition",
                         "authorization_type": "user_delegated_noncritical_approval",
                         "authorization_basis": "standard finite learned-belief reference, within approved R3 orientation; bounded local execution without cost, no neuronal exception or historical STOP reopening",
                         "implementation_authorized": true,
@@ -2599,8 +2608,42 @@
                           "BAYES-RESET-P"
                         ],
                         "factorial_cases": 32,
-                        "seeds_assigned": false,
-                        "executed": false
+                        "seeds_assigned": true,
+                        "executed": true,
+                        "development_seeds": "2026120803300..2026120803331",
+                        "factorial_cases_completed": 32,
+                        "F": {
+                          "FULL": 32,
+                          "LAST": 0,
+                          "RESET-P": 32
+                        },
+                        "acquisition_pass": 32,
+                        "history_intervention_pass": 32,
+                        "main_training_decisions": 294912,
+                        "reference_adopted": true,
+                        "reference_path": "neurocore/belief_reference.py",
+                        "source_blob": "2089c7f734b53af8896e106959cf420f25916ed0",
+                        "runner_blob": "a5ae62752bec6f799c5f554babde9c231580daed",
+                        "transport_recovery": true,
+                        "observed_recovery_wall_seconds": 65.71,
+                        "administrative_reserve_seconds": 70,
+                        "complete_wall_measurement": false,
+                        "summary_path": "evidence/R3_3/summary.json",
+                        "summary_blob": "b9c37d61d96a842c195a39b5a3efdd688ee5368c",
+                        "manifest_path": "evidence/R3_3/manifest.json",
+                        "manifest_blob": "9235b4c6b9cedc94d343020327a7c822282b0aec",
+                        "closure_path": "evidence/R3_3_closure_20261208.md",
+                        "closure_blob": "4a94f9ac5fe997cdd18ad1a2ae2ed98dece18fba",
+                        "next": {
+                          "id": "R3.4",
+                          "status": "pending_critical_specific_neuronal_realization_exception",
+                          "documentary_authorized": false,
+                          "implementation_authorized": false,
+                          "experiments_authorized": false,
+                          "budget_authorized_seconds": 0,
+                          "question": "specific causal neuronal realization of the verified functional composition with acquired predictive state, delayed reward action value and selective preservation with modifiable encoder, even if reference sufficient",
+                          "alternative": "close R3 and R4 synthesis of limits without claiming neuronal goal achieved"
+                        }
                       }
                     }
                   }
