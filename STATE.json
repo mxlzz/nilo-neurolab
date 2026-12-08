@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "R3_3_reference_PASS_R3_4_critical_exception_pending",
-  "stage": "R3_3_closed",
-  "current_task": "R3.4_critical_neuronal_realization_exception_decision",
-  "next_action": "Intervención crítica: decidir excepción específica de realización causal neuronal R3.4 (solo diseño documental inicial) aun con referencia suficiente, o cerrar R3 y realizar síntesis R4 de límites. No ejecutar, asignar semillas ni reabrir STOP.",
-  "scientific_next": "R3.4_critical_neuronal_realization_exception_decision",
+  "status": "R3_4_contract_closed_R3_5_neuronal_authorized",
+  "stage": "R3_4_documentary_closed",
+  "current_task": "R3.5_neuronal_preflight_and_freeze",
+  "next_action": "R3.5 autorizada por delegación dentro de excepción explícita: verificar archivo R3.3, pareo cintas, entorno y duplicados; preparar módulo GRU/lectores TD, controles y evaluador, congelar fuente antes de fixtures; ejecución 32 casos con guardias600s y criterios protocols/R3.4.md. No ampliar excepción, tuning, reservas ni integración.",
+  "scientific_next": "R3.5_neuronal_preflight_and_freeze",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_R2_R3_local_references_adopted_R3_4_exception_pending",
+    "N": "historical_campaigns_STOP_R0_R2_R3_references_adopted_R3_4_exception_approved_R3_5_authorized",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,18 +31,18 @@
     "26000..26019"
   ],
   "blockers": [
-    "Excepción metodológica específica para realización neuronal requiere aprobación explícita; no es decisión rutinaria delegada.",
-    "Referencia de composición suficiente en familia diseñada; no evidencia de composición neuronal con encoder modificable.",
+    "R3.5 preflight, implementación, freeze y ejecución pendientes, sin nueva aprobación rutinaria.",
+    "Referencia probabilística suficiente; composición neuronal y dependencia de parámetros adquiridos todavía no demostradas.",
     "G05/R-ACT-I3c/G09 abiertas; H parcial, STOP y reservas intactos.",
     "Autoverificación, archivo histórico y CI global parciales; P0 separado."
   ],
-  "future_execution_dependency": "Decisión crítica del usuario sobre excepción específica R3.4 exclusivamente documental. Sin entrenamiento neuronal ni presupuesto autorizado; contrato y justificación antes de eventual ejecución.",
+  "future_execution_dependency": "R3.5 autorizada dentro de excepción específica; comprobar presupuesto/entorno/archivo, ejecutar contrato fijo. Excepción se agota tras ensayo, no rescate por tuning.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
     "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md"
   ],
-  "last_confirmed_non_state_write": "8ba1de9f226951647bbd5340e1d9c38b3011f8f2",
+  "last_confirmed_non_state_write": "7524dea76518fb6d45d15391eb89652b52a0fa05",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -423,7 +423,8 @@
     "evidence/R3_3/manifest.json",
     "evidence/R3_3/summary.json",
     "experiments/r3_3_aggregate.py",
-    "evidence/R3_3_closure_20261208.md"
+    "evidence/R3_3_closure_20261208.md",
+    "protocols/R3.4.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2360,7 +2361,7 @@
   },
   "reference_first": {
     "id": "R",
-    "status": "R3_3_reference_PASS_R3_4_critical_exception_pending",
+    "status": "R3_4_contract_closed_R3_5_neuronal_authorized",
     "orientation_approved": true,
     "objective_unchanged": true,
     "experimental_budget_authorized_seconds": 0,
@@ -2636,13 +2637,42 @@
                         "closure_blob": "4a94f9ac5fe997cdd18ad1a2ae2ed98dece18fba",
                         "next": {
                           "id": "R3.4",
-                          "status": "pending_critical_specific_neuronal_realization_exception",
-                          "documentary_authorized": false,
+                          "status": "closed_DOCUMENTARY_COMPLETE_SPECIFIC_EXCEPTION_R3_5_AUTHORIZED",
+                          "documentary_authorized": true,
                           "implementation_authorized": false,
                           "experiments_authorized": false,
                           "budget_authorized_seconds": 0,
                           "question": "specific causal neuronal realization of the verified functional composition with acquired predictive state, delayed reward action value and selective preservation with modifiable encoder, even if reference sufficient",
-                          "alternative": "close R3 and R4 synthesis of limits without claiming neuronal goal achieved"
+                          "alternative": "close R3 and R4 synthesis of limits without claiming neuronal goal achieved",
+                          "documentary_complete": true,
+                          "specific_neuronal_exception_explicitly_approved": true,
+                          "contract_path": "protocols/R3.4.md",
+                          "contract_blob": "63e1ac5c365dfa9f88f0c88cb461b58699f74d87",
+                          "contract_commit": "46d6eec49f8fecf8245c87b6f7ba73b71024bc84",
+                          "next": {
+                            "id": "R3.5",
+                            "status": "authorized_delegated_neuronal_preparation",
+                            "authorization_type": "user_delegated_noncritical_approval_within_explicit_exception",
+                            "implementation_authorized": true,
+                            "experiments_authorized": true,
+                            "authorized_budget_seconds": 600,
+                            "primary": "PRED-JOINT",
+                            "controls": [
+                              "RESET-P",
+                              "PERM-P",
+                              "DIRECT-JOINT",
+                              "HISTORY-TD",
+                              "archived_BAYES"
+                            ],
+                            "paired_development_cases": 32,
+                            "paired_open_seeds": "2026120803300..2026120803331",
+                            "new_domains": [
+                              7,
+                              8
+                            ],
+                            "seeds_frozen_for_execution": false,
+                            "executed": false
+                          }
                         }
                       }
                     }
