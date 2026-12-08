@@ -313,3 +313,6 @@ Usuario pide aprobar automáticamente las aprobaciones no críticas. AGENTS/PROJ
 
 ## 07/12/2026 — R2.1 ejecución funcional por delegación
 Preflight ecf87c46, semillas desarrollo2026120702100..2115, fuente/runner congelados antes de datos. Fixture PASS cuatro brazos, 16 casos,206848 decisiones; Q90/MC90/MODEL90 F16/16, Q00 F0/16. Raw ad69eff4, resumen de864d44, recuento offline192 checkpoints, prueba2.85s outer, [cierre](evidence/R2_1_closure_20261207.md) 6b138dbb. Q90 referencia primaria, sin superioridad neuronal, R0 intacta; R2.2 documental de déficit concreto aprobada por delegación. Sin gasto, CI, reservas ni integración. Autoverificación.
+
+## 08/12/2026 — R2.2 cierre documental por delegación
+Corte eec14224, PR0, runs asociados HEAD0, CI global no comprobada. Revisados PC1/PD1/NTR/AM6/AM7 y literatura historia finita/PSR/RL recurrente. [Informe](evidence/R2_2_documentary_result_20261208.md) 277ba49c: límite reactivo .5 éxito vs1 con bit de memoria, retorno .36/.72 analítico bajo supuestos, no ensayo. STOP de banco simple por referencia suficiente; recomendar R3.0 documental de representación adquirida + consecuencias, decisión sustantiva pendiente. Sin datos/código/semillas/cálculo experimental/CI/gasto/integración. Autoverificación.
