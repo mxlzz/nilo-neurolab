@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "R3_0_aligned_R3_1_opportunity_PASS_R3_2_documentary_authorized",
-  "stage": "R3_1_opportunity_closed",
-  "current_task": "R3.2_documentary_composition_contract",
-  "next_action": "R3.2 documental autorizada por delegación: diseñar contrato mínimo de representación predictiva adquirida y valor causal con conservación/revisión en encoder modificable, referencias fuertes, oportunidad verificada R3.1, coste y controles. No ejecutar ni asignar semillas; excepción neuronal si techo/realización específica requiere aprobación crítica. STOP si no cambia decisión.",
-  "scientific_next": "R3.2_documentary_composition_contract",
+  "status": "R3_2_documentary_closed_R3_3_reference_authorized",
+  "stage": "R3_2_documentary_closed",
+  "current_task": "R3.3_reference_preflight_and_freeze",
+  "next_action": "R3.3 autorizada por delegación: preparar inventario de semillas exclusivo, congelar fuente y entorno antes de datos, ejecutar fixtures y 32 casos factoriales de posterior aprendido+planificación causal, con cap300s y criterios de protocols/R3.2.md. Guardar y verificar cierre. Sin arquitectura neuronal, excepción, integración ni uso de reservas.",
+  "scientific_next": "R3.3_reference_preflight_and_freeze",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_R2_references_adopted_R3_1_analytic_PASS_R3_2_authorized",
+    "N": "historical_campaigns_STOP_R0_R2_references_adopted_R3_2_contract_closed_R3_3_reference_authorized",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,18 +31,18 @@
     "26000..26019"
   ],
   "blockers": [
-    "R3.2 diseño documental pendiente, sin aprobación rutinaria requerida.",
-    "R3.1 oportunidad de oráculos demostrada, no aprendizaje neuronal ni suficiencia finita de referencia.",
+    "R3.3 preflight, freeze y ejecución pendientes, no requiere aprobación rutinaria.",
+    "R3.1 oportunidad de oráculos demostrada; suficiencia finita y composición neuronal pendientes.",
     "G05/R-ACT-I3c/G09 abiertas; H parcial, STOP y reservas intactos.",
     "Auditoría propia, archivo histórico y CI global parciales; P0 separado."
   ],
-  "future_execution_dependency": "Completar contrato R3.2 y decidir si existe contraste justificado. Cualquier excepción crítica explícita requiere usuario; no integración ni reapertura de STOP.",
+  "future_execution_dependency": "R3.3 preflight y ejecución autorizada por delegación. Si referencia suficiente, excepción específica neuronal requiere intervención crítica; no declarar superioridad o reabrir STOP.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
     "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md"
   ],
-  "last_confirmed_non_state_write": "dc2b9b09bf985e47e06e5f516b9d57aed52f9e99",
+  "last_confirmed_non_state_write": "60ae298b030d8dc1b0a11d72094dc9a630922e35",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -413,7 +413,8 @@
     "experiments/r3_1_opportunity.py",
     "evidence/R3_1_opportunity_20261208.json",
     "evidence/R3_1_execution_20261208.log",
-    "evidence/R3_1_closure_20261208.md"
+    "evidence/R3_1_closure_20261208.md",
+    "protocols/R3.2.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2350,7 +2351,7 @@
   },
   "reference_first": {
     "id": "R",
-    "status": "R3_0_aligned_R3_1_opportunity_PASS_R3_2_documentary_authorized",
+    "status": "R3_2_documentary_closed_R3_3_reference_authorized",
     "orientation_approved": true,
     "objective_unchanged": true,
     "experimental_budget_authorized_seconds": 0,
@@ -2573,13 +2574,34 @@
                     "closure_path": "evidence/R3_1_closure_20261208.md",
                     "next": {
                       "id": "R3.2",
-                      "status": "authorized_delegated_documentary_contract_design",
+                      "status": "closed_DOCUMENTARY_COMPLETE_R3_3_REFERENCE_AUTHORIZED",
                       "authorization_type": "user_delegated_noncritical_approval",
                       "documentary_authorized": true,
                       "implementation_authorized": false,
                       "experiments_authorized": false,
                       "budget_authorized_seconds": 0,
-                      "question": "minimal composition of acquired predictive state with causal delayed action value and selective preservation; evaluate learned predictive output interface and strong history/belief/recurrent controls; explicit exception only if needed"
+                      "question": "minimal composition of acquired predictive state with causal delayed action value and selective preservation; evaluate learned predictive output interface and strong history/belief/recurrent controls; explicit exception only if needed",
+                      "documentary_complete": true,
+                      "contract_path": "protocols/R3.2.md",
+                      "contract_blob": "38a28a29993d838246e990006bb2a73608d4fa36",
+                      "contract_commit": "cd02b2a49a414bf6b5595a0ee0dd87faa9ec5e36",
+                      "next": {
+                        "id": "R3.3",
+                        "status": "authorized_delegated_reference_preparation",
+                        "authorization_type": "user_delegated_noncritical_approval",
+                        "authorization_basis": "standard finite learned-belief reference, within approved R3 orientation; bounded local execution without cost, no neuronal exception or historical STOP reopening",
+                        "implementation_authorized": true,
+                        "experiments_authorized": true,
+                        "authorized_budget_seconds": 300,
+                        "primary": "BAYES-FULL",
+                        "controls": [
+                          "BAYES-LAST",
+                          "BAYES-RESET-P"
+                        ],
+                        "factorial_cases": 32,
+                        "seeds_assigned": false,
+                        "executed": false
+                      }
                     }
                   }
                 }
