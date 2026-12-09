@@ -1,4 +1,4 @@
-**Prioridad vigente (09/12/2026):** [plan CR de cerebro de referencia](PLAN.md), aprobado por usuario; [CR0–CR1](evidence/CR0_CR1_reference_strategy_20261209.md) requisitos/selección y [CR2.0](evidence/CR2_0_technical_closure_20261209.md) prototipo técnico PASS. [BrainReference](neurocore/brain_reference.py) reutiliza E01/E02, sin plasticidad todavía. Próxima decisión crítica CR2.1+CR3.0 agrupada. AR1.0 diferida. Historial previo debajo.
+**Prioridad vigente (09/12/2026):** [plan CR](PLAN.md) de cerebro de referencia acumulativo. [CR2.1+CR3.0 PASS local](evidence/CR3_0_closure_20261209.md): [PlasticReference v1](neurocore/plastic_reference.py) ACT F16/16, paridad tabular, una acción pendiente y plasticidad; v0 preservada. [Archivo recuperable exacto](evidence/CR3_0/archive.json). Próxima decisión crítica [CR4.1+CR3.1](protocols/CR4.1.md) memoria temporal causal y transferencia condicionada; no ejecución autorizada. H parcial, AR1.0 diferida, gates/STOP/reservas intactos. Historial debajo.
 
 # NeuroLab — programa Nilo
 
