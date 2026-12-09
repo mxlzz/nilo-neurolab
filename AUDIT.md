@@ -400,3 +400,6 @@ R2.1: orientación R2.0 aprobada, contrato d73c914f, prueba de referencia están
 
 ## 08/12/2026 — R4.0 (autoverificación)
 [Informe](evidence/R4_0_synthesis_20261208.md) f4bbba79. Referencias suficientes localmente, realización neuronal conjunta no validada; F/C de R3.5 negativos, causa específica no identificada. No confundir paridad técnica, sondas sin feedback o congelación con retención activa original. G05/R-ACT-I3c/G09 no superadas. No reproducción de raws, auditor independiente ni CI global exhaustiva. Recomendación PAUSE_N y decisión crítica pendiente; no nueva ejecución, integración o cambio de gates.
+
+## 09/12/2026 — AR0 (autoverificación)
+[Informe](evidence/AR0_architecture_review_20261209.md) 957cf03b. Inferencia matemática condicional a parámetros fijos, no suficiencia empírica del código adquirido ni igualdad de valores sigmoid. Hipótesis de saturación/gradientes/deriva no demostradas; factibilidad de oráculo propuesta solo evaluador. Referencias externas focales, sin runtime/licencias ni revisión sistemática. Auditoría no independiente, CI global y archivo histórico parciales. AR1.0 pendiente aprobación, no ejecución ni nueva excepción. G05/R-ACT-I3c/G09 y STOP intactos.
