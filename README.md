@@ -13,3 +13,6 @@ Origen: [Nilo_public, corte fijado](https://github.com/mxlzz/Nilo_public/commit/
 
 
 **R4.0 documental cerrada:** [síntesis y decisión recomendada PAUSE_N](evidence/R4_0_synthesis_20261208.md). Referencias R0/R2/R3.3 conservadas; no arquitectura neuronal conjunta validada. Próxima orientación requiere decisión crítica del usuario.
+
+
+**AR0 documental cerrada (09/12):** [replanteo arquitectónico](evidence/AR0_architecture_review_20261209.md). Diagnóstico offline AR1.0 propuesto, pendiente autorización crítica; no entrenamiento ni nueva excepción.
