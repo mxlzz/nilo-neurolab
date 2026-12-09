@@ -334,3 +334,6 @@ Contrato63e1ac5c, preflight e70625cd, fuente/runner y pareo congelados; 17 lotes
 
 ## 08/12/2026 — R4.0 síntesis documental
 Corte f3cd2010; PR0, runs asociados HEAD0 en cuatro eventos consultados, CI global no exhaustiva. [Informe](evidence/R4_0_synthesis_20261208.md) commit019b1698 blobf4bbba79, contenido releído exacto. Cotejo R0/R2/R3, PD1/AM1, H y errata G09. Decisión propia recomendada PAUSE_N; nueva orientación documental requiere aprobación crítica. Cero ejecución, gasto, nuevas semillas, tuning o integración. Autoverificación.
+
+## 09/12/2026 — AR0 documental
+Usuario aprueba replanteo arquitectónico y búsqueda de alternativas, no ejecución. Corte ff91e5b1, PR0/runs HEAD0 cuatro eventos; CI global parcial. [Informe](evidence/AR0_architecture_review_20261209.md) commit d82d1d9b blob957cf03b, releído exacto. Inspección fuente R3.5, derivación política ideal a theta/eta fijos, revisión RPSP/SF/PSR/CLS/CBP; decisión propia: priorizar diagnóstico offline AR1.0, no ampliar red por inercia. Sin cálculo experimental, entrenamiento, semillas, instalación o gasto. Autoverificación.
