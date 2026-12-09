@@ -51,3 +51,22 @@ peer.restore(saved)
 ```
 
 `decide()` lectura no emite evento; `emit(u,v)` admite dos salidas y exploración exógena, empate/fallback primero; no acción nueva mientras pending. `feedback(None)` no cierra ni aprende; 0 evento válido cierra sin modificación; ±1 actualiza pesos según regla y máscara. `inspect()` copia neuronal; `snapshot()` serializa pesos, configuración, estado, trazas y pendiente (sin RNG interno). `mode=ACT` primario, COACT/FIX/PERM controles. Plasticidad en aristas excitatorias con target candidato; reconstrucción de Brain cuando cambian pesos; no benchmark de escalabilidad. Contrato local F/C PASS16/16 funcional ACT, tabla exacta; memoria temporal de decisión, transferencia y crédito multiacción no probados. Sin integración Nilo ni licencia externa resuelta. Recuperar registros originales sin nueva campaña: `PYTHONPATH=. python experiments/cr3_archive.py restore evidence/CR3_0/archive.json <directorio-nuevo>` desde raíz. No reentrenar para reproducir archivo.
+
+## CR4.2-v3 — representación predictiva y valor compartido (09/12/2026)
+
+[PredictiveReference](predictive_reference_v3.py) reutiliza E01/E02 y PlasticReference v1, latch v2 generalizado. [Contrato](../protocols/CR4.2_contract.md), [cierre](../evidence/CR4_2_closure_20261209.md). Dos módulos persistentes: predictor 6 cues → 3 resultados sensoriales observables y lector recurrente 3 canales → 2 acciones; mapeo aprendido, categorías diseñadas. Ejemplo de interfaz (no resultado nuevo):
+
+```python
+from neurocore.predictive_reference_v3 import PredictiveReference
+m = PredictiveReference()
+z = m.cue(4)          # predicción anterior al resultado
+m.observe(2)          # evento sensorial posterior, sin recompensa
+z = m.cue(4)
+a = m.emit(1., 0.)    # decisión del lector
+m.observe(2)          # consecuencia sensorial real
+m.feedback(1)        # evento externo escalar; ejemplo, no política de Nilo
+saved = m.snapshot()
+peer = PredictiveReference(); peer.restore(saved)
+```
+
+`observe(None)` cierra evento sensorial sin modificar pesos; no equivale a `feedback(None)` de v1 (mantiene acción pendiente). Para sondas: cue, greedy, observe(None), no emit/feedback. Un evento sensorial y una acción pendiente; estado separado, no reset externo entre experiencias. Snapshot incluye ambos módulos y trazas; fixture de restauración en pendiente, no contrato exhaustivo de seguridad. Modos FIXP/FIXV/PERM/DIRECT son controles, FULL primario. F/C PASS local12/12, exactitud tabular, transferencia a cues experimentados sin reward, no nueva prueba de memoria recurrente causal ni categorías autónomas, reorganización topológica o crédito multiacción. Archivo recuperable: `PYTHONPATH=. python experiments/cr4_2.py restore <directorio-nuevo> evidence/CR4_2/archive.json`. No repetir la cohorte. V0/v1/v2 conservadas; Rust diferido.
