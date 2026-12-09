@@ -37,3 +37,6 @@ V2 CR3.1 y v3 CR4.2 adoptadas localmente, conservar versiones, archivos y negati
 
 ## CR4.3 cierre (09/12/2026)
 V4 adoptada localmente, F/C/U PASS, excepción y presupuesto cerrados. CR4.4 nueva propuesta de crédito solapado: aprobación crítica y oportunidad previa; no ejecutar por «Continuá» sin autorización de nueva campaña/excepción. Conservar v0-v4, resultados negativos y gates históricos; no repetir, usar reservas, integrar Nilo ni portar Rust. STATE/PLAN vigentes prevalecen.
+
+## CR4.4 cierre (09/12/2026)
+V5 híbrida adoptada localmente, F/A/C PASS, cap/excepción cerrados. No es síntesis global ni API general; preservar versiones y negativos. CR5.0 nueva propuesta de consolidación y validación conjunta: autorización crítica de experimento/excepción antes de ejecución, oportunidad y contrato prospectivo. No interpretar continuidad rutinaria como autorización. No repetir, usar reservas, reabrir STOP, integrar Nilo ni portar Rust. STATE/PLAN vigentes prevalecen.
