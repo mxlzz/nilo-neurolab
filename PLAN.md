@@ -402,3 +402,6 @@ Usuario aprueba excepción específica. [Contrato](protocols/R3.4.md) 63e1ac5c: 
 
 ## R4.0 — síntesis documental cerrada (08/12/2026)
 [Informe](evidence/R4_0_synthesis_20261208.md) f4bbba79. Referencias funcionales y testigos locales preservados, G05/R-ACT-I3c/G09 abiertas, excepción R3 agotada. Recomendación PAUSE_N por ausencia de hipótesis causal discriminante autorizada; alternativa requiere aprobación explícita de nuevo estudio documental sobre déficit de revisión, sin ejecución. R1 diferida, P0 separado, H parcial, STOP y reservas intactos.
+
+## AR0 — replanteo arquitectónico aprobado y cerrado (09/12/2026)
+[Informe](evidence/AR0_architecture_review_20261209.md) 957cf03b. Usuario aprueba revisión documental; derivación analítica de frontera ideal lineal a parámetros fijos en R3, no resultado empírico. Prioridad AR1.0 diagnóstico offline de suficiencia de features/lectores en checkpoints archivados, antes de nuevo entrenamiento; requiere autorización crítica y contrato/presupuesto prospectivos. Stop-gradient, modelos de consecuencias y escalas de plasticidad solo candidatos condicionales. No reabrir R3.5, reservas, gates ni integración.
