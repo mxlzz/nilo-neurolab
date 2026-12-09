@@ -1,3 +1,5 @@
+**Prioridad vigente (09/12/2026):** [plan CR de cerebro de referencia](PLAN.md), aprobado por usuario; [CR0–CR1](evidence/CR0_CR1_reference_strategy_20261209.md) requisitos/selección y [CR2.0](evidence/CR2_0_technical_closure_20261209.md) prototipo técnico PASS. [BrainReference](neurocore/brain_reference.py) reutiliza E01/E02, sin plasticidad todavía. Próxima decisión crítica CR2.1+CR3.0 agrupada. AR1.0 diferida. Historial previo debajo.
+
 # NeuroLab — programa Nilo
 
 Investigación del aprendizaje neuronal artificial, aislada del mundo, cuerpo, motivación y demás laboratorios. Continuación de la investigación original, no reinicio.
