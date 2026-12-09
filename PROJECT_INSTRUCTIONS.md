@@ -24,3 +24,7 @@ Trayectoria R: consolidar referencia funcional reutilizable antes de nuevas camp
 
 ## Aprobación delegada (07/12/2026)
 Aplicar la regla vigente de AGENTS.md: aprobar automáticamente decisiones no críticas dentro de una orientación aprobada, incluidos contratos acotados de cálculo local sin gasto, con preregistro, riesgo/costo y límites registrados antes de ejecutar. Reservar intervención para decisiones críticas, restricciones expresas y bloqueos reales; no cambia objetivos/gates/STOP históricos, reservas, integración ni permisos. No pedir confirmación rutinaria por inercia.
+
+
+## Replanteo integral CR aprobado 09/12/2026
+Priorizar cerebro de referencia versionado y evolución acumulativa (PLAN.md vigente y AGENTS.md), alternativas primero, ingeniería inversa H evaluada sin reabrir automáticamente, experimentos agrupados por entregable/banco común. CR2.0 prototipo técnico PASS usando E01/E02, sin plasticidad; nueva campaña CR2.1+CR3.0 pendiente decisión crítica. AR1.0 diferida, no repetir STOP, preservar objetivo, gates, reservas e independencia de Nilo. Delegación para adaptaciones de ingeniería no críticas; no inferir aprobación de nuevas campañas/excepciones, integración ni licencias. Verificar estado real antes de actuar, consolidar por lote y no fragmentar aprobaciones.
