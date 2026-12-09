@@ -2,7 +2,15 @@
 
 **Prioridad operativa aprobada por el usuario:** obtener un cerebro experimental ejecutable que evolucione acumulativamente hacia los mecanismos necesarios para Nilo y sus habitantes, reutilizar arquitecturas existentes, evaluar la ingeniería inversa de Creatures y agrupar experimentos. [Objetivo original](OBJECTIVE.md) y [metodología](METHODOLOGY.md) intactos; este plan sustituye la prioridad operativa AR1.0, no sus resultados, contratos, gates ni restricciones. CR = cerebro de referencia (C0–C4 en resumen al usuario). H histórico y N propio separados. Sin integración, cuerpo, mundo, motivación, organismos, LLM ni conducta general; no se impone API a Nilo. Un prototipo técnico puede existir antes de completar gates; no se lo declara validado. Se preserva todo el plan previo como historial debajo.
 
-## Estado vigente — CR4.1 + CR3.1 cerrada (09/12/2026)
+## Estado vigente — CR4.2 cerrada (09/12/2026)
+
+Usuario autorizó v3, excepción causal acotada y cap300s. [Cierre](evidence/CR4_2_closure_20261209.md): F/C PASS local 12/12 FULL=TAB exactos, DIRECT/FIXP/FIXV/PERM0; 20.736 decisiones, 144/144 lecturas de cues retenidos correctas en posC/wash/REV, 288/288 predicciones por checkpoint, lesiones de predictor/valor12/12, off0. [PredictiveReference v3](neurocore/predictive_reference_v3.py) adoptada localmente (mapeo sensorial adquirido, lector recurrente plástico, transferencia y revisión compartida). [Archivo exacto](evidence/CR4_2/archive.json) recuperable 12/12+resumen; 17.05s wall medidos, cap y excepción cerrados. V0/v1/v2 intactas; no afirmar representación libre de categorías diseñadas, reorganización topológica, crédito multiacción, G05/R-ACT-I3c/G09 ni fidelidad H. H parcial, STOP y reservas intactos.
+
+**Rust:** mantener decisión CR-RUST-0: diferir port hasta necesidad medida, paridad y valor; no instalar ni migrar. 
+
+**Próxima decisión crítica:** [CR4.3](protocols/CR4.3.md) propuesta agrupada v4, reorganización funcional y adaptación continua de relaciones sensoriales y de valor intercaladas, preservación y transferencia selectivas. Nuevo cap300s propuesto, excepción causal acotada si procede, no ejecución sin autorización y contrato prospectivo. No repetir CR4.2. Mantener v3.
+
+## Historial — CR4.1 + CR3.1 cerrada (09/12/2026)
 
 Usuario aprobó evolución v2. [Cierre](evidence/CR3_1_closure_20261209.md): F/C/G PASS, ACT=TAB16/16 exactos; FIX0, PERM3, REACT0; 17.920 decisiones, lesión de actividad recurrente y pesos16/16, wash16/16 y demora8 no entrenada16/16. [TemporalReference v2](neurocore/temporal_reference.py) configuración sobre v1 con memoria recurrente fija causal y lector plástico aprendido; extracción técnica exacta ACT/FIX/PERM. [Archivo](evidence/CR3_1/archive.json) y resumen recuperados exactos, v1 regresión preservada. No afirmar representación adquirida, transferencia amplia, crédito multiacción, G05/R-ACT-I3c/G09 ni fidelidad H. Excepción cerrada, reservas y STOP intactos.
 
