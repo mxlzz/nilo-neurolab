@@ -28,3 +28,6 @@ Aplicar la regla vigente de AGENTS.md: aprobar automáticamente decisiones no cr
 
 ## Replanteo integral CR aprobado 09/12/2026
 Priorizar cerebro de referencia versionado y evolución acumulativa (PLAN.md vigente y AGENTS.md), alternativas primero, ingeniería inversa H evaluada sin reabrir automáticamente, experimentos agrupados por entregable/banco común. CR2.0 prototipo técnico PASS usando E01/E02, sin plasticidad; nueva campaña CR2.1+CR3.0 pendiente decisión crítica. AR1.0 diferida, no repetir STOP, preservar objetivo, gates, reservas e independencia de Nilo. Delegación para adaptaciones de ingeniería no críticas; no inferir aprobación de nuevas campañas/excepciones, integración ni licencias. Verificar estado real antes de actuar, consolidar por lote y no fragmentar aprobaciones.
+
+## CR2.1+CR3.0 cierre (09/12/2026)
+V1 PlasticReference adoptada como asociación local, F/C PASS; conservar v0/v1 y resultados negativos. No repetir ni usar saldo o excepción cerrada. Próxima CR4.1+CR3.1 documental, nuevo lote y excepción acotada pendientes aprobación crítica. Continuidad por STATE.json, PLAN.md y AGENTS.md; no cambiar objetivos/gates, H/STOP/reservas o integración.
