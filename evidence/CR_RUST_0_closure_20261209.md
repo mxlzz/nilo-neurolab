@@ -1,0 +1,13 @@
+# CR-RUST-0 — evaluación tecnológica cerrada (09/12/2026)
+Contrato [prospectivo](../protocols/CR-RUST-0.md) c9f5c450; [fuente](../experiments/cr_rust_probe.py) e918be5e, [log](CR_RUST_0.log) 62ee0126 exacto local/GitHub. Python3.13.5 x86_64, NumPy2.3.5, Numba0.65.1 disponibles por metadata; rustc/cargo no encontrados en PATH ni ~/.cargo/bin en preflight; maturin ausente. Sin instalar, compilar Rust, CI, pago o medir Numba. Medianas de tres repeticiones, 200 ticks o 60 ciclos emit+feedback por repetición. Grafo 7/10 real CR3.1; 128/494 y 512/2030 extensiones sintéticas desconectadas del lector, no simulaciones de Nilo.
+
+| neuronas/aristas | Brain.step µs | tick+inspección µs | emit+feedback µs |
+|---|---:|---:|---:|
+|7/10|12.171|19.508|51.648|
+|128/494|239.052|336.331|1177.506|
+|512/2030|952.081|1390.371|4991.812|
+
+4.18s wall, RSS98704KiB proceso completo, exit0. No son latencias de hardware objetivo; comparación de operaciones distintas, no speedup de Rust. A 512, feedback incluye reconstrucción de todo Brain y hash aunque cambia una arista; coste ~3.59× tick completo; inspección añade ~438µs vs step directo, incluye otras diferencias de wrapper. Estos son indicios para perfilar y corregir representación, no atribución exclusiva de costo. El banco CR3.1 completo tardó 13.05s incluyendo regresión v0, replay v1, ejecución y replay v2, no exige acelerar ahora.
+
+Decisión propia: mantener Python como referencia y no portar ahora; preparar frontera de backend, configuración/estado separados, actualización in-place de pesos sin reconstruir topología y copia de inspección solo bajo solicitud. Si escala real justifica, comparar Python compacto y Numba (entero/orden exacto, compilación y warmup contabilizados) con un núcleo Rust opcional usando PyO3+maturin, operaciones por lotes para limitar FFI. Rust ofrece control de memoria, seguridad de tipos y despliegue nativo, pero dos implementaciones requieren mantenimiento, paridad y builds; ninguna ventaja medida aquí. Para ESP32, esp-rs permite evaluar no_std según chip/target/recursos; no se ha probado compatibilidad, RAM, flash ni consumo. Referencias públicas focales: https://pyo3.rs/main/ ; https://pyo3.rs/main/getting-started ; https://docs.espressif.com/projects/rust/book/ ; https://numba.readthedocs.io/en/0.61.2/user/performance-tips.html . No audité versiones/licencias transitivas ni ejecuté dependencias externas. 
+Criterio de piloto futuro propuesto: cuello de botella real medido; paridad exacta tick/decisión/feedback/snapshot y replays; >=2x end-to-end frente a Python optimizado o requisito de memoria/despliegue cuantificado, mismo trabajo y observabilidad. No imponer umbral de lenguaje como gate científico ni migrar otros labs. Autoverificación.
