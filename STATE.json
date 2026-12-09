@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "R4_0_closed_decision_required",
-  "stage": "R4_0_closed",
-  "current_task": "await_user_scientific_orientation",
-  "next_action": "Decisión crítica: aceptar pausa científica N recomendada o autorizar nuevo estudio documental discriminante del déficit de revisión; sin ejecución ni excepción automática.",
-  "scientific_next": "user_decision_pause_or_new_documentary_orientation",
+  "status": "AR0_documentary_closed_AR1_0_critical_decision_required",
+  "stage": "AR0_closed",
+  "current_task": "await_AR1_0_offline_diagnostic_authorization",
+  "next_action": "Solicitar aprobación explícita del diagnóstico offline AR1.0 sobre checkpoints archivados (contrato y presupuesto prospectivos, sin entrenamiento); alternativa pausa. No nueva excepción neuronal.",
+  "scientific_next": "AR1.0_offline_diagnostic_pending_critical_authorization",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_R2_R3_references_adopted_R3_5_negative_exception_exhausted_R4_0_closed_pause_recommended",
+    "N": "historical_campaigns_STOP_R0_R2_R3_references_adopted_R3_5_negative_exception_exhausted_AR0_closed_AR1_0_pending",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,19 +31,20 @@
     "26000..26019"
   ],
   "blockers": [
-    "R3.5 F/C negativos; excepción neuronal agotada. No nueva ejecución autorizada.",
-    "R4.0 cerrada; decisión crítica del usuario sobre pausa recomendada o nueva orientación documental.",
+    "R3.5 F/C negativos; excepción agotada; entrenamiento no autorizado.",
+    "AR0 revisión documental aprobada y cerrada. AR1.0 diagnóstico offline requiere autorización crítica, contrato y presupuesto antes de ejecución.",
     "G05/R-ACT-I3c/G09 abiertas; H parcial, STOP y reservas intactos.",
     "Autoverificación, archivo histórico y CI global parciales; P0 separado."
   ],
-  "future_execution_dependency": "Aprobación explícita de nueva orientación sustantiva; pausa recomendada. Sin nuevos experimentos autorizados.",
+  "future_execution_dependency": "Autorización explícita para AR1.0 offline; contrato, disponibilidad de checkpoints, costo y criterios antes de cálculo. Sin entrenamiento ni nueva excepción.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
     "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md",
-    "evidence/R4_0_synthesis_20261208.md"
+    "evidence/R4_0_synthesis_20261208.md",
+    "evidence/AR0_architecture_review_20261209.md"
   ],
-  "last_confirmed_non_state_write": "c84a28f022f50032326322035dd8aaef968c1ac9",
+  "last_confirmed_non_state_write": "1a0da124bf0a8868379c6d600f6c669079a80c03",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -435,7 +436,8 @@
     "evidence/R3_5/lot_metadata.json",
     "experiments/r3_5_aggregate.py",
     "evidence/R3_5_closure_20261208.md",
-    "evidence/R4_0_synthesis_20261208.md"
+    "evidence/R4_0_synthesis_20261208.md",
+    "evidence/AR0_architecture_review_20261209.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -454,7 +456,7 @@
     "simulation": "documentary_pass",
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "input_preflight": {
     "drive_exe_gen_data_sha256": "exact_match",
     "cd_archive": "verified_exact_in_windows",
@@ -2735,8 +2737,21 @@
                               "closure_blob": "f4bbba7963ca13f4d9c12bf517190de05707f305",
                               "closure_commit": "019b169813c3179dc6b9548e471dad93729b4f1b",
                               "next": {
-                                "status": "critical_user_decision_required",
-                                "experiments_authorized": false
+                                "id": "AR0",
+                                "status": "closed_DOCUMENTARY_COMPLETE_DIAGNOSTIC_PROPOSED",
+                                "documentary_authorized": true,
+                                "authorization_type": "explicit_user_documentary_reorientation_20261209",
+                                "experiments_authorized": false,
+                                "budget_authorized_seconds": 0,
+                                "closure_path": "evidence/AR0_architecture_review_20261209.md",
+                                "closure_blob": "957cf03b14c2b472336f7df6e6d9b761e90eb614",
+                                "closure_commit": "d82d1d9baae280de2a824b2a4c5168728d0e900b",
+                                "next": {
+                                  "id": "AR1.0",
+                                  "status": "pending_critical_user_authorization",
+                                  "experiments_authorized": false,
+                                  "training_authorized": false
+                                }
                               }
                             }
                           }
