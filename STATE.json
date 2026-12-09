@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "CR2_1_CR3_0_PASS_local_plastic_reference_v1_CR4_1_CR3_1_critical_authorization_pending",
-  "stage": "CR3_0_closed_CR4_1_documentary_proposal",
-  "current_task": "await_CR4_1_CR3_1_grouped_campaign_authorization",
-  "next_action": "Solicitar una autorización crítica para el nuevo lote CR4.1+CR3.1 (memoria temporal causal, retención/revisión y transferencia condicionada a oportunidad), excepción acotada de realización causal si referencia suficiente, cap300s local propuesto. Tras aprobación, fijar contrato prospectivo único antes de código/datos. No ejecutar nueva campaña aún.",
-  "scientific_next": "CR4_1_CR3_1_grouped_campaign_pending_critical_authorization",
+  "status": "CR4_1_CR3_1_PASS_local_temporal_reference_v2_CR4_2_critical_authorization_pending",
+  "stage": "CR3_1_closed_CR_RUST_0_closed_CR4_2_documentary_proposal",
+  "current_task": "await_CR4_2_grouped_campaign_authorization",
+  "next_action": "Solicitar aprobación crítica de CR4.2 (v3 representación predictiva adquirida, transferencia y revisión de asociación compartida sin reward en cues retenidos), excepción neuronal específica si referencia suficiente y cap300s nuevo. Fijar contrato prospectivo antes de código/datos; no ejecutar aún. Rust diferido; no portar ni instalar.",
+  "scientific_next": "CR4_2_grouped_campaign_pending_critical_authorization",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_R2_R3_preserved_AR1_0_deferred_CR2_1_CR3_0_PASS_local_v1_adopted_next_campaign_pending",
+    "N": "historical_campaigns_STOP_R0_R2_R3_preserved_AR1_0_deferred_CR2_1_CR3_0_PASS_v1_CR4_1_CR3_1_PASS_local_v2_adopted_CR4_2_pending",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,12 +31,13 @@
     "26000..26019"
   ],
   "blockers": [
-    "CR3.0 cerrada; nueva campaña CR4.1+CR3.1 y excepción causal específica requieren autorización crítica.",
-    "V1 cue explícito y una acción pendiente; recurrencia sin efecto en elección, transferencia/reorganización/crédito multiacción no validados.",
-    "H parcial, acceso actual EXE/GEN no comprobado; G05/R-ACT-I3c/G09 abiertas, STOP y reservas intactos.",
-    "Autoverificación, CI global y archivo histórico parciales, no suite completa del árbol; P0 separado."
+    "CR4.2 nueva pregunta y excepción causal específica requieren aprobación crítica.",
+    "V2 memoria recurrente diseñada, representación adquirida, transferencia amplia, reorganización y crédito multiacción no demostrados.",
+    "H parcial, acceso EXE/GEN no comprobado; G05/R-ACT-I3c/G09 abiertas; STOP y reservas intactos.",
+    "Rust toolchain ausente; no port ni benchmark Rust; diferido hasta necesidad medida, paridad y valor.",
+    "Autoverificación, CI global y archivo histórico parciales, no suite completa; P0 separado."
   ],
-  "future_execution_dependency": "Aprobación crítica CR4.1+CR3.1 y eventual excepción acotada; contrato y presupuesto prospectivos, oportunidad y controles antes de código/datos. No usar saldo de CR3.0, reservas, instalaciones, CI, gasto, originales privados ni integración.",
+  "future_execution_dependency": "CR4.2: aprobación crítica y contrato/oportunidad/controles prospectivos con presupuesto nuevo; no usar saldo cerrado, reservas, instalaciones, CI, gasto, originales privados ni integración. Rust requiere justificación y evaluación separadas.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
@@ -47,9 +48,12 @@
     "evidence/CR2_0_technical_closure_20261209.md",
     "evidence/CR3_0_closure_20261209.md",
     "evidence/CR3_0/archive_audit.log",
-    "protocols/CR4.1.md"
+    "protocols/CR4.1.md",
+    "evidence/CR3_1_closure_20261209.md",
+    "evidence/CR_RUST_0_closure_20261209.md",
+    "protocols/CR4.2.md"
   ],
-  "last_confirmed_non_state_write": "3d382fa9d0edf6b64ab9abbf7dfb4e37a3213625",
+  "last_confirmed_non_state_write": "cde1e8790c162c1f6bba94e15e546bbf94ab7616",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -455,7 +459,22 @@
     "evidence/CR3_0/execution.log",
     "evidence/CR3_0/archive_audit.log",
     "evidence/CR3_0_closure_20261209.md",
-    "protocols/CR4.1.md"
+    "protocols/CR4.1.md",
+    "protocols/CR3.1.md",
+    "experiments/cr3_1.py",
+    "evidence/CR3_1/archive.json",
+    "evidence/CR3_1/summary.json",
+    "evidence/CR3_1/execution.log",
+    "protocols/CR3.1_release.md",
+    "neurocore/temporal_reference.py",
+    "tests/test_cr31_release.py",
+    "evidence/CR3_1/release.log",
+    "evidence/CR3_1_closure_20261209.md",
+    "protocols/CR-RUST-0.md",
+    "experiments/cr_rust_probe.py",
+    "evidence/CR_RUST_0.log",
+    "evidence/CR_RUST_0_closure_20261209.md",
+    "protocols/CR4.2.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2812,8 +2831,8 @@
     "objective_unchanged": true,
     "approval": "Usuario aprueba replanteo estratégico integral hacia cerebro artificial de referencia, evolución acumulativa, reutilización, factibilidad Creatures y experimentos agrupados.",
     "plan_path": "PLAN.md",
-    "plan_commit": "cf1559761a38d00b869014eb65e1faae52af5715",
-    "status": "CR2_1_CR3_0_PASS_LOCAL_v1_adopted_CR4_1_CR3_1_pending",
+    "plan_commit": "9d97bdcc86a410d0266f797801aff98e51276d0e",
+    "status": "CR3_1_closed_PASS_local_v2_adopted_CR4_2_pending",
     "previous_priority": "AR1.0 deferred not executed",
     "historical_stops_preserved": true,
     "original_gates_preserved": true,
@@ -2855,7 +2874,7 @@
       "budget_closed": true
     },
     "next": {
-      "id": "CR4.1+CR3.1",
+      "id": "CR4.2",
       "status": "documentary_proposal_pending_critical_authorization",
       "orientation_proposed": true,
       "experiments_authorized": false,
@@ -2866,17 +2885,17 @@
       "H_experimental_authorized": false,
       "ci_authorized": false,
       "paid_resources_authorized": false,
-      "proposal_path": "protocols/CR4.1.md",
-      "proposal_blob": "28bdb3c7f796c0ecbe83e4d41202151d4a3a9482",
-      "proposal_commit": "db61d7b015d2d5d6d13f3fe6511733296e17f84a",
+      "proposal_path": "protocols/CR4.2.md",
+      "proposal_blob": "173fdbed24c1e4d0cdc964ad488a78defc369290",
+      "proposal_commit": "f63a88937d59d2bfd7996ce16e6810007ddbe521",
       "dependencies": [
-        "CR2.1+CR3.0",
+        "CR3.1",
         "explicit_user_approval",
         "prospective_contract_and_opportunity"
       ]
     },
     "CR4": {
-      "status": "CR4_1_documentary_proposal_closed_critical_decision_pending"
+      "status": "CR4_2_documentary_proposal_closed_critical_decision_pending"
     },
     "audit_independent": false,
     "CR2_1_CR3_0": {
@@ -2955,6 +2974,84 @@
       "adopted": true,
       "adoption_scope": "explicit_associations_single_pending_action_local_not_temporal_representation",
       "audit_independent": false
+    },
+    "CR4_1_CR3_1": {
+      "id": "CR4.1+CR3.1",
+      "status": "closed_PASS_local_temporal_functional_causal_generalization",
+      "orientation_proposed": true,
+      "experiments_authorized": false,
+      "specific_neuronal_exception_authorized": true,
+      "proposed_budget_seconds": 300,
+      "contract_numeric_frozen": true,
+      "seeds_assigned": true,
+      "H_experimental_authorized": false,
+      "ci_authorized": false,
+      "paid_resources_authorized": false,
+      "proposal_path": "protocols/CR4.1.md",
+      "proposal_blob": "28bdb3c7f796c0ecbe83e4d41202151d4a3a9482",
+      "proposal_commit": "db61d7b015d2d5d6d13f3fe6511733296e17f84a",
+      "dependencies": [
+        "CR2.1+CR3.0",
+        "explicit_user_approval",
+        "prospective_contract_and_opportunity"
+      ],
+      "orientation_approved": true,
+      "explicit_user_authorization": true,
+      "exception_closed": true,
+      "authorized_budget_seconds": 300,
+      "budget_closed": true,
+      "contract_path": "protocols/CR3.1.md",
+      "contract_blob": "1843f34fe178fbf4050791874a58e62684e36322",
+      "runner_path": "experiments/cr3_1.py",
+      "runner_blob": "98283c45bccad305f194b3447dce0512461136b9",
+      "development_seed_range": "2026120904100..2026120904115",
+      "cases": 16,
+      "decisions": 17920,
+      "paired_ACT_TAB_decisions": 3584,
+      "F": {
+        "ACT": 16,
+        "TAB": 16,
+        "FIX": 0,
+        "PERM": 3,
+        "REACT": 0
+      },
+      "F_pass": true,
+      "C_pass": true,
+      "G_pass": true,
+      "activity_lesion_pass": 16,
+      "weight_lesion_pass": 16,
+      "wash_pass": 16,
+      "delay8_pass": 16,
+      "react_ceiling_cases": 16,
+      "off_cue_ACT": 0,
+      "archive_path": "evidence/CR3_1/archive.json",
+      "archive_blob": "6d8ce959341ac06d7b3e89b2b3d75125f42fce71",
+      "summary_path": "evidence/CR3_1/summary.json",
+      "summary_blob": "9cbf62a976b9bf1d78f55d2e7fdfbe957434bbba",
+      "raw_cases_restored_exact": 16,
+      "summary_sha256": "f576f4adb81a727f6a3e7ca50ed463acc47f54d4fe54a00ca4a7cb8a684573fe",
+      "execution_wall_seconds": 13.05,
+      "release_wall_seconds": 0.99,
+      "release_pass": true,
+      "release_path": "neurocore/temporal_reference.py",
+      "release_blob": "506083fa6086695662428737a7009d63b8951d22",
+      "closure_path": "evidence/CR3_1_closure_20261209.md",
+      "closure_blob": "8f45d5c5c9322eef38abe8f5a09171cca7246a8c",
+      "closure_commit": "35f846e43162cd8c7bbde845e6d2cd7d4697e35a",
+      "adopted": true,
+      "adoption_scope": "designed_recurrent_latch_plastic_readout_local_not_acquired_representation",
+      "audit_independent": false
+    },
+    "CR_RUST_0": {
+      "status": "closed_documentary_and_python_benchmark_DEFER_PORT",
+      "wall_seconds": 4.18,
+      "rust_toolchain_available": false,
+      "rust_benchmark_executed": false,
+      "closure_path": "evidence/CR_RUST_0_closure_20261209.md",
+      "closure_blob": "426f5dd60edee28a88ce05a830c209609cb20de6",
+      "closure_commit": "19344ce15636de24c95ef4b1f498b840a4ca360f",
+      "decision": "python_reference_optimize_structure_first_optional_backend_after_measured_need",
+      "migration_authorized": false
     }
   }
 }
