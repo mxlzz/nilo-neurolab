@@ -31,3 +31,6 @@ Prioridad: plan vigente CR al inicio de PLAN.md. Objeto central = núcleo experi
 
 ## CR2.1+CR3.0 cerrada (09/12/2026)
 Usuario autorizó lote y excepción; [cierre](evidence/CR3_0_closure_20261209.md) F/C PASS local, v1 adoptada, excepción y presupuesto agotados administrativamente. No repetir, no extrapolar G05/R-ACT-I3c/G09. Próxima orientación documental CR4.1+CR3.1 en protocols/CR4.1.md, nuevo lote y excepción requieren aprobación crítica una vez; agrupación y delegación para tareas rutinarias dentro del contrato aprobado. Estado canónico en STATE.json. H/STOP/reservas intactos; no integración.
+
+## CR4.2 cierre y próxima orientación (09/12/2026)
+V2 CR3.1 y v3 CR4.2 adoptadas localmente, conservar versiones, archivos y negativos. CR4.2 F/C PASS, excepción/presupuesto cerrados; [CR4.3](protocols/CR4.3.md) nueva propuesta crítica, no ejecución sin autorización. Rust evaluado y diferido. Leer STATE y plan vigente, no interpretar «Continuá» como aprobación automática de nuevo lote/excepción. No repetir campañas, no extrapolar gates históricos, no integrar Nilo.
