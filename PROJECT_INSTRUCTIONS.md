@@ -34,3 +34,6 @@ V1 PlasticReference adoptada como asociación local, F/C PASS; conservar v0/v1 y
 
 ## CR4.2 cierre y próxima orientación (09/12/2026)
 V2 CR3.1 y v3 CR4.2 adoptadas localmente, conservar versiones, archivos y negativos. CR4.2 F/C PASS, excepción/presupuesto cerrados; [CR4.3](protocols/CR4.3.md) nueva propuesta crítica, no ejecución sin autorización. Rust evaluado y diferido. Leer STATE y plan vigente, no interpretar «Continuá» como aprobación automática de nuevo lote/excepción. No repetir campañas, no extrapolar gates históricos, no integrar Nilo.
+
+## CR4.3 cierre (09/12/2026)
+V4 adoptada localmente, F/C/U PASS, excepción y presupuesto cerrados. CR4.4 nueva propuesta de crédito solapado: aprobación crítica y oportunidad previa; no ejecutar por «Continuá» sin autorización de nueva campaña/excepción. Conservar v0-v4, resultados negativos y gates históricos; no repetir, usar reservas, integrar Nilo ni portar Rust. STATE/PLAN vigentes prevalecen.
