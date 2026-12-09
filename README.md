@@ -1,4 +1,4 @@
-**Prioridad vigente (09/12/2026):** [plan CR](PLAN.md) acumulativo. [CR4.3 PASS local F/C/U](evidence/CR4_3_closure_20261209.md), [v4 adaptativa](neurocore/adaptive_reference_v4.py): EMA=TAB=V3 F12/12, error marginal 82.44% menor que v3, adaptación selectiva. [Archivo](evidence/CR4_3/archive.json) exacto. V0-v3 preservadas, Rust diferido. Próxima decisión crítica [CR4.4](protocols/CR4.4.md) crédito temporal solapado, no ejecución autorizada. H parcial, gates/STOP/reservas intactos. Historial debajo.
+**Prioridad vigente (09/12/2026):** [plan CR](PLAN.md) acumulativo. [CR4.4 PASS F/A/C local](evidence/CR4_4_closure_20261209.md), [v5 híbrida](neurocore/credit_reference_v5.py): LMS=TAB8/8, TRACE F8/A0, crédito agregado de tres decisiones. [Archivo](evidence/CR4_4/archive.json) exacto. V0-v4 preservadas, Rust diferido. Próxima decisión crítica [CR5.0](protocols/CR5.0.md) consolidación y prueba conjunta condicional, no ejecución autorizada. H parcial, gates/STOP/reservas intactos. Historial debajo.
 
 # NeuroLab — programa Nilo
 
