@@ -31,3 +31,6 @@ Priorizar cerebro de referencia versionado y evolución acumulativa (PLAN.md vig
 
 ## CR2.1+CR3.0 cierre (09/12/2026)
 V1 PlasticReference adoptada como asociación local, F/C PASS; conservar v0/v1 y resultados negativos. No repetir ni usar saldo o excepción cerrada. Próxima CR4.1+CR3.1 documental, nuevo lote y excepción acotada pendientes aprobación crítica. Continuidad por STATE.json, PLAN.md y AGENTS.md; no cambiar objetivos/gates, H/STOP/reservas o integración.
+
+## CR4.2 cierre y próxima orientación (09/12/2026)
+V2 CR3.1 y v3 CR4.2 adoptadas localmente, conservar versiones, archivos y negativos. CR4.2 F/C PASS, excepción/presupuesto cerrados; [CR4.3](protocols/CR4.3.md) nueva propuesta crítica, no ejecución sin autorización. Rust evaluado y diferido. Leer STATE y plan vigente, no interpretar «Continuá» como aprobación automática de nuevo lote/excepción. No repetir campañas, no extrapolar gates históricos, no integrar Nilo.
