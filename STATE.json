@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "AR0_documentary_closed_AR1_0_critical_decision_required",
-  "stage": "AR0_closed",
-  "current_task": "await_AR1_0_offline_diagnostic_authorization",
-  "next_action": "Solicitar aprobación explícita del diagnóstico offline AR1.0 sobre checkpoints archivados (contrato y presupuesto prospectivos, sin entrenamiento); alternativa pausa. No nueva excepción neuronal.",
-  "scientific_next": "AR1.0_offline_diagnostic_pending_critical_authorization",
+  "status": "CR2_0_technical_reference_PASS_CR2_1_CR3_0_critical_authorization_pending",
+  "stage": "CR2_0_closed",
+  "current_task": "await_CR2_1_CR3_0_grouped_campaign_authorization",
+  "next_action": "Solicitar aprobación crítica del lote nuevo CR2.1+CR3.0: plasticidad local ligada a acción emitida, actividad persistente, adquisición/retención/revisión y crédito demorado con controles; excepción acotada de realización causal si referencia suficiente, cap propuesto 600s. Tras aprobación fijar contrato prospectivo común antes de código/datos. No ejecutar N ni H experimental todavía.",
+  "scientific_next": "CR2_1_CR3_0_grouped_campaign_pending_critical_authorization",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_R2_R3_references_adopted_R3_5_negative_exception_exhausted_AR0_closed_AR1_0_pending",
+    "N": "historical_campaigns_STOP_R0_R2_R3_references_preserved_AR1_0_deferred_CR2_0_technical_only_new_campaign_pending",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,20 +31,22 @@
     "26000..26019"
   ],
   "blockers": [
-    "R3.5 F/C negativos; excepción agotada; entrenamiento no autorizado.",
-    "AR0 revisión documental aprobada y cerrada. AR1.0 diagnóstico offline requiere autorización crítica, contrato y presupuesto antes de ejecución.",
-    "G05/R-ACT-I3c/G09 abiertas; H parcial, STOP y reservas intactos.",
-    "Autoverificación, archivo histórico y CI global parciales; P0 separado."
+    "CR2.0 es un prototipo de ingeniería sin aprendizaje; nueva campaña N CR2.1+CR3.0 y excepción causal acotada requieren autorización crítica explícita.",
+    "AR1.0 diferida; H parcial, acceso actual a originales no comprobado; cualquier sesión H nueva requiere oportunidad y aprobación específica.",
+    "G05/R-ACT-I3c/G09 abiertas; STOP históricos y reservas intactos.",
+    "Verificación técnica en copia exacta de cuatro fuentes, no suite del árbol completo; auditoría propia, cobertura histórica y CI global parciales; P0 separado."
   ],
-  "future_execution_dependency": "Autorización explícita para AR1.0 offline; contrato, disponibilidad de checkpoints, costo y criterios antes de cálculo. Sin entrenamiento ni nueva excepción.",
+  "future_execution_dependency": "Aprobación explícita de CR2.1+CR3.0 y eventual excepción causal acotada; después contrato numérico prospectivo, presupuesto, oportunidad, preflight/fixtures y freeze. No gasto, instalaciones, reservas, integración o ejecución histórica autorizados.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
     "evidence/STRATEGIC_ALIGNMENT_AUDIT_20261207.md",
     "evidence/R4_0_synthesis_20261208.md",
-    "evidence/AR0_architecture_review_20261209.md"
+    "evidence/AR0_architecture_review_20261209.md",
+    "evidence/CR0_CR1_reference_strategy_20261209.md",
+    "evidence/CR2_0_technical_closure_20261209.md"
   ],
-  "last_confirmed_non_state_write": "1a0da124bf0a8868379c6d600f6c669079a80c03",
+  "last_confirmed_non_state_write": "bd9bda9ed67a608e5bc585efaabb51100447a03c",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -437,7 +439,11 @@
     "experiments/r3_5_aggregate.py",
     "evidence/R3_5_closure_20261208.md",
     "evidence/R4_0_synthesis_20261208.md",
-    "evidence/AR0_architecture_review_20261209.md"
+    "evidence/AR0_architecture_review_20261209.md",
+    "evidence/CR0_CR1_reference_strategy_20261209.md",
+    "evidence/CR2_0_technical_closure_20261209.md",
+    "neurocore/brain_reference.py",
+    "tests/test_cr2_technical_reference.py"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2748,9 +2754,10 @@
                                 "closure_commit": "d82d1d9baae280de2a824b2a4c5168728d0e900b",
                                 "next": {
                                   "id": "AR1.0",
-                                  "status": "pending_critical_user_authorization",
+                                  "status": "deferred_by_approved_CR_strategy_not_executed",
                                   "experiments_authorized": false,
-                                  "training_authorized": false
+                                  "training_authorized": false,
+                                  "superseded_operational_priority_by": "CR"
                                 }
                               }
                             }
@@ -2785,5 +2792,77 @@
     "policy_commit": "3f920cf76b89f9352a38dba68ab5e80b61894efc",
     "scope": "noncritical units within approved orientations, prospective contracts and bounded local calculation without paid costs",
     "critical_requires_explicit_user_approval": true
+  },
+  "reference_brain_strategy": {
+    "id": "CR",
+    "date": "2026-12-09",
+    "orientation_approved": true,
+    "objective_unchanged": true,
+    "approval": "Usuario aprueba replanteo estratégico integral hacia cerebro artificial de referencia, evolución acumulativa, reutilización, factibilidad Creatures y experimentos agrupados.",
+    "plan_path": "PLAN.md",
+    "plan_commit": "cf1559761a38d00b869014eb65e1faae52af5715",
+    "status": "CR2_0_PASS_TECHNICAL_next_scientific_campaign_pending",
+    "previous_priority": "AR1.0 deferred not executed",
+    "historical_stops_preserved": true,
+    "original_gates_preserved": true,
+    "reserved_seeds_unchanged": true,
+    "active_experiments": 0,
+    "experimental_budget_authorized_seconds": 0,
+    "max_parallel_fronts": 3,
+    "CR0_CR1": {
+      "status": "closed_documentary_requirements_selection_feasibility",
+      "evidence_path": "evidence/CR0_CR1_reference_strategy_20261209.md",
+      "evidence_commit": "ea213563c310aa771d1a1b2358e0c45effaaf6eb",
+      "evidence_blob": "dc36108fc0e5f15f8519ca3fade33c01be38a695",
+      "H_feasibility_matrix_complete": true,
+      "H_experimental_authorized": false,
+      "selected_technical_substrate": "existing_E01_generic_kernel_E02_WTA",
+      "third_party_dependencies_added": false
+    },
+    "CR2_0": {
+      "status": "PASS_TECHNICAL_REFERENCE_V0",
+      "authorization_type": "delegated_noncritical_reversible_engineering",
+      "learning_supported": false,
+      "technical_budget_authorized_seconds": 30,
+      "measured_test_wall_seconds": 0.98,
+      "unit_tests_passed": 2,
+      "unit_tests_total": 2,
+      "technical_fixture_count": 1,
+      "exact_git_blobs_verified": 4,
+      "source_path": "neurocore/brain_reference.py",
+      "source_blob": "b957f3345400079c3a65bbb1bd421e99f6675013",
+      "source_commit": "ffc15e7f0b5b8f10e4895d63e1cef811ab1512e1",
+      "fixture_path": "tests/test_cr2_technical_reference.py",
+      "fixture_blob": "ffac6982bf57e30bcd9aa466ad3bfe60f5cf3535",
+      "fixture_commit": "033b80560a3c019d7b21898e3996515e182e15dd",
+      "closure_path": "evidence/CR2_0_technical_closure_20261209.md",
+      "closure_blob": "e1569b89ca9828e531cf247ae38ef233bb05b44a",
+      "closure_commit": "116085b32cad865c37c2f7957e1548d6369342cb",
+      "full_tree_tested": false,
+      "scientific_experiment_executed": false,
+      "budget_closed": true
+    },
+    "next": {
+      "id": "CR2.1+CR3.0",
+      "status": "pending_critical_user_authorization",
+      "orientation_proposed": true,
+      "experiments_authorized": false,
+      "specific_neuronal_exception_authorized": false,
+      "proposed_budget_seconds": 600,
+      "contract_numeric_frozen": false,
+      "seeds_assigned": false,
+      "H_experimental_authorized": false,
+      "ci_authorized": false,
+      "paid_resources_authorized": false,
+      "dependencies": [
+        "CR2.0",
+        "explicit_user_approval",
+        "prospective_contract_and_preflight"
+      ]
+    },
+    "CR4": {
+      "status": "conditional_accumulative_evolution"
+    },
+    "audit_independent": false
   }
 }
