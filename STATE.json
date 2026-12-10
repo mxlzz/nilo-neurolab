@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "CR7_0_PASS_local_history_action_conditioned_hybrid_CR8_0_critical_authorization_pending",
-  "stage": "CR7_0_closed_CR8_0_documentary_proposal",
-  "current_task": "await_CR8_0_learned_temporal_state_authorization",
-  "next_action": "Solicitar autorización crítica CR8.0: adquisición de estado relevante a partir de secuencias sin write explícito, reutilizar E01/CR7.0/R3.3 y alternativas, oportunidad/NULL, contrato prospectivo y regresión de capacidades en mismo núcleo; validación agrupada condicional, excepción causal acotada si procede y cap600s local nuevo. Conservar CR7.0 y CR5.0, no reabrir R3.5/STOP ni usar saldo/reservas. Rust diferido.",
-  "scientific_next": "CR8_0_learned_temporal_state_pending_critical_authorization",
+  "status": "CR8_0_PASS_local_learned_selective_memory_hybrid_CR9_0_critical_authorization_pending",
+  "stage": "CR8_0_closed_CR9_0_documentary_proposal",
+  "current_task": "await_CR9_0_neuronal_plasticity_authorization",
+  "next_action": "Solicitar autorización crítica CR9.0: evaluar realización plástica neuronal de selección/retención y trazas, reutilizar E01/v1/v2/CR8 y alternativas existentes, oportunidad/NULL, contrato prospectivo y regresión de capacidades en mismo núcleo; campaña agrupada condicional, excepción causal acotada si procede, cap600s local nuevo. Preservar CR8/CR7, no reabrir STOP ni usar saldo/reservas. Rust diferido.",
+  "scientific_next": "CR9_0_neuronal_plasticity_pending_critical_authorization",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_R2_R3_preserved_AR1_0_deferred_CR2_1_CR3_0_PASS_v1_CR4_1_CR3_1_PASS_v2_CR4_2_PASS_v3_CR4_3_PASS_v4_CR4_4_PASS_local_hybrid_v5_CR5_0_PASS_local_unified_hybrid_adopted_CR6_0_structural_diagnostic_PASS_training_STOP_CR7_0_PASS_local_history_conditioned_hybrid_adopted_CR8_0_pending",
+    "N": "historical_campaigns_STOP_R0_R2_R3_preserved_AR1_0_deferred_CR2_1_CR3_0_PASS_v1_CR4_1_CR3_1_PASS_v2_CR4_2_PASS_v3_CR4_3_PASS_v4_CR4_4_PASS_local_hybrid_v5_CR5_0_PASS_local_unified_hybrid_adopted_CR6_0_structural_diagnostic_PASS_training_STOP_CR7_0_PASS_local_history_conditioned_hybrid_adopted_CR8_0_PASS_local_learned_selective_memory_hybrid_adopted_CR9_0_pending",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,13 +31,13 @@
     "26000..26019"
   ],
   "blockers": [
-    "CR8.0 nueva pregunta de adquisición de estado temporal y eventual cambio de arquitectura requieren autorización crítica, oportunidad/NULL y contrato prospectivo.",
-    "CR7.0 latch neuronal de tres estados diseñados, write público explícito y predicción/valor software; paridad TAB. No representación temporal aprendida, memoria abierta ni crédito asíncrono libre.",
+    "CR9.0 nueva hipótesis y realización plástica neuronal requieren autorización crítica, oportunidad/NULL y contrato prospectivo.",
+    "CR8.0 puerta software aprendida de dos familias públicas, latch neuronal fijo y trazas auxiliares software; TAB exacta/HIST suficiente. No representación íntegramente neuronal aprendida, compresión global, descubrimiento libre de variables ni crédito asíncrono libre.",
     "H parcial, acceso EXE/GEN no comprobado; G05/R-ACT-I3c/G09 abiertas; STOP y reservas intactos.",
     "Rust diferido; sin port/instalación.",
-    "Autoverificación, CI global/archivo histórico parciales, DNS local sin acceso directo y streaming no habilitado; fuentes/evidencia exactas vía transferencia manual. Sin suite global ni replay histórico completo; P0 separado."
+    "Autoverificación, CI global y archivo histórico parciales, sin suite global ni auditor independiente; fixture de puerta/sham no separado antes de datos; evidencia y documentación verificadas tras interrupción, sin repetir experimento."
   ],
-  "future_execution_dependency": "Autorización CR8.0 y nuevo presupuesto, excepción causal específica si procede, oportunidad y NULL, contrato/controles prospectivos y regresión en mismo núcleo. Sin saldo anterior, reservas, CI, pago, originales, instalación o integración.",
+  "future_execution_dependency": "Autorización explícita CR9.0, nuevo cap y eventual excepción acotada, contraste identificable/NULL y contrato prospectivo con controles fuertes y regresión en mismo núcleo. Sin uso del saldo CR8.0, reservas, CI, pago, originales, instalación o integración.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
@@ -63,9 +63,11 @@
     "evidence/CR6_0_closure_20261210.md",
     "protocols/CR7.0.md",
     "evidence/CR7_0_closure_20261210.md",
-    "protocols/CR8.0.md"
+    "protocols/CR8.0.md",
+    "evidence/CR8_0_closure_20261210.md",
+    "protocols/CR9.0.md"
   ],
-  "last_confirmed_non_state_write": "7d5853d09e5064051724ac9c73387abd97ce6f16",
+  "last_confirmed_non_state_write": "b2807d4e451b9f0d7ca7d004468735fa2ad3f1f3",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -541,7 +543,24 @@
     "evidence/CR7_0/replay.time",
     "evidence/CR7_0/transport.time",
     "evidence/CR7_0_closure_20261210.md",
-    "protocols/CR8.0.md"
+    "protocols/CR8.0.md",
+    "protocols/CR8.0_contract.md",
+    "neurocore/selective_history_reference.py",
+    "experiments/cr8_0.py",
+    "experiments/cr8_0_audit.py",
+    "evidence/CR8_0/manifest.json",
+    "evidence/CR8_0/aggregate.json",
+    "evidence/CR8_0/execution.log.zlib.b64",
+    "evidence/CR8_0/case_0.json",
+    "evidence/CR8_0/case_1.json",
+    "evidence/CR8_0/case_2.json",
+    "evidence/CR8_0/case_3.json",
+    "evidence/CR8_0/case_4.json",
+    "evidence/CR8_0/case_5.json",
+    "evidence/CR8_0/case_6.json",
+    "evidence/CR8_0/case_7.json",
+    "evidence/CR8_0_closure_20261210.md",
+    "protocols/CR9.0.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2898,8 +2917,8 @@
     "objective_unchanged": true,
     "approval": "Usuario aprueba replanteo estratégico integral hacia cerebro artificial de referencia, evolución acumulativa, reutilización, factibilidad Creatures y experimentos agrupados.",
     "plan_path": "PLAN.md",
-    "plan_commit": "3ce877c481a23011ef2baa33ecae038724a7d950",
-    "status": "CR7_0_closed_PASS_local_history_conditioned_hybrid_CR8_0_pending",
+    "plan_commit": "b2807d4e451b9f0d7ca7d004468735fa2ad3f1f3",
+    "status": "CR8_0_closed_PASS_local_learned_selective_memory_hybrid_CR9_0_pending",
     "previous_priority": "AR1.0 deferred not executed",
     "historical_stops_preserved": true,
     "original_gates_preserved": true,
@@ -2941,7 +2960,7 @@
       "budget_closed": true
     },
     "next": {
-      "id": "CR8.0",
+      "id": "CR9.0",
       "status": "documentary_proposal_pending_critical_authorization",
       "orientation_proposed": true,
       "experiments_authorized": false,
@@ -2952,11 +2971,11 @@
       "H_experimental_authorized": false,
       "ci_authorized": false,
       "paid_resources_authorized": false,
-      "proposal_path": "protocols/CR8.0.md",
-      "proposal_blob": "72d471717cbee6c7348368b2d55f6ce46e605196",
-      "proposal_commit": "bad1db19c9cf335c662ca830c519f7fbb8838082",
+      "proposal_path": "protocols/CR9.0.md",
+      "proposal_blob": "68c2de85c38a7457410b034113bc7a5598d40731",
+      "proposal_commit": "b76bf19d503a6d3adead322f3df0efb45a5c5051",
       "dependencies": [
-        "CR7.0",
+        "CR8.0",
         "explicit_user_approval",
         "prospective_contract_opportunity_and_NULL",
         "same_core_capability_regression"
@@ -3666,6 +3685,472 @@
       "adopted": true,
       "adoption_scope": "local_hybrid_designed_recurrent_state_causal_for_decision_action_conditioned_tabular_prediction_and_value_not_learned_state",
       "audit_independent": false
+    },
+    "CR8_0": {
+      "id": "CR8.0",
+      "status": "closed_PASS_local_learned_selective_memory_hybrid",
+      "orientation_proposed": true,
+      "experiments_authorized": false,
+      "specific_neuronal_exception_authorized": true,
+      "proposed_budget_seconds": 600,
+      "contract_numeric_frozen": true,
+      "seeds_assigned": true,
+      "H_experimental_authorized": false,
+      "ci_authorized": false,
+      "paid_resources_authorized": false,
+      "proposal_path": "protocols/CR8.0.md",
+      "proposal_blob": "72d471717cbee6c7348368b2d55f6ce46e605196",
+      "proposal_commit": "bad1db19c9cf335c662ca830c519f7fbb8838082",
+      "dependencies": [
+        "CR7.0",
+        "explicit_user_approval",
+        "prospective_contract_opportunity_and_NULL",
+        "same_core_capability_regression"
+      ],
+      "orientation_approved": true,
+      "explicit_user_authorization": true,
+      "exception_used": true,
+      "exception_closed": true,
+      "authorized_budget_seconds": 600,
+      "budget_closed": true,
+      "contract_path": "protocols/CR8.0_contract.md",
+      "contract_blob": "6593622579ebd61e09f6df9eda4e0e6c5c373930",
+      "contract_commit": "703f5eb624b25bfa0a0783199e6b1a7ba524a551",
+      "source_path": "neurocore/selective_history_reference.py",
+      "source_blob": "bddf9367e883317d7ed4ff276b253f8945d93026",
+      "source_commit": "52735accf6c27946e115e835916e5cca1df3583d",
+      "runner_path": "experiments/cr8_0.py",
+      "runner_blob": "b13cc52b60a3026dd9b787b444b6611e1a6dfd7a",
+      "runner_commit": "106d3a4e4c74a800b2aca6840018280c681e0bfb",
+      "development_seed_range": "2026121008000..2026121008007",
+      "cases": 8,
+      "decisions": 184890,
+      "feedback_events": 92160,
+      "paired_FULL_TAB_decisions": 30815,
+      "gates": {
+        "A": true,
+        "C": true,
+        "F": true,
+        "G": true,
+        "H": true,
+        "P": true,
+        "U": true
+      },
+      "counts": {
+        "A": {
+          "FIXG": 8,
+          "FIXVAL": 0,
+          "FULL": 8,
+          "HIST": 8,
+          "LAST": 8,
+          "TAB": 8
+        },
+        "F": {
+          "FIXG": 8,
+          "FIXVAL": 0,
+          "FULL": 8,
+          "HIST": 8,
+          "LAST": 8,
+          "TAB": 8
+        },
+        "G": {
+          "FIXG": 0,
+          "FIXVAL": 8,
+          "FULL": 8,
+          "HIST": 8,
+          "LAST": 8,
+          "TAB": 8
+        },
+        "H": {
+          "FIXG": 0,
+          "FIXVAL": 0,
+          "FULL": 8,
+          "HIST": 8,
+          "LAST": 0,
+          "TAB": 8
+        },
+        "P": {
+          "FIXG": 0,
+          "FIXVAL": 8,
+          "FULL": 8,
+          "HIST": 8,
+          "LAST": 0,
+          "TAB": 8
+        },
+        "U": {
+          "FIXG": 7,
+          "FIXVAL": 0,
+          "FULL": 7,
+          "HIST": 7,
+          "LAST": 7,
+          "TAB": 7
+        }
+      },
+      "mean_P": {
+        "FIXG": 0.20936781706327745,
+        "FIXVAL": 0.007331681414378142,
+        "FULL": 0.009339773876770227,
+        "HIST": 0.010838370778498887,
+        "LAST": 0.21331631963223363,
+        "TAB": 0.009339773876770227
+      },
+      "mean_U": {
+        "FIXG": 0.9420572916666666,
+        "FIXVAL": 0.5,
+        "FULL": 0.9397786458333334,
+        "HIST": 0.939453125,
+        "LAST": 0.94140625,
+        "TAB": 0.9397786458333334
+      },
+      "mean_RMSE": {
+        "FIXG": 0.009891387491638688,
+        "FIXVAL": 0.29298643207956926,
+        "FULL": 0.009785518937814075,
+        "HIST": 0.01002027955026645,
+        "LAST": 0.009470571603197494,
+        "TAB": 0.009785518937814075
+      },
+      "FULL_max_distractor": 0.03691758362215572,
+      "FULL_U_per_case": [
+        [
+          0.8515625,
+          1,
+          1
+        ],
+        [
+          0.859375,
+          0.8828125,
+          1
+        ],
+        [
+          0.9453125,
+          0.8515625,
+          1
+        ],
+        [
+          0.9921875,
+          0.875,
+          1
+        ],
+        [
+          0.9140625,
+          1,
+          1
+        ],
+        [
+          0.9140625,
+          0.6875,
+          1
+        ],
+        [
+          0.9921875,
+          0.859375,
+          1
+        ],
+        [
+          0.96875,
+          0.9609375,
+          1
+        ]
+      ],
+      "FULL_G_per_case": [
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "FULL_H_per_case": [
+        [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ]
+      ],
+      "lesion_counts": [
+        [
+          16,
+          8,
+          8
+        ],
+        [
+          16,
+          8,
+          8
+        ],
+        [
+          16,
+          8,
+          8
+        ],
+        [
+          16,
+          8,
+          8
+        ],
+        [
+          16,
+          8,
+          8
+        ],
+        [
+          16,
+          8,
+          8
+        ],
+        [
+          16,
+          8,
+          8
+        ],
+        [
+          16,
+          8,
+          8
+        ]
+      ],
+      "off_eligibility_changes": 0,
+      "negative_case": {
+        "case": 5,
+        "phase": 1,
+        "U": 0.6875
+      },
+      "fixture_pass": true,
+      "fixture_deviation": "gate lesion and sham verified in cohort and offline audit, not separate pre-data gate fixture",
+      "source_hashes_exact": 4,
+      "run_wall_seconds": 37.21,
+      "replay_wall_seconds": 38.47,
+      "offline_audit_wall_seconds": 4.14,
+      "measured_subtotal_seconds": 79.82,
+      "full_wall_verified": false,
+      "run_exit": 0,
+      "replay_exit": 0,
+      "raw_cases_restored_exact": 8,
+      "raw_total_bytes": 68535486,
+      "snapshot_parameter_pairs": 48,
+      "manifest_path": "evidence/CR8_0/manifest.json",
+      "manifest_blob": "0699e0db512d4d366c330e42eda505c58bb7282a",
+      "aggregate_path": "evidence/CR8_0/aggregate.json",
+      "aggregate_blob": "33fc9e75a02ee3cb4c4da7dc990bb5932001cf1c",
+      "execution_log_path": "evidence/CR8_0/execution.log.zlib.b64",
+      "execution_log_blob": "46a5f3dc918945caa35213689669225f403c8470",
+      "audit_path": "experiments/cr8_0_audit.py",
+      "audit_blob": "dd933653b6b424436c5b43494a99f023ca84ccec",
+      "case_archives": [
+        {
+          "path": "evidence/CR8_0/case_0.json",
+          "blob": "4e4bfd193f21a8034644449792b84b11723a360f",
+          "bytes": 2012,
+          "raw_bytes": 8535531,
+          "raw_sha256": "c56ec1f23b38122844bece8c69acb89265ce24dc7cf4a1507d45d7e2ef4fda4c",
+          "archive_sha256": "44c1a408f1dabfeb99937361f53ef272753afe439c2120c5cac72a49272497be",
+          "tape_sha256": "62f1f36ba8dbc702dc776f6ec03bafe971f617420412b8d85428a915fec1cf7f",
+          "decisions": 23010,
+          "feedbacks": 11520
+        },
+        {
+          "path": "evidence/CR8_0/case_1.json",
+          "blob": "8b4539addee6c3c9bed0a4173c9c94cdef4a3df3",
+          "bytes": 2032,
+          "raw_bytes": 8575194,
+          "raw_sha256": "b192dbe28a8905ea78b6c33051a620a3eebd6fa5f218e6313d1b6b6683e0c7f3",
+          "archive_sha256": "39f8b5720a32e94211bcd5c19a2cd65bd4ad3b2db5b4119e59a13feba5ddc118",
+          "tape_sha256": "7f4b8cd57b3b94662dfa6486092e1830f6267efdf466ee345318128e0cb042da",
+          "decisions": 22992,
+          "feedbacks": 11520
+        },
+        {
+          "path": "evidence/CR8_0/case_2.json",
+          "blob": "2a29447c5fee5e390cc2d4a6ce688e5ab5598a73",
+          "bytes": 2092,
+          "raw_bytes": 8592483,
+          "raw_sha256": "384afd270b17d2b2cbfa806a7e59eb5c63bcbf1389e102e3269698f0a3b0f3f5",
+          "archive_sha256": "0ee0d4f8b6f4a163cf8b7a1b202dfaa6103a52fd794ac5fdce811d9b2defa87a",
+          "tape_sha256": "2847755caf002362a53dc4a3d6f9a81f5be3194828d8a6278dc21b94ee9e9964",
+          "decisions": 23130,
+          "feedbacks": 11520
+        },
+        {
+          "path": "evidence/CR8_0/case_3.json",
+          "blob": "8b988806e7769af07a687251a63c6f4a767981ce",
+          "bytes": 2092,
+          "raw_bytes": 8574504,
+          "raw_sha256": "7ae01c37c6138f22fc17d5b15c168eaf39fbf3a8fae7c5b9c9d2486ed409c9f5",
+          "archive_sha256": "8e1bbb45cc9bce9d1e06919efdd01825435e7e6545d6f0dc64aae2622efd68e9",
+          "tape_sha256": "49debfee485d723807d5953bd0ead8721f7d74dab383151cf7f8d6ed663655e2",
+          "decisions": 23304,
+          "feedbacks": 11520
+        },
+        {
+          "path": "evidence/CR8_0/case_4.json",
+          "blob": "c9337beb3eb28a27d8aa03234eb99265d0432af0",
+          "bytes": 2092,
+          "raw_bytes": 8608536,
+          "raw_sha256": "b84da1e24061b4864710d056106f4fa93d100578304ad5e6d5c359dbf4603931",
+          "archive_sha256": "f8261267da0f936be506959c604957554e063149475a92856776e711586e746a",
+          "tape_sha256": "44c851fdabe25ea693deead75baceaf1d9c5aba060332fa8485c61333fcca34b",
+          "decisions": 23418,
+          "feedbacks": 11520
+        },
+        {
+          "path": "evidence/CR8_0/case_5.json",
+          "blob": "61f1372e17361fbbbc8f8c8cf2b5cdf54adb1682",
+          "bytes": 2072,
+          "raw_bytes": 8550562,
+          "raw_sha256": "c98890f31bd7a771b1216c9320906c4aec4bc9840f01925cd1ad115e3f9a360a",
+          "archive_sha256": "dbb9e20543f96db43785dd7d51fc2b5d4ed3d695bebb413587937d3116adadbe",
+          "tape_sha256": "816f4f7444f2939acadc9ff58a1b446e34939caae9fdd232f144fe503d585168",
+          "decisions": 23016,
+          "feedbacks": 11520
+        },
+        {
+          "path": "evidence/CR8_0/case_6.json",
+          "blob": "a6ca1e14970738f25a440b346344bccbf390714a",
+          "bytes": 2092,
+          "raw_bytes": 8557880,
+          "raw_sha256": "c5c4835398b10145d02254d1dc009324ad9f3fccc84d55ea887ee31093f86e47",
+          "archive_sha256": "fcc19b7720610c452488c0ce0bd18d7a103fbfcc4173b49f98067aebf0c67a0d",
+          "tape_sha256": "61776beabe14c8b05f664cd5b2fbc9c68c6a3cc75fe14934d544b606af4c0c23",
+          "decisions": 23058,
+          "feedbacks": 11520
+        },
+        {
+          "path": "evidence/CR8_0/case_7.json",
+          "blob": "9402e90890ba128c1b44142e33345206c3b21944",
+          "bytes": 2012,
+          "raw_bytes": 8540796,
+          "raw_sha256": "d954ff3927a030c39430377ccd5850f53662f697468deaf3b48d693f406c982f",
+          "archive_sha256": "5d8fa4f61c4f8b1284d8043adcf0027691e3140849e5a0cb5151cdfc826c39fd",
+          "tape_sha256": "bfab0c71c12ac7c316bfdcc3829c10d39920620f5e049682c2e8fd3d84851c19",
+          "decisions": 22962,
+          "feedbacks": 11520
+        }
+      ],
+      "closure_path": "evidence/CR8_0_closure_20261210.md",
+      "closure_blob": "c2f9e482908b4c7f4907a7889613415bd2a056e7",
+      "closure_commit": "a73c392a079e069c94a92893c8efe4aeb4d889e6",
+      "adopted": true,
+      "adoption_scope": "local_hybrid_learned_software_predictive_write_gate_fixed_causal_neuronal_latch_not_learned_neuronal_representation",
+      "audit_independent": false,
+      "reconciliation": "previous turn interrupted after documentation; manifest hashes and documentation verified, STATE finalized without repeated experiment"
     }
   }
 }
