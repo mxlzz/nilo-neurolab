@@ -1,3 +1,7 @@
+# Plan vigente — NC (10/12/2026)
+
+Usuario aprobó [plan maestro NC](NC_MASTER_PLAN.md). [NC0](protocols/NC0.md) en curso; [inicio](evidence/NC0_start_20261210.md). CR11.0 incluida cap600s local nuevo. Sin integración real, modificación de gates/STOP/reservas, pago, CI, instalación o Rust. El contenido siguiente es historial preservado; NC0/STATE prevalecen.
+
 # Plan vigente — cerebro de referencia CR (09/12/2026)
 
 **Prioridad operativa aprobada por el usuario:** obtener un cerebro experimental ejecutable que evolucione acumulativamente hacia los mecanismos necesarios para Nilo y sus habitantes, reutilizar arquitecturas existentes, evaluar la ingeniería inversa de Creatures y agrupar experimentos. [Objetivo original](OBJECTIVE.md) y [metodología](METHODOLOGY.md) intactos; este plan sustituye la prioridad operativa AR1.0, no sus resultados, contratos, gates ni restricciones. CR = cerebro de referencia (C0–C4 en resumen al usuario). H histórico y N propio separados. Sin integración, cuerpo, mundo, motivación, organismos, LLM ni conducta general; no se impone API a Nilo. Un prototipo técnico puede existir antes de completar gates; no se lo declara validado. Se preserva todo el plan previo como historial debajo.

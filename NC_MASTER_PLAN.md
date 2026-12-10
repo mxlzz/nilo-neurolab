@@ -1,0 +1,19 @@
+# NC — Plan maestro aprobado (10/12/2026)
+
+Usuario: «Excelente. Deja todo asentado y procede», tras la propuesta del plan maestro. Finalidad: cerebro artificial funcional, persistente, adaptable, configurable y reutilizable para Nilo y sus habitantes. NeuroCore es línea de ingeniería en el mismo repositorio; H/N conservan objetivo científico, independencia, gates y negativos. No integración efectiva con Nilo, modificación de otros repositorios, gasto, instalación, Rust, reapertura STOP ni reservas.
+
+## Roadmap
+- NC0: inventario y congelación de CR0–10, evaluación externa CR11, interfaz neutral, banco acumulativo, selección justificada de candidata y contrato NC1.
+- NC1 / 0.1: núcleo ejecutable, entradas/acciones configurables, aprendizaje online, predicción/valor, dinámica activa, observabilidad y snapshot completo. Aceptación: un mismo estado adquiere, conserva y utiliza varias relaciones sin reinicio/reprogramación, controles independientes y restauración reproducible.
+- NC2 / 0.2: memoria de trabajo y duradera, revisión selectiva, interferencia, crédito temporal, plasticidad sostenida; medir retención activa sin nuevo refuerzo.
+- NC3 / 0.3: representaciones adquiridas, transferencia y generalización a familias independientes, reorganización funcional. No exigir conceptos humanos ni crecimiento topológico.
+- NC4 / 0.4: individuos aislados, configuración, límites de estado, robustez y perfil de recursos; genética sólo si aporta valor.
+- NC5 / 1.0: API versionada, documentación, regresión integral, recuperación, rendimiento medido, contrato de compatibilidad con otros labs sin integración real. Individuos de misma configuración con experiencias distintas, aprendizajes propios, conservación/revisión y recuperación. No afirmar generalización abierta ni superar G05/R-ACT-I3c/G09 por equivalencia nominal.
+
+## Camino crítico
+Interfaz/banco común en paralelo con evaluación externa; primera candidata de alcance explícito sin esperar a resolver todas las hipótesis. E01/Python/NumPy como referencia, no motor nuevo por defecto. CR8/9 preservadas por propiedades diferentes. Reutilizar lo validado en su alcance, distinguir suficiencia funcional, causalidad neuronal y ventaja competitiva. H parcial, STOP intactos. CR11 incluye RECOLLECT, WorkMATe/PBWM y POPGym según pertinencia; no adoptar sin evidencia.
+
+## Calidad y autonomía
+Prerregistrar pregunta, información/recursos, unidad experimental, controles, semillas, métricas, umbrales, STOP y cap antes de datos. Bancos independientes, controles simples fuertes, comparación sólo intersección API, sin forcing, adaptación privilegiada ni ajuste post hoc. Retención activa distinta de persistencia serializada; None distinto de cero. Regresión acumulativa pertinente, sin repetir cohortes por inercia. Medir coste total, snapshots, RNG, aislamiento. Preservar FAIL/NO_OPPORTUNITY/INSTRUMENTAL/NOT_RUN. Agrupar y paralelizar tareas compatibles, auditor independiente preferible, si no autoverificación. Delegar ingeniería y correcciones rutinarias dentro del contrato; intervención para objetivo, sustitución sustantiva, excepción nueva, recursos fuera del cap, pago, integración real u originales privados.
+
+NC0 incorpora CR11.0 con cap600s local nuevo previamente propuesto, interpretado como límite máximo de campaña condicional, no saldo CR10 ni autorización futura abierta. Adaptación mínima de congelación sólo si defecto verificado; no upstream. Contrato numérico antes de campaña. [NC0](protocols/NC0.md).
