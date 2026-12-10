@@ -52,3 +52,6 @@ CR7.0 PASS F/H/A/P/U/C local y referencia híbrida adoptada. Latch diseñado, es
 
 ## CR8.0 cierre (10/12/2026)
 CR8.0 PASS F/H/G/A/P/U/C local y referencia híbrida adoptada; U7/8 y negativo preservado. Puerta software aprendida, latch fijo causal, trazas de ambas familias para aprendizaje, TAB exacta e HIST suficiente. No representación neuronal adquirida ni superioridad. CR9.0 propuesta de realización plástica neuronal y validación condicional: nueva autorización crítica, oportunidad/NULL, contrato prospectivo antes de código/datos. No repetir cohortes/STOP, usar reservas/saldo anterior, integrar Nilo ni portar Rust. STATE/PLAN vigentes prevalecen.
+
+## CR9.0 cierre (10/12/2026)
+CR9.0 PASS local, lectura sináptica aprendida causal, memoria recurrente fija de todas las señales, predictor/valor software, TAB exacta/HIST suficiente; U5/6 y negativo preservado. No afirmar almacenamiento selectivo adquirido ni superioridad. CR10.0 propuesta de revisión estratégica y retención selectiva condicional requiere nueva autorización crítica, oportunidad/NULL, contabilidad de estado, contrato antes de datos. No repetir lectores equivalentes por inercia, cohortes/STOP, usar reservas/saldo, integrar Nilo ni portar Rust. STATE/PLAN vigentes prevalecen.
