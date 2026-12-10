@@ -1,4 +1,4 @@
-**Prioridad vigente (10/12/2026):** [plan CR](PLAN.md). [CR8.0 PASS local](evidence/CR8_0_closure_20261210.md), [SelectiveHistory](neurocore/selective_history_reference.py) híbrida: puerta aprendida por error predictivo, memoria neuronal diseñada causal, FULL=TAB exacta, U7/8; HIST suficiente. [Manifiesto](evidence/CR8_0/manifest.json) y archivo recuperable. CR7.0 y anteriores preservadas, Rust diferido. Próxima decisión crítica [CR9.0](protocols/CR9.0.md), plasticidad neuronal de selección/retención condicional, no autorizada. H/gates/STOP/reservas intactos. Historial debajo.
+**Prioridad vigente (10/12/2026):** [plan CR](PLAN.md). [CR9.0 PASS local](evidence/CR9_0_closure_20261210.md), [SynapticHistory](neurocore/synaptic_history.py) híbrida: selección sináptica aprendida de lectura, memoria recurrente diseñada, TAB exacta/HIST suficiente; U5/6. [Manifiesto](evidence/CR9_0/manifest.json) y bundle exacto. CR8 y anteriores preservadas, Rust diferido. Próxima decisión crítica [CR10.0](protocols/CR10.0.md), revisión estratégica y retención selectiva condicional, no autorizada. H/gates/STOP/reservas intactos. Historial debajo.
 
 # NeuroLab — programa Nilo
 
