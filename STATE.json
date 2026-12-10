@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "CR8_0_PASS_local_learned_selective_memory_hybrid_CR9_0_critical_authorization_pending",
-  "stage": "CR8_0_closed_CR9_0_documentary_proposal",
-  "current_task": "await_CR9_0_neuronal_plasticity_authorization",
-  "next_action": "Solicitar autorización crítica CR9.0: evaluar realización plástica neuronal de selección/retención y trazas, reutilizar E01/v1/v2/CR8 y alternativas existentes, oportunidad/NULL, contrato prospectivo y regresión de capacidades en mismo núcleo; campaña agrupada condicional, excepción causal acotada si procede, cap600s local nuevo. Preservar CR8/CR7, no reabrir STOP ni usar saldo/reservas. Rust diferido.",
-  "scientific_next": "CR9_0_neuronal_plasticity_pending_critical_authorization",
+  "status": "CR9_0_PASS_local_learned_synaptic_readout_CR10_0_critical_authorization_pending",
+  "stage": "CR9_0_closed_CR10_0_documentary_proposal",
+  "current_task": "await_CR10_0_strategic_and_selective_storage_authorization",
+  "next_action": "Solicitar autorización crítica CR10.0: revisión estratégica de suficiencia y valor marginal, retención selectiva bajo capacidad justificada, reutilización, oportunidad/NULL, contabilidad de todo estado informativo y contrato/validación agrupada condicional; excepción acotada si procede y cap600s local nuevo. Si no existe nueva contribución discriminante, STOP documental. Preservar CR8/9, no repetir STOP ni usar saldo/reservas. Rust diferido.",
+  "scientific_next": "CR10_0_strategic_review_selective_storage_pending_critical_authorization",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_R2_R3_preserved_AR1_0_deferred_CR2_1_CR3_0_PASS_v1_CR4_1_CR3_1_PASS_v2_CR4_2_PASS_v3_CR4_3_PASS_v4_CR4_4_PASS_local_hybrid_v5_CR5_0_PASS_local_unified_hybrid_adopted_CR6_0_structural_diagnostic_PASS_training_STOP_CR7_0_PASS_local_history_conditioned_hybrid_adopted_CR8_0_PASS_local_learned_selective_memory_hybrid_adopted_CR9_0_pending",
+    "N": "historical_campaigns_STOP_R0_R2_R3_preserved_AR1_0_deferred_CR2_1_CR3_0_PASS_v1_CR4_1_CR3_1_PASS_v2_CR4_2_PASS_v3_CR4_3_PASS_v4_CR4_4_PASS_local_hybrid_v5_CR5_0_PASS_local_unified_hybrid_adopted_CR6_0_structural_diagnostic_PASS_training_STOP_CR7_0_PASS_local_history_conditioned_hybrid_adopted_CR8_0_PASS_local_learned_selective_memory_hybrid_adopted_CR9_0_PASS_local_learned_synaptic_readout_adopted_CR10_0_pending",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,13 +31,13 @@
     "26000..26019"
   ],
   "blockers": [
-    "CR9.0 nueva hipótesis y realización plástica neuronal requieren autorización crítica, oportunidad/NULL y contrato prospectivo.",
-    "CR8.0 puerta software aprendida de dos familias públicas, latch neuronal fijo y trazas auxiliares software; TAB exacta/HIST suficiente. No representación íntegramente neuronal aprendida, compresión global, descubrimiento libre de variables ni crédito asíncrono libre.",
+    "CR10.0 nueva orientación/hipótesis requiere autorización crítica, oportunidad/NULL y contrato prospectivo si procede.",
+    "CR9.0 selecciona lectura sináptica aprendida pero almacena las tres últimas señales, estado recurrente diseñado y predictor/valor software; TAB exacta/HIST suficiente. Sin almacenamiento selectivo adquirido, compresión global, representación íntegramente neuronal o crédito asíncrono libre.",
     "H parcial, acceso EXE/GEN no comprobado; G05/R-ACT-I3c/G09 abiertas; STOP y reservas intactos.",
     "Rust diferido; sin port/instalación.",
-    "Autoverificación, CI global y archivo histórico parciales, sin suite global ni auditor independiente; fixture de puerta/sham no separado antes de datos; evidencia y documentación verificadas tras interrupción, sin repetir experimento."
+    "Autoverificación, CI global y archivo histórico parciales, sin suite global ni auditor independiente; transporte manual exacto, streaming no habilitado."
   ],
-  "future_execution_dependency": "Autorización explícita CR9.0, nuevo cap y eventual excepción acotada, contraste identificable/NULL y contrato prospectivo con controles fuertes y regresión en mismo núcleo. Sin uso del saldo CR8.0, reservas, CI, pago, originales, instalación o integración.",
+  "future_execution_dependency": "Autorización explícita CR10.0, revisión estratégica, nuevo cap y eventual excepción acotada, oportunidad/NULL y contrato prospectivo si hay contraste discriminante, controles fuertes, contabilidad de capacidad y regresión en mismo núcleo. Sin uso de saldo CR9.0, reservas, CI, pago, originales, instalación o integración.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
@@ -65,9 +65,11 @@
     "evidence/CR7_0_closure_20261210.md",
     "protocols/CR8.0.md",
     "evidence/CR8_0_closure_20261210.md",
-    "protocols/CR9.0.md"
+    "protocols/CR9.0.md",
+    "evidence/CR9_0_closure_20261210.md",
+    "protocols/CR10.0.md"
   ],
-  "last_confirmed_non_state_write": "b2807d4e451b9f0d7ca7d004468735fa2ad3f1f3",
+  "last_confirmed_non_state_write": "df5c5e97025b6ade5dac6d09e5d1e5a1ff893811",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -560,7 +562,16 @@
     "evidence/CR8_0/case_6.json",
     "evidence/CR8_0/case_7.json",
     "evidence/CR8_0_closure_20261210.md",
-    "protocols/CR9.0.md"
+    "protocols/CR9.0.md",
+    "protocols/CR9.0_contract.md",
+    "neurocore/synaptic_history.py",
+    "experiments/cr9_0.py",
+    "experiments/cr9_0_audit.py",
+    "evidence/CR9_0/manifest.json",
+    "evidence/CR9_0/aggregate.json",
+    "evidence/CR9_0/bundle.b64",
+    "evidence/CR9_0_closure_20261210.md",
+    "protocols/CR10.0.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2917,8 +2928,8 @@
     "objective_unchanged": true,
     "approval": "Usuario aprueba replanteo estratégico integral hacia cerebro artificial de referencia, evolución acumulativa, reutilización, factibilidad Creatures y experimentos agrupados.",
     "plan_path": "PLAN.md",
-    "plan_commit": "b2807d4e451b9f0d7ca7d004468735fa2ad3f1f3",
-    "status": "CR8_0_closed_PASS_local_learned_selective_memory_hybrid_CR9_0_pending",
+    "plan_commit": "2dda3cf26f0988b7a7fc47dc74403bbbabff97aa",
+    "status": "CR9_0_closed_PASS_local_learned_synaptic_readout_CR10_0_pending",
     "previous_priority": "AR1.0 deferred not executed",
     "historical_stops_preserved": true,
     "original_gates_preserved": true,
@@ -2960,7 +2971,7 @@
       "budget_closed": true
     },
     "next": {
-      "id": "CR9.0",
+      "id": "CR10.0",
       "status": "documentary_proposal_pending_critical_authorization",
       "orientation_proposed": true,
       "experiments_authorized": false,
@@ -2971,13 +2982,15 @@
       "H_experimental_authorized": false,
       "ci_authorized": false,
       "paid_resources_authorized": false,
-      "proposal_path": "protocols/CR9.0.md",
-      "proposal_blob": "68c2de85c38a7457410b034113bc7a5598d40731",
-      "proposal_commit": "b76bf19d503a6d3adead322f3df0efb45a5c5051",
+      "proposal_path": "protocols/CR10.0.md",
+      "proposal_blob": "4493d7974b653e3460322c951a155dbbac8b8a7c",
+      "proposal_commit": "f2a71ec9569f038a34af6bad039742a865ba55bb",
       "dependencies": [
-        "CR8.0",
+        "CR9.0",
         "explicit_user_approval",
+        "strategic_review_and_marginal_value",
         "prospective_contract_opportunity_and_NULL",
+        "full_information_capacity_accounting",
         "same_core_capability_regression"
       ]
     },
@@ -4151,6 +4164,384 @@
       "adoption_scope": "local_hybrid_learned_software_predictive_write_gate_fixed_causal_neuronal_latch_not_learned_neuronal_representation",
       "audit_independent": false,
       "reconciliation": "previous turn interrupted after documentation; manifest hashes and documentation verified, STATE finalized without repeated experiment"
+    },
+    "CR9_0": {
+      "id": "CR9.0",
+      "status": "closed_PASS_local_learned_synaptic_readout_hybrid",
+      "orientation_proposed": true,
+      "experiments_authorized": false,
+      "specific_neuronal_exception_authorized": true,
+      "proposed_budget_seconds": 600,
+      "contract_numeric_frozen": true,
+      "seeds_assigned": true,
+      "H_experimental_authorized": false,
+      "ci_authorized": false,
+      "paid_resources_authorized": false,
+      "proposal_path": "protocols/CR9.0.md",
+      "proposal_blob": "68c2de85c38a7457410b034113bc7a5598d40731",
+      "proposal_commit": "b76bf19d503a6d3adead322f3df0efb45a5c5051",
+      "dependencies": [
+        "CR8.0",
+        "explicit_user_approval",
+        "prospective_contract_opportunity_and_NULL",
+        "same_core_capability_regression"
+      ],
+      "orientation_approved": true,
+      "explicit_user_authorization": true,
+      "exception_used": true,
+      "exception_closed": true,
+      "authorized_budget_seconds": 600,
+      "budget_closed": true,
+      "contract_path": "protocols/CR9.0_contract.md",
+      "contract_blob": "5eaace0a1885232b5fb6f3226a406e25ff2f071d",
+      "contract_commit": "192d483be64ac3eb8741ce5933f92fc15619a782",
+      "source_path": "neurocore/synaptic_history.py",
+      "source_blob": "31490307929ee73bfd1f5b60a2689d00d60586a9",
+      "source_commit": "71742cd71288872f37227746dd716dd0ecac21a0",
+      "runner_path": "experiments/cr9_0.py",
+      "runner_blob": "430f0f8ca6ee05df20765037e24c0680269b9537",
+      "runner_commit": "c52600cd49d1e1b4046b6edc676a54e4ad56174d",
+      "development_seed_range": "2026121009000..2026121009005",
+      "cases": 6,
+      "decisions": 110514,
+      "feedback_events": 55296,
+      "paired_FULL_TAB_decisions": 18419,
+      "gates": {
+        "A": true,
+        "C": true,
+        "F": true,
+        "G": true,
+        "H": true,
+        "P": true,
+        "U": true
+      },
+      "counts": {
+        "A": {
+          "FIXG": 6,
+          "FIXVAL": 0,
+          "FULL": 6,
+          "HIST": 6,
+          "PERM": 6,
+          "TAB": 6
+        },
+        "F": {
+          "FIXG": 6,
+          "FIXVAL": 0,
+          "FULL": 6,
+          "HIST": 6,
+          "PERM": 6,
+          "TAB": 6
+        },
+        "G": {
+          "FIXG": 0,
+          "FIXVAL": 6,
+          "FULL": 6,
+          "HIST": 6,
+          "PERM": 0,
+          "TAB": 6
+        },
+        "H": {
+          "FIXG": 0,
+          "FIXVAL": 0,
+          "FULL": 6,
+          "HIST": 6,
+          "PERM": 0,
+          "TAB": 6
+        },
+        "P": {
+          "FIXG": 0,
+          "FIXVAL": 6,
+          "FULL": 6,
+          "HIST": 6,
+          "PERM": 0,
+          "TAB": 6
+        },
+        "U": {
+          "FIXG": 6,
+          "FIXVAL": 0,
+          "FULL": 5,
+          "HIST": 6,
+          "PERM": 6,
+          "TAB": 5
+        }
+      },
+      "mean_P": {
+        "FIXG": 0.2828921643497653,
+        "FIXVAL": 0.008715557375024203,
+        "FULL": 0.007385905544538588,
+        "HIST": 0.010936127369627794,
+        "PERM": 0.4219127143300683,
+        "TAB": 0.007385905544538588
+      },
+      "mean_U": {
+        "FIXG": 0.9427083333333334,
+        "FIXVAL": 0.5,
+        "FULL": 0.9366319444444444,
+        "HIST": 0.9448784722222222,
+        "PERM": 0.9296875,
+        "TAB": 0.9366319444444444
+      },
+      "mean_RMSE": {
+        "FIXG": 0.012754108638589369,
+        "FIXVAL": 0.29298643207956926,
+        "FULL": 0.012563290327055224,
+        "HIST": 0.012898100436096384,
+        "PERM": 0.012896720420284814,
+        "TAB": 0.012563290327055224
+      },
+      "FULL_max_distractor": 0.032061062892407954,
+      "FULL_U_per_case": [
+        [
+          0.890625,
+          0.90625,
+          1
+        ],
+        [
+          0.8828125,
+          0.9453125,
+          1
+        ],
+        [
+          0.984375,
+          0.8515625,
+          1
+        ],
+        [
+          0.96875,
+          0.9609375,
+          1
+        ],
+        [
+          0.9140625,
+          0.9921875,
+          1
+        ],
+        [
+          0.7265625,
+          0.8359375,
+          1
+        ]
+      ],
+      "FULL_G_per_case": [
+        [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "FULL_H_per_case": [
+        [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ]
+      ],
+      "lesion_counts": [
+        [
+          16,
+          8,
+          8
+        ],
+        [
+          16,
+          8,
+          8
+        ],
+        [
+          16,
+          8,
+          8
+        ],
+        [
+          16,
+          8,
+          8
+        ],
+        [
+          16,
+          8,
+          8
+        ],
+        [
+          16,
+          8,
+          8
+        ]
+      ],
+      "off_eligibility_changes": 0,
+      "negative_case": {
+        "case": 5,
+        "phase": 0,
+        "U": 0.7265625
+      },
+      "fixture_pass": true,
+      "source_hashes_exact": 4,
+      "run_wall_seconds": 80.46,
+      "replay_wall_seconds": 81.58,
+      "offline_audit_wall_seconds": 2.53,
+      "measured_subtotal_seconds": 164.57,
+      "full_wall_verified": false,
+      "run_exit": 0,
+      "replay_exit": 0,
+      "raw_cases_restored_exact": 6,
+      "raw_total_bytes": 43784164,
+      "snapshot_parameter_pairs": 36,
+      "manifest_path": "evidence/CR9_0/manifest.json",
+      "manifest_blob": "4e2437101bccf4413ae187acbb75cb801c902bcf",
+      "aggregate_path": "evidence/CR9_0/aggregate.json",
+      "aggregate_blob": "a62bf4dc0ee9950e5aa1d3e7ca30febd4ff2e965",
+      "bundle_path": "evidence/CR9_0/bundle.b64",
+      "bundle_blob": "5f0dda5a2813b06c2a0c7fbc5d90761d5b1aee4b",
+      "audit_path": "experiments/cr9_0_audit.py",
+      "audit_blob": "ca19da2d12d5ac65422b4b3e1257c2ea87dbb2dd",
+      "case_archives": [
+        {
+          "i": 0,
+          "compact_member": "case_0.json",
+          "compact_blob": "7c93fd36de652b0ec4a02a59157a673a1cb6d571",
+          "tape_sha256": "10bc2edf08c20342794a1b53edd20e3662d7914c825ae5b17bf9b0d3af16c06b",
+          "raw_bytes": 7329512,
+          "raw_sha256": "85fc1c5e585774ecccc51d4e38e8feb44b3b49403064b91a1aee8cb0fc9d718c",
+          "archive_sha256": "b6dca52ea63ae751fe4b16f232a988a46a2429f262123fffee7a331b0489b8df"
+        },
+        {
+          "i": 1,
+          "compact_member": "case_1.json",
+          "compact_blob": "d29731233ac3453a1eb6153cba5d85c1aa668c4a",
+          "tape_sha256": "dea1b2c6b919b5cfd964372fceca4c334ef919876b1a48efd5ee82f509de085e",
+          "raw_bytes": 7259013,
+          "raw_sha256": "6691c2eb0e3340b244de30711bc740ce9b09978e63d9d9ccaac5d74d2a3f6550",
+          "archive_sha256": "b84ac1d2adc562ac6b56a71d35fabec798432e5bd7afd254e39e0655902740cc"
+        },
+        {
+          "i": 2,
+          "compact_member": "case_2.json",
+          "compact_blob": "8a852cb72fb4fca91159ebb90701ed7c5ecd2846",
+          "tape_sha256": "206b149ed868cd7997e106b3541efeddd227295ea5c87fd61db038548952af85",
+          "raw_bytes": 7334532,
+          "raw_sha256": "b12be4de4e7f4f0f4638c4065e54d428cc6b62b397a6cd239f3fe067463e37be",
+          "archive_sha256": "9f3dfb965dc51dbf3f5e29b162027a1ccdfaf0a83993a4a0a53f29ff425bdff6"
+        },
+        {
+          "i": 3,
+          "compact_member": "case_3.json",
+          "compact_blob": "a0063a17005df337dd5fb5ea25753901fb88618c",
+          "tape_sha256": "4ce08df063693ed5b520121c3e786388f65cc3bbe0a2ba7872b47a52ff98d231",
+          "raw_bytes": 7261450,
+          "raw_sha256": "0c5c8a3a08e5917e51aa9bd0a9b57ebbe1c5a14be5cde531619b2a50061e912a",
+          "archive_sha256": "3f7b714773df19d7239004ccda4d1a3f921ec81350ad75b5cece94049fbf55f2"
+        },
+        {
+          "i": 4,
+          "compact_member": "case_4.json",
+          "compact_blob": "629ee9672cf89ea08d8a91c6f7aed156deaaf18b",
+          "tape_sha256": "141bb96f67e77242e1c431abcb385e0bad59c23a1e4abb503a4df2860f3962ea",
+          "raw_bytes": 7336667,
+          "raw_sha256": "ab15ec1a944d3a55d912c50840d9a71e938bd5bbc264b44390f4191896696021",
+          "archive_sha256": "ea09c03533b3dcba73ba88393ca9650cdbb1462c5499947aaae1a2ec4357873b"
+        },
+        {
+          "i": 5,
+          "compact_member": "case_5.json",
+          "compact_blob": "5912e6fbdf6e7d032c05b6c461b49f8058a9c78b",
+          "tape_sha256": "54eb57e3c6e6d0c55c162b292c722798102fc8e508d2e99265710cbba18968b8",
+          "raw_bytes": 7262990,
+          "raw_sha256": "51e99413a6fadb0df4cc6427dc822ae33afbb1257c44c185d4e7db710a96fc98",
+          "archive_sha256": "136b7e38404d8fef6e66f950d7295d7e158277d4c8ffe2bfd903c9157c49aa8e"
+        }
+      ],
+      "closure_path": "evidence/CR9_0_closure_20261210.md",
+      "closure_blob": "9f9b66137d70c023c3fe9297c13e756c645bed63",
+      "closure_commit": "02c1edc7d4e1a5be08570ae2a939552aece35cf6",
+      "adopted": true,
+      "adoption_scope": "local_hybrid_learned_synaptic_readout_of_all_fixed_recurrent_traces_not_learned_selective_storage",
+      "audit_independent": false
     }
   }
 }
