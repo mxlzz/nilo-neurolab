@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "CR5_0_PASS_local_unified_hybrid_reference_CR6_0_critical_authorization_pending",
-  "stage": "CR5_0_closed_CR6_0_documentary_proposal",
-  "current_task": "await_CR6_0_validity_campaign_authorization",
-  "next_action": "Solicitar autorización crítica CR6.0: evaluación estratégica y campaña condicional agrupada de generalización y contribución causal neuronal, oportunidad/NULL y contrato prospectivo antes de ejecución, excepción acotada si procede y cap600s local nuevo. No añadir módulos ni hacer tuning por inercia; conservar CR5.0 si no hay contraste discriminante. Rust diferido.",
-  "scientific_next": "CR6_0_validity_grouped_campaign_pending_critical_authorization",
+  "status": "CR6_0_structural_ceiling_verified_STOP_training_CR7_0_critical_authorization_pending",
+  "stage": "CR6_0_closed_CR7_0_documentary_proposal",
+  "current_task": "await_CR7_0_minimal_architectural_correction_authorization",
+  "next_action": "Solicitar autorización crítica CR7.0: corrección arquitectónica mínima de estado temporal utilizable y predicción condicionada a acción; reutilizar v2/R3.3 y alternativas existentes, oportunidad/NULL y contrato prospectivo, regresión de capacidades en mismo núcleo y validación agrupada condicional, excepción causal acotada si procede, cap600s local nuevo. Conservar CR5.0 local; no tuning ni repetir R3.5/STOP. Rust diferido.",
+  "scientific_next": "CR7_0_architectural_correction_pending_critical_authorization",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_R2_R3_preserved_AR1_0_deferred_CR2_1_CR3_0_PASS_v1_CR4_1_CR3_1_PASS_v2_CR4_2_PASS_v3_CR4_3_PASS_v4_CR4_4_PASS_local_hybrid_v5_CR5_0_PASS_local_unified_hybrid_adopted_CR6_0_pending",
+    "N": "historical_campaigns_STOP_R0_R2_R3_preserved_AR1_0_deferred_CR2_1_CR3_0_PASS_v1_CR4_1_CR3_1_PASS_v2_CR4_2_PASS_v3_CR4_3_PASS_v4_CR4_4_PASS_local_hybrid_v5_CR5_0_PASS_local_unified_hybrid_adopted_CR6_0_structural_diagnostic_PASS_training_STOP_CR7_0_pending",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,13 +31,13 @@
     "26000..26019"
   ],
   "blockers": [
-    "CR6.0 evaluación estratégica/campaña científica nueva y excepción causal específica requieren autorización crítica.",
-    "CR5.0 decisión software, categorías/slots diseñados, sondas inciertas sin emisión/recompensa; no aprendizaje con consecuencias inciertas dependientes de acción, crédito asíncrono libre, ni nueva memoria bajo aliasing.",
+    "CR7.0 modificación arquitectónica sustantiva y campaña nueva requieren autorización crítica, excepción causal específica si procede y contrato prospectivo.",
+    "CR5.0 política independiente de memoria recurrente con parámetros fijos; techo .5 en historias emparejadas, frente a .875 representable con historia; predicción no condicionada a acciones. No entrenamiento CR6.0 ni lesión ejecutados.",
     "H parcial, acceso EXE/GEN no comprobado; G05/R-ACT-I3c/G09 abiertas; STOP y reservas intactos.",
     "Rust diferido; no port ni instalación.",
-    "Autoverificación, CI global y archivo histórico parciales, no suite completa ni replay v5 directo; P0 separado."
+    "Autoverificación, CI global y archivo histórico parciales; DNS local sin acceso GitHub directo, certificado exacto verificado por transferencia manual. Sin ejecución del núcleo en CR6.0; P0 separado."
   ],
-  "future_execution_dependency": "Autorización CR6.0, eventual excepción causal y presupuesto nuevo; oportunidad/NULL, contrato prospectivo y controles fuertes. Sin reservas, CI, pago, originales, instalaciones o integración. No usar saldo CR5.0 cerrado.",
+  "future_execution_dependency": "Autorización explícita CR7.0 y nuevo cap, excepción causal acotada si procede, contraste identificable y NULL, contrato prospectivo, controles fuertes y regresión en mismo núcleo. Sin usar saldo CR6.0, reservas, CI, pago, originales, instalación o integración.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
@@ -59,9 +59,11 @@
     "evidence/CR4_4_closure_20261209.md",
     "protocols/CR5.0.md",
     "evidence/CR5_0_closure_20261210.md",
-    "protocols/CR6.0.md"
+    "protocols/CR6.0.md",
+    "evidence/CR6_0_closure_20261210.md",
+    "protocols/CR7.0.md"
   ],
-  "last_confirmed_non_state_write": "648b68d20a266c0e3ea681c8d119aa841f58ba23",
+  "last_confirmed_non_state_write": "33ac9629305d8440200fe3730a60c275f110d948",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -517,7 +519,13 @@
     "evidence/CR5_0/run.time",
     "evidence/CR5_0/replay.time",
     "evidence/CR5_0_closure_20261210.md",
-    "protocols/CR6.0.md"
+    "protocols/CR6.0.md",
+    "protocols/CR6.0_contract.md",
+    "experiments/cr6_0_certificate.py",
+    "evidence/CR6_0/certificate.json",
+    "evidence/CR6_0/certificate.time",
+    "evidence/CR6_0_closure_20261210.md",
+    "protocols/CR7.0.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -2874,8 +2882,8 @@
     "objective_unchanged": true,
     "approval": "Usuario aprueba replanteo estratégico integral hacia cerebro artificial de referencia, evolución acumulativa, reutilización, factibilidad Creatures y experimentos agrupados.",
     "plan_path": "PLAN.md",
-    "plan_commit": "726e0f7d403ed10c74892b27ff3b0d9bff1db1e2",
-    "status": "CR5_0_closed_PASS_local_unified_hybrid_CR6_0_pending",
+    "plan_commit": "36afa3b2bced69825016a64f417eb845fa78f0be",
+    "status": "CR6_0_closed_structural_diagnostic_STOP_training_CR7_0_pending",
     "previous_priority": "AR1.0 deferred not executed",
     "historical_stops_preserved": true,
     "original_gates_preserved": true,
@@ -2917,7 +2925,7 @@
       "budget_closed": true
     },
     "next": {
-      "id": "CR6.0",
+      "id": "CR7.0",
       "status": "documentary_proposal_pending_critical_authorization",
       "orientation_proposed": true,
       "experiments_authorized": false,
@@ -2928,13 +2936,14 @@
       "H_experimental_authorized": false,
       "ci_authorized": false,
       "paid_resources_authorized": false,
-      "proposal_path": "protocols/CR6.0.md",
-      "proposal_blob": "5e1b21a3b999581acae56344c4e04bf379364e9a",
-      "proposal_commit": "9ceae92129b9135829c9678315a90116b9ebebfb",
+      "proposal_path": "protocols/CR7.0.md",
+      "proposal_blob": "3c0c152546c4b9b856b68f1e512baa0bcc340f6d",
+      "proposal_commit": "e9fbe3d909460cc93d9de219a1a61a9f04a0204a",
       "dependencies": [
-        "CR5.0",
+        "CR6.0_structural_diagnostic",
         "explicit_user_approval",
-        "identifiability_and_prospective_contract"
+        "prospective_contract_opportunity_and_NULL",
+        "same_core_capability_regression"
       ]
     },
     "CR4": {
@@ -3445,6 +3454,62 @@
       "closure_commit": "9d9aed9e65d75c45a6d625b2087d22fd4eea7d4b",
       "adopted": true,
       "adoption_scope": "local_unified_hybrid_bounded_windows_expected_value_counterfactual_probes_not_general_neural_causality",
+      "audit_independent": false
+    },
+    "CR6_0": {
+      "id": "CR6.0",
+      "status": "closed_PASS_structural_diagnostic_STOP_training_architectural_ceiling",
+      "orientation_proposed": true,
+      "experiments_authorized": false,
+      "specific_neuronal_exception_authorized": true,
+      "proposed_budget_seconds": 600,
+      "contract_numeric_frozen": true,
+      "seeds_assigned": false,
+      "H_experimental_authorized": false,
+      "ci_authorized": false,
+      "paid_resources_authorized": false,
+      "proposal_path": "protocols/CR6.0.md",
+      "proposal_blob": "5e1b21a3b999581acae56344c4e04bf379364e9a",
+      "proposal_commit": "9ceae92129b9135829c9678315a90116b9ebebfb",
+      "dependencies": [
+        "CR5.0",
+        "explicit_user_approval",
+        "identifiability_and_prospective_contract"
+      ],
+      "orientation_approved": true,
+      "explicit_user_authorization": true,
+      "exception_used": false,
+      "exception_closed": true,
+      "authorized_budget_seconds": 600,
+      "budget_closed": true,
+      "contract_path": "protocols/CR6.0_contract.md",
+      "contract_blob": "aaa454964a80252eeeca3b8809df70a160080c23",
+      "contract_commit": "53781d04d8c8659b6f75885845d489f9b15a049a",
+      "certificate_path": "experiments/cr6_0_certificate.py",
+      "certificate_blob": "cc07b0b2ada2a28a1734eb11bfbe58d44d490eff",
+      "certificate_commit": "b6edb0d10e845fb9ee87fb4355cd5f993e1a92c5",
+      "certificate_result_path": "evidence/CR6_0/certificate.json",
+      "certificate_result_blob": "770353eb7eca056e023a770cd1df53218b7a0c2a",
+      "certificate_result_sha256": "5c9a53a3eb3a193aaeebfabb5d2977d5991255acef64c75e53a448005b973faf",
+      "certificate_time_blob": "e298409f0356591692d51255bd8db85532f4df28",
+      "measured_subtotal_seconds": 1.54,
+      "full_wall_verified": false,
+      "exit": 0,
+      "D_pass": true,
+      "CR5_0_expected_success_ceiling": 0.5,
+      "history_representable_ceiling": 0.875,
+      "null_ceiling": 0.5,
+      "training_executed": false,
+      "agent_runtime_executed": false,
+      "lesion_executed": false,
+      "F_joint_status": "impossible_in_diagnostic_family_not_empirical_fail",
+      "C_status": "not_executed",
+      "source_review": "canonical_blob_inspection",
+      "DNS_blocker": "direct GitHub transport unavailable; certificate manually transferred and hash verified",
+      "closure_path": "evidence/CR6_0_closure_20261210.md",
+      "closure_blob": "2ce3c605c8be692683af6cf801a54296a6c192ea",
+      "closure_commit": "88d73cd7e61d2ec1019b6566b6bb1ce29a6160a4",
+      "decision": "preserve_CR5_0_local_reference_retract_joint_temporal_capability_claim",
       "audit_independent": false
     }
   }
