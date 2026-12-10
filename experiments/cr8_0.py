@@ -161,13 +161,17 @@ def case(i,archive=None):
     data=canon(dict(i=i,g=g,f=f,rep=rep,p=p,seed=seed,tape_sha256=th,arms=arms))
     summary={m:{k:a[k] for k in ("F","H","G","A","P","U","U_values","probes","errors","curves","off","lesions")} for m,a in arms.items()}
     rec=dict(format="CR8.0-observed-exploit-actions-v1",i=i,tape_sha256=th,raw_sha256=sha(data),raw_bytes=len(data),actions=packed,summary=summary,decisions=len(uv)*len(MODES),feedbacks=1920*len(MODES))
-    if archive is not None:assert canon(archive)==canon(rec)
+    if archive is not None:
+        if "summary" in archive:assert canon(archive)==canon(rec)
+        else:assert archive["archive_sha256"]==sha(canon(rec)) and archive["raw_sha256"]==rec["raw_sha256"]
     return data,rec
 def main():
     start=time.monotonic();mode=sys.argv[1];i=int(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(parents=True,exist_ok=False)
     fixture()
     old=json.loads(Path(sys.argv[4]).read_bytes()) if mode=="restore" else None
     data,rec=case(i,old);(out/"raw.json").write_bytes(data);(out/"archive.json").write_bytes(canon(rec))
+    compact={k:rec[k] for k in ("format","i","tape_sha256","raw_sha256","raw_bytes","actions","decisions","feedbacks")}
+    compact["archive_sha256"]=sha(canon(rec));(out/"compact.json").write_bytes(canon(compact))
     print(json.dumps(dict(i=i,raw_sha256=rec["raw_sha256"],archive_sha256=sha(canon(rec)),decisions=rec["decisions"],feedbacks=rec["feedbacks"],gates={m:{k:a[k] for k in ("F","H","G","A","P","U")} for m,a in rec["summary"].items()},lesion={k:sum(v["hist"]) for k,v in rec["summary"]["FULL"]["lesions"].items()}),sort_keys=True),flush=True)
     print("internal_seconds",time.monotonic()-start,flush=True)
 if __name__=="__main__":main()
