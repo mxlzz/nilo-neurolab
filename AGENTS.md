@@ -43,3 +43,6 @@ V5 híbrida adoptada localmente, F/A/C PASS, cap/excepción cerrados. No es sín
 
 ## CR5.0 cierre (10/12/2026)
 CR5.0 referencia híbrida local consolidada F/A/U/C PASS, cap/excepción cerrados. No síntesis neuronal integral, G05/R-ACT-I3c/G09 ni conducta general. Preservar todas las versiones y negativos. CR6.0 propuesta de evaluación estratégica y validación condicional: nueva autorización crítica, oportunidad/NULL y contrato prospectivo antes de ejecutar, no añadir/tunear módulos por inercia. No interpretar continuidad rutinaria como autorización ni reabrir STOP/reservas/integrar Nilo/portar Rust. STATE/PLAN vigentes prevalecen.
+
+## CR6.0 cierre (10/12/2026)
+D PASS y STOP de entrenamiento por techo estructural; no FAIL empírico. CR5.0 asociativa híbrida local, no memoria temporal causal conjunta; conservar v2 testigo independiente. CR7.0 propuesta de corrección arquitectónica y validación condicional, nueva autorización crítica. No usar saldo ni interpretar continuidad rutinaria como aprobación. Preservar gates/H/STOP/reservas, no repetir R3.5 ni integrar Nilo/portar Rust. STATE/PLAN vigentes prevalecen.
