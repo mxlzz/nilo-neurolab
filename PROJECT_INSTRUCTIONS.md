@@ -49,3 +49,6 @@ D PASS y STOP de entrenamiento por techo estructural; no FAIL empírico. CR5.0 a
 
 ## CR7.0 cierre (10/12/2026)
 CR7.0 PASS F/H/A/P/U/C local y referencia híbrida adoptada. Latch diseñado, estado recurrente causa elección, predictor/valor software, TAB exacta. No generalización abierta ni gates históricos. Preservar CR5.0, anteriores y negativos. CR8.0 propuesta de adquisición del estado temporal sin write explícito: nueva autorización crítica, oportunidad/NULL y contrato prospectivo antes de código/datos. No confundir replay de archivos con regresión de capacidad en mismo núcleo; no interpretar continuidad rutinaria como aprobación, usar saldo/reservas, reabrir STOP, integrar Nilo ni portar Rust. STATE/PLAN vigentes prevalecen.
+
+## CR8.0 cierre (10/12/2026)
+CR8.0 PASS F/H/G/A/P/U/C local y referencia híbrida adoptada; U7/8 y negativo preservado. Puerta software aprendida, latch fijo causal, trazas de ambas familias para aprendizaje, TAB exacta e HIST suficiente. No representación neuronal adquirida ni superioridad. CR9.0 propuesta de realización plástica neuronal y validación condicional: nueva autorización crítica, oportunidad/NULL, contrato prospectivo antes de código/datos. No repetir cohortes/STOP, usar reservas/saldo anterior, integrar Nilo ni portar Rust. STATE/PLAN vigentes prevalecen.
