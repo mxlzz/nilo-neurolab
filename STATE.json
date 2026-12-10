@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "CR10_0_strategic_review_closed_STOP_specific_bank_CR11_0_critical_authorization_pending",
-  "stage": "CR10_0_closed_CR11_0_documentary_proposal",
-  "current_task": "await_CR11_0_external_reference_and_validation_authorization",
-  "next_action": "Solicitar autorización crítica CR11.0: evaluar técnicamente RECOLLECT y alternativas, adaptación instrumental mínima de congelación si necesaria y verificada, validación agrupada condicional en banco externo abstracto, excepción acotada si procede y cap600s local nuevo. Preflight aislado, hash/licencia, no instalación, oportunidad/NULL y contrato prospectivo; no adaptar tareas para aprobar ni crear motor por defecto. CR8/9 preservadas, Rust diferido.",
-  "scientific_next": "CR11_0_external_reference_assessment_pending_critical_authorization",
+  "status": "NC0_in_progress_inventory_and_preflight_partial",
+  "stage": "NC0_consolidation",
+  "current_task": "NC0_complete_independent_bank_and_external_preflight",
+  "next_action": "Completar NC0 banco independiente: fijar familias candidatas y oportunidad/NULL, matriz de adaptadores y contrato numérico prospectivo sin ejecutar datos. Resolver preflight CR11 por transporte exacto de bytes fijados vía conector y aislamiento verificable sin red/secretos si factible; no repetir DNS/unshare fallidos; si no, STOP técnico externo y conservar referencia. Luego dictamen y contrato NC1, sin adopción sustantiva automática.",
+  "scientific_next": "NC0_CR11_external_reference_assessment_authorized_conditional_preflight_not_run",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -31,14 +31,13 @@
     "26000..26019"
   ],
   "blockers": [
-    "CR11.0 nueva orientación de evaluación externa y ejecución de modelo externo requieren autorización crítica, preflight y contrato prospectivo.",
-    "CR9/8 no demuestran almacenamiento selectivo adquirido con menor capacidad informativa global ni generalización abierta; STOP de otro selector específico por valor marginal, no imposibilidad.",
-    "RECOLLECT congelación beta_gate incompleta detectada estáticamente; pendiente fixture aislado, compatibilidad y presupuesto; no adoptado. POPGym candidato no ejecutado.",
-    "H parcial, acceso EXE/GEN no comprobado; G05/R-ACT-I3c/G09 abiertas; STOP y reservas intactos.",
-    "Rust diferido; sin port/instalación.",
-    "Autoverificación, CI global/archivo histórico parciales; sin nueva cohorte ni suite global CR10.0."
+    "Preflight RECOLLECT: bytes locales no obtenidos y aislamiento sin red/secretos no verificado; DNS y unshare fallaron. No ejecutar sin guardas, no resultado científico.",
+    "CR9/8 no demuestran almacenamiento selectivo adquirido con menor capacidad informativa global ni generalización abierta; STOP banco específico por valor marginal.",
+    "H parcial, G05/R-ACT-I3c/G09 abiertas; STOP y reservas intactos.",
+    "NC0 banco preliminar, falta contrato numérico/selección y prueba externa. NC1 aún no autorizado para ejecución; integración real y sustitución sustantiva requieren aprobación.",
+    "Rust diferido, licencia raíz/gobernanza pendientes; CI global y archivo histórico parciales, auditoría propia."
   ],
-  "future_execution_dependency": "Autorización explícita CR11.0, nuevo cap y eventual excepción, preflight externo aislado (hash/licencia, congelación real, RNG, dependencias disponibles), oportunidad/NULL y contrato prospectivo para validación agrupada condicional. Sin saldo CR10, reservas, CI, pago, instalación, originales o integración.",
+  "future_execution_dependency": "NC0 autorizado por usuario: CR11 cap600s local nuevo condicional, adaptación instrumental mínima sólo tras verificación; no saldo exacto integral medido. Sin instalación, CI, pago, Rust, integración ni reservas. Preflight/contrato prospectivo antes de datos. Decisión sustantiva separada.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
@@ -70,9 +69,14 @@
     "evidence/CR9_0_closure_20261210.md",
     "protocols/CR10.0.md",
     "evidence/CR10_0_closure_20261210.md",
-    "protocols/CR11.0.md"
+    "protocols/CR11.0.md",
+    "NC_MASTER_PLAN.md",
+    "protocols/NC0.md",
+    "evidence/NC0_start_20261210.md",
+    "evidence/NC0_preflight_20261210.md",
+    "protocols/NC0_bank_draft.md"
   ],
-  "last_confirmed_non_state_write": "af32e2379ccb58f734f3f654d7539a552ac23325",
+  "last_confirmed_non_state_write": "f2388d58a17d86fbc35f79951ed27c3a0a06e286",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -580,7 +584,12 @@
     "evidence/CR10_0/certificate.json",
     "evidence/CR10_0/certificate.time",
     "evidence/CR10_0_closure_20261210.md",
-    "protocols/CR11.0.md"
+    "protocols/CR11.0.md",
+    "NC_MASTER_PLAN.md",
+    "protocols/NC0.md",
+    "evidence/NC0_start_20261210.md",
+    "evidence/NC0_preflight_20261210.md",
+    "protocols/NC0_bank_draft.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -4674,5 +4683,45 @@
       "closure_commit": "5cd16f1147f79c394d05e3c8744236fd17d68847",
       "audit_independent": false
     }
+  },
+  "nc_master": {
+    "approved": "2026-12-10",
+    "user_decision": "Excelente. Deja todo asentado y procede",
+    "baseline_commit": "523cb7b2c80027b6202341163b4636eceefb4318",
+    "master": "NC_MASTER_PLAN.md",
+    "protocol": "protocols/NC0.md",
+    "phase": "NC0",
+    "release": null,
+    "previous_operational_state": {
+      "status": "CR10_0_strategic_review_closed_STOP_specific_bank_CR11_0_critical_authorization_pending",
+      "stage": "CR10_0_closed_CR11_0_documentary_proposal",
+      "current_task": "await_CR11_0_external_reference_and_validation_authorization",
+      "next_action": "Solicitar autorización crítica CR11.0: evaluar técnicamente RECOLLECT y alternativas, adaptación instrumental mínima de congelación si necesaria y verificada, validación agrupada condicional en banco externo abstracto, excepción acotada si procede y cap600s local nuevo. Preflight aislado, hash/licencia, no instalación, oportunidad/NULL y contrato prospectivo; no adaptar tareas para aprobar ni crear motor por defecto. CR8/9 preservadas, Rust diferido.",
+      "scientific_next": "CR11_0_external_reference_assessment_pending_critical_authorization",
+      "blockers": [
+        "CR11.0 nueva orientación de evaluación externa y ejecución de modelo externo requieren autorización crítica, preflight y contrato prospectivo.",
+        "CR9/8 no demuestran almacenamiento selectivo adquirido con menor capacidad informativa global ni generalización abierta; STOP de otro selector específico por valor marginal, no imposibilidad.",
+        "RECOLLECT congelación beta_gate incompleta detectada estáticamente; pendiente fixture aislado, compatibilidad y presupuesto; no adoptado. POPGym candidato no ejecutado.",
+        "H parcial, acceso EXE/GEN no comprobado; G05/R-ACT-I3c/G09 abiertas; STOP y reservas intactos.",
+        "Rust diferido; sin port/instalación.",
+        "Autoverificación, CI global/archivo histórico parciales; sin nueva cohorte ni suite global CR10.0."
+      ],
+      "future_execution_dependency": "Autorización explícita CR11.0, nuevo cap y eventual excepción, preflight externo aislado (hash/licencia, congelación real, RNG, dependencias disponibles), oportunidad/NULL y contrato prospectivo para validación agrupada condicional. Sin saldo CR10, reservas, CI, pago, instalación, originales o integración."
+    },
+    "cap_local_seconds": 600,
+    "cap_scope": "CR11 conditional; no full timing of environment checks, no external model execution",
+    "inventory_preliminary": true,
+    "bank_draft": true,
+    "external_runtime_executed": false,
+    "external_adopted": false,
+    "preflight": "partial_instrumental_block",
+    "new_cases": 0,
+    "independent_audit": false,
+    "non_state_commits": [
+      "c8e3cee57de97c6f139fdcb89ace7a5b8b084721",
+      "2ee28cab11c449a1bf8d7e8bcf3deb664f8e73f9",
+      "f2388d58a17d86fbc35f79951ed27c3a0a06e286"
+    ],
+    "verified_non_state_paths": 14
   }
 }
