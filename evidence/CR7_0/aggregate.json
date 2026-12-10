@@ -1,0 +1,71 @@
+{
+  "gates": {
+    "F": true,
+    "H": true,
+    "A": true,
+    "P": true,
+    "U": true,
+    "C": true
+  },
+  "cases": 8,
+  "counts": {
+    "F": {
+      "FULL": 8,
+      "TAB": 8,
+      "REACT": 8,
+      "MARG": 8,
+      "FIX": 0
+    },
+    "H": {
+      "FULL": 8,
+      "TAB": 8,
+      "REACT": 0,
+      "MARG": 0,
+      "FIX": 0
+    },
+    "A": {
+      "FULL": 8,
+      "TAB": 8,
+      "REACT": 8,
+      "MARG": 8,
+      "FIX": 0
+    },
+    "P": {
+      "FULL": 8,
+      "TAB": 8,
+      "REACT": 0,
+      "MARG": 0,
+      "FIX": 8
+    }
+  },
+  "U_pass_cases": {
+    "FULL": 8,
+    "TAB": 8,
+    "REACT": 7,
+    "MARG": 7,
+    "FIX": 0
+  },
+  "mean_P": {
+    "FULL": 0.01226724844644987,
+    "TAB": 0.01226724844644987,
+    "REACT": 0.324755748853234,
+    "MARG": 0.4144200819261663,
+    "FIX": 0.009628261939923477
+  },
+  "U_means": {
+    "FULL": 0.93359375,
+    "TAB": 0.93359375,
+    "REACT": 0.9274088541666666,
+    "MARG": 0.9231770833333334,
+    "FIX": 0.5
+  },
+  "FULL_mean_RMSE": 0.010718970163213458,
+  "FULL_max_distractor": 0.06247563489049256,
+  "decisions": 122845,
+  "feedback_events": 61440,
+  "lesions": 8,
+  "off": 0,
+  "original_summary_sha256": "d4a94001d7a87314653b0f37dfd2b6f5a3e22d83e269522833affecdc58a846e",
+  "original_summary_git_blob": "708e2b0fd7115328dc8df6fcde7cdaf800e6ad98",
+  "original_summary_recoverable": true
+}
