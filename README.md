@@ -1,4 +1,4 @@
-**Prioridad vigente (10/12/2026):** [plan CR](PLAN.md). [CR5.0 PASS F/A/U/C local](evidence/CR5_0_closure_20261210.md), [UnifiedReference](neurocore/unified_reference.py) híbrida consolidada: FULL=TAB8/8, ventanas 1–3, decisiones óptimas en sondas inciertas 92.53% vs modal17.38%. [Archivo](evidence/CR5_0/archive.json) exacto. V0-v5 preservadas, Rust diferido. Próxima decisión crítica [CR6.0](protocols/CR6.0.md): evaluación estratégica y generalización condicional, no autorizada. H parcial, gates/STOP/reservas intactos. Historial debajo.
+**Prioridad vigente (10/12/2026):** [plan CR](PLAN.md). [CR6.0 diagnóstico estructural](evidence/CR6_0_closure_20261210.md), STOP entrenamiento: CR5.0 política reactiva al cue con pesos fijos, techo .5 vs .875 representable por historial. [Certificado](evidence/CR6_0/certificate.json) exacto, no entrenamiento. CR5.0 preservada localmente, no memoria temporal causal conjunta. Próxima decisión crítica [CR7.0](protocols/CR7.0.md), corrección arquitectónica condicional, no autorizada. H/gates/STOP/reservas intactos, Rust diferido. Historial debajo.
 
 # NeuroLab — programa Nilo
 
