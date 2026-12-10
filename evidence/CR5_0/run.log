@@ -1,0 +1,11 @@
+CR5.0 fixture PASS
+0 667365c17c983afd3b96e61c824ac7604672107be9eab40b7573f94037331cac
+1 2c5940862876003e9d852ffff30ecda903f41a1f077cb46c8ae36745a66ee2f8
+2 ba4567cd10aec436bd4bf264c5c1f91588936445666aedf310257ce6aafbbba7
+3 fcc3e423e4bc1da9a1b325f9e0b04e0f7e4dbe0ed0c3d5cee61c23a201420b47
+4 54126a9152170b556cfb8ee9b4b538f664b0c71ef5e5c353afaceef9bae672d3
+5 b5b2514b2fb21cf1dacd006f54c62360af4ee2fd0c1598a06118fd90b746eb28
+6 77fd8731c67ffcf6743732bb0e965f5f0cbd88214ebbd263480a2fbccc8d7a05
+7 0cd75c6877cda1ed0ec5b6b461c2347e04ba7b4f4101831b7c8d570f5242984a
+{"A": true, "C": true, "F": true, "U": true, "attribution": {"FIX": 0, "FULL": 8, "MODAL": 8, "TAB": 8}, "counts": {"FIX": 0, "FULL": 8, "MODAL": 8, "TAB": 8}, "decisions": 49360, "feedback_events": 24576, "lesions": 8, "off": 0, "uncertainty": {"FIX": 0.5, "FULL": 0.92529296875, "MODAL": 0.173828125, "TAB": 0.92529296875}, "uncertainty_cases": 8}
+internal_seconds 24.285770314000047
