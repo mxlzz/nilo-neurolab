@@ -46,3 +46,6 @@ CR5.0 referencia híbrida local consolidada F/A/U/C PASS, cap/excepción cerrado
 
 ## CR6.0 cierre (10/12/2026)
 D PASS y STOP de entrenamiento por techo estructural; no FAIL empírico. CR5.0 asociativa híbrida local, no memoria temporal causal conjunta; conservar v2 testigo independiente. CR7.0 propuesta de corrección arquitectónica y validación condicional, nueva autorización crítica. No usar saldo ni interpretar continuidad rutinaria como aprobación. Preservar gates/H/STOP/reservas, no repetir R3.5 ni integrar Nilo/portar Rust. STATE/PLAN vigentes prevalecen.
+
+## CR7.0 cierre (10/12/2026)
+CR7.0 PASS F/H/A/P/U/C local y referencia híbrida adoptada. Latch diseñado, estado recurrente causa elección, predictor/valor software, TAB exacta. No generalización abierta ni gates históricos. Preservar CR5.0, anteriores y negativos. CR8.0 propuesta de adquisición del estado temporal sin write explícito: nueva autorización crítica, oportunidad/NULL y contrato prospectivo antes de código/datos. No confundir replay de archivos con regresión de capacidad en mismo núcleo; no interpretar continuidad rutinaria como aprobación, usar saldo/reservas, reabrir STOP, integrar Nilo ni portar Rust. STATE/PLAN vigentes prevalecen.
