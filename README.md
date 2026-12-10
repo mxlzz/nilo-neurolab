@@ -1,3 +1,5 @@
+**Prioridad vigente (10/12/2026):** [Plan maestro NC](NC_MASTER_PLAN.md) aprobado; [NC0](protocols/NC0.md) en curso. Investigación independiente y NeuroCore funcional en el mismo repo. CR11 incluida; sin integración real ni sustitución adoptada. Leer STATE.json. Las prioridades siguientes son historial.
+
 **Prioridad vigente (10/12/2026):** [plan CR](PLAN.md). [CR10.0 revisión estratégica](evidence/CR10_0_closure_20261210.md), STOP de otra extensión específica por valor marginal; certificado analítico exacto, sin entrenamiento. CR9/8 preservadas; no generalización abierta ni memoria selectiva global. RECOLLECT referencia externa prioritaria, no adoptada; riesgo de congelación de beta_gate pendiente de fixture. Próxima decisión [CR11.0](protocols/CR11.0.md): evaluación de núcleos existentes y validación externa agrupada condicional, no autorizada. H/STOP/gates/reservas intactos, Rust diferido.
 
 # NeuroLab — programa Nilo

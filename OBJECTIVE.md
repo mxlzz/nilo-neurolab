@@ -18,3 +18,6 @@ Esta aclaración estratégica conserva íntegro el objetivo científico y la ind
 
 ## Prioridad estratégica aprobada (06/12/2026)
 Orientar la investigación al núcleo mínimo de aprendizaje conjunto: adquisición, reutilización sin nuevo refuerzo, adquisición adicional, conservación y revisión selectiva dentro del mismo estado activo. Separar suficiencia funcional, realización causal neuronal y ventaja incremental; no exigir superioridad competitiva cuando no es la hipótesis. Reutilizar mecanismos existentes antes de ampliar arquitectura. Esta prioridad no modifica el objetivo científico, las puertas originales ni la independencia de NeuroLab. Alcance aprobado: orientación y diseño documental P1.0; ejecución posterior requiere contrato y autorización explícitos. Véase PLAN.md.
+
+## Plan maestro NC aprobado (10/12/2026)
+Se mantiene íntegro el objetivo científico y se incorpora NeuroCore como línea de desarrollo funcional acumulativo en el mismo repositorio, para entregar un cerebro reutilizable listo para futura integración. [Plan maestro](NC_MASTER_PLAN.md). Independencia y gates intactos; integración efectiva requiere aprobación separada.

@@ -21,3 +21,6 @@ Separar en cada contrato: (a) suficiencia funcional absoluta, (b) atribución ca
 
 ## Lotes acumulativos CR (09/12/2026, orientación aprobada)
 Organizar por versiones del mismo objeto experimental y entregables. Un contrato prospectivo común puede cubrir varios contrastes compatibles, con dependencias, hipótesis y aceptación por contraste, datos/recursos aislados y presupuesto agregado. Regresión técnica y científica pertinente de capacidades anteriores, no rerun por inercia; conservar versión previa y resultados negativos. Diferenciar ingeniería (API, snapshot, causalidad de reloj, aislamiento) de evidencia científica; etiquetar no probado/técnico/testigo local/validado en contrato/negativo. Agrupar guardas, ejecución y auditoría en hito; no omitir controles, no usar datos de confirmación, no alterar gates originales. Nuevas campañas y excepciones causales siguen críticas; delegación rutinaria dentro de alcance ya aprobado.
+
+## NC — investigación y desarrollo acumulativo (10/12/2026)
+Aplicar [plan maestro](NC_MASTER_PLAN.md) y [NC0](protocols/NC0.md): separar aceptación técnica, capacidad funcional, causalidad y ventaja incremental; banco independiente, regresión acumulativa pertinente, contratos agrupados y controles fuertes. No declarar validación científica por versión de ingeniería ni adaptar tareas para aprobar. Gates y reservas intactos.

@@ -58,3 +58,6 @@ CR9.0 PASS local, lectura sináptica aprendida causal, memoria recurrente fija d
 
 ## CR10.0 cierre (10/12/2026)
 Revisión estratégica cerrada; STOP documental de otra extensión específica, certificado analítico (no entrenamiento) y referencia simple suficiente en familia simplificada. CR9/8 preservadas localmente; no almacenamiento selectivo adquirido, compresión global, generalización abierta ni cierre de gates. RECOLLECT referencia externa prioritaria, congelación beta_gate incompleta detectada por inspección, pendiente de fixture. CR11.0 nueva propuesta de evaluación externa y reutilización, requiere aprobación crítica, hash/licencia, aislamiento, guardas, oportunidad/NULL y contrato prospectivo; no adaptar tareas para aprobar ni nueva arquitectura por defecto. No ejecutar bajo saldo CR10, reabrir STOP, usar reservas, instalar, pagar, integrar Nilo o portar Rust. STATE/PLAN vigentes prevalecen.
+
+## Prioridad NC aprobada (10/12/2026)
+Leer [plan maestro](NC_MASTER_PLAN.md), STATE y [NC0](protocols/NC0.md). Investigación independiente + NeuroCore funcional, mismo repo. CR11 condicional incluida; agrupar avances compatibles hasta bloqueo crítico. No integración real, cambios de objetivo/gates, reapertura STOP/reservas, pago, instalación, Rust o sustitución arquitectónica sustantiva sin aprobación.
