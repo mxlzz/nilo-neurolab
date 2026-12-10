@@ -40,3 +40,6 @@ V4 adoptada localmente, F/C/U PASS, excepción y presupuesto cerrados. CR4.4 nue
 
 ## CR4.4 cierre (09/12/2026)
 V5 híbrida adoptada localmente, F/A/C PASS, cap/excepción cerrados. No es síntesis global ni API general; preservar versiones y negativos. CR5.0 nueva propuesta de consolidación y validación conjunta: autorización crítica de experimento/excepción antes de ejecución, oportunidad y contrato prospectivo. No interpretar continuidad rutinaria como autorización. No repetir, usar reservas, reabrir STOP, integrar Nilo ni portar Rust. STATE/PLAN vigentes prevalecen.
+
+## CR5.0 cierre (10/12/2026)
+CR5.0 referencia híbrida local consolidada F/A/U/C PASS, cap/excepción cerrados. No síntesis neuronal integral, G05/R-ACT-I3c/G09 ni conducta general. Preservar todas las versiones y negativos. CR6.0 propuesta de evaluación estratégica y validación condicional: nueva autorización crítica, oportunidad/NULL y contrato prospectivo antes de ejecutar, no añadir/tunear módulos por inercia. No interpretar continuidad rutinaria como autorización ni reabrir STOP/reservas/integrar Nilo/portar Rust. STATE/PLAN vigentes prevalecen.
