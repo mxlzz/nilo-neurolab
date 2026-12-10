@@ -94,3 +94,6 @@ peer = PredictiveReference(); peer.restore(saved)
 
 ## CR10.0 — revisión de suficiencia (10/12/2026)
 [Cierre](../evidence/CR10_0_closure_20261210.md): CR9 conserva tres señales en actividad y CR8 dos trazas auxiliares; no afirmar almacenamiento selectivo adquirido ni ahorro global. CR9 API exige seis tokens y reset público al cerrar consulta. Sin modificación de código/modelos ni nueva cohorte. Referencia simple identificable en familia simplificada; RECOLLECT externo prioritario, pendiente de prueba técnica/congelación, no dependencia ni candidato adoptado. [CR11.0](../protocols/CR11.0.md) propuesta crítica. Preservar CR9/8 y anteriores.
+
+## NC (10/12/2026)
+[Plan maestro](../NC_MASTER_PLAN.md) aprobado; NeuroCore es línea de ingeniería del mismo repo. CR8/9 y referencias anteriores intactas; aún sin API general ni release 0.1. [NC0](../protocols/NC0.md) en curso, [banco preliminar](../protocols/NC0_bank_draft.md) no ejecutado.
