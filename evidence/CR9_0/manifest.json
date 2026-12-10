@@ -1,0 +1,107 @@
+{
+  "format": "CR9.0-manifest-v1",
+  "case_count": 6,
+  "bundle": {
+    "path": "evidence/CR9_0/bundle.b64",
+    "blob": "5f0dda5a2813b06c2a0c7fbc5d90761d5b1aee4b",
+    "sha256": "490c9e5609d7fe9bdf1a719d6df98cdeae4e2f23d1bd5ab3363227ff39e119a5",
+    "bytes": 7648,
+    "encoding": "base64(zlib(canonical JSON))"
+  },
+  "cases": [
+    {
+      "i": 0,
+      "compact_member": "case_0.json",
+      "compact_blob": "7c93fd36de652b0ec4a02a59157a673a1cb6d571",
+      "tape_sha256": "10bc2edf08c20342794a1b53edd20e3662d7914c825ae5b17bf9b0d3af16c06b",
+      "raw_bytes": 7329512,
+      "raw_sha256": "85fc1c5e585774ecccc51d4e38e8feb44b3b49403064b91a1aee8cb0fc9d718c",
+      "archive_sha256": "b6dca52ea63ae751fe4b16f232a988a46a2429f262123fffee7a331b0489b8df"
+    },
+    {
+      "i": 1,
+      "compact_member": "case_1.json",
+      "compact_blob": "d29731233ac3453a1eb6153cba5d85c1aa668c4a",
+      "tape_sha256": "dea1b2c6b919b5cfd964372fceca4c334ef919876b1a48efd5ee82f509de085e",
+      "raw_bytes": 7259013,
+      "raw_sha256": "6691c2eb0e3340b244de30711bc740ce9b09978e63d9d9ccaac5d74d2a3f6550",
+      "archive_sha256": "b84ac1d2adc562ac6b56a71d35fabec798432e5bd7afd254e39e0655902740cc"
+    },
+    {
+      "i": 2,
+      "compact_member": "case_2.json",
+      "compact_blob": "8a852cb72fb4fca91159ebb90701ed7c5ecd2846",
+      "tape_sha256": "206b149ed868cd7997e106b3541efeddd227295ea5c87fd61db038548952af85",
+      "raw_bytes": 7334532,
+      "raw_sha256": "b12be4de4e7f4f0f4638c4065e54d428cc6b62b397a6cd239f3fe067463e37be",
+      "archive_sha256": "9f3dfb965dc51dbf3f5e29b162027a1ccdfaf0a83993a4a0a53f29ff425bdff6"
+    },
+    {
+      "i": 3,
+      "compact_member": "case_3.json",
+      "compact_blob": "a0063a17005df337dd5fb5ea25753901fb88618c",
+      "tape_sha256": "4ce08df063693ed5b520121c3e786388f65cc3bbe0a2ba7872b47a52ff98d231",
+      "raw_bytes": 7261450,
+      "raw_sha256": "0c5c8a3a08e5917e51aa9bd0a9b57ebbe1c5a14be5cde531619b2a50061e912a",
+      "archive_sha256": "3f7b714773df19d7239004ccda4d1a3f921ec81350ad75b5cece94049fbf55f2"
+    },
+    {
+      "i": 4,
+      "compact_member": "case_4.json",
+      "compact_blob": "629ee9672cf89ea08d8a91c6f7aed156deaaf18b",
+      "tape_sha256": "141bb96f67e77242e1c431abcb385e0bad59c23a1e4abb503a4df2860f3962ea",
+      "raw_bytes": 7336667,
+      "raw_sha256": "ab15ec1a944d3a55d912c50840d9a71e938bd5bbc264b44390f4191896696021",
+      "archive_sha256": "ea09c03533b3dcba73ba88393ca9650cdbb1462c5499947aaae1a2ec4357873b"
+    },
+    {
+      "i": 5,
+      "compact_member": "case_5.json",
+      "compact_blob": "5912e6fbdf6e7d032c05b6c461b49f8058a9c78b",
+      "tape_sha256": "54eb57e3c6e6d0c55c162b292c722798102fc8e508d2e99265710cbba18968b8",
+      "raw_bytes": 7262990,
+      "raw_sha256": "51e99413a6fadb0df4cc6427dc822ae33afbb1257c44c185d4e7db710a96fc98",
+      "archive_sha256": "136b7e38404d8fef6e66f950d7295d7e158277d4c8ffe2bfd903c9157c49aa8e"
+    }
+  ],
+  "aggregate": {
+    "path": "evidence/CR9_0/aggregate.json",
+    "blob": "a62bf4dc0ee9950e5aa1d3e7ca30febd4ff2e965",
+    "sha256": "6b9e23acbf2dee686190de2f24fba616a24cc8f92a2b708a6b99f2614570da70"
+  },
+  "execution": {
+    "log_member": "execution.log",
+    "decoded_bytes": 10489,
+    "decoded_blob": "74f435e329e40330919beab39d7c5789fd2a92c8",
+    "decoded_sha256": "afb3a1f3f0c40f01995d7261acac5cd2052ead16107ce216161ca866d0aebb83",
+    "wall_run_seconds": 80.46,
+    "wall_replay_seconds": 81.58,
+    "wall_audit_seconds": 2.53,
+    "subtotal_seconds": 164.57,
+    "full_wall_verified": false,
+    "audit_time": "wall_s=2.53 maxrss_kib=237988 exit=0",
+    "run_exit_all": 0,
+    "replay_exit_all": 0
+  },
+  "preflight": {
+    "python": "3.13.5",
+    "fixture_pass": true,
+    "exact_sources": {
+      "kernel": "0d836ccc88080c131829414c40e670854481a65d",
+      "history_reference": "a4fe54afeff0ed99ab6d3b03c7881832f39d0166",
+      "module": "31490307929ee73bfd1f5b60a2689d00d60586a9",
+      "runner": "430f0f8ca6ee05df20765037e24c0680269b9537"
+    },
+    "transcription_fixed_before_data": true,
+    "streaming_rejected_before_execution": true
+  },
+  "audit": {
+    "path": "experiments/cr9_0_audit.py",
+    "blob": "ca19da2d12d5ac65422b4b3e1257c2ea87dbb2dd",
+    "checkpoint_pairs": 36,
+    "sham_exact": 6,
+    "raw_recovery_exact": 6,
+    "bundle_decode_exact": true,
+    "independent": false
+  }
+}
