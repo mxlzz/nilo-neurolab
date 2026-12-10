@@ -1,0 +1,11 @@
+CR7.0 fixture PASS
+0 7ba18c75ad56ff0680451ad3be9d747102c9e7e261d14f4dd2dad50d997083f5
+1 c85c5afec699e29717a00e86c4637680b06ae14e7765b02e5025203ba70b578f
+2 8dbf2ac4cbd6c33a69ddb0cc5a5ce5e1b08e5bdd2a32b9d50c849dd37fa627cc
+3 8b492439833d63fcbdfe9aa3b5e4227e4902c00352d7b102b8968abd4e033265
+4 36a42e44e95059da63615e78c530b58cb1ba8eda81ea00e60c6d3eb11159812e
+5 bfe6214fb3920f1150f9429d1170fab71947b6a3f9289ef2133e60632585d291
+6 c52e3536d2501b669a7c2b3cf224354db46c86b9851385f97a525ae30e5564b0
+7 bf31d0688f63f6d4e9a1a696388651663d6d7d27849acddca479615e7eb5360c
+{"U_pass_cases": {"FIX": 0, "FULL": 8, "MARG": 7, "REACT": 7, "TAB": 8}, "counts": {"A": {"FIX": 0, "FULL": 8, "MARG": 8, "REACT": 8, "TAB": 8}, "F": {"FIX": 0, "FULL": 8, "MARG": 8, "REACT": 8, "TAB": 8}, "H": {"FIX": 0, "FULL": 8, "MARG": 0, "REACT": 0, "TAB": 8}, "P": {"FIX": 8, "FULL": 8, "MARG": 0, "REACT": 0, "TAB": 8}}, "decisions": 122845, "feedback_events": 61440, "gates": {"A": true, "C": true, "F": true, "H": true, "P": true, "U": true}, "lesions": 8, "mean_P": {"FIX": 0.009628261939923477, "FULL": 0.01226724844644987, "MARG": 0.4144200819261663, "REACT": 0.324755748853234, "TAB": 0.01226724844644987}, "off": 0}
+internal_seconds 22.832408307000037
