@@ -1,0 +1,1 @@
+{"C":8,"D":8,"F_A":{"BUF":8,"FIX":0,"FULL":8,"LATE":0,"NULL":0,"REACT":0},"F_B":{"BUF":8,"FIX":0,"FULL":8,"LATE":0,"NULL":0,"REACT":8},"cases":8,"checkpoints":192,"records":116736,"status":"PASS_arithmetic_recorded_actions_not_independent"}
