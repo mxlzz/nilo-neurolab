@@ -2,11 +2,11 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "NC0_in_progress_inventory_and_preflight_partial",
-  "stage": "NC0_consolidation",
-  "current_task": "NC0_complete_independent_bank_and_external_preflight",
-  "next_action": "Completar NC0 banco independiente: fijar familias candidatas y oportunidad/NULL, matriz de adaptadores y contrato numérico prospectivo sin ejecutar datos. Resolver preflight CR11 por transporte exacto de bytes fijados vía conector y aislamiento verificable sin red/secretos si factible; no repetir DNS/unshare fallidos; si no, STOP técnico externo y conservar referencia. Luego dictamen y contrato NC1, sin adopción sustantiva automática.",
-  "scientific_next": "NC0_CR11_external_reference_assessment_authorized_conditional_preflight_not_run",
+  "status": "NC0_closed_analytic_PASS_CR11_instrumental_STOP_NC1_authorization_pending",
+  "stage": "NC1_proposed",
+  "current_task": "await_NC1_implementation_and_grouped_validation_authorization",
+  "next_action": "Solicitar aprobación del contrato NC1 de NeuroCore 0.1 y cap local nuevo 600s: adaptador incremental E01/CR3, EMA CR7 informativo, fixtures y validación agrupada B/P; sin nueva excepción, integración, pago, CI, instalación, Rust ni reservas. Tras aprobación fijar generador/fuentes y preflight antes de casos.",
+  "scientific_next": "NC1_local_functional_validation_pending_critical_authorization_CR11_STOP_instrumental",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
@@ -31,13 +31,13 @@
     "26000..26019"
   ],
   "blockers": [
-    "Preflight RECOLLECT: bytes locales no obtenidos y aislamiento sin red/secretos no verificado; DNS y unshare fallaron. No ejecutar sin guardas, no resultado científico.",
-    "CR9/8 no demuestran almacenamiento selectivo adquirido con menor capacidad informativa global ni generalización abierta; STOP banco específico por valor marginal.",
-    "H parcial, G05/R-ACT-I3c/G09 abiertas; STOP y reservas intactos.",
-    "NC0 banco preliminar, falta contrato numérico/selección y prueba externa. NC1 aún no autorizado para ejecución; integración real y sustitución sustantiva requieren aprobación.",
-    "Rust diferido, licencia raíz/gobernanza pendientes; CI global y archivo histórico parciales, auditoría propia."
+    "NC1 nuevo contrato y presupuesto local 600s requieren autorización crítica; no versión liberada.",
+    "CR11 STOP técnico: RECOLLECT no ejecutado, aislamiento sin red/secretos no verificado (Landlock ENOSYS, namespace previo denegado); POPGym no instalado. No reabrir por inercia.",
+    "NC1 base no soporta familia A de memoria de posición; investigar NC2. CR8/9 sin generalización abierta ni almacenamiento selectivo global demostrado.",
+    "H parcial; G05/R-ACT-I3c/G09 abiertas, STOP y reservas intactos.",
+    "Rust diferido, licencia raíz/gobernanza pendientes; archivo histórico/CI global parciales, autoverificación."
   ],
-  "future_execution_dependency": "NC0 autorizado por usuario: CR11 cap600s local nuevo condicional, adaptación instrumental mínima sólo tras verificación; no saldo exacto integral medido. Sin instalación, CI, pago, Rust, integración ni reservas. Preflight/contrato prospectivo antes de datos. Decisión sustantiva separada.",
+  "future_execution_dependency": "Aprobación explícita NC1 y cap nuevo 600s; preflight y fuentes/generador/semillas/guardas congelados antes de ejecutar. CR11 cap cerrado, no saldo. Sin recursos adicionales ni sustitución sustantiva automática.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
@@ -74,9 +74,15 @@
     "protocols/NC0.md",
     "evidence/NC0_start_20261210.md",
     "evidence/NC0_preflight_20261210.md",
-    "protocols/NC0_bank_draft.md"
+    "protocols/NC0_bank_draft.md",
+    "protocols/NC0_bank_v1.md",
+    "experiments/nc0_opportunity.py",
+    "evidence/NC0_opportunity/result.json",
+    "evidence/NC0_opportunity/timing.txt",
+    "evidence/NC0_closure_20261211.md",
+    "protocols/NC1.md"
   ],
-  "last_confirmed_non_state_write": "f2388d58a17d86fbc35f79951ed27c3a0a06e286",
+  "last_confirmed_non_state_write": "01e81877f9533154c6a51d2ee55539c510a34006",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -589,7 +595,13 @@
     "protocols/NC0.md",
     "evidence/NC0_start_20261210.md",
     "evidence/NC0_preflight_20261210.md",
-    "protocols/NC0_bank_draft.md"
+    "protocols/NC0_bank_draft.md",
+    "protocols/NC0_bank_v1.md",
+    "experiments/nc0_opportunity.py",
+    "evidence/NC0_opportunity/result.json",
+    "evidence/NC0_opportunity/timing.txt",
+    "evidence/NC0_closure_20261211.md",
+    "protocols/NC1.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -4690,7 +4702,7 @@
     "baseline_commit": "523cb7b2c80027b6202341163b4636eceefb4318",
     "master": "NC_MASTER_PLAN.md",
     "protocol": "protocols/NC0.md",
-    "phase": "NC0",
+    "phase": "NC0_closed_NC1_proposed",
     "release": null,
     "previous_operational_state": {
       "status": "CR10_0_strategic_review_closed_STOP_specific_bank_CR11_0_critical_authorization_pending",
@@ -4709,19 +4721,51 @@
       "future_execution_dependency": "Autorización explícita CR11.0, nuevo cap y eventual excepción, preflight externo aislado (hash/licencia, congelación real, RNG, dependencias disponibles), oportunidad/NULL y contrato prospectivo para validación agrupada condicional. Sin saldo CR10, reservas, CI, pago, instalación, originales o integración."
     },
     "cap_local_seconds": 600,
-    "cap_scope": "CR11 conditional; no full timing of environment checks, no external model execution",
-    "inventory_preliminary": true,
-    "bank_draft": true,
+    "cap_scope": "CR11 conditional closed; no exact full wall timing, no saldo",
+    "inventory_preliminary": false,
+    "bank_draft": false,
     "external_runtime_executed": false,
     "external_adopted": false,
-    "preflight": "partial_instrumental_block",
+    "preflight": "CR11_STOP_instrumental_no_isolation",
     "new_cases": 0,
     "independent_audit": false,
     "non_state_commits": [
       "c8e3cee57de97c6f139fdcb89ace7a5b8b084721",
       "2ee28cab11c449a1bf8d7e8bcf3deb664f8e73f9",
-      "f2388d58a17d86fbc35f79951ed27c3a0a06e286"
+      "f2388d58a17d86fbc35f79951ed27c3a0a06e286",
+      "fa9e5b2d0396d4a62f8d719885ff92a599a6b732",
+      "f56dee1b4500e19009069985486884584f217390",
+      "01e81877f9533154c6a51d2ee55539c510a34006"
     ],
-    "verified_non_state_paths": 14
+    "verified_non_state_paths": 14,
+    "bank_v1": "protocols/NC0_bank_v1.md",
+    "inventory_scope": "sources and relevant tests pinned, no exhaustive historical suite",
+    "cap_closed": true,
+    "nc0_opportunity": {
+      "status": "PASS_analytic_opportunity_only",
+      "measured_seconds": 1.12,
+      "A": {
+        "history": "1",
+        "reactive": "1/2",
+        "null": "1/2",
+        "fifo4_n8": "3/4"
+      },
+      "B": {
+        "majority9": "66942281/67108864",
+        "null": "1/2"
+      },
+      "new_cases": 0,
+      "training": false
+    },
+    "nc1_candidate": {
+      "base": "E01/CR3 PlasticReference",
+      "prediction": "CR7 EMA informational",
+      "status": "proposed",
+      "contract": "protocols/NC1.md",
+      "new_cap_proposed_seconds": 600,
+      "authorized": false
+    },
+    "closure": "evidence/NC0_closure_20261211.md",
+    "verified_nc0_closure_paths": 12
   }
 }
