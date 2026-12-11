@@ -61,3 +61,6 @@ Revisión estratégica cerrada; STOP documental de otra extensión específica, 
 
 ## Prioridad NC aprobada (10/12/2026)
 Leer [NC_MASTER_PLAN.md](NC_MASTER_PLAN.md), STATE y [NC0](protocols/NC0.md). Dos líneas complementarias: investigación H/N independiente y desarrollo NeuroCore. Agrupar unidades compatibles, delegación rutinaria dentro del contrato/cap, verificar persistencia y auditar. CR11 incluida en NC0 cap600s local; no instalación/pago/CI/integración/Rust/reservas/reapertura STOP. Sustitución sustantiva requiere aprobación. STATE/plan NC prevalecen sobre prioridades históricas sin cambiar resultados/gates.
+
+## NC0 cierre (11/12/2026)
+NC0 cerrado documental/analítico, CR11 STOP técnico externo sin runtime; no repetir descarga/aislamiento ni reabrir por inercia. Leer [NC1](protocols/NC1.md) y STATE: propuesta de adaptador de ingeniería E01/CR3 y EMA CR7 informativo, sin borrar CR8/9; nuevo cap600s requiere aprobación. No afirmar release, ciencia confirmatoria, memoria A ni integración. Mantener gates, STOP, reservas, sin CI/pago/instalación/Rust.

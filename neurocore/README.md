@@ -97,3 +97,6 @@ peer = PredictiveReference(); peer.restore(saved)
 
 ## NC (10/12/2026)
 [Plan maestro](../NC_MASTER_PLAN.md) aprobado; NeuroCore es línea de ingeniería del mismo repo. CR8/9 y referencias anteriores intactas; aún sin API general ni release 0.1. [NC0](../protocols/NC0.md) en curso, [banco preliminar](../protocols/NC0_bank_draft.md) no ejecutado.
+
+## NC0 cierre (11/12/2026)
+[NC0](../evidence/NC0_closure_20261211.md) cerrada documental/analítica, CR11 STOP técnico externo sin ejecución. [NC1](../protocols/NC1.md) propone E01/CR3 como base incremental y EMA CR7 predictor informativo; no código nuevo de motor, no reemplaza CR8/9. Cap nuevo pendiente de aprobación. No se ha liberado 0.1.

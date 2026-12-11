@@ -1,3 +1,7 @@
+# Plan vigente — NC1 propuesta (11/12/2026)
+
+[NC0](evidence/NC0_closure_20261211.md) cerrado: banco común [v1](protocols/NC0_bank_v1.md) y certificado analítico PASS, CR11 STOP instrumental sin modelo externo. Selección de base de ingeniería E01/CR3 con predictor EMA CR7 de alcance explícito; no sustitución de CR8/9. [NC1](protocols/NC1.md) contrato propuesto, cap nuevo 600s pendiente aprobación. Sin integración, cambio de gates, reservas, pago, instalación, CI o Rust. Historial íntegro debajo.
+
 # Plan vigente — NC (10/12/2026)
 
 Usuario aprobó [plan maestro NC](NC_MASTER_PLAN.md). [NC0](protocols/NC0.md) en curso; [inicio](evidence/NC0_start_20261210.md). CR11.0 incluida cap600s local nuevo. Sin integración real, modificación de gates/STOP/reservas, pago, CI, instalación o Rust. El contenido siguiente es historial preservado; NC0/STATE prevalecen.
