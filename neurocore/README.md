@@ -1,3 +1,7 @@
+# NeuroCore — candidata interna 0.1 (11/12/2026)
+
+[Uso y API de NeuroCore 0.1](NC1_USAGE.md) · [Cierre NC1](../evidence/NC1_closure_20261211.md). Validación local T/F/P PASS, sin integración ni superioridad sobre tabla. Código `core_v01.py`; `python -m neurocore.core_v01` desde raíz. No memoria posicional general, crédito multiacción ni predicción causal de política. CR anteriores se conservan; siguiente [NC2](../protocols/NC2.md) propuesta, no autorizada. Las referencias y resultados anteriores siguen como historial.
+
 # Neurocore — referencia funcional v2
 
 Estado: R0.3 PASS técnico (07/12/2026), [cierre](../evidence/R0_3_closure_20261207.md). Dos variantes: FIR-SHARED-RECENT (predeterminada, lector compartido) y CTX-RECENT (control contextual). Algoritmo RLS de P1.1, sin cambio de ecuación; encoder y partición temporal diseñados. No constituye arquitectura neuronal integrada ni integración Nilo.

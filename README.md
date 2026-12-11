@@ -1,3 +1,5 @@
+**Prioridad vigente (11/12/2026):** [NC1 PASS](evidence/NC1_closure_20261211.md); candidata interna [NeuroCore 0.1](neurocore/NC1_USAGE.md) ejecutable, no integración Nilo. T PASS, F16/16 y P8/8; TAB/VOTE9 suficientes. [NC2](protocols/NC2.md) propuesta de memoria temporal/aprendizaje continuo, nuevo cap600s y excepción causal acotada pendientes de autorización. Leer STATE.json. Lo siguiente es historial.
+
 **Prioridad vigente (11/12/2026):** [NC0 cerrado](evidence/NC0_closure_20261211.md) documental/analítico; CR11 STOP instrumental sin ejecutar externo. Base incremental E01/CR3, CR7 EMA opcional, CR8/9 preservadas. [NC1 — NeuroCore 0.1](protocols/NC1.md) propuesta con cap600s nuevo, pendiente de aprobación. No versión liberada. Leer STATE.json; lo siguiente es historial.
 
 **Prioridad vigente (10/12/2026):** [Plan maestro NC](NC_MASTER_PLAN.md) aprobado; [NC0](protocols/NC0.md) en curso. Investigación independiente y NeuroCore funcional en el mismo repo. CR11 incluida; sin integración real ni sustitución adoptada. Leer STATE.json. Las prioridades siguientes son historial.

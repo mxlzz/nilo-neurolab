@@ -64,3 +64,6 @@ Leer [NC_MASTER_PLAN.md](NC_MASTER_PLAN.md), STATE y [NC0](protocols/NC0.md). Do
 
 ## NC0 cierre (11/12/2026)
 NC0 cerrado documental/analítico, CR11 STOP técnico externo sin runtime; no repetir descarga/aislamiento ni reabrir por inercia. Leer [NC1](protocols/NC1.md) y STATE: propuesta de adaptador de ingeniería E01/CR3 y EMA CR7 informativo, sin borrar CR8/9; nuevo cap600s requiere aprobación. No afirmar release, ciencia confirmatoria, memoria A ni integración. Mantener gates, STOP, reservas, sin CI/pago/instalación/Rust.
+
+## NC1 cierre (11/12/2026)
+NC1 PASS técnico/funcional local, candidata interna [NeuroCore 0.1](neurocore/NC1_USAGE.md); [cierre](evidence/NC1_closure_20261211.md), evidencia y recuperación verificadas. No afirmar superioridad, memoria temporal general, gates originales ni integración. [NC2](protocols/NC2.md) siguiente orientación: memoria temporal causalmente usada y crédito/retención, reutilización primero, preflight/contrato antes de datos, lote condicional y cap600s nuevo con excepción acotada requieren aprobación crítica. No ejecutar por mera continuidad, no reusar saldo, STOP/reservas intactos. STATE/plan vigente prevalecen sobre prioridades históricas.

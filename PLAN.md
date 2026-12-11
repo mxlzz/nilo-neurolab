@@ -1,3 +1,7 @@
+# Plan vigente — NC2 propuesta (11/12/2026)
+
+[NC1](evidence/NC1_closure_20261211.md) completada: candidata interna [NeuroCore 0.1](neurocore/NC1_USAGE.md), T PASS, F16/16, P8/8; controles TAB/VOTE9 suficientes, no memoria general ni superioridad neuronal. Cap NC1 cerrado. [NC2](protocols/NC2.md) agrupa investigación de memoria temporal, crédito y aprendizaje continuo; preflight y validación condicional, excepción acotada y cap local nuevo600s requieren autorización crítica. Mantener objetivo, H/STOP/gates/reservas intactos, sin integración, pago, instalación, CI ni Rust. Historial preservado debajo.
+
 # Plan vigente — NC1 propuesta (11/12/2026)
 
 [NC0](evidence/NC0_closure_20261211.md) cerrado: banco común [v1](protocols/NC0_bank_v1.md) y certificado analítico PASS, CR11 STOP instrumental sin modelo externo. Selección de base de ingeniería E01/CR3 con predictor EMA CR7 de alcance explícito; no sustitución de CR8/9. [NC1](protocols/NC1.md) contrato propuesto, cap nuevo 600s pendiente aprobación. Sin integración, cambio de gates, reservas, pago, instalación, CI o Rust. Historial íntegro debajo.
