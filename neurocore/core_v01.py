@@ -37,7 +37,7 @@ class Config:
 class Core:
     def __init__(self,config,seed):
         require(type(config) is Config and type(seed) is int,"config/seed")
-        self.config=config
+        self._config=config
         self._core=PlasticReference(config.neurons,config.synapses,config.actions,config.plastic)
         require(bool(config.channels),"inputs")
         self._rng=random.Random(seed)
@@ -48,6 +48,8 @@ class Core:
         self._key=None
         self._consequence=False
         self._rows={}
+    @property
+    def config(self): return self._config
     @property
     def tick(self): return self._core._state.tick
     @property
@@ -103,15 +105,15 @@ class Core:
     def inspect(self):
         return dict(activity=self._core.inspect(),weights=list(self.weights),rows=[[list(v),a,list(w)] for (v,a),w in sorted(self._rows.items())],pending=self._core.pending,learning=self._learning)
     def snapshot(self):
-        p=dict(version=VERSION,config=self._config_hash,core=json.loads(self._core.snapshot()),rng=self._rng.getstate(),learning=self._learning,obs=self._obs,ready=self._ready,key=self._key,consequence=self._consequence,rows=self.inspect()["rows"])
+        p=dict(version=VERSION,config=asdict(self.config),config_hash=self._config_hash,core=json.loads(self._core.snapshot()),rng=self._rng.getstate(),learning=self._learning,obs=self._obs,ready=self._ready,key=self._key,consequence=self._consequence,rows=self.inspect()["rows"])
         return dump(dict(payload=p,sha256=digest(p)))
     def restore(self,text):
         require(type(text) is str and len(text.encode())<=262144,"snapshot size")
         d=json.loads(text)
         require(type(d) is dict and set(d)=={"payload","sha256"},"envelope")
         p=d["payload"]
-        require(digest(p)==d["sha256"] and type(p) is dict and set(p)=={"version","config","core","rng","learning","obs","ready","key","consequence","rows"},"snapshot checksum/fields")
-        require(p["version"]==VERSION and p["config"]==self._config_hash,"snapshot config")
+        require(digest(p)==d["sha256"] and type(p) is dict and set(p)=={"version","config","config_hash","core","rng","learning","obs","ready","key","consequence","rows"},"snapshot checksum/fields")
+        require(p["version"]==VERSION and p["config_hash"]==self._config_hash and digest(p["config"])==self._config_hash,"snapshot config")
         tmp=Core(self.config,0)
         require(all(type(p[k]) is bool for k in ("learning","ready","consequence")),"flags")
         n=len(self.config.channels)
