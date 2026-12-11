@@ -67,3 +67,6 @@ NC0 cerrado documental/analítico, CR11 STOP técnico externo sin runtime; no re
 
 ## NC1 cierre (11/12/2026)
 NC1 PASS técnico/funcional local, candidata interna [NeuroCore 0.1](neurocore/NC1_USAGE.md); [cierre](evidence/NC1_closure_20261211.md), evidencia y recuperación verificadas. No afirmar superioridad, memoria temporal general, gates originales ni integración. [NC2](protocols/NC2.md) siguiente orientación: memoria temporal causalmente usada y crédito/retención, reutilización primero, preflight/contrato antes de datos, lote condicional y cap600s nuevo con excepción acotada requieren aprobación crítica. No ejecutar por mera continuidad, no reusar saldo, STOP/reservas intactos. STATE/plan vigente prevalecen sobre prioridades históricas.
+
+## NC2.1 cierre (11/12/2026)
+NC2.1 PASS local [cierre](evidence/NC2_closure_20261211.md), almacenamiento fijo E01 y lector RLS aprendido por contexto, crédito de una decisión, FULL=BUF. No release0.2 ni API común NC1. Cap/excepción cerrados. [NC2.2](protocols/NC2_2.md) es propuesta crítica de consolidación y memoria persistente adaptativa; autorización explícita, preflight y contrato numérico antes de ejecución. No consumir saldo ni repetir casos, no reabrir STOP por inercia. Preservar NC1 y perfiles experimentales, H/gates/reservas. STATE/PLAN prevalecen.

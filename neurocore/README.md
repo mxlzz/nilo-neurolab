@@ -1,3 +1,7 @@
+# NeuroCore — candidata interna 0.1 y perfil experimental NC2.1 (11/12/2026)
+
+NeuroCore 0.1 conserva su [API](NC1_USAGE.md), código y validación NC1. [NC2.1 PASS local](../evidence/NC2_closure_20261211.md): perfil separado [experiments/nc2.py](../experiments/nc2.py), E01 cadena fija8/RLS contextual, memoria posicional adquirida en lectura y una traza pendiente; FULL=BUF. No arquitectura integrada ni release0.2. [NC2.2](../protocols/NC2_2.md) propuesta crítica, no autorizada. Referencias anteriores como historial.
+
 # NeuroCore — candidata interna 0.1 (11/12/2026)
 
 [Uso y API de NeuroCore 0.1](NC1_USAGE.md) · [Cierre NC1](../evidence/NC1_closure_20261211.md). Validación local T/F/P PASS, sin integración ni superioridad sobre tabla. Código `core_v01.py`; `python -m neurocore.core_v01` desde raíz. No memoria posicional general, crédito multiacción ni predicción causal de política. CR anteriores se conservan; siguiente [NC2](../protocols/NC2.md) propuesta, no autorizada. Las referencias y resultados anteriores siguen como historial.

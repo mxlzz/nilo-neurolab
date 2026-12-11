@@ -1,3 +1,7 @@
+# Plan vigente — NC2.1 cerrada, NC2.2 propuesta (11/12/2026)
+
+[NC2.1](evidence/NC2_closure_20261211.md) PASS local: F_A/F_B/C/D 8/8; FULL=BUF exactos, lesión 100→50%, traza tardía 49.39%; 116736 decisiones, auditoría aritmética PASS. No release0.2: cadena fija, lectores RLS contextuales, sin almacenamiento adquirido ni integración NC1. [NC2.2](protocols/NC2_2.md) siguiente decisión crítica: consolidación y retención activa adaptativa, reutilización primero, preflight/contrato y validación agrupada condicional, excepción causal específica y nuevo cap600s. Cap/excepción NC2.1 cerrados. Objetivo, H/STOP/gates/reservas intactos. No integración real, pago, instalación, CI o Rust. Historial preservado.
+
 # Plan vigente — NC2 propuesta (11/12/2026)
 
 [NC1](evidence/NC1_closure_20261211.md) completada: candidata interna [NeuroCore 0.1](neurocore/NC1_USAGE.md), T PASS, F16/16, P8/8; controles TAB/VOTE9 suficientes, no memoria general ni superioridad neuronal. Cap NC1 cerrado. [NC2](protocols/NC2.md) agrupa investigación de memoria temporal, crédito y aprendizaje continuo; preflight y validación condicional, excepción acotada y cap local nuevo600s requieren autorización crítica. Mantener objetivo, H/STOP/gates/reservas intactos, sin integración, pago, instalación, CI ni Rust. Historial preservado debajo.
