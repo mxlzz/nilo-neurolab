@@ -1,0 +1,1 @@
+{"B":{"CORE":16,"FIX":0,"NULL":0,"TAB":16,"VOTE9":16},"B_cases":16,"B_records":30720,"P_brier":0.0008112493239588986,"P_cases":8,"P_marginal_brier":0.5217309656871583,"P_min_pair_count":53,"P_pass":8,"P_records":2048,"status":"PASS_arithmetic_check_not_independent_audit"}
