@@ -1,0 +1,67 @@
+{
+  "contract_commit": "ed3072dc1c670297b198bc63efed405e4d0f9a62",
+  "candidate_commit": "18f51937487741f80b531899d2dfd09b4d6b8347",
+  "runner_commit": "bf039c953f66a34989ebd2d844502e4cdd5ba9f3",
+  "archive_initial_transcription": "abd7fb1b9ed19c53d8536c15b6588d3d8521ca7f",
+  "archive_verified_commit": "248bd97c06bc463957046a97a47fb754138e4705",
+  "audit_resources_commit": "9677c490dbe786549f872ce443dafa7c3332343d",
+  "source_blobs_verified": 8,
+  "local_executable_blobs_verified": 6,
+  "files": {
+    "neurocore/dynamic_actions.py": {
+      "blob": "a2bf00711c3236eaf88be4fe68481c29b860d903",
+      "sha256": "87ef7d873a6b76ddd3270733c3d43a841289cbe8eaa77f4377a6a91d34e0b654"
+    },
+    "experiments/ncc31.py": {
+      "blob": "a4ca16c733cc10d30d489b5a050c5f4c218f4c8e",
+      "sha256": "88ecb67e76a52a84aec356388cf638c2ae1708147c5405303e075bb4df7203a2"
+    },
+    "experiments/ncc31_audit.py": {
+      "blob": "e8823ebb26f59b5f17aa12ce0c03bd029fe54b74"
+    },
+    "experiments/ncc31_codec.py": {
+      "blob": "e16c33f7dab605c66de00cc8407447ba3ff58fe2"
+    },
+    "experiments/ncc31_resources.py": {
+      "blob": "851efdfdde2621ff605359d083af8ef5d334249b"
+    },
+    "evidence/NC_C3_1/archive.json": {
+      "blob": "b908caead7393d0431250e43e6c23ea3a8490140",
+      "sha256": "dac2edcb5147172b72774a49cd115ade0be68e127174ae0708717b501a54e9e6",
+      "bytes": 13308,
+      "raw_sha256": "e27bf883cc6ff7e6b8266a3d84dc0aa66790984f0f8a26387aaa9e443b1573de",
+      "raw_bytes": 1797027,
+      "codec": "ncc31-exceptions-v1",
+      "exceptions": 365
+    },
+    "evidence/NC_C3_1/resources.json": {
+      "blob": "2db757de0ca5ba74241a55677ba3332e6f8f2b20",
+      "sha256": "38c88f1e1063f1b8d0be258409193412201bc00095cdefb6bd9ea3fa4edf894a"
+    }
+  },
+  "results": {
+    "T_checks": 33,
+    "P_restores": 5,
+    "P_rejections": 15,
+    "isolation": true,
+    "O_rank": 6,
+    "F_full": 8,
+    "F_tab": 8,
+    "F_react": 0,
+    "R": 4,
+    "decisions": 86016,
+    "full_dynamic_decisions": 29440,
+    "offline_audit": "PASS_self_equal_original_decoded"
+  },
+  "cost": {
+    "cap_seconds": 600,
+    "campaign_wall": 23.27,
+    "offline_audit_wall": 1.42,
+    "codec_wall": 1.44,
+    "resources_wall": 1.46,
+    "decoded_audit_wall": 1.16,
+    "measured_subtotal": 28.75,
+    "cap_closed": true
+  },
+  "integration": false
+}

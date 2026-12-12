@@ -1,3 +1,7 @@
+# Plan vigente — NC-C3.1 PASS local; NC-C4.0 propuesta
+
+NC-C3.1 PASS local T33/P5+aislamiento/O rango6/F8/8/R4/4; 86016 decisiones auditadas, FULL y TAB100% sondas inicial/común/conjunta/retorno, REACT25%/25%/16.67%/16.67%; repertorio 4→6 en mismo individuo, retiro/reactivación, tamaños técnicos0..64 y cap configurable. Wall campaña23.27s, subtotal cálculo medido28.75s/600, cap cerrado. [Cierre](evidence/NC_C3_1_closure_20261212.md), [candidata](neurocore/dynamic_actions.py), [contrato](protocols/NC_C3_1_contract.md). 1.0 preservada; sin integración ni superioridad sobre TAB; regresión acumulativa y percepción aún pendientes. [NC-C4.0](protocols/NC_C4_0.md) propuesta crítica. H/gates/STOP/reservas intactos.
+
 # Plan vigente — NC-C3.0 documental cerrada; NC-C3.1 propuesta
 
 NC-C3.0 PASS documental: requisito del usuario repertorio dinámico por identidad estable, altas/bajas/reactivación sin cambio de código ni reinicio, máscara de disponibilidad separada. 26 es sólo inventario Nilo; no objetivo fijo. [Revisión](evidence/NC_C3_0_review_20261212.md), [NC-C3.1](protocols/NC_C3_1.md) candidata separada y lote propuesto cap600s pendiente de aprobación. 1.0 congelada, sin ejecución ni integración, H/gates/STOP/reservas intactos.

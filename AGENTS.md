@@ -112,3 +112,8 @@ No ejecutar NC-C3 por mera continuidad. Mantener API1.0 congelada; no ampliar ad
 ## NC-C3.0 cierre (12/12/2026)
 NC-C3.0 PASS documental: requisito del usuario repertorio dinámico por identidad estable, altas/bajas/reactivación sin cambio de código ni reinicio, máscara de disponibilidad separada. 26 es sólo inventario Nilo; no objetivo fijo. [Revisión](evidence/NC_C3_0_review_20261212.md), [NC-C3.1](protocols/NC_C3_1.md) candidata separada y lote propuesto cap600s pendiente de aprobación. 1.0 congelada, sin ejecución ni integración, H/gates/STOP/reservas intactos.
 No ejecutar NC-C3.1 por mera continuidad, no hardcodear cardinalidad Nilo ni selector externo. Registro dinámico con IDs semánticos estables, separación disponibilidad/valor; preservar aprendizaje previo y versión 1.0.
+
+
+## NC-C3.1 cierre (12/12/2026)
+NC-C3.1 PASS local T33/P5+aislamiento/O rango6/F8/8/R4/4; 86016 decisiones auditadas, FULL y TAB100% sondas inicial/común/conjunta/retorno, REACT25%/25%/16.67%/16.67%; repertorio 4→6 en mismo individuo, retiro/reactivación, tamaños técnicos0..64 y cap configurable. Wall campaña23.27s, subtotal cálculo medido28.75s/600, cap cerrado. [Cierre](evidence/NC_C3_1_closure_20261212.md), [candidata](neurocore/dynamic_actions.py), [contrato](protocols/NC_C3_1_contract.md). 1.0 preservada; sin integración ni superioridad sobre TAB; regresión acumulativa y percepción aún pendientes. [NC-C4.0](protocols/NC_C4_0.md) propuesta crítica. H/gates/STOP/reservas intactos.
+No promover DynamicCore a release, no modificar1.0, ni avanzar NC-C4.0 por mera continuidad. Criterios y cap nuevo requieren autorización crítica. No resolver percepción mediante hardcode ni integración.
