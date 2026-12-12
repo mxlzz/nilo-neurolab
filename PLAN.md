@@ -1,3 +1,7 @@
+# Plan vigente — NC3.1 PASS local, NC4.0 propuesta
+
+NC3.1 PASS conjunto local J/F/TR7/8 (XOR4/4 MUX3/4), R/K/E/C/M/G8/8, 407920 decisiones, auditoría PASS y 8 snapshots exactos; 289.44s subtotal,430.42s conservador/600. Candidata interna limitada NeuroCore0.3 (RelativeCore FULL), NC2 global parcial, 0.1 preservada. Caso5 MUX transferencia rápida FAIL, no tuning. [Cierre](evidence/NC3_1_closure_20261212.md), [uso](neurocore/NC3_USAGE.md), [NC4.0](protocols/NC4_0.md) propuesta crítica. Sin release público/integración; H/gates/STOP/reservas intactos.
+
 # Plan vigente — NC3.0 local PASS, acumulativa FAIL; NC3.1 propuesta
 
 NC3.0 F/TR/C8/8 (XOR4/4 MUX4/4), V64 100% vs DIRECT/RESET53.125%, reorganización sin nuevo reward 100%; R/M causal4/8 FAIL (empate losses8/8, gate0, olvido por evidencia no discriminante). 387440 decisiones, auditoría PASS, 8 snapshots restaurados, 273.83s subtotal. NC2 parcial y 0.1 preservada, no release0.2/0.3. [Cierre](evidence/NC3_0_closure_20261212.md); [NC3.1](protocols/NC3_1.md) reparación mínima propuesta, nueva autorización crítica. Sin tuning/rerun; H/gates/STOP/reservas intactos.
