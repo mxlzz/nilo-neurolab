@@ -70,3 +70,7 @@ NC1 PASS técnico/funcional local, candidata interna [NeuroCore 0.1](neurocore/N
 
 ## NC2.1 cierre (11/12/2026)
 NC2.1 PASS local [cierre](evidence/NC2_closure_20261211.md), almacenamiento fijo E01 y lector RLS aprendido por contexto, crédito de una decisión, FULL=BUF. No release0.2 ni API común NC1. Cap/excepción cerrados. [NC2.2](protocols/NC2_2.md) es propuesta crítica de consolidación y memoria persistente adaptativa; autorización explícita, preflight y contrato numérico antes de ejecución. No consumir saldo ni repetir casos, no reabrir STOP por inercia. Preservar NC1 y perfiles experimentales, H/gates/reservas. STATE/PLAN prevalecen.
+
+
+## NC2.2 cierre (11/12/2026)
+NC2.2 PASS experimental local F7/8 G/C/P8/8, D5/8 FAIL diagnóstico; 86016 decisiones, auditoría offline PASS, 88.66 s subtotal. Perfil persistente aprendido en escritura selectiva, latch diseñado; HIST suficiente. No release0.2: API común y regresión acumulativa pendientes, capacidad posicional no expresada. Cap/excepción cerrados. [Cierre](evidence/NC2_2_closure_20261211.md), [NC2.3 propuesta](protocols/NC2_3.md) composición configurable, nueva autorización crítica. H/gates/STOP/reservas intactos. No repetir cohorte ni tuning de D. NC2.3 propuesta documental, no ejecutar por mera continuidad; cap nuevo y eventual excepción acotada requieren autorización crítica. Preservar NC1/NC2.1/NC2.2 y los resultados negativos; STATE/PLAN prevalecen.

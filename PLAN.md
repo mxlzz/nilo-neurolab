@@ -1,3 +1,7 @@
+# Plan vigente — NC2.2 experimental cerrada, NC2.3 propuesta (11/12/2026)
+
+NC2.2 PASS experimental local F7/8 G/C/P8/8, D5/8 FAIL diagnóstico; 86016 decisiones, auditoría offline PASS, 88.66 s subtotal. Perfil persistente aprendido en escritura selectiva, latch diseñado; HIST suficiente. No release0.2: API común y regresión acumulativa pendientes, capacidad posicional no expresada. Cap/excepción cerrados. [Cierre](evidence/NC2_2_closure_20261211.md), [NC2.3 propuesta](protocols/NC2_3.md) composición configurable, nueva autorización crítica. H/gates/STOP/reservas intactos.
+
 # Plan vigente — NC2.1 cerrada, NC2.2 propuesta (11/12/2026)
 
 [NC2.1](evidence/NC2_closure_20261211.md) PASS local: F_A/F_B/C/D 8/8; FULL=BUF exactos, lesión 100→50%, traza tardía 49.39%; 116736 decisiones, auditoría aritmética PASS. No release0.2: cadena fija, lectores RLS contextuales, sin almacenamiento adquirido ni integración NC1. [NC2.2](protocols/NC2_2.md) siguiente decisión crítica: consolidación y retención activa adaptativa, reutilización primero, preflight/contrato y validación agrupada condicional, excepción causal específica y nuevo cap600s. Cap/excepción NC2.1 cerrados. Objetivo, H/STOP/gates/reservas intactos. No integración real, pago, instalación, CI o Rust. Historial preservado.
