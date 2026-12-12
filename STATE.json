@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "NC_C4_2_joint_negative_technical_resource_pass_offline_diagnosis_delegated",
-  "stage": "NC_C4_2_offline_diagnosis",
-  "current_task": "diagnose_archived_multiaction_failures_and_evaluate_marginal_value_without_new_training",
-  "next_action": "Diagnóstico offline agrupado de NC-C4.2 con snapshots finales, cintas y registros existentes: separar competencia fuera del par de discriminación intrapar, márgenes, restricciones de checkpoints y alternativas simples. Contrafactual par sólo evaluador, no máscara real ni gate post hoc. Evaluar lógica, reutilización, alineación y valor marginal; corrección mínima sólo si justificada dentro de delegación, en caso contrario detener/replantear. Sin nueva cohorte ni tuning, núcleo congelado. No aprobación rutinaria.",
+  "status": "NC_C4_2_D_offline_diagnosis_complete_NC_C4_3_delegated_readout_review",
+  "stage": "NC_C4_3_documentary_analytic_screening",
+  "current_task": "screen_existing_absolute_reward_readouts_and_conditional_minimal_engineering_validation",
+  "next_action": "NC-C4.3 cribado agrupado por delegación: revisar RLS/FIR, tablas factorizadas y estimadores de recompensa absoluta por ID; conservar memoria/encoder/selector y versiones. Elegir una única alternativa sólo si justifica hipótesis discriminante, escalabilidad lineal en K y regresión funcional, con contrato prospectivo, semillas nuevas y cap local agregado <=600s. No tuning ni nueva excepción, no prueba si no hay oportunidad; si cambio sustantivo o falta valor, delimitar/replantear. No aprobación rutinaria.",
   "scientific_next": "No nueva campaña autorizada; NC5.0 PASS local, NC2 global parcial y G05/R-ACT-I3c/G09 abiertos; preservar H/N y negativos.",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
@@ -31,14 +31,14 @@
     "26000..26019"
   ],
   "blockers": [
-    "NC-C4.2 J/R/F0/4, Tpos/V0/4, Q1/4, D2/4; coste denso cuadrático. No suficiencia multiaction conjunta ni ampliar percepción sin resolver/delimitar repertorio. Diagnóstico offline autorizado por delegación, sin bloqueo humano.",
+    "NC-C4.2 negativa conjunta; diagnóstico final exacto 3336 decisiones, 3072 targets, 208 errores intrapar y150 fuera; par oracle mejora neta74 pero pierde112 aciertos, sin shrink empeora. Crédito relativo condicionado sesgado y coste O(K²); no suficiencia multiaction, NC-C4.3 cribado no crítico delegado. Percepción diferida hasta resolver/delimitar repertorio. Sin bloqueo humano.",
     "NC5.0 J7/8, R7/8 por caso3 Q contextual negativo; NC2 global parcial, NC3.1 caso5 negativo rápido; no generalización abierta ni validación exhaustiva.",
     "NeuroCore1.0 candidata interna, API1.0, núcleo RelativeCore FULL intacto; 0.4/0.3/0.1 preservadas. No integración Nilo ni release público.",
     "CR11 STOP técnico externo sin runtime; no reabrir por inercia.",
     "H parcial; G05/R-ACT-I3c/G09 abiertas, STOP y reservas intactos.",
     "Licencia raíz/gobernanza pendientes; Rust diferido, CI/archivo histórico parciales; autoverificación."
   ],
-  "future_execution_dependency": "NC-C4.2 cap600s cerrado, 148.54s medidos; no reutilizar saldo. Diagnóstico offline reversible con evidencia existente autorizado bajo regla ratificada, no nueva cohorte ni núcleo modificado. Cualquier nueva intervención requiere justificación y contrato prospectivo; si crítica, decisión explícita. H/gates/STOP/reservas intactos, sin pago ni integración.",
+  "future_execution_dependency": "NC-C4.2-D cap60s cerrado11.19s medidos. NC-C4.3 diseño documental/analítico por delegación; ejecución únicamente si contrato previo con cap nuevo acotado, oportunidad, controles, nueva cohorte desarrollo e hipótesis discriminante. Sin integración, otros repos, pago, instalación, CI, reservas, STOP, nueva excepción causal ni tuning.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
@@ -284,9 +284,11 @@
     "protocols/NC_C4_2.md",
     "protocols/NC_C4_2_contract.md",
     "evidence/NC_C4_2/manifest.json",
-    "evidence/NC_C4_2_closure_20261212.md"
+    "evidence/NC_C4_2_closure_20261212.md",
+    "protocols/NC_C4_2_D.md",
+    "evidence/NC_C4_2_D_closure_20261212.md"
   ],
-  "last_confirmed_non_state_write": "af44d9128d65720c56ba9a2d21499d1a64d3abc0",
+  "last_confirmed_non_state_write": "c198f3668f195b165fbcc4be04335de1a3842ac9",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -990,7 +992,8 @@
     "evidence/NC_C4_1/results.zip",
     "evidence/NC_C4_1/manifest.json",
     "evidence/NC_C4_2/results.zip",
-    "evidence/NC_C4_2/manifest.json"
+    "evidence/NC_C4_2/manifest.json",
+    "evidence/NC_C4_2_D/results.zip"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -5873,7 +5876,7 @@
       "manifest_blobs_verified": 8,
       "operations": 26,
       "protocol": "protocols/NC_C1.md",
-      "proposed_next": "NC-C4.2_offline_diagnosis_and_marginal_value_review",
+      "proposed_next": "NC-C4.3_absolute_reward_readout_screening",
       "cap_proposed_seconds": null,
       "cap_approved": false,
       "integration_authorized": false,
@@ -6046,7 +6049,36 @@
         "accepted": false,
         "nilo_executed": false,
         "nilo_modified": false,
-        "diagnosis_delegated": true
+        "diagnosis_delegated": true,
+        "diagnosis": {
+          "status": "closed_offline_exact_final_replay",
+          "approval_mode": "delegated_noncritical",
+          "contract_commit": "e1fe53a36bb83ad88b18271f79dfe9f571de08be",
+          "runner_commit": "989bc928fbd8dd6613c08e504a025a971d65651c",
+          "closure_commit": "c198f3668f195b165fbcc4be04335de1a3842ac9",
+          "archive": "evidence/NC_C4_2_D/results.zip",
+          "archive_blob": "5fef3c290507c48b644527e1e5f3342403b700a5",
+          "archive_sha256": "626e6a153477b24235dad7f3248667c98ed782e376e5a63c69bed07f0976550f",
+          "cap_seconds": 60,
+          "cap_closed": true,
+          "measured_wall_seconds": 11.19,
+          "actions_exact": 3336,
+          "predictions_exact": 48,
+          "representations_exact": 256,
+          "targets": 3072,
+          "full_correct": 2714,
+          "pair_oracle_correct": 2788,
+          "raw_full_correct": 2527,
+          "raw_pair_correct": 2753,
+          "wrong_inside": 208,
+          "outside": 150,
+          "pair_ties": 480,
+          "rescued": 186,
+          "lost": 112,
+          "offline_audit": "PASS_self",
+          "new_training": false,
+          "core_modified": false
+        }
       }
     }
   }
