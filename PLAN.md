@@ -1,3 +1,8 @@
+# Plan vigente — NC-C1 evaluación documental cerrada; NC-C2 propuesta
+
+Usuario acepta NeuroCore1.0 interna y autoriza evaluación documental sin integración. NC-C1 PASS documental: 8/8 blobs de entrega, 26 operaciones Nilo, una acción física pendiente, Python portable3.12.10 vs NeuroCore3.13.5/NumPy2.3.5; compatibilidad parcial, no ejecución. [Contrato](protocols/NC_C1.md). Propuesta NC-C2 aislada, cap300s nuevo sujeto a autorización; sin cambios del núcleo ni otros repos, H/gates/STOP/reservas intactos.
+NC-C3 sólo si brecha discriminante; NC-C4 validación acumulativa delimitada; integración independiente no autorizada.
+
 # Plan vigente — NC5.0 PASS; entrega interna y decisión de transición
 
 NC5.0 PASS local T/D/recursos, J7/8 (XOR3/4 MUX4/4), R7/8 (Q caso3 negativo), F/TR/K/E8/8; 226536 decisiones, auditoría PASS y8 restores, 17 snapshots anteriores compatibles, 288.61s subtotal +.466s compresión. NeuroCore1.0 candidata interna de alcance explícito, API nueva y algoritmo RelativeCore FULL intacto; NC0–5 ingeniería completada localmente, NC2 global parcial, H/gates/STOP/reservas intactos. [Cierre](evidence/NC5_0_closure_20261212.md), [API](neurocore/NEUROCORE_1_API.md), [entrega](protocols/NC_HANDOFF.md). No release público ni integración; próxima decisión crítica del usuario.

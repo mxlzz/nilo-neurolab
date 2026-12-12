@@ -97,3 +97,8 @@ NC4.0 PASS local T/F/aislamiento/recursos: 8/8 individuos,4/4 pares, 46080 decis
 
 ## NC5.0 cierre (12/12/2026)
 NC5.0 PASS local T/D/recursos, J7/8 (XOR3/4 MUX4/4), R7/8 (Q caso3 negativo), F/TR/K/E8/8; 226536 decisiones, auditoría PASS y8 restores, 17 snapshots anteriores compatibles, 288.61s subtotal +.466s compresión. NeuroCore1.0 candidata interna de alcance explícito, API nueva y algoritmo RelativeCore FULL intacto; NC0–5 ingeniería completada localmente, NC2 global parcial, H/gates/STOP/reservas intactos. [Cierre](evidence/NC5_0_closure_20261212.md), [API](neurocore/NEUROCORE_1_API.md), [entrega](protocols/NC_HANDOFF.md). No release público ni integración; próxima decisión crítica del usuario. No abrir nuevas campañas por mera continuidad; siguiente decisión crítica: evaluar compatibilidad/integración bajo autorización separada o hipótesis nueva. No modificar otros labs, licencia o publicar sin autorización. STATE/PLAN prevalecen.
+
+
+## NC-C1 cierre (12/12/2026)
+Usuario acepta NeuroCore1.0 interna y autoriza evaluación documental sin integración. NC-C1 PASS documental: 8/8 blobs de entrega, 26 operaciones Nilo, una acción física pendiente, Python portable3.12.10 vs NeuroCore3.13.5/NumPy2.3.5; compatibilidad parcial, no ejecución. [Contrato](protocols/NC_C1.md). Propuesta NC-C2 aislada, cap300s nuevo sujeto a autorización; sin cambios del núcleo ni otros repos, H/gates/STOP/reservas intactos.
+No interpretar continuidad como autorización de cap, ejecución ni integración. Consultar STATE y contrato. No alterar código, otros repos, licencia ni gates.
