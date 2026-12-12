@@ -2,15 +2,15 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "NC2_3_closed_local_composition_PASS_revision_and_joint_FAIL_NC2_partial_NC2_4_authorization_pending",
-  "stage": "NC2_4_proposed",
-  "current_task": "await_NC2_4_selective_plasticity_authorization",
-  "next_action": "Solicitar aprobación NC2.4: revisión selectiva y estabilidad, reducción de complejidad, reutilización de mecanismos existentes, preflight/contrato prospectivo y validación acumulativa agrupada condicional, excepción causal acotada si procede, nuevo cap600s local. Si falta oportunidad o falla, decisión estratégica NC3; no iteración indefinida. Sin integración, CI, pago, instalación, Rust, STOP ni reservas.",
-  "scientific_next": "NC2_4_selective_revision_stability_and_cumulative_regression_pending_critical_authorization",
+  "status": "NC2_4_closed_local_revision_PASS_joint_FAIL_NC2_partial_closed_NC3_0_authorization_pending",
+  "stage": "NC3_0_proposed",
+  "current_task": "await_NC3_0_transition_and_acquired_representation_authorization",
+  "next_action": "Solicitar aprobación transición NC3.0 con NC2 cerrada parcial y 0.1 preservada: investigación de representaciones adquiridas, transferencia y reorganización, reutilización primero, preflight/contrato prospectivo, implementación y validación agrupada condicional, excepción causal acotada si procede, nuevo cap600s local. No NC2.5/tuning/rerun, integración, CI, pago, instalación, Rust, STOP ni reservas.",
+  "scientific_next": "NC3_0_acquired_representations_transfer_reorganization_pending_critical_authorization",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
     "H08b19": "passed_local_witness",
-    "N": "historical_campaigns_STOP_R0_R2_R3_preserved_AR1_0_deferred_CR2_1_CR3_0_PASS_v1_CR4_1_CR3_1_PASS_v2_CR4_2_PASS_v3_CR4_3_PASS_v4_CR4_4_PASS_local_hybrid_v5_CR5_0_PASS_local_unified_hybrid_adopted_CR6_0_structural_diagnostic_PASS_training_STOP_CR7_0_PASS_local_history_conditioned_hybrid_adopted_CR8_0_PASS_local_learned_selective_memory_hybrid_adopted_CR9_0_PASS_local_learned_synaptic_readout_adopted_CR10_0_strategic_review_closed_analytic_reference_sufficient_specific_bank_STOP_CR11_0_STOP_instrumental_NC1_local_functional_PASS_NC2_1_local_temporal_readout_and_single_pending_credit_PASS_NC2_partial_NC2_2_local_adaptive_retention_PASS_D_FAIL_NC2_engineering_partial_NC2_3_local_memory_composition_PASS_revision_joint_FAIL_NC2_partial_NC2_4_pending",
+    "N": "historical_campaigns_STOP_R0_R2_R3_preserved_AR1_0_deferred_CR2_1_CR3_0_PASS_v1_CR4_1_CR3_1_PASS_v2_CR4_2_PASS_v3_CR4_3_PASS_v4_CR4_4_PASS_local_hybrid_v5_CR5_0_PASS_local_unified_hybrid_adopted_CR6_0_structural_diagnostic_PASS_training_STOP_CR7_0_PASS_local_history_conditioned_hybrid_adopted_CR8_0_PASS_local_learned_selective_memory_hybrid_adopted_CR9_0_PASS_local_learned_synaptic_readout_adopted_CR10_0_strategic_review_closed_analytic_reference_sufficient_specific_bank_STOP_CR11_0_STOP_instrumental_NC1_local_functional_PASS_NC2_1_local_temporal_readout_and_single_pending_credit_PASS_NC2_partial_NC2_2_local_adaptive_retention_PASS_D_FAIL_NC2_engineering_partial_NC2_3_local_memory_composition_PASS_revision_joint_FAIL_NC2_partial_NC2_4_revision_PASS_joint_FAIL_NC2_partial_closed_NC3_0_pending",
     "E09": "closed_partial_negative",
     "NR01": "STOP",
     "G05_NX01": "STOP_baseline_ceiling",
@@ -31,14 +31,14 @@
     "26000..26019"
   ],
   "blockers": [
-    "NC2.4 nueva regla de actualización, cap y eventual excepción acotada requieren autorización crítica.",
-    "NC2.3 composición local PASS T/A/M/G/P/C/D8/8; revisión B/Q y J0/8; no release0.2, costo lector denso sin ventaja. No tuning ni rerun.",
-    "NeuroCore 0.1 candidata interna preservada; no integración Nilo.",
+    "NC3.0 transición con NC2 parcial y nuevo alcance/cap/excepción requieren autorización crítica.",
+    "NC2.4 revisión B8/8, A/Q/G/M7/8, Tpos/P/C/D8/8, J6/8 inferior a 7/8; no release0.2. Déficit de adquisición A/Q y gate preservado para regresión futura; no tuning ni rerun.",
+    "NeuroCore 0.1 candidata interna preservada; perfil core_v024 experimental reutilizable, no integración Nilo.",
     "CR11 STOP técnico externo sin runtime; no reabrir por inercia.",
     "H parcial; G05/R-ACT-I3c/G09 abiertas, STOP y reservas intactos.",
     "Licencia raíz/gobernanza pendientes; Rust diferido, CI/archivo histórico parciales; autoverificación."
   ],
-  "future_execution_dependency": "Autorización explícita NC2.4 y cap local nuevo600s; contrato numérico/preflight antes de código/datos; eventual excepción específica. NC2.3 cap/excepción cerrados sin saldo. Si falta oportunidad o falla, decisión estratégica NC3; no sustitución radical ni integración sin nueva decisión.",
+  "future_execution_dependency": "Autorización explícita transición NC3.0 con NC2 parcial, cap local nuevo600s; preflight de identificabilidad y contrato numérico antes de código/datos, eventual excepción causal específica. NC2.4 cap/excepción cerrados sin saldo. No sustitución radical, integración ni cambio de gates sin decisión específica.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
@@ -155,9 +155,28 @@
     "evidence/NC2_3/case6.json.gz",
     "evidence/NC2_3/case7.json.gz",
     "evidence/NC2_3_closure_20261212.md",
-    "protocols/NC2_4.md"
+    "protocols/NC2_4.md",
+    "protocols/NC2_4_contract.md",
+    "neurocore/core_v024.py",
+    "experiments/nc24.py",
+    "experiments/nc24_audit.py",
+    "evidence/NC2_4/manifest.json",
+    "evidence/NC2_4/summary.json",
+    "evidence/NC2_4/fixture.json",
+    "evidence/NC2_4/audit.json",
+    "evidence/NC2_4/timing.json",
+    "evidence/NC2_4/case0.json.gz",
+    "evidence/NC2_4/case1.json.gz",
+    "evidence/NC2_4/case2.json.gz",
+    "evidence/NC2_4/case3.json.gz",
+    "evidence/NC2_4/case4.json.gz",
+    "evidence/NC2_4/case5.json.gz",
+    "evidence/NC2_4/case6.json.gz",
+    "evidence/NC2_4/case7.json.gz",
+    "evidence/NC2_4_closure_20261212.md",
+    "protocols/NC3_0.md"
   ],
-  "last_confirmed_non_state_write": "b7b1ec921bd184123fcaf9fba32c34621e8283f3",
+  "last_confirmed_non_state_write": "924e16081b29197e746c95aef0c243a0f5526c36",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -750,7 +769,26 @@
     "evidence/NC2_3/case6.json.gz",
     "evidence/NC2_3/case7.json.gz",
     "evidence/NC2_3_closure_20261212.md",
-    "protocols/NC2_4.md"
+    "protocols/NC2_4.md",
+    "protocols/NC2_4_contract.md",
+    "neurocore/core_v024.py",
+    "experiments/nc24.py",
+    "experiments/nc24_audit.py",
+    "evidence/NC2_4/manifest.json",
+    "evidence/NC2_4/summary.json",
+    "evidence/NC2_4/fixture.json",
+    "evidence/NC2_4/audit.json",
+    "evidence/NC2_4/timing.json",
+    "evidence/NC2_4/case0.json.gz",
+    "evidence/NC2_4/case1.json.gz",
+    "evidence/NC2_4/case2.json.gz",
+    "evidence/NC2_4/case3.json.gz",
+    "evidence/NC2_4/case4.json.gz",
+    "evidence/NC2_4/case5.json.gz",
+    "evidence/NC2_4/case6.json.gz",
+    "evidence/NC2_4/case7.json.gz",
+    "evidence/NC2_4_closure_20261212.md",
+    "protocols/NC3_0.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -4851,7 +4889,7 @@
     "baseline_commit": "523cb7b2c80027b6202341163b4636eceefb4318",
     "master": "NC_MASTER_PLAN.md",
     "protocol": "protocols/NC0.md",
-    "phase": "NC2_3_closed_local_composition_PASS_revision_joint_FAIL_NC2_partial_NC2_4_proposed",
+    "phase": "NC2_4_closed_local_revision_PASS_joint_FAIL_NC2_partial_closed_NC3_0_proposed",
     "release": "NeuroCore 0.1 internal candidate",
     "previous_operational_state": {
       "status": "CR10_0_strategic_review_closed_STOP_specific_bank_CR11_0_critical_authorization_pending",
@@ -4870,7 +4908,7 @@
       "future_execution_dependency": "Autorización explícita CR11.0, nuevo cap y eventual excepción, preflight externo aislado (hash/licencia, congelación real, RNG, dependencias disponibles), oportunidad/NULL y contrato prospectivo para validación agrupada condicional. Sin saldo CR10, reservas, CI, pago, instalación, originales o integración."
     },
     "cap_local_seconds": 600,
-    "cap_scope": "NC2.3 cap600s closed; measured subtotal202.94s not integral, no saldo",
+    "cap_scope": "NC2.4 cap600s closed; measured subtotal169.32s not integral, no saldo",
     "inventory_preliminary": false,
     "bank_draft": false,
     "external_runtime_executed": false,
@@ -4907,7 +4945,11 @@
       "d761778b7c711db81d5a659a1c95e9a951772db0",
       "8403855cecf77fd9dffd8e935cdecd07b8304cbc",
       "8059db815369a44564be20e37f011a48b8ac6952",
-      "b7b1ec921bd184123fcaf9fba32c34621e8283f3"
+      "b7b1ec921bd184123fcaf9fba32c34621e8283f3",
+      "b3983fa9a25368bc90114bfddddcead6d86a309b",
+      "e886eb7a27913f251b0b823207ef37feda7baa99",
+      "ef5aaa791034e6c17bfc5d80ed275e11c63a15cf",
+      "924e16081b29197e746c95aef0c243a0f5526c36"
     ],
     "verified_non_state_paths": 14,
     "bank_v1": "protocols/NC0_bank_v1.md",
@@ -4971,7 +5013,7 @@
       "seed_scope": "development only; absent from prior STATE and outside historical reservations; historical inventory partial",
       "transient_ref_error": "reconciled verified, no rerun"
     },
-    "closure": "evidence/NC2_3_closure_20261212.md",
+    "closure": "evidence/NC2_4_closure_20261212.md",
     "verified_nc0_closure_paths": 12,
     "nc2_candidate": {
       "status": "NC2_1_PASS_local_NC2_partial_no_release",
@@ -5168,8 +5210,106 @@
     },
     "verified_nc2_3_paths": 26,
     "nc2_4_candidate": {
-      "status": "proposed",
+      "status": "PASS_local_revision_and_efficiency_FAIL_joint_NC2_partial_closed",
       "protocol": "protocols/NC2_4.md",
+      "new_cap_proposed_seconds": 600,
+      "authorized": true,
+      "authorized_date": "2026-12-12",
+      "cap_closed": true,
+      "exception_used": true,
+      "exception_closed": true,
+      "contract": "protocols/NC2_4_contract.md",
+      "contract_blob": "97512740fcf91efd6703a509baa9951691eb87ce",
+      "profile": "neurocore/core_v024.py",
+      "profile_blob": "32ac40aa9d2e7ccbfe92f5c0f7bbd8df974d80c8",
+      "runner": "experiments/nc24.py",
+      "runner_blob": "d26e9767dc9b5df859326e9624046cd3de696bc6",
+      "cases": 8,
+      "arms": 6,
+      "decisions": 237600,
+      "T": "PASS",
+      "Tpos": 8,
+      "A": 7,
+      "B": 8,
+      "Q": 7,
+      "M": 7,
+      "G": 7,
+      "P": 8,
+      "C": 8,
+      "D": 8,
+      "J": 6,
+      "J_required": 7,
+      "RLS_B": 3,
+      "RLS_J": 0,
+      "HIST_J": 6,
+      "RAW_J": 0,
+      "mean_A": [
+        0.96875,
+        0.96875,
+        0.96875
+      ],
+      "mean_A_long": [
+        0.9375,
+        0.9375,
+        0.9375
+      ],
+      "mean_M_long": [
+        0.9375,
+        1,
+        1
+      ],
+      "mean_Q": [
+        0.96875,
+        1
+      ],
+      "mean_RLS_Q": [
+        1,
+        0.6041666666666666
+      ],
+      "mean_B": 1,
+      "mean_mixed_final": 1,
+      "mean_lesion_latch": 0.5,
+      "mean_lesion_delay": 0.5,
+      "mean_D_delta": 0.5,
+      "mean_P_brier": 0.0008112493239588986,
+      "P_min_opportunity": 53,
+      "reader_bytes": 3600,
+      "RLS_reader_bytes": 1623600,
+      "reader_reduction_factor": 451,
+      "snapshot_initial_bytes": 13009,
+      "snapshot_final_bytes_range": [
+        14396,
+        14461
+      ],
+      "final_snapshots_restored": 8,
+      "negative_cases": [
+        {
+          "case": 0,
+          "deficit": "initial gate, A all checkpoints and M initial"
+        },
+        {
+          "case": 2,
+          "deficit": "Q acquisition post1, recovered postREV"
+        }
+      ],
+      "manifest": "evidence/NC2_4/manifest.json",
+      "manifest_blob": "074d3e9f0adb06efdef2827df0e0178f9a389fd3",
+      "archive_commit": "ef5aaa791034e6c17bfc5d80ed275e11c63a15cf",
+      "exact_manifest_objects": 13,
+      "arithmetic_check": "PASS_237600_decisions_86016_probes_1152_predictions_1536_causal_8_FULL_snapshots",
+      "independent_audit": false,
+      "measured_subtotal_seconds": 169.32,
+      "full_wall_verified": false,
+      "seed_scope": "development 20261212024000..007; outside reserves; partial historical inventory",
+      "designed_features": true,
+      "selective_correlation_learned": true,
+      "release_v02": false,
+      "closure": "evidence/NC2_4_closure_20261212.md"
+    },
+    "verified_nc2_4_paths": 24,
+    "nc3_0_candidate": {
+      "status": "proposed_transition_with_NC2_partial",
+      "protocol": "protocols/NC3_0.md",
       "new_cap_proposed_seconds": 600,
       "authorized": false
     }
