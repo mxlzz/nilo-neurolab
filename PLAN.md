@@ -1,3 +1,7 @@
+# Plan vigente — NC2 cerrada parcial; NC3.0 propuesta (12/12/2026)
+
+NC2.4 cerrada local B8/8, A/Q/G/M7/8, Tpos/P/C/D8/8, J6/8 FAIL (umbral7), lector451× menor; 237600 decisiones, auditoría PASS, 8 snapshots FULL restaurados, 169.32s subtotal. NC2 cerrada parcial, 0.1 preservada, perfil core_v024 experimental no release0.2. [Cierre](evidence/NC2_4_closure_20261212.md); [NC3.0](protocols/NC3_0.md) transición propuesta con alcance reducido, requiere nueva autorización. No NC2.5/tuning/rerun. H/gates/STOP/reservas intactos.
+
 # Plan vigente — NC2.3 composición local; J FAIL, NC2.4 propuesta (12/12/2026)
 
 NC2.3 composición de memoria local T/A/M/G/P/C/D8/8, B/Q/J0/8; 199680 decisiones, auditoría offline PASS, 202.94s subtotal. No release0.2: revisión insuficiente; HIST/SEP suficientes para capacidades parciales, REACT B8/8. [Cierre](evidence/NC2_3_closure_20261212.md). [NC2.4](protocols/NC2_4.md) propuesta crítica de revisión selectiva y reducción de complejidad, cap nuevo600s; no repetir cohortes ni ajustar por inercia. H/gates/STOP/reservas intactos.
