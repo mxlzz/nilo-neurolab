@@ -1,3 +1,7 @@
+# Plan vigente — NC2.3 composición local; J FAIL, NC2.4 propuesta (12/12/2026)
+
+NC2.3 composición de memoria local T/A/M/G/P/C/D8/8, B/Q/J0/8; 199680 decisiones, auditoría offline PASS, 202.94s subtotal. No release0.2: revisión insuficiente; HIST/SEP suficientes para capacidades parciales, REACT B8/8. [Cierre](evidence/NC2_3_closure_20261212.md). [NC2.4](protocols/NC2_4.md) propuesta crítica de revisión selectiva y reducción de complejidad, cap nuevo600s; no repetir cohortes ni ajustar por inercia. H/gates/STOP/reservas intactos.
+
 # Plan vigente — NC2.2 experimental cerrada, NC2.3 propuesta (11/12/2026)
 
 NC2.2 PASS experimental local F7/8 G/C/P8/8, D5/8 FAIL diagnóstico; 86016 decisiones, auditoría offline PASS, 88.66 s subtotal. Perfil persistente aprendido en escritura selectiva, latch diseñado; HIST suficiente. No release0.2: API común y regresión acumulativa pendientes, capacidad posicional no expresada. Cap/excepción cerrados. [Cierre](evidence/NC2_2_closure_20261211.md), [NC2.3 propuesta](protocols/NC2_3.md) composición configurable, nueva autorización crítica. H/gates/STOP/reservas intactos.
