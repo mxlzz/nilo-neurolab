@@ -1,3 +1,7 @@
+# Plan vigente — NC-C4.0 negativa; NC-C4.1 propuesta
+
+NC-C4.0 cerrada NEGATIVA para candidata dinámica: J/R/F0/8, V1 J/F6/8 y R8/8; V1 también no supera gate global nuevo (V64 casos3/6=.5), sin equivalencia global. Seis pérdidas pareadas J, Q7, REORG8, U6, V6; ambas S/P/G/M/K/E8/8. T/D4/4, 20 rechazos, 16 restores finales exactos. 207216 decisiones auditadas; wall412.70s + export2.03s, cap600s cerrado. [Cierre](evidence/NC_C4_0_closure_20261212.md), [manifest](evidence/NC_C4_0/manifest.json), [contrato](protocols/NC_C4_0_contract.md). Mantener1.0 y candidata dinámica separadas. [NC-C4.1](protocols/NC_C4_1.md) propuesta crítica de reparación por generalización algebraica del lector original, sin tuning ni ejecución automática. H/gates/STOP/reservas intactos.
+
 # Plan vigente — NC-C3.1 PASS local; NC-C4.0 propuesta
 
 NC-C3.1 PASS local T33/P5+aislamiento/O rango6/F8/8/R4/4; 86016 decisiones auditadas, FULL y TAB100% sondas inicial/común/conjunta/retorno, REACT25%/25%/16.67%/16.67%; repertorio 4→6 en mismo individuo, retiro/reactivación, tamaños técnicos0..64 y cap configurable. Wall campaña23.27s, subtotal cálculo medido28.75s/600, cap cerrado. [Cierre](evidence/NC_C3_1_closure_20261212.md), [candidata](neurocore/dynamic_actions.py), [contrato](protocols/NC_C3_1_contract.md). 1.0 preservada; sin integración ni superioridad sobre TAB; regresión acumulativa y percepción aún pendientes. [NC-C4.0](protocols/NC_C4_0.md) propuesta crítica. H/gates/STOP/reservas intactos.

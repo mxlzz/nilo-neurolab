@@ -1,0 +1,102 @@
+{
+  "status": "negative_dynamic_regression_reference_below_global_threshold",
+  "contract_commit": "f69067d6a3d97f484db3b9275cb48566f689b647",
+  "bank_commit": "7a15c3c466eef8262d1207e0c911c66af808b80b",
+  "runner_commit": "dedbf492066a20e9a19a2533b758959667347a62",
+  "export_commit": "3ddad8bb249f78f7b6f7bbbc83360740e72bbfe4",
+  "archive_commit": "efedc8afde4e0ba8b020d97652a67f105634abfd",
+  "files": {
+    "experiments/ncc40.py": "c7d1ef881c333a34da474b427b74a35dd32ce336",
+    "experiments/ncc40_old.py": "c38d60d02b0d86c83edf970dc0f44fea0756e6a5",
+    "experiments/ncc40_bank.py": "280b837a257bc660505fcb5f918e326d82e6a135",
+    "experiments/ncc40_archive.py": "0d3808c58d8cd88c8f2a96c848c0cacd03a94b52"
+  },
+  "compact": {
+    "path": "evidence/NC_C4_0/compact.b64",
+    "blob": "2f989600fd768e4987238d82fac12b03ff915cb6",
+    "b64_chars": 76544,
+    "b64_sha256": "ea9914111cae807f024a283c4f83f0a5fbd01f4147fefcb12a5562ac0d43f43a",
+    "raw_bytes": 226090,
+    "raw_sha256": "d575ffd4781218efd8ac9902ac000b80adbd3259af9384729041afdabd30fa0a"
+  },
+  "raw_backup": {
+    "library_filename": "ncc40_evidence_20261212.zip",
+    "bytes": 654757,
+    "sha256": "9733c2bf057fce107ea91d6e28cd71413ddb8772dc4746f20eb677b09d1c69f8",
+    "reread_hash_verified": true,
+    "text_backup": "ncc40_evidence_20261212.txt",
+    "text_sha256": "9743064cec74d702647f8e1158eb14bccd9d53f94514338b96c29d6f8c00fa0c",
+    "full_raw_in_github": false
+  },
+  "summary_raw_sha256": "f110855e89cef4081c8201bdeb8cc7f54e04c3a13bd8f82a4c11046c4c39b253",
+  "results": {
+    "cases": 8,
+    "decisions": 207216,
+    "training_per_arm": 75512,
+    "probes_per_arm": 28096,
+    "T_D": 4,
+    "rejections": 20,
+    "final_restores": 16,
+    "V1": {
+      "B": 8,
+      "Tpos": 8,
+      "A": 8,
+      "Q": 8,
+      "M": 8,
+      "G": 8,
+      "P": 8,
+      "R": 8,
+      "S": 8,
+      "U": 8,
+      "V": 6,
+      "REORG": 8,
+      "K": 8,
+      "E": 8,
+      "F": 6,
+      "J": 6
+    },
+    "DYN": {
+      "B": 5,
+      "Tpos": 6,
+      "A": 5,
+      "Q": 1,
+      "M": 8,
+      "G": 8,
+      "P": 8,
+      "R": 0,
+      "S": 8,
+      "U": 2,
+      "V": 0,
+      "REORG": 0,
+      "K": 8,
+      "E": 8,
+      "F": 0,
+      "J": 0
+    },
+    "paired_losses": {
+      "B": 3,
+      "Tpos": 2,
+      "A": 3,
+      "Q": 7,
+      "U": 6,
+      "V": 6,
+      "REORG": 8,
+      "J": 6
+    },
+    "V1_negative_cases": [
+      3,
+      6
+    ],
+    "accepted": false,
+    "offline_audit": "PASS_self"
+  },
+  "cost": {
+    "cap_seconds": 600,
+    "campaign_wall": 412.7,
+    "export_wall": 2.03,
+    "measured_subtotal": 414.73,
+    "cap_closed": true,
+    "RSS_process_KiB": 165520
+  },
+  "integration": false
+}
