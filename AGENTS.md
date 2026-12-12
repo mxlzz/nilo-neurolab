@@ -82,3 +82,7 @@ NC2.3 composición de memoria local T/A/M/G/P/C/D8/8, B/Q/J0/8; 199680 decisione
 
 ## NC2.4 cierre (12/12/2026)
 NC2.4 cerrada local B8/8, A/Q/G/M7/8, Tpos/P/C/D8/8, J6/8 FAIL (umbral7), lector451× menor; 237600 decisiones, auditoría PASS, 8 snapshots FULL restaurados, 169.32s subtotal. NC2 cerrada parcial, 0.1 preservada, perfil core_v024 experimental no release0.2. [Cierre](evidence/NC2_4_closure_20261212.md); [NC3.0](protocols/NC3_0.md) transición propuesta con alcance reducido, requiere nueva autorización. No NC2.5/tuning/rerun. H/gates/STOP/reservas intactos. NC3.0 requiere decisión crítica de transición, nuevo cap/contrato y eventual excepción; no autorizar por mera continuidad ni declarar versión aprobada. No repetir NC2.4 ni convertir negativos en campaña interminable. STATE/PLAN prevalecen.
+
+
+## NC3.0 cierre (12/12/2026)
+NC3.0 F/TR/C8/8 (XOR4/4 MUX4/4), V64 100% vs DIRECT/RESET53.125%, reorganización sin nuevo reward 100%; R/M causal4/8 FAIL (empate losses8/8, gate0, olvido por evidencia no discriminante). 387440 decisiones, auditoría PASS, 8 snapshots restaurados, 273.83s subtotal. NC2 parcial y 0.1 preservada, no release0.2/0.3. [Cierre](evidence/NC3_0_closure_20261212.md); [NC3.1](protocols/NC3_1.md) reparación mínima propuesta, nueva autorización crítica. Sin tuning/rerun; H/gates/STOP/reservas intactos. NC3.1 requiere autorización explícita y contrato prospectivo. No repetir NC3.0 ni ajustar encoder. STATE/PLAN prevalecen.
