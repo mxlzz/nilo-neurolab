@@ -1,0 +1,24 @@
+{
+  "api_version": "1.0",
+  "status": "limited_internal_candidate",
+  "snapshot_version": "NC3.1-exp",
+  "source_commit": "bbace41b8cf8a203e1dd3a6e71fa9c6b96b2cf45",
+  "evidence_commit": "ff6e4aa0ce5b3aefcc036291cd4228527bc7bff7",
+  "python_tested": "3.13.5",
+  "numpy_tested": "2.3.5",
+  "files": {
+    "neurocore/api_v1.py": "ad9b9caaff596d3a7d427cdca3de9eeaa6292380",
+    "neurocore/relative_core.py": "9adba2e71502de0d8422bf4c33c14e4e357c7b99",
+    "neurocore/predictive_core.py": "35775036c8afeceffd151f8ae8366657e580e381",
+    "neurocore/core_v024.py": "32ac40aa9d2e7ccbfe92f5c0f7bbd8df974d80c8",
+    "neurocore/history_reference.py": "a4fe54afeff0ed99ab6d3b03c7881832f39d0166",
+    "inherited/experiments/neurolab/kernel.py": "0d836ccc88080c131829414c40e670854481a65d",
+    "examples/neurocore_v1_example.py": "7a88c95b86da73a967f9139869a6560651b13dbc",
+    "neurocore/requirements-v1.txt": "d59d856f1cc6c05962ca6bd4f14dd3315acd207c"
+  },
+  "public_release": false,
+  "root_license": "pending_user_decision",
+  "entrypoint": "neurocore.api_v1.NeuroCore",
+  "example": "examples/neurocore_v1_example.py",
+  "scope": "source-only internal; no distribution or install"
+}
