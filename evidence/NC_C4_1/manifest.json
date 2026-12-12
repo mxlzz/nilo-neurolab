@@ -1,0 +1,102 @@
+{
+  "status": "PASS_local_limited_binary_parity_dynamic_elementary",
+  "contract_commit": "6e81c6b24ddae15486ed79345be35aba1209c705",
+  "candidate_commit": "dfa77c8963c76ac9739b01c6ec82f030597f79b5",
+  "audit_code_commit": "143fe8b5de053bc5f17a467d001ccacd45a5aebc",
+  "files": {
+    "neurocore/conservative_actions.py": "137a9699652a2da20fe9bf8ede1b0ab334d58d9d",
+    "experiments/ncc41.py": "cef135b60a3d9ab0565d620ecc191947e87a9486",
+    "experiments/ncc41_archive.py": "b5aa2284f46221c7aeeb09d3496b4bb2911af4db"
+  },
+  "archive": {
+    "path": "evidence/NC_C4_1/results.zip",
+    "blob": "05ba2b1eb69cd21142ebbcc09aae388a301a4593",
+    "bytes": 434853,
+    "sha256": "0ababea65900f6ea4e72f086950312e2f3e0212ea536e754c954667ab3fa3bce",
+    "transport_sha256": "f49dd1cda8970dcd9a367f5147f28ee630eb78a7e73b2edd2d2d073072d9eb69",
+    "inner_manifest_sha256": "a1dd3f0417e4ff4d459cf477179b97176159ab5aa69ece78438529bab0a2d561",
+    "summary_sha256": "bf688af14ea197d1b72bb2a15e089434ec6a8c7e49411af103e88b182623ff81",
+    "audit_sha256": "50659da6d202bfdaff66b7db807b0f867c585ec2a57f7365792d7d1dbd225e44",
+    "library_backup": "ncc41_evidence_20261212.zip",
+    "complete_raw": true
+  },
+  "results": {
+    "P_comparisons": 1024,
+    "P_restores": 20,
+    "T_inherited_checks": 33,
+    "T_inherited_restores": 5,
+    "T_extra_snapshot_rejections": 6,
+    "O_rank": 6,
+    "F_cases": 8,
+    "F_full": 8,
+    "F_tab": 8,
+    "F_react": 0,
+    "F_decisions": 81408,
+    "R_cases": 4,
+    "R_exact": 4,
+    "R_decisions": 104048,
+    "R_decisions_per_architecture": 52024,
+    "R_gates": {
+      "A": 4,
+      "B": 4,
+      "E": 4,
+      "F": 4,
+      "G": 4,
+      "J": 4,
+      "K": 4,
+      "M": 4,
+      "P": 4,
+      "P_opportunity": 4,
+      "Q": 4,
+      "R": 4,
+      "REORG": 4,
+      "S": 4,
+      "Tpos": 4,
+      "U": 4,
+      "V": 4
+    },
+    "R_by_family": {
+      "XOR": 2,
+      "MUX": 2
+    },
+    "R_cases_detail": [
+      {
+        "case": 0,
+        "seed": 20261212094120,
+        "decisions_per_arm": 12808,
+        "tape_sha": "444066e07393836a076c0c817f8e755abdaca40dcfd645f7ceeca276d026a0c1"
+      },
+      {
+        "case": 3,
+        "seed": 20261212094123,
+        "decisions_per_arm": 13072,
+        "tape_sha": "fba843a050ac35da9f57cca89fb0883955788db9ff868b75753d2b63a832f8d7"
+      },
+      {
+        "case": 4,
+        "seed": 20261212094124,
+        "decisions_per_arm": 13160,
+        "tape_sha": "b227526078bbcb5f1b1a18e59f55780d62592d4b9b78295b83610ed6031334ea"
+      },
+      {
+        "case": 7,
+        "seed": 20261212094127,
+        "decisions_per_arm": 12984,
+        "tape_sha": "b59152f1bff8559e893def44af1c6b8899831b6906057ef1ca44b7c87af7feb7"
+      }
+    ],
+    "F_R_decisions": 185456,
+    "offline_audit": "PASS_self",
+    "complex_multiaction_joint": false
+  },
+  "cost": {
+    "cap_seconds": 600,
+    "campaign_wall": 243.37,
+    "export_audit_wall": 3.27,
+    "measured_subtotal": 246.64,
+    "cap_closed": true,
+    "campaign_RSS_KiB": 130888,
+    "audit_RSS_KiB": 150984
+  },
+  "integration": false
+}
