@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "NC_C1_documentary_PASS_limited_delivery_accepted_NC_C2_approval_pending",
-  "stage": "NC_C2_critical_decision",
-  "current_task": "await_user_approval_isolated_compatibility_fixture",
-  "next_action": "Solicitar autorización explícita NC-C2, fixture aislado T/P/O/F según protocols/NC_C1.md y cap nuevo máximo300s local. No integrar Nilo, modificar otros repos ni ampliar núcleo por anticipado.",
+  "status": "NC_C2_local_technical_PASS_NC_C3_documentary_approval_pending",
+  "stage": "NC_C3_critical_decision",
+  "current_task": "await_user_approval_documentary_action_cardinality_review",
+  "next_action": "Solicitar autorización NC-C3 exclusivamente documental: revisar extensión neutral a >=4 acciones independientes, reutilización primero y contrato si oportunidad. No ejecutar nueva campaña ni integrar sin autorización separada.",
   "scientific_next": "No nueva campaña autorizada; NC5.0 PASS local, NC2 global parcial y G05/R-ACT-I3c/G09 abiertos; preservar H/N y negativos.",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
@@ -31,14 +31,14 @@
     "26000..26019"
   ],
   "blockers": [
-    "NC-C1 evaluación documental cerrada; falta autorización NC-C2 y cap300s. Runtime portable y señales reales no verificados.",
+    "NC-C2 PASS técnico aislado; cardinalidad de acciones, percepción, motivación, crédito de cadenas, runtime portable y efectos externos reales sin resolver. NC-C3 documental requiere aprobación.",
     "NC5.0 J7/8, R7/8 por caso3 Q contextual negativo; NC2 global parcial, NC3.1 caso5 negativo rápido; no generalización abierta ni validación exhaustiva.",
     "NeuroCore1.0 candidata interna, API1.0, núcleo RelativeCore FULL intacto; 0.4/0.3/0.1 preservadas. No integración Nilo ni release público.",
     "CR11 STOP técnico externo sin runtime; no reabrir por inercia.",
     "H parcial; G05/R-ACT-I3c/G09 abiertas, STOP y reservas intactos.",
     "Licencia raíz/gobernanza pendientes; Rust diferido, CI/archivo histórico parciales; autoverificación."
   ],
-  "future_execution_dependency": "NC-C2 requiere autorización explícita y cap nuevo300s local; congelar fixture/contrato antes de código/datos. No integración, otros repos, licencia, publicación, pago, instalación, CI, reservas ni STOP.",
+  "future_execution_dependency": "Nueva autorización crítica NC-C3 documental; ejecución posterior con contrato y cap separado, sin reutilizar 300s NC-C2. No integración, otros repos, licencia, publicación, pago, instalación, CI, reservas ni STOP.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
@@ -263,9 +263,13 @@
     "neurocore/NEUROCORE_1_API.md",
     "neurocore/NEUROCORE_1_MANIFEST.json",
     "protocols/NC_HANDOFF.md",
-    "protocols/NC_C1.md"
+    "protocols/NC_C1.md",
+    "protocols/NC_C2_contract.md",
+    "evidence/NC_C2/manifest.json",
+    "evidence/NC_C2_closure_20261212.md",
+    "protocols/NC_C3.md"
   ],
-  "last_confirmed_non_state_write": "5cf1b81bfbdb0867949d42f2465bda9160fe865f",
+  "last_confirmed_non_state_write": "a952e920311f81b79e75c5239450fef13e00cf9a",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -5844,7 +5848,7 @@
       "manifest_blobs_verified": 8,
       "operations": 26,
       "protocol": "protocols/NC_C1.md",
-      "proposed_next": "NC-C2",
+      "proposed_next": "NC-C3_documentary",
       "cap_proposed_seconds": 300,
       "cap_approved": false,
       "integration_authorized": false,
@@ -5858,7 +5862,28 @@
         "AGENTS.md",
         "protocols/NC_HANDOFF.md",
         "NC_MASTER_PLAN.md"
-      ]
+      ],
+      "nc_c2": {
+        "approved": true,
+        "cap_seconds": 300,
+        "cap_closed": true,
+        "status": "PASS_local_technical_not_interoperability",
+        "contract": "protocols/NC_C2_contract.md",
+        "contract_commit": "d2d166b7fff227a9ed3549d4f1f4fc89f2c46a34",
+        "code_commit": "c37a6737b4ca14c3a716f0a1e6e44d2f91e4f429",
+        "evidence_commit": "dfb117950d6313a7b3576ac48adfdedd22830477",
+        "closure_commit": "a952e920311f81b79e75c5239450fef13e00cf9a",
+        "manifest": "evidence/NC_C2/manifest.json",
+        "T_groups": 11,
+        "P": 15,
+        "F": 32,
+        "actors": 2,
+        "wall_runner_seconds": 7.35,
+        "offline_audit": "PASS_self",
+        "nilo_executed": false,
+        "nilo_modified": false,
+        "core_modified": false
+      }
     }
   }
 }
