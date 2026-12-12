@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "NC_C4_0_negative_dynamic_cumulative_regression_reference_below_new_gate_NC_C4_1_approval_pending",
-  "stage": "NC_C4_1_critical_decision",
-  "current_task": "await_user_approval_conservative_action_readout_generalization",
-  "next_action": "Solicitar autorización NC-C4.1: generalización algebraica conservadora del lector original, paridad binaria antes de pruebas dinámicas y regresión acumulativa condicional; contrato definitivo y cap600s nuevo. Preservar 1.0 y DynamicCore, no integración ni otros repos.",
+  "status": "NC_C4_1_PASS_local_conservative_dynamic_candidate_NC_C4_2_approval_pending",
+  "stage": "NC_C4_2_critical_decision",
+  "current_task": "await_user_approval_complex_multiaction_validation_and_resources",
+  "next_action": "Solicitar autorización NC-C4.2: validación conjunta compleja K>2 con repertorio variable, reutilización de bancos existentes y caracterización de recursos K26/K64, cap600s nuevo. Preservar versiones; no integración ni otros repos.",
   "scientific_next": "No nueva campaña autorizada; NC5.0 PASS local, NC2 global parcial y G05/R-ACT-I3c/G09 abiertos; preservar H/N y negativos.",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
@@ -31,14 +31,14 @@
     "26000..26019"
   ],
   "blockers": [
-    "NC-C4.0 negativa: DYN J/R/F0/8, V1 J/F6/8 y R8/8; no equivalencia global, seis pérdidas pareadas J. Requiere decisión NC-C4.1; percepción, parámetros de acción, motivación, crédito de cadenas y runtime portable pendientes.",
+    "NC-C4.1 PASS local: paridad binaria exacta, F8/8 dinámico elemental y regresión binaria R4/4 exacta. No demuestra aún capacidades complejas conjuntas K>2; coste cuadrático potencial, NC-C4.2 requiere autorización. Percepción, parámetros de acción, motivación, crédito de cadenas y runtime portable pendientes. NC-C4.0 negativa preservada.",
     "NC5.0 J7/8, R7/8 por caso3 Q contextual negativo; NC2 global parcial, NC3.1 caso5 negativo rápido; no generalización abierta ni validación exhaustiva.",
     "NeuroCore1.0 candidata interna, API1.0, núcleo RelativeCore FULL intacto; 0.4/0.3/0.1 preservadas. No integración Nilo ni release público.",
     "CR11 STOP técnico externo sin runtime; no reabrir por inercia.",
     "H parcial; G05/R-ACT-I3c/G09 abiertas, STOP y reservas intactos.",
     "Licencia raíz/gobernanza pendientes; Rust diferido, CI/archivo histórico parciales; autoverificación."
   ],
-  "future_execution_dependency": "NC-C4.1 requiere autorización crítica y cap nuevo si ejecución; congelar prueba de paridad, mecanismo único y banco antes de datos. NC-C4.0 cap cerrado. Sin integración, otros repos, licencia, publicación, pago, instalación, CI, reservas ni STOP.",
+  "future_execution_dependency": "NC-C4.2 requiere autorización crítica y cap nuevo si ejecución; congelar banco complejo multiaction y caracterización de recursos antes de datos. NC-C4.1 cap cerrado. Sin integración, otros repos, licencia, publicación, pago, instalación, CI, reservas ni STOP.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
@@ -277,9 +277,13 @@
     "protocols/NC_C4_0_contract.md",
     "evidence/NC_C4_0/manifest.json",
     "evidence/NC_C4_0_closure_20261212.md",
-    "protocols/NC_C4_1.md"
+    "protocols/NC_C4_1.md",
+    "protocols/NC_C4_1_contract.md",
+    "evidence/NC_C4_1/manifest.json",
+    "evidence/NC_C4_1_closure_20261212.md",
+    "protocols/NC_C4_2.md"
   ],
-  "last_confirmed_non_state_write": "7a829b33d12e61e626d86cdbfd455d5894d797b4",
+  "last_confirmed_non_state_write": "267fc361ad81f0737c55a4fe4a21b75dfb568bda",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -979,7 +983,9 @@
     "evidence/NC5_0_closure_20261212.md",
     "neurocore/NEUROCORE_1_API.md",
     "neurocore/NEUROCORE_1_MANIFEST.json",
-    "protocols/NC_HANDOFF.md"
+    "protocols/NC_HANDOFF.md",
+    "evidence/NC_C4_1/results.zip",
+    "evidence/NC_C4_1/manifest.json"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -5858,7 +5864,7 @@
       "manifest_blobs_verified": 8,
       "operations": 26,
       "protocol": "protocols/NC_C1.md",
-      "proposed_next": "NC-C4.1_conservative_action_readout",
+      "proposed_next": "NC-C4.2_complex_multiaction_and_resources",
       "cap_proposed_seconds": 600,
       "cap_approved": false,
       "integration_authorized": false,
@@ -5962,6 +5968,38 @@
         "cumulative_regression_complete": true,
         "accepted": false,
         "core_modified": false,
+        "nilo_executed": false,
+        "nilo_modified": false
+      },
+      "nc_c4_1": {
+        "approved": true,
+        "status": "PASS_local_limited_binary_parity_dynamic_elementary",
+        "cap_seconds": 600,
+        "cap_closed": true,
+        "contract_commit": "6e81c6b24ddae15486ed79345be35aba1209c705",
+        "candidate_commit": "dfa77c8963c76ac9739b01c6ec82f030597f79b5",
+        "audit_code_commit": "143fe8b5de053bc5f17a467d001ccacd45a5aebc",
+        "closure_commit": "267fc361ad81f0737c55a4fe4a21b75dfb568bda",
+        "candidate": "neurocore/conservative_actions.py",
+        "manifest": "evidence/NC_C4_1/manifest.json",
+        "archive": "evidence/NC_C4_1/results.zip",
+        "archive_blob": "05ba2b1eb69cd21142ebbcc09aae388a301a4593",
+        "P_comparisons": 1024,
+        "P_restores": 20,
+        "T_inherited_checks": 33,
+        "F_cases": 8,
+        "F": 8,
+        "R_cases": 4,
+        "R": 4,
+        "R_exact": 4,
+        "R_J": 4,
+        "F_R_decisions": 185456,
+        "R_decisions_per_architecture": 52024,
+        "measured_wall_subtotal_seconds": 246.64,
+        "offline_audit": "PASS_self",
+        "complex_multiaction_joint": false,
+        "source_v1_preserved": true,
+        "previous_dynamic_preserved": true,
         "nilo_executed": false,
         "nilo_modified": false
       }
