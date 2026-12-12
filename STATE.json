@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "NC_C2_local_technical_PASS_NC_C3_documentary_approval_pending",
-  "stage": "NC_C3_critical_decision",
-  "current_task": "await_user_approval_documentary_action_cardinality_review",
-  "next_action": "Solicitar autorización NC-C3 exclusivamente documental: revisar extensión neutral a >=4 acciones independientes, reutilización primero y contrato si oportunidad. No ejecutar nueva campaña ni integrar sin autorización separada.",
+  "status": "NC_C3_0_documentary_PASS_dynamic_action_repertoire_NC_C3_1_approval_pending",
+  "stage": "NC_C3_1_critical_decision",
+  "current_task": "await_user_approval_dynamic_action_registry_candidate_and_local_budget",
+  "next_action": "Solicitar aprobación NC-C3.1: implementación separada de 1.0 con registro dinámico por identidad, alta/baja/reactivación y disponibilidad variable, validación agrupada técnica/funcional, cap600s local nuevo. Congelar contrato definitivo antes de datos. No integrar ni modificar otros repos.",
   "scientific_next": "No nueva campaña autorizada; NC5.0 PASS local, NC2 global parcial y G05/R-ACT-I3c/G09 abiertos; preservar H/N y negativos.",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
@@ -31,14 +31,14 @@
     "26000..26019"
   ],
   "blockers": [
-    "NC-C2 PASS técnico aislado; cardinalidad de acciones, percepción, motivación, crédito de cadenas, runtime portable y efectos externos reales sin resolver. NC-C3 documental requiere aprobación.",
+    "NC-C3.0 documental cerrado; repertorio dinámico aún no implementado. NC-C3.1 requiere aprobación de ejecución y cap600s. Percepción, parámetros de acciones, motivación, crédito de cadenas y runtime portable pendientes.",
     "NC5.0 J7/8, R7/8 por caso3 Q contextual negativo; NC2 global parcial, NC3.1 caso5 negativo rápido; no generalización abierta ni validación exhaustiva.",
     "NeuroCore1.0 candidata interna, API1.0, núcleo RelativeCore FULL intacto; 0.4/0.3/0.1 preservadas. No integración Nilo ni release público.",
     "CR11 STOP técnico externo sin runtime; no reabrir por inercia.",
     "H parcial; G05/R-ACT-I3c/G09 abiertas, STOP y reservas intactos.",
     "Licencia raíz/gobernanza pendientes; Rust diferido, CI/archivo histórico parciales; autoverificación."
   ],
-  "future_execution_dependency": "Nueva autorización crítica NC-C3 documental; ejecución posterior con contrato y cap separado, sin reutilizar 300s NC-C2. No integración, otros repos, licencia, publicación, pago, instalación, CI, reservas ni STOP.",
+  "future_execution_dependency": "Nueva autorización crítica NC-C3.1 y cap600s; congelar algoritmo, contrato, semillas y banco de regresión antes de código/datos. No integración, otros repos, licencia, publicación, pago, instalación, CI, reservas ni STOP.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
@@ -267,9 +267,11 @@
     "protocols/NC_C2_contract.md",
     "evidence/NC_C2/manifest.json",
     "evidence/NC_C2_closure_20261212.md",
-    "protocols/NC_C3.md"
+    "protocols/NC_C3.md",
+    "evidence/NC_C3_0_review_20261212.md",
+    "protocols/NC_C3_1.md"
   ],
-  "last_confirmed_non_state_write": "a952e920311f81b79e75c5239450fef13e00cf9a",
+  "last_confirmed_non_state_write": "ac52feb3ea5fc646dd6d71fddcec4a2bab161317",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -5848,8 +5850,8 @@
       "manifest_blobs_verified": 8,
       "operations": 26,
       "protocol": "protocols/NC_C1.md",
-      "proposed_next": "NC-C3_documentary",
-      "cap_proposed_seconds": 300,
+      "proposed_next": "NC-C3.1_dynamic_repertoire_candidate",
+      "cap_proposed_seconds": 600,
       "cap_approved": false,
       "integration_authorized": false,
       "documentary_commit": "5cf1b81bfbdb0867949d42f2465bda9160fe865f",
@@ -5883,6 +5885,22 @@
         "nilo_executed": false,
         "nilo_modified": false,
         "core_modified": false
+      },
+      "nc_c3_0": {
+        "approved_documentary": true,
+        "status": "PASS_documentary_not_implemented",
+        "requirement": "dynamic_action_repertoire_by_stable_semantic_id_without_core_code_change_or_restart_for_registry_updates",
+        "source_neurolab": "aac8226f9428ad051d1f0ce8fa6812257157b63e",
+        "source_nilo": "4f69bcb3e0629bcd91ae77f3536a7c534f1c2baa",
+        "report": "evidence/NC_C3_0_review_20261212.md",
+        "proposal": "protocols/NC_C3_1.md",
+        "closure_commit": "ac52feb3ea5fc646dd6d71fddcec4a2bab161317",
+        "preferred_candidate": "independent_action_value_readouts_shared_recurrent_state",
+        "external_references_reviewed": true,
+        "experiments_executed": false,
+        "core_modified": false,
+        "proposed_cap_seconds": 600,
+        "cap_approved": false
       }
     }
   }
