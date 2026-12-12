@@ -1,0 +1,1 @@
+{"cases":8,"causal_records_checked":4608,"decisions_checked":86016,"probe_records_checked":18816,"scope":"offline recorded arithmetic and deterministic tape, no learner replay or independent audit","status":"PASS","summary_reconstructed":true,"tape_hashes":8}
