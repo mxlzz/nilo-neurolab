@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "NC_C4_1_PASS_local_conservative_dynamic_candidate_NC_C4_2_approval_pending",
-  "stage": "NC_C4_2_critical_decision",
-  "current_task": "await_user_approval_complex_multiaction_validation_and_resources",
-  "next_action": "Solicitar autorización NC-C4.2: validación conjunta compleja K>2 con repertorio variable, reutilización de bancos existentes y caracterización de recursos K26/K64, cap600s nuevo. Preservar versiones; no integración ni otros repos.",
+  "status": "NC_C4_2_delegated_design_and_conditional_execution_authorized_not_executed",
+  "stage": "NC_C4_2_prospective_contract",
+  "current_task": "freeze_discriminating_complex_multiaction_and_resources_contract_then_execute_conditionally",
+  "next_action": "Preparar contrato prospectivo y certificar oportunidad de NC-C4.2; reutilizar ConservativeCore y bancos, agrupar validación compleja K>2 y costes K26/64, ejecutar condicionalmente cap600s local por delegación. Continuar sin confirmación rutinaria; detener sólo por bloqueo real o decisión crítica.",
   "scientific_next": "No nueva campaña autorizada; NC5.0 PASS local, NC2 global parcial y G05/R-ACT-I3c/G09 abiertos; preservar H/N y negativos.",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
@@ -31,14 +31,14 @@
     "26000..26019"
   ],
   "blockers": [
-    "NC-C4.1 PASS local: paridad binaria exacta, F8/8 dinámico elemental y regresión binaria R4/4 exacta. No demuestra aún capacidades complejas conjuntas K>2; coste cuadrático potencial, NC-C4.2 requiere autorización. Percepción, parámetros de acción, motivación, crédito de cadenas y runtime portable pendientes. NC-C4.0 negativa preservada.",
+    "NC-C4.1 PASS local; pendiente prueba conjunta de capacidades complejas K>2 y coste cuadrático. NC-C4.2 autorizada por delegación, no bloqueo humano; preflight/contrato/oportunidad pendientes. Percepción, parámetros de acción, motivación, crédito de cadenas y runtime portable pendientes. NC-C4.0 negativa preservada.",
     "NC5.0 J7/8, R7/8 por caso3 Q contextual negativo; NC2 global parcial, NC3.1 caso5 negativo rápido; no generalización abierta ni validación exhaustiva.",
     "NeuroCore1.0 candidata interna, API1.0, núcleo RelativeCore FULL intacto; 0.4/0.3/0.1 preservadas. No integración Nilo ni release público.",
     "CR11 STOP técnico externo sin runtime; no reabrir por inercia.",
     "H parcial; G05/R-ACT-I3c/G09 abiertas, STOP y reservas intactos.",
     "Licencia raíz/gobernanza pendientes; Rust diferido, CI/archivo histórico parciales; autoverificación."
   ],
-  "future_execution_dependency": "NC-C4.2 requiere autorización crítica y cap nuevo si ejecución; congelar banco complejo multiaction y caracterización de recursos antes de datos. NC-C4.1 cap cerrado. Sin integración, otros repos, licencia, publicación, pago, instalación, CI, reservas ni STOP.",
+  "future_execution_dependency": "NC-C4.2 autorización delegada vigente; contrato, oportunidad, controles y cap600s antes de código/datos; no reutilizar saldo NC-C4.1 ni ampliar cap. Sin integración, otros repos, licencia/publicación, pago, instalación, CI, reservas, STOP ni excepción causal.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
@@ -281,9 +281,10 @@
     "protocols/NC_C4_1_contract.md",
     "evidence/NC_C4_1/manifest.json",
     "evidence/NC_C4_1_closure_20261212.md",
+    "protocols/NC_C4_2.md",
     "protocols/NC_C4_2.md"
   ],
-  "last_confirmed_non_state_write": "267fc361ad81f0737c55a4fe4a21b75dfb568bda",
+  "last_confirmed_non_state_write": "b773359c664b9cb9bc7a391a74b0374331f1b558",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -3331,9 +3332,13 @@
     "authorized_by_user": true,
     "date": "2026-12-07",
     "policy_path": "AGENTS.md",
-    "policy_commit": "3f920cf76b89f9352a38dba68ab5e80b61894efc",
-    "scope": "noncritical units within approved orientations, prospective contracts and bounded local calculation without paid costs",
-    "critical_requires_explicit_user_approval": true
+    "policy_commit": "b773359c664b9cb9bc7a391a74b0374331f1b558",
+    "scope": "noncritical units within approved orientations and NC engineering validation; evaluate logic, nonfragmentation, optimization, alignment; preregister controls, stop and bounded reversible no-paid local calculation",
+    "critical_requires_explicit_user_approval": true,
+    "ratified_date": "2026-12-12",
+    "ratified_by_user": true,
+    "nc_low_risk_local_lot_cap_seconds": 600,
+    "individual_routine_approval_required": false
   },
   "reference_brain_strategy": {
     "id": "CR",
@@ -5866,7 +5871,7 @@
       "protocol": "protocols/NC_C1.md",
       "proposed_next": "NC-C4.2_complex_multiaction_and_resources",
       "cap_proposed_seconds": 600,
-      "cap_approved": false,
+      "cap_approved": true,
       "integration_authorized": false,
       "documentary_commit": "5cf1b81bfbdb0867949d42f2465bda9160fe865f",
       "verified_paths": [
@@ -6002,6 +6007,17 @@
         "previous_dynamic_preserved": true,
         "nilo_executed": false,
         "nilo_modified": false
+      },
+      "nc_c4_2": {
+        "status": "authorized_by_delegation_prospective_contract_pending",
+        "approval_mode": "delegated_noncritical",
+        "explicit_individual_approval": false,
+        "policy_commit": "b773359c664b9cb9bc7a391a74b0374331f1b558",
+        "cap_seconds": 600,
+        "cap_closed": false,
+        "executed": false,
+        "core_modified": false,
+        "integration_authorized": false
       }
     }
   }
