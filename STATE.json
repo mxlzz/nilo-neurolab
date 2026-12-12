@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "NC_C4_2_delegated_design_and_conditional_execution_authorized_not_executed",
-  "stage": "NC_C4_2_prospective_contract",
-  "current_task": "freeze_discriminating_complex_multiaction_and_resources_contract_then_execute_conditionally",
-  "next_action": "Preparar contrato prospectivo y certificar oportunidad de NC-C4.2; reutilizar ConservativeCore y bancos, agrupar validación compleja K>2 y costes K26/64, ejecutar condicionalmente cap600s local por delegación. Continuar sin confirmación rutinaria; detener sólo por bloqueo real o decisión crítica.",
+  "status": "NC_C4_2_joint_negative_technical_resource_pass_offline_diagnosis_delegated",
+  "stage": "NC_C4_2_offline_diagnosis",
+  "current_task": "diagnose_archived_multiaction_failures_and_evaluate_marginal_value_without_new_training",
+  "next_action": "Diagnóstico offline agrupado de NC-C4.2 con snapshots finales, cintas y registros existentes: separar competencia fuera del par de discriminación intrapar, márgenes, restricciones de checkpoints y alternativas simples. Contrafactual par sólo evaluador, no máscara real ni gate post hoc. Evaluar lógica, reutilización, alineación y valor marginal; corrección mínima sólo si justificada dentro de delegación, en caso contrario detener/replantear. Sin nueva cohorte ni tuning, núcleo congelado. No aprobación rutinaria.",
   "scientific_next": "No nueva campaña autorizada; NC5.0 PASS local, NC2 global parcial y G05/R-ACT-I3c/G09 abiertos; preservar H/N y negativos.",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
@@ -31,14 +31,14 @@
     "26000..26019"
   ],
   "blockers": [
-    "NC-C4.1 PASS local; pendiente prueba conjunta de capacidades complejas K>2 y coste cuadrático. NC-C4.2 autorizada por delegación, no bloqueo humano; preflight/contrato/oportunidad pendientes. Percepción, parámetros de acción, motivación, crédito de cadenas y runtime portable pendientes. NC-C4.0 negativa preservada.",
+    "NC-C4.2 J/R/F0/4, Tpos/V0/4, Q1/4, D2/4; coste denso cuadrático. No suficiencia multiaction conjunta ni ampliar percepción sin resolver/delimitar repertorio. Diagnóstico offline autorizado por delegación, sin bloqueo humano.",
     "NC5.0 J7/8, R7/8 por caso3 Q contextual negativo; NC2 global parcial, NC3.1 caso5 negativo rápido; no generalización abierta ni validación exhaustiva.",
     "NeuroCore1.0 candidata interna, API1.0, núcleo RelativeCore FULL intacto; 0.4/0.3/0.1 preservadas. No integración Nilo ni release público.",
     "CR11 STOP técnico externo sin runtime; no reabrir por inercia.",
     "H parcial; G05/R-ACT-I3c/G09 abiertas, STOP y reservas intactos.",
     "Licencia raíz/gobernanza pendientes; Rust diferido, CI/archivo histórico parciales; autoverificación."
   ],
-  "future_execution_dependency": "NC-C4.2 autorización delegada vigente; contrato, oportunidad, controles y cap600s antes de código/datos; no reutilizar saldo NC-C4.1 ni ampliar cap. Sin integración, otros repos, licencia/publicación, pago, instalación, CI, reservas, STOP ni excepción causal.",
+  "future_execution_dependency": "NC-C4.2 cap600s cerrado, 148.54s medidos; no reutilizar saldo. Diagnóstico offline reversible con evidencia existente autorizado bajo regla ratificada, no nueva cohorte ni núcleo modificado. Cualquier nueva intervención requiere justificación y contrato prospectivo; si crítica, decisión explícita. H/gates/STOP/reservas intactos, sin pago ni integración.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
@@ -282,9 +282,11 @@
     "evidence/NC_C4_1/manifest.json",
     "evidence/NC_C4_1_closure_20261212.md",
     "protocols/NC_C4_2.md",
-    "protocols/NC_C4_2.md"
+    "protocols/NC_C4_2_contract.md",
+    "evidence/NC_C4_2/manifest.json",
+    "evidence/NC_C4_2_closure_20261212.md"
   ],
-  "last_confirmed_non_state_write": "b773359c664b9cb9bc7a391a74b0374331f1b558",
+  "last_confirmed_non_state_write": "af44d9128d65720c56ba9a2d21499d1a64d3abc0",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -986,7 +988,9 @@
     "neurocore/NEUROCORE_1_MANIFEST.json",
     "protocols/NC_HANDOFF.md",
     "evidence/NC_C4_1/results.zip",
-    "evidence/NC_C4_1/manifest.json"
+    "evidence/NC_C4_1/manifest.json",
+    "evidence/NC_C4_2/results.zip",
+    "evidence/NC_C4_2/manifest.json"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -5869,9 +5873,9 @@
       "manifest_blobs_verified": 8,
       "operations": 26,
       "protocol": "protocols/NC_C1.md",
-      "proposed_next": "NC-C4.2_complex_multiaction_and_resources",
-      "cap_proposed_seconds": 600,
-      "cap_approved": true,
+      "proposed_next": "NC-C4.2_offline_diagnosis_and_marginal_value_review",
+      "cap_proposed_seconds": null,
+      "cap_approved": false,
       "integration_authorized": false,
       "documentary_commit": "5cf1b81bfbdb0867949d42f2465bda9160fe865f",
       "verified_paths": [
@@ -6009,15 +6013,40 @@
         "nilo_modified": false
       },
       "nc_c4_2": {
-        "status": "authorized_by_delegation_prospective_contract_pending",
+        "status": "negative_joint_functional_technical_resource_fixture_pass",
         "approval_mode": "delegated_noncritical",
         "explicit_individual_approval": false,
         "policy_commit": "b773359c664b9cb9bc7a391a74b0374331f1b558",
         "cap_seconds": 600,
-        "cap_closed": false,
-        "executed": false,
+        "cap_closed": true,
+        "executed": true,
         "core_modified": false,
-        "integration_authorized": false
+        "integration_authorized": false,
+        "contract_commit": "5722ca463a9c54adc79c945066864349e3d7c223",
+        "runner_commit": "4a096c1080480b5bc307fafd5faeae2cfd438d2f",
+        "closure_commit": "af44d9128d65720c56ba9a2d21499d1a64d3abc0",
+        "manifest": "evidence/NC_C4_2/manifest.json",
+        "archive": "evidence/NC_C4_2/results.zip",
+        "archive_blob": "65167d1d3b5ca74bf60feb8d2f11951aa49f1ae4",
+        "cases": 4,
+        "decisions": 185304,
+        "measured_wall_seconds": 148.54,
+        "FULL_J": 0,
+        "FULL_R": 0,
+        "FULL_F": 0,
+        "FULL_Tpos": 0,
+        "FULL_Q": 1,
+        "FULL_D": 2,
+        "FULL_P": 4,
+        "FULL_S": 4,
+        "TAB_A": 0,
+        "TAB_F": 4,
+        "resource_fixtures": 2,
+        "offline_audit": "PASS_self",
+        "accepted": false,
+        "nilo_executed": false,
+        "nilo_modified": false,
+        "diagnosis_delegated": true
       }
     }
   }
