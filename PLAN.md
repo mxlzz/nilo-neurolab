@@ -1,3 +1,7 @@
+# Plan vigente — NC4.0 PASS local; NC5.0 propuesta
+
+NC4.0 PASS local T/F/aislamiento/recursos: 8/8 individuos,4/4 pares, 46080 decisiones +46080 replay técnico exacto; 4 configuraciones frontera,136+6 rechazos, 4096 stress, 128 instancias ~90966B trazados/individuo entrenado, 0.866ms decisión amortizada. 246.76s subtotal/600. 0.4 candidata interna (RelativeCore FULL sin cambio), 0.3/0.1 preservadas, NC2 global parcial; no release público/integración. [Cierre](evidence/NC4_0_closure_20261212.md), [uso](neurocore/NC4_USAGE.md), [NC5.0](protocols/NC5_0.md) propuesta crítica. H/gates/STOP/reservas intactos.
+
 # Plan vigente — NC3.1 PASS local, NC4.0 propuesta
 
 NC3.1 PASS conjunto local J/F/TR7/8 (XOR4/4 MUX3/4), R/K/E/C/M/G8/8, 407920 decisiones, auditoría PASS y 8 snapshots exactos; 289.44s subtotal,430.42s conservador/600. Candidata interna limitada NeuroCore0.3 (RelativeCore FULL), NC2 global parcial, 0.1 preservada. Caso5 MUX transferencia rápida FAIL, no tuning. [Cierre](evidence/NC3_1_closure_20261212.md), [uso](neurocore/NC3_USAGE.md), [NC4.0](protocols/NC4_0.md) propuesta crítica. Sin release público/integración; H/gates/STOP/reservas intactos.
