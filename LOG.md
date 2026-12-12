@@ -417,3 +417,8 @@ NC5.0 PASS local T/D/recursos, J7/8 (XOR3/4 MUX4/4), R7/8 (Q caso3 negativo), F/
 ## 12/12/2026 — NC-C1 cierre
 Usuario acepta NeuroCore1.0 interna y autoriza evaluación documental sin integración. NC-C1 PASS documental: 8/8 blobs de entrega, 26 operaciones Nilo, una acción física pendiente, Python portable3.12.10 vs NeuroCore3.13.5/NumPy2.3.5; compatibilidad parcial, no ejecución. [Contrato](protocols/NC_C1.md). Propuesta NC-C2 aislada, cap300s nuevo sujeto a autorización; sin cambios del núcleo ni otros repos, H/gates/STOP/reservas intactos.
 Cortes NeuroLab 4aaadbf249a00842f81c4e185e32725f88e0208a; Nilo 4f69bcb3e0629bcd91ae77f3536a7c534f1c2baa. PR0, runs activos0. No pruebas nuevas, no cap consumido. Decisión propia: fixture candidato rest/wait, sin seleccionar pares por política externa.
+
+
+## 12/12/2026 — NC-C2 cierre
+NC-C2 PASS técnico aislado T11 grupos/P15/15/F32/32 (dos individuos,96 checkpoints exactos); O sintético1 vs .5, NULL.5/.5. Wall7.35s, cap300s cerrado. [Cierre](evidence/NC_C2_closure_20261212.md), [adaptador](compatibility/ncc2_adapter.py), [contrato](protocols/NC_C2_contract.md). No Nilo ejecutado/integrado, núcleo intacto; no nueva evidencia de aprendizaje. [NC-C3](protocols/NC_C3.md) propuesta documental cardinalidad de acciones, decisión crítica. H/gates/STOP/reservas intactos.
+Contrato d2d166b7, código c37a6737, archivo dfb11795, blob2f498fb1 exacto. DNS no disponible, seis fuentes transferidas con hash exacto; sin mock. Auditoría offline PASS. Cap cerrado, no integración.

@@ -1,0 +1,65 @@
+{
+  "contract_commit": "d2d166b7fff227a9ed3549d4f1f4fc89f2c46a34",
+  "code_commit": "c37a6737b4ca14c3a716f0a1e6e44d2f91e4f429",
+  "archive_commit": "dfb117950d6313a7b3576ac48adfdedd22830477",
+  "source_manifest_verified": 8,
+  "executable_blobs_local_verified": 6,
+  "files": {
+    "compatibility/ncc2_adapter.py": {
+      "git_blob": "f9a246310483c1b707c870f916d63a164b3d2ebb",
+      "sha256": "4b4964028984357039af0ce9f8d66d23fb58ef93075a541f05c208ff38a03eaa"
+    },
+    "experiments/ncc2.py": {
+      "git_blob": "3852b2b5c8a8e4198b4067b79ec41bf7a3ef4d9e",
+      "sha256": "ac89036832d7d4d2a7f2cab89c35ce8b7123057a08d62fceb24eeeb90b5bc3ba"
+    },
+    "evidence/NC_C2/result.b64": {
+      "git_blob": "2f498fb1425aecb5ee0dfa317672b520f4ff98d7",
+      "sha256": "dcbbed1f0c9ed70e4a949b28a6940e9f73486fd0ad0059d157675fd7cc4ac2bc",
+      "bytes": 9488,
+      "encoding": "base64(gzip(JSON))",
+      "gzip_sha256": "7ccbe861ec8864e0acbb2fddd47cda142ab4b67b16b0441c867e9b74d4b85540",
+      "raw_sha256": "9c63d83b52ba9cd4586536399e1eaf5c6658c5d51b75a8ab935574e1c0fc5a29",
+      "raw_bytes": 60391
+    }
+  },
+  "results": {
+    "T_groups": 11,
+    "P_restarts": 8,
+    "P_rollbacks": 7,
+    "F_decisions": 32,
+    "F_actors": 2,
+    "F_checkpoints_per_decision": 3,
+    "O": {
+      "hist": 1,
+      "react": 0.5,
+      "null_hist": 0.5,
+      "null_react": 0.5
+    },
+    "T_journal_events": 82,
+    "F_journal_events": 256,
+    "P_reference_journal_events": 7,
+    "final_neural_snapshot_sha256": {
+      "101": "987a3b1ab7ebbe1f4932a7ee9d69a0cf5d5fe5e15d6d2aba26cfd9914af535d8",
+      "102": "45770efb29cfe47195a7691a13b957a38f2155598d4f6e5d0ade71048726422c"
+    },
+    "P_final_adapter_snapshot_sha256": "1b45208dd529ec722f01c5cf44a73b6515a2014b189dcbbef8ed2d2ce2fdf2f8"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "sqlite": "3.46.1",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "threads": 1
+  },
+  "cost": {
+    "runner_wall_seconds": 7.35,
+    "inner_wall_seconds": 6.444167854,
+    "peak_traced_bytes": 891457,
+    "process_maxrss_kb": 100512,
+    "cap_seconds": 300,
+    "preflight_archive_audit_not_in_runner_time": true
+  },
+  "audit": "PASS offline original JSON; script recorded after execution, not independent replay",
+  "integration": false
+}

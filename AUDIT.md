@@ -483,3 +483,8 @@ NC5.0 PASS local T/D/recursos, J7/8 (XOR3/4 MUX4/4), R7/8 (Q caso3 negativo), F/
 ## 12/12/2026 — NC-C1 autoverificación documental
 Usuario acepta NeuroCore1.0 interna y autoriza evaluación documental sin integración. NC-C1 PASS documental: 8/8 blobs de entrega, 26 operaciones Nilo, una acción física pendiente, Python portable3.12.10 vs NeuroCore3.13.5/NumPy2.3.5; compatibilidad parcial, no ejecución. [Contrato](protocols/NC_C1.md). Propuesta NC-C2 aislada, cap300s nuevo sujeto a autorización; sin cambios del núcleo ni otros repos, H/gates/STOP/reservas intactos.
 Una pendiente física no es crédito general; cuatro estados de acción no equivalen a tres consecuencias. Sensaciones cualitativas sin acceso a reservas ocultas; no confundir éxito con reward. Runtime no comprobado, sin ejecución. Contrato de aceptación T/P/O/F propuesto, no resultados. No auditor independiente.
+
+
+## 12/12/2026 — NC-C2 autoverificación
+NC-C2 PASS técnico aislado T11 grupos/P15/15/F32/32 (dos individuos,96 checkpoints exactos); O sintético1 vs .5, NULL.5/.5. Wall7.35s, cap300s cerrado. [Cierre](evidence/NC_C2_closure_20261212.md), [adaptador](compatibility/ncc2_adapter.py), [contrato](protocols/NC_C2_contract.md). No Nilo ejecutado/integrado, núcleo intacto; no nueva evidencia de aprendizaje. [NC-C3](protocols/NC_C3.md) propuesta documental cardinalidad de acciones, decisión crítica. H/gates/STOP/reservas intactos.
+O construcción analítica, P precommit no crash durante commit, 2 individuos no32 sujetos, hashes y journal no snapshots completos archivados. measurement_id de fixture repetido, no validación externa. Runtime portable no probado; cap wall subtotal. No auditor independiente.
