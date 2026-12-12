@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "NC_C3_0_documentary_PASS_dynamic_action_repertoire_NC_C3_1_approval_pending",
-  "stage": "NC_C3_1_critical_decision",
-  "current_task": "await_user_approval_dynamic_action_registry_candidate_and_local_budget",
-  "next_action": "Solicitar aprobación NC-C3.1: implementación separada de 1.0 con registro dinámico por identidad, alta/baja/reactivación y disponibilidad variable, validación agrupada técnica/funcional, cap600s local nuevo. Congelar contrato definitivo antes de datos. No integrar ni modificar otros repos.",
+  "status": "NC_C3_1_local_PASS_dynamic_repertoire_candidate_NC_C4_0_approval_pending",
+  "stage": "NC_C4_0_critical_decision",
+  "current_task": "await_user_approval_cumulative_regression_dynamic_candidate",
+  "next_action": "Solicitar autorización NC-C4.0: revisión de bancos acumulativos NC5/NC3, reutilización, contrato y regresión local condicional de candidata dinámica, cap nuevo600s. Preservar 1.0; sin integración, otros repos, reservas ni nueva excepción causal.",
   "scientific_next": "No nueva campaña autorizada; NC5.0 PASS local, NC2 global parcial y G05/R-ACT-I3c/G09 abiertos; preservar H/N y negativos.",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
@@ -31,14 +31,14 @@
     "26000..26019"
   ],
   "blockers": [
-    "NC-C3.0 documental cerrado; repertorio dinámico aún no implementado. NC-C3.1 requiere aprobación de ejecución y cap600s. Percepción, parámetros de acciones, motivación, crédito de cadenas y runtime portable pendientes.",
+    "NC-C3.1 PASS local, candidata dinámica separada. Falta regresión acumulativa de capacidades v1 (lector LMS nuevo); NC-C4.0 requiere autorización. Percepción configurable, parámetros de acciones, motivación, crédito de cadenas y runtime portable pendientes.",
     "NC5.0 J7/8, R7/8 por caso3 Q contextual negativo; NC2 global parcial, NC3.1 caso5 negativo rápido; no generalización abierta ni validación exhaustiva.",
     "NeuroCore1.0 candidata interna, API1.0, núcleo RelativeCore FULL intacto; 0.4/0.3/0.1 preservadas. No integración Nilo ni release público.",
     "CR11 STOP técnico externo sin runtime; no reabrir por inercia.",
     "H parcial; G05/R-ACT-I3c/G09 abiertas, STOP y reservas intactos.",
     "Licencia raíz/gobernanza pendientes; Rust diferido, CI/archivo histórico parciales; autoverificación."
   ],
-  "future_execution_dependency": "Nueva autorización crítica NC-C3.1 y cap600s; congelar algoritmo, contrato, semillas y banco de regresión antes de código/datos. No integración, otros repos, licencia, publicación, pago, instalación, CI, reservas ni STOP.",
+  "future_execution_dependency": "Nueva autorización crítica NC-C4.0 y cap600s local; congelar contrato y banco antes de datos. NC-C3.1 cap cerrado. No integración, otros repos, licencia, publicación, pago, instalación, CI, reservas ni STOP.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
@@ -269,9 +269,13 @@
     "evidence/NC_C2_closure_20261212.md",
     "protocols/NC_C3.md",
     "evidence/NC_C3_0_review_20261212.md",
-    "protocols/NC_C3_1.md"
+    "protocols/NC_C3_1.md",
+    "protocols/NC_C3_1_contract.md",
+    "evidence/NC_C3_1/manifest.json",
+    "evidence/NC_C3_1_closure_20261212.md",
+    "protocols/NC_C4_0.md"
   ],
-  "last_confirmed_non_state_write": "ac52feb3ea5fc646dd6d71fddcec4a2bab161317",
+  "last_confirmed_non_state_write": "ba65d958165f82eb066e6da890bfd1c3965b889e",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -5850,7 +5854,7 @@
       "manifest_blobs_verified": 8,
       "operations": 26,
       "protocol": "protocols/NC_C1.md",
-      "proposed_next": "NC-C3.1_dynamic_repertoire_candidate",
+      "proposed_next": "NC-C4.0_cumulative_regression",
       "cap_proposed_seconds": 600,
       "cap_approved": false,
       "integration_authorized": false,
@@ -5901,6 +5905,31 @@
         "core_modified": false,
         "proposed_cap_seconds": 600,
         "cap_approved": false
+      },
+      "nc_c3_1": {
+        "approved": true,
+        "status": "PASS_local_candidate_not_release",
+        "cap_seconds": 600,
+        "cap_closed": true,
+        "contract_commit": "ed3072dc1c670297b198bc63efed405e4d0f9a62",
+        "candidate_commit": "18f51937487741f80b531899d2dfd09b4d6b8347",
+        "runner_commit": "bf039c953f66a34989ebd2d844502e4cdd5ba9f3",
+        "archive_verified_commit": "248bd97c06bc463957046a97a47fb754138e4705",
+        "closure_commit": "ba65d958165f82eb066e6da890bfd1c3965b889e",
+        "manifest": "evidence/NC_C3_1/manifest.json",
+        "candidate": "neurocore/dynamic_actions.py",
+        "T_checks": 33,
+        "P_restores": 5,
+        "F": 8,
+        "R": 4,
+        "decisions": 86016,
+        "wall_seconds_measured_subtotal": 28.75,
+        "archive_raw_sha256": "e27bf883cc6ff7e6b8266a3d84dc0aa66790984f0f8a26387aaa9e443b1573de",
+        "offline_audit": "PASS_self",
+        "v1_manifest_blobs_unchanged": 8,
+        "nilo_modified": false,
+        "nilo_executed": false,
+        "cumulative_regression_complete": false
       }
     }
   }
