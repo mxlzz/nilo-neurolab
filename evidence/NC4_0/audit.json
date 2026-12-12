@@ -1,0 +1,1 @@
+{"checks":{"F":true,"T":true,"cap":true,"isolation":true,"resources":true},"decisions_compared":92160,"decisions_recomputed":46080,"files_verified":11,"individuals":8,"measured_subtotal_before_audit_s":243.73,"pairs":4,"raw_files_reconstructed":16,"snapshots_restored":8,"status":"PASS"}
