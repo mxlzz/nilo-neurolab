@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "NC5_0_local_PASS_NeuroCore_1_0_limited_internal_candidate_NC_engineering_plan_complete_handoff_decision_pending",
-  "stage": "NC_HANDOFF_critical_decision",
-  "current_task": "await_user_decision_on_limited_delivery_and_separate_Nilo_compatibility_assessment_or_new_scientific_question",
-  "next_action": "Presentar entrega interna NeuroCore1.0 de alcance explícito. Plan NC0–5 ingeniería completado localmente. Solicitar decisión crítica: autorizar evaluación de compatibilidad con Nilo bajo contrato separado (sin integración ni cambio de otros repos), o definir nueva pregunta científica concreta. No repetir NC5 por rutina. Integración efectiva, licencia raíz y release público requieren decisión separada.",
+  "status": "NC_C1_documentary_PASS_limited_delivery_accepted_NC_C2_approval_pending",
+  "stage": "NC_C2_critical_decision",
+  "current_task": "await_user_approval_isolated_compatibility_fixture",
+  "next_action": "Solicitar autorización explícita NC-C2, fixture aislado T/P/O/F según protocols/NC_C1.md y cap nuevo máximo300s local. No integrar Nilo, modificar otros repos ni ampliar núcleo por anticipado.",
   "scientific_next": "No nueva campaña autorizada; NC5.0 PASS local, NC2 global parcial y G05/R-ACT-I3c/G09 abiertos; preservar H/N y negativos.",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
@@ -31,14 +31,14 @@
     "26000..26019"
   ],
   "blockers": [
-    "Decisión crítica de transición: aceptar entrega limitada y eventualmente autorizar evaluación separada de compatibilidad, o nueva pregunta científica.",
+    "NC-C1 evaluación documental cerrada; falta autorización NC-C2 y cap300s. Runtime portable y señales reales no verificados.",
     "NC5.0 J7/8, R7/8 por caso3 Q contextual negativo; NC2 global parcial, NC3.1 caso5 negativo rápido; no generalización abierta ni validación exhaustiva.",
     "NeuroCore1.0 candidata interna, API1.0, núcleo RelativeCore FULL intacto; 0.4/0.3/0.1 preservadas. No integración Nilo ni release público.",
     "CR11 STOP técnico externo sin runtime; no reabrir por inercia.",
     "H parcial; G05/R-ACT-I3c/G09 abiertas, STOP y reservas intactos.",
     "Licencia raíz/gobernanza pendientes; Rust diferido, CI/archivo histórico parciales; autoverificación."
   ],
-  "future_execution_dependency": "Nueva autorización explícita para evaluación de compatibilidad o nueva investigación, contrato y presupuesto separado antes de ejecutar. Integración real/otros repos/licencia raíz/publicación requieren decisión específica. NC5 cap cerrado, excepción no usada, sin saldo. No cambiar objetivo, gates, STOP o reservas.",
+  "future_execution_dependency": "NC-C2 requiere autorización explícita y cap nuevo300s local; congelar fixture/contrato antes de código/datos. No integración, otros repos, licencia, publicación, pago, instalación, CI, reservas ni STOP.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
@@ -262,9 +262,10 @@
     "evidence/NC5_0_closure_20261212.md",
     "neurocore/NEUROCORE_1_API.md",
     "neurocore/NEUROCORE_1_MANIFEST.json",
-    "protocols/NC_HANDOFF.md"
+    "protocols/NC_HANDOFF.md",
+    "protocols/NC_C1.md"
   ],
-  "last_confirmed_non_state_write": "6316c5ded9ff0b2ceff023a37e8ae256a35d9a9d",
+  "last_confirmed_non_state_write": "5cf1b81bfbdb0867949d42f2465bda9160fe865f",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -5834,6 +5835,30 @@
       "closure": "evidence/NC5_0_closure_20261212.md"
     },
     "engineering_plan_complete_local": true,
-    "scientific_goal_complete": false
+    "scientific_goal_complete": false,
+    "compatibility": {
+      "accepted_internal_delivery": true,
+      "documentary_status": "PASS_not_interoperability",
+      "source_neurolab": "4aaadbf249a00842f81c4e185e32725f88e0208a",
+      "source_nilo": "4f69bcb3e0629bcd91ae77f3536a7c534f1c2baa",
+      "manifest_blobs_verified": 8,
+      "operations": 26,
+      "protocol": "protocols/NC_C1.md",
+      "proposed_next": "NC-C2",
+      "cap_proposed_seconds": 300,
+      "cap_approved": false,
+      "integration_authorized": false,
+      "documentary_commit": "5cf1b81bfbdb0867949d42f2465bda9160fe865f",
+      "verified_paths": [
+        "protocols/NC_C1.md",
+        "README.md",
+        "PLAN.md",
+        "LOG.md",
+        "AUDIT.md",
+        "AGENTS.md",
+        "protocols/NC_HANDOFF.md",
+        "NC_MASTER_PLAN.md"
+      ]
+    }
   }
 }
