@@ -107,3 +107,8 @@ No interpretar continuidad como autorización de cap, ejecución ni integración
 ## NC-C2 cierre (12/12/2026)
 NC-C2 PASS técnico aislado T11 grupos/P15/15/F32/32 (dos individuos,96 checkpoints exactos); O sintético1 vs .5, NULL.5/.5. Wall7.35s, cap300s cerrado. [Cierre](evidence/NC_C2_closure_20261212.md), [adaptador](compatibility/ncc2_adapter.py), [contrato](protocols/NC_C2_contract.md). No Nilo ejecutado/integrado, núcleo intacto; no nueva evidencia de aprendizaje. [NC-C3](protocols/NC_C3.md) propuesta documental cardinalidad de acciones, decisión crítica. H/gates/STOP/reservas intactos.
 No ejecutar NC-C3 por mera continuidad. Mantener API1.0 congelada; no ampliar adaptador con política externa, ni integrar Nilo. STATE prevalece.
+
+
+## NC-C3.0 cierre (12/12/2026)
+NC-C3.0 PASS documental: requisito del usuario repertorio dinámico por identidad estable, altas/bajas/reactivación sin cambio de código ni reinicio, máscara de disponibilidad separada. 26 es sólo inventario Nilo; no objetivo fijo. [Revisión](evidence/NC_C3_0_review_20261212.md), [NC-C3.1](protocols/NC_C3_1.md) candidata separada y lote propuesto cap600s pendiente de aprobación. 1.0 congelada, sin ejecución ni integración, H/gates/STOP/reservas intactos.
+No ejecutar NC-C3.1 por mera continuidad, no hardcodear cardinalidad Nilo ni selector externo. Registro dinámico con IDs semánticos estables, separación disponibilidad/valor; preservar aprendizaje previo y versión 1.0.

@@ -422,3 +422,8 @@ Cortes NeuroLab 4aaadbf249a00842f81c4e185e32725f88e0208a; Nilo 4f69bcb3e0629bcd9
 ## 12/12/2026 — NC-C2 cierre
 NC-C2 PASS técnico aislado T11 grupos/P15/15/F32/32 (dos individuos,96 checkpoints exactos); O sintético1 vs .5, NULL.5/.5. Wall7.35s, cap300s cerrado. [Cierre](evidence/NC_C2_closure_20261212.md), [adaptador](compatibility/ncc2_adapter.py), [contrato](protocols/NC_C2_contract.md). No Nilo ejecutado/integrado, núcleo intacto; no nueva evidencia de aprendizaje. [NC-C3](protocols/NC_C3.md) propuesta documental cardinalidad de acciones, decisión crítica. H/gates/STOP/reservas intactos.
 Contrato d2d166b7, código c37a6737, archivo dfb11795, blob2f498fb1 exacto. DNS no disponible, seis fuentes transferidas con hash exacto; sin mock. Auditoría offline PASS. Cap cerrado, no integración.
+
+
+## 12/12/2026 — NC-C3.0 revisión documental
+NC-C3.0 PASS documental: requisito del usuario repertorio dinámico por identidad estable, altas/bajas/reactivación sin cambio de código ni reinicio, máscara de disponibilidad separada. 26 es sólo inventario Nilo; no objetivo fijo. [Revisión](evidence/NC_C3_0_review_20261212.md), [NC-C3.1](protocols/NC_C3_1.md) candidata separada y lote propuesto cap600s pendiente de aprobación. 1.0 congelada, sin ejecución ni integración, H/gates/STOP/reservas intactos.
+Cortes aac8226f9428ad051d1f0ce8fa6812257157b63e y 4f69bcb3e0629bcd91ae77f3536a7c534f1c2baa; PR0, CI activos0. Referencias externas consultadas, sin instalaciones. Decisión de diseño propuesta: lector por ID antes que embeddings o árbol. O derivación analítica no ejecutada; parámetros de implementación pendientes de contrato.
