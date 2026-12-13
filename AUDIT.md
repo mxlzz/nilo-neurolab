@@ -1,3 +1,7 @@
+
+# NC-C4 — revisión estratégica documental (13/12/2026)
+[Informe](evidence/NC_C4_strategic_review_20261213.md): cobertura P aislada no basta (J máximo2/4 si sólo P cambia); preservar candidatos, no nueva campaña ni promoción. Próxima unidad documental: identificabilidad de cobertura con información observable y presupuesto de visitas, sin entrenamiento ni cambio de gates; STOP si no discriminante. Autoverificación.
+
 # Auditoría documental — 24/11/2026
 
 Corte [c0c06c95c176eb9c0e0df71853313d16acda0f27](https://github.com/mxlzz/Nilo_public/commit/c0c06c95c176eb9c0e0df71853313d16acda0f27). Árbol no truncado: 265 archivos docs/neurolab (60 resultados), 196 experiments/neurolab (86 tests), 53 workflows neurolab-*; 514 archivos, 5.415.507 bytes. Revisión de estado, fundamentos, gates, cierres, evidencia central, código pertinente y CI H08b.19. No inspección línea por línea ni reproducción independiente.
