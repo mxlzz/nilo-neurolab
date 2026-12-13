@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "954dfe81d64708d60fe582878acfa51d82a64006",
+  "source_commit": "85744ab2e04c7d495b4d7d85e406a4daf35ea33b",
   "updated_at": "2026-12-13",
-  "status": "NC_F2_closed_pass_limited_F3_consolidation_review_next",
-  "stage": "NC_F3_functional_reference_review",
-  "current_task": "evaluate_consolidation_of_functional_reference_and_relevant_regression",
-  "next_action": "F3 revisión documental única de referencia funcional: contrastar V1, H0, P y J con F1; determinar alcance reutilizable y regresión acumulativa pertinente sin sumar capacidades, sin promoción, integración ni nuevo entrenamiento automático. Si exige decisión sustantiva elevarla.",
-  "acceptance": "F2 PASS delimitado: J8/8, G/D0/8, 24/24 brazos,109056 decisiones auditadas, J nuevos128/128 por endpoint, ventajas .50/.25 vsG y .50/.421875 vsD; soporte16, conservación y no reward nuevos8/8. Cap300 cerrado, cargo222.005s medido/estimado.",
+  "status": "NC_F3_closed_documentary_F4_orientation_approval_required",
+  "stage": "NC_F3_closed",
+  "current_task": "await_critical_F4_documentary_compatibility_orientation",
+  "next_action": "Solicitar autorización única para F4 diseño documental de compatibilidad con consumidor (cortes públicos, piloto aislado delimitado y regresión pertinente), sin promoción, integración ejecutada, código ni entrenamiento. Alternativa diferir. No abrir ensayo por inercia.",
+  "acceptance": "F3 PASS documental: dossier V1/H0/P/J y matriz F1, V1 8/8 blobs exactos, J/runner/wrapper coinciden manifiesto, CI0/0, regresión proporcional definida; sin ejecución ni promoción.",
   "authorization": {
     "route": "B",
     "user_approval": "2026-12-13: Apruebo, continuar (respuesta a recomendación de transición funcional y explicación de necesidades de Nilo).",
-    "scope": "F2 cerrado, cap300 sin saldo; F3 revisión documental de referencia funcional dentro de orientación aprobada. No promoción, integración, nueva campaña automática, reapertura STOP ni cambio de gates.",
+    "scope": "F3 documental cerrado; F4 fuera de autorización actual según roadmap. Sólo decisión crítica de orientación documental; cap0, sin promoción, integración, nueva campaña, reapertura STOP o cambio gates.",
     "delegation": {
       "enabled": true,
       "authorized_by_user": true,
@@ -53,7 +53,8 @@
     "NC_B4": "Cerrado negativo conjunto: P5/8 (XOR3 MUX2), L0/8, E0/7, B0/8; P holdout32/32 inicial y31/32 reorg, Brier8/8, cD8/8. 31 brazos completos, E0 parcial no imputado. No promoción.",
     "NC_B5": "Revisión de entrega aceptada; etapa NC-B cerrada delimitada, brecha combinada diferida sin derogación; V1 interna, H0 experimental y P parcial conservados.",
     "NC_F1": "Frontera funcional y oportunidad documental cerradas; brecha de identidad de efectos simultáneos y relevancia contextual; no ensayo ni nueva capacidad demostrada.",
-    "NC_F2": "PASS agrupado local J8/8 vs G/D0/8; transferencia/revisión/reversión de valor contextual de efectos conjuntos, sin reward nuevo, catálogo4→8. No representación rica ni causalidad neuronal demostrada; no promoción."
+    "NC_F2": "PASS agrupado local J8/8 vs G/D0/8; transferencia/revisión/reversión de valor contextual de efectos conjuntos, sin reward nuevo, catálogo4→8. No representación rica ni causalidad neuronal demostrada; no promoción.",
+    "NC_F3": "PASS documental de referencia delimitada y regresión pertinente; V1/H0/P/J no unificados; F4 orientación documental pendiente de aprobación crítica."
   },
   "reserved_seeds": [
     "1400..1419",
@@ -78,19 +79,16 @@
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
   "blockers": [
-    "F2 resuelve relevancia contextual y consecuencias simultáneas en dominio binario delimitado; brecha de representación rica con repertorio dinámico no derogada, F3 evalúa alcance y regresión pertinente.",
+    "Brecha de representación rica con repertorio dinámico no derogada; F3 consolidó referencias separadas. F4 compatibilidad documental fuera del permiso actual, requiere decisión de orientación.",
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "F3 documental; fuentes exactas, ZIP final local verificado y Biblioteca subida sin readback, cap0. No datos pendientes.",
+  "future_execution_dependency": "Autorización crítica F4 documental; cap0, sin datos ni CI pendientes.",
   "active_units": [],
   "parallel_limit": 3,
   "read_next": [
-    "evidence/NC_F2_closure_20261213.md",
-    "evidence/NC_F2/final_manifest.json",
+    "evidence/NC_F3_reference_consolidation_20261213.md",
     "protocols/NC_FUNCTIONAL_ROADMAP.md",
-    "protocols/NC_F1_functional_boundary.md",
-    "evidence/NC_B5_delivery_review_20261213.md",
     "neurocore/NEUROCORE_1_API.md"
   ],
   "evidence_refs": [
@@ -142,7 +140,8 @@
     "evidence/NC_F2/preflight_v2.json",
     "evidence/NC_F2/equivalence.json",
     "evidence/NC_F2_closure_20261213.md",
-    "evidence/NC_F2/final_manifest.json"
+    "evidence/NC_F2/final_manifest.json",
+    "evidence/NC_F3_reference_consolidation_20261213.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -155,10 +154,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "954dfe81d64708d60fe582878acfa51d82a64006",
+  "last_confirmed_non_state_write": "85744ab2e04c7d495b4d7d85e406a4daf35ea33b",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "954dfe81d64708d60fe582878acfa51d82a64006",
-    "record": "evidence/NC_F2_closure_20261213.md"
+    "base_commit": "85744ab2e04c7d495b4d7d85e406a4daf35ea33b",
+    "record": "evidence/NC_F3_reference_consolidation_20261213.md"
   }
 }

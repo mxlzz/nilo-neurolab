@@ -106,3 +106,6 @@ Usuario «Apruebo, continuar» tras explicación y recomendación de orientació
 
 ## NC-F2 — cierre PASS delimitado (13/12/2026)
 [Cierre](evidence/NC_F2_closure_20261213.md), [manifiesto](evidence/NC_F2/final_manifest.json): J8/8, G/D0/8, 24/24 brazos,109056 decisiones auditadas, J128/128 rankings nuevos en cada endpoint, ventajas .50/.25 vsG y .50/.421875 vsD. Preflight original costo negativo, cache E01 exacta4554/4554, fixture465/465. Cap300 cerrado cargo222.005s; ZIP local verificado y Biblioteca subida sin readback. Efectos conjuntos y valoración contextual validados localmente, no motivación/representación rica/causalidad neuronal ni promoción. F3 revisión documental de referencia y regresión pertinente, V1/STOP/gates/reservas intactos.
+
+## NC-F3 — referencia funcional consolidada (13/12/2026)
+[Dictamen y dossier](evidence/NC_F3_reference_consolidation_20261213.md): V1 interna intacta 8/8, H0 experimental, P parcial negativo, J experimental efectos conjuntos PASS8/8; no unión de capacidades ni promoción. Regresión documental de identidad y evidencia previa suficiente para este alcance, sin repetir cohortes. Brecha rica dinámica y gates originales intactos, cap0. Recomendar F4 diseño documental de compatibilidad con consumidor, sin integración, promoción ni ejecución; autorización crítica de orientación F4 pendiente.
