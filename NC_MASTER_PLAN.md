@@ -103,3 +103,6 @@ Usuario «Apruebo, continuar» tras explicación y recomendación de orientació
 
 ## NC-F2 — contrato agrupado y autorización delegada (13/12/2026)
 [Contrato](protocols/NC_F2_contract.md): predictor categórico lossless de4 perfiles y utilidad por cue, J/G/D,8 casos,109056 decisiones, transferencia/revisión selectiva de acciones nuevas sin reward y catálogo variable. Reutilizar H0 y sustrato DynamicCore sin entrenar encoder ternario; no prueba causal neuronal. Factorización diferida por falta de necesidad. Lote NC no crítico dentro de orientación funcional aprobada, cap300 nuevo/reserva60, guardas pre-data y llamadas cortas por brazo/caso. No datos abiertos, V1/gates/STOP intactos.
+
+## NC-F2 — cierre PASS delimitado (13/12/2026)
+[Cierre](evidence/NC_F2_closure_20261213.md), [manifiesto](evidence/NC_F2/final_manifest.json): J8/8, G/D0/8, 24/24 brazos,109056 decisiones auditadas, J128/128 rankings nuevos en cada endpoint, ventajas .50/.25 vsG y .50/.421875 vsD. Preflight original costo negativo, cache E01 exacta4554/4554, fixture465/465. Cap300 cerrado cargo222.005s; ZIP local verificado y Biblioteca subida sin readback. Efectos conjuntos y valoración contextual validados localmente, no motivación/representación rica/causalidad neuronal ni promoción. F3 revisión documental de referencia y regresión pertinente, V1/STOP/gates/reservas intactos.

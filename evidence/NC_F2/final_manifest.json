@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "source_commit": "954dfe81d64708d60fe582878acfa51d82a64006",
+  "contract": "5f9c46f796e4e97e1d6a7b5624a20c17ceac71b7",
+  "candidate": "311db58b14bd65a9da3ac5f6a0111b48722f5a06",
+  "runner": "c923192cf1df2efe1ab0f7860bf511ab6a6f109f",
+  "cache_wrapper": "98d6239c2b6c5c925865ebfd4657c5854a5cd7ea",
+  "status": "pass_grouped_limited",
+  "archive": {
+    "filename": "NC-F2_evidence_20261213.zip",
+    "bytes": 540686,
+    "sha256": "881fb20d465c99f13fd04421e1810334010d77ac0df038fbdbecd747b33699bc",
+    "entries": 97,
+    "local_crc_and_96_hashes_verified": true,
+    "exported_file_id": "file_00000000c2b4820eb68c1275586f45f1",
+    "library_file_id": "libfile_1722c22ad1d88191b949596fbbba0d05",
+    "library_backing_file": "file_00000000da2c820e9dee78385ea9206b",
+    "library_upload_succeeded": true,
+    "library_byte_readback": false
+  },
+  "aggregate_sha256": "f4d9061df76a8000684f97bf235abbe98d7fe1fe0ce5289af5aebdaf8879fe8e",
+  "raw_sha256": {
+    "0J": "916d461a0d4c343ffe8b038b5a0c89868c018f19ae75c2457cdb0ec403c4b49c",
+    "0G": "6c34775a1300584ec9a52ef945c73f133693105123f4fc6408da0f92952ba257",
+    "0D": "96350410007faf6c6bd45475dcbb6e6dc8972fe3b6133f9fdf360d8ec75e0f4b",
+    "1J": "5db3aa7a49163fb952c65806a1bad1a362bccbc8d0b94e1cf80dadb612e9434e",
+    "1G": "7c155d4895f5a4c90421c055ea7da7c5331ba84b3385f767eaa0bd6e5194d224",
+    "1D": "d8b8fd9f644b64bfe13ad4d453aead82d3ea702a09a0bbba4d48e2ead6d8ddb8",
+    "2J": "51bb479c358e720bac9cfa27aae347cf65bd5c1fbd47b63c5583eba098a4cb3b",
+    "2G": "4533dc3086bdfd062abde8289ff44524aab1238d3918ba4d85ccb0819009d3d7",
+    "2D": "bb7617a175ab0bcfe07c80e50321708ba878931ab282979929c9756ec4ec8bd0",
+    "3J": "84cc54cf6ca9b253006fc1a94526ea27e2a4ce9f180d65cf8fe7eb59c9248f99",
+    "3G": "aad77a8f4e78dab15bf3cf240ed033b48a3bad799d5364d748f495d677109ab2",
+    "3D": "2cb1bf6c077b5ec0f757042fcf09f41b37c92381e359554603e62f234868a498",
+    "4J": "fa1af7b01829b111ab5944e1e1f7943012d184cea3b7581107a55f8e2570897d",
+    "4G": "4c40c530bbbb1e02d54076cdb9753ae0ff10382238c093f5827c25a55060f992",
+    "4D": "8d71038d458b3ce7119235dd6a8bfd7340ae37ef9844710e618a775d280cba31",
+    "5J": "f5d2b8ac635915dfbb521a1ee199df528fb29ec4c5645e51ae04e2d683faeeeb",
+    "5G": "a76e161966d0f16c165bc2d8287258d59151e1c49f2c40d01c9a78d70cd61550",
+    "5D": "bb0435b8161313880cdc317c1eeddce731bd57a393616369ff13aeda0b5f16b0",
+    "6J": "4ee99ca38681010e20c811c923a80282380aa363334d412994c81e99e7792c51",
+    "6G": "48c2a1c1dc872898779d3cb4bac9198497115b69d5ebc17efbfcc26c487b0acc",
+    "6D": "18eb70049fe90665d565820b0a733748bfd1f2b183607c78cc9c1b85035fbc99",
+    "7J": "9806583c769e9671a982a44b3125235be9ad182029d8a34844d58b177dcbb678",
+    "7G": "ca426f2920dd5e098c2d5354fc7818f365aa37958a54954714528f065470a9b4",
+    "7D": "e46352e8a2cfb12043cbb5d85ef4b68bc5bb47c9f017554ea30d3f5b1b6e4555"
+  },
+  "complete_arms": 24,
+  "complete_decisions": 109056,
+  "offline_audits": 24,
+  "results": {
+    "J": {
+      "pass": 8,
+      "strata": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "min_support": 16,
+      "strict_new_correct": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "active_new_hits": [
+        376,
+        391,
+        387,
+        391
+      ],
+      "min_new_gap": [
+        1.9393121574860404,
+        1.9049924605278301,
+        1.8237861466662935,
+        1.8237861466662935
+      ],
+      "all_old_correct": true,
+      "unrewarded_new_rows": 16,
+      "other_utilities_preserved": 8,
+      "new_predictions_preserved": 8,
+      "no_new_reward": 8
+    },
+    "G": {
+      "pass": 0,
+      "min_support": 16,
+      "strict_new_correct": [
+        64,
+        96,
+        64,
+        64
+      ],
+      "active_new_hits": [
+        252,
+        336,
+        248,
+        260
+      ]
+    },
+    "D": {
+      "pass": 0,
+      "min_support": 16,
+      "strict_new_correct": [
+        64,
+        74,
+        64,
+        64
+      ],
+      "active_new_hits": [
+        243,
+        277,
+        249,
+        272
+      ]
+    }
+  },
+  "advantage": {
+    "G": {
+      "expansion": 0.5,
+      "revision": 0.25
+    },
+    "D": {
+      "expansion": 0.5,
+      "revision": 0.421875
+    }
+  },
+  "resources": {
+    "cap": 300,
+    "main_limit": 240,
+    "prior_charge": 42.39,
+    "arm_wall": 167.61546650099984,
+    "charged_before_closure": 210.00546650099983,
+    "audit_inner": 7.760712854999952,
+    "archive_inner": 0.06542843700003687,
+    "closure_conservative_charge": 12,
+    "accounted_total": 222.00546650099983,
+    "paid": 0,
+    "all_arms_exit0": true,
+    "limitations": "6s preliminary smoke conservatively estimated; closure12s includes7.826s internal measured; connector/admin wall not measured. Cache RAM cost not benchmarked separately."
+  }
+}

@@ -561,3 +561,6 @@ Autoverificación de igualdad en ejecución, integridad original, contabilidad y
 
 ## NC-B4 — cierre (13/12/2026)
 [Cierre](evidence/NC_B4_closure_20261213.md), [manifiesto](evidence/NC_B4/final_manifest.json): 29/29 pendientes completados, 31 brazos auditados, E0 parcial, P5/8 L0/8 E0/7 B0/8; P holdout32/32 y31/32, Brier8/8 y cD8/8, falla reorg/margen3/8. Cap650 cerrado, cargo459.793s estimado/medido. Raw ZIP local verificado y Biblioteca subida sin readback. STOP conjunto sin tuning. NC-B5 revisión documental única de entrega/alcance, no nuevas campañas automáticas, V1/gates/STOP/reservas intactos.
+
+## NC-F2 — cierre PASS delimitado (13/12/2026)
+[Cierre](evidence/NC_F2_closure_20261213.md), [manifiesto](evidence/NC_F2/final_manifest.json): J8/8, G/D0/8, 24/24 brazos,109056 decisiones auditadas, J128/128 rankings nuevos en cada endpoint, ventajas .50/.25 vsG y .50/.421875 vsD. Preflight original costo negativo, cache E01 exacta4554/4554, fixture465/465. Cap300 cerrado cargo222.005s; ZIP local verificado y Biblioteca subida sin readback. Efectos conjuntos y valoración contextual validados localmente, no motivación/representación rica/causalidad neuronal ni promoción. F3 revisión documental de referencia y regresión pertinente, V1/STOP/gates/reservas intactos.
