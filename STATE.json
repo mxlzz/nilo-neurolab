@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "42e37e15fb4deff57ab3948098cdb4c64f28d0b6",
+  "source_commit": "1472e0f01239eef29fcefe9d5edeb625c100fc03",
   "updated_at": "2026-12-13",
-  "status": "NC_F2_runner_frozen_neutral_preflight_next",
+  "status": "NC_F2_technical_pass_cost_preflight_negative_optimization_next",
   "stage": "NC_F2_joint_effect_contextual_value",
-  "current_task": "neutral_fixture_cost_and_opportunity_preflight",
-  "next_action": "Ejecutar fixture neutral definitivo y benchmark, verificar costo<=240s incluidos cargos previos, fuentes exactas, oportunidad analítica; no datos si falla. Si pasa, ejecutar un brazo por invocación corta con ledger.",
+  "current_task": "verify_exact_bounded_transition_cache_predata",
+  "next_action": "F2 T465/465 pero forecast corregido467.721s>240; no datos. Evaluar una optimización instrumental acotada exacta de transiciones repetidas, guardar original, probar equivalencia neutral y coste acumulado; si no cabe STOP. Sin ampliar cap ni alterar V1.",
   "acceptance": "F2 contrato prospectivo: 8 casos×3 modos,109056 decisiones, T100%, soporte56 celdas≥16, J conjunto≥7/8 y ventaja pareada≥.25 vs G/D, transferencia/revisión sin reward nuevo, cap300/reserva60. No resultados aún.",
   "authorization": {
     "route": "B",
@@ -82,11 +82,11 @@
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Construir candidata y runner separados, preflight sin semillas de desarrollo, ejecución individual corta y ledger; cap300 nuevo, sin reutilizar saldo.",
+  "future_execution_dependency": "Preflight v1 costo negativo; 18.03s cargo operativo, sin semillas de desarrollo. Optimización exclusivamente predata, no datos si guardas o presupuesto fallan.",
   "active_units": [
     {
       "id": "NC-F2",
-      "status": "candidate_and_runner_frozen_no_data",
+      "status": "technical465_pass_cost_negative_no_data",
       "cap_seconds": 300,
       "main_limit_seconds": 240,
       "owner": "canonical_main_single_writer",
@@ -95,12 +95,15 @@
         "fixture T100%",
         "forecast conservador dentro de240s"
       ],
-      "measured_preflight_seconds": 0
+      "measured_preflight_seconds": 12.03,
+      "conservative_debit_seconds": 18.03
     }
   ],
   "parallel_limit": 3,
   "read_next": [
     "protocols/NC_F2_contract.md",
+    "evidence/NC_F2_preflight_20261213.md",
+    "evidence/NC_F2/preflight_v1.json",
     "neurocore/multioutcome.py",
     "experiments/ncf2.py"
   ],
@@ -146,7 +149,9 @@
     "evidence/NC_B5_delivery_review_20261213.md",
     "protocols/NC_FUNCTIONAL_ROADMAP.md",
     "protocols/NC_F1_functional_boundary.md",
-    "protocols/NC_F2_contract.md"
+    "protocols/NC_F2_contract.md",
+    "evidence/NC_F2/preflight_v1.json",
+    "evidence/NC_F2_preflight_20261213.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -159,10 +164,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "42e37e15fb4deff57ab3948098cdb4c64f28d0b6",
+  "last_confirmed_non_state_write": "1472e0f01239eef29fcefe9d5edeb625c100fc03",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "42e37e15fb4deff57ab3948098cdb4c64f28d0b6",
-    "record": "experiments/ncf2.py"
+    "base_commit": "1472e0f01239eef29fcefe9d5edeb625c100fc03",
+    "record": "evidence/NC_F2/preflight_v1.json"
   }
 }
