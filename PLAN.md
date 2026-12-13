@@ -1,3 +1,6 @@
+# NC-C4 — cierre estratégico de transferencia (13/12/2026)
+[Informe](evidence/NC_C4_transfer_review_20261213.md): STOP de iteraciones de lector bajo evidencia actual, V1 binaria interna preservada, PAIR y PROJ testigos parciales no promovidos. Repertorio dinámico complejo pendiente, no reducir requisito unilateralmente. Decisión crítica: A) ingeniería neutral de estímulos independiente con entrega limitada; B) nueva orientación científica discriminante multiaction. No integración, nuevas campañas, reservas ni reapertura STOP. Autoverificación.
+
 # NC-C4 — identificabilidad de cobertura (13/12/2026)
 [Informe](evidence/NC_C4_coverage_identifiability_20261213.md): h es memoria interna observable antes de decisión, coincide con clave de predictor. Presupuesto P0 512+768 visitas; balance por recuento c,h,ID analíticamente viable, no garantiza U/V/REORG. No entrenamiento ni promoción. Próxima revisión agrupada de lectura U/V, representación y reorganización, o delimitación del repertorio si no discriminante. Autoverificación.
 
