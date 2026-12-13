@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "1472e0f01239eef29fcefe9d5edeb625c100fc03",
+  "source_commit": "52c43b0d77f7dbd30c383b6a137246dd1aa95a35",
   "updated_at": "2026-12-13",
-  "status": "NC_F2_technical_pass_cost_preflight_negative_optimization_next",
+  "status": "NC_F2_exact_cache_frozen_neutral_equivalence_next",
   "stage": "NC_F2_joint_effect_contextual_value",
-  "current_task": "verify_exact_bounded_transition_cache_predata",
-  "next_action": "F2 T465/465 pero forecast corregido467.721s>240; no datos. Evaluar una optimización instrumental acotada exacta de transiciones repetidas, guardar original, probar equivalencia neutral y coste acumulado; si no cabe STOP. Sin ampliar cap ni alterar V1.",
+  "current_task": "verify_transition_equivalence_and_cost_predata",
+  "next_action": "Ejecutar equivalencia neutral exacta del wrapper ncf2_fast y fixture/benchmark completo; contabilizar cargo previo18.03 y wall real. No datos si costo excede240 o falla equivalencia. Originales congelados.",
   "acceptance": "F2 contrato prospectivo: 8 casos×3 modos,109056 decisiones, T100%, soporte56 celdas≥16, J conjunto≥7/8 y ventaja pareada≥.25 vs G/D, transferencia/revisión sin reward nuevo, cap300/reserva60. No resultados aún.",
   "authorization": {
     "route": "B",
@@ -86,7 +86,7 @@
   "active_units": [
     {
       "id": "NC-F2",
-      "status": "technical465_pass_cost_negative_no_data",
+      "status": "cache_wrapper_frozen_no_data",
       "cap_seconds": 300,
       "main_limit_seconds": 240,
       "owner": "canonical_main_single_writer",
@@ -103,9 +103,9 @@
   "read_next": [
     "protocols/NC_F2_contract.md",
     "evidence/NC_F2_preflight_20261213.md",
-    "evidence/NC_F2/preflight_v1.json",
-    "neurocore/multioutcome.py",
-    "experiments/ncf2.py"
+    "experiments/ncf2_fast.py",
+    "experiments/ncf2.py",
+    "neurocore/multioutcome.py"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -164,10 +164,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "1472e0f01239eef29fcefe9d5edeb625c100fc03",
+  "last_confirmed_non_state_write": "52c43b0d77f7dbd30c383b6a137246dd1aa95a35",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "1472e0f01239eef29fcefe9d5edeb625c100fc03",
-    "record": "evidence/NC_F2/preflight_v1.json"
+    "base_commit": "52c43b0d77f7dbd30c383b6a137246dd1aa95a35",
+    "record": "experiments/ncf2_fast.py"
   }
 }
