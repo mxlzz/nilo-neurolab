@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "b89c787e9d0715318222ac81395e571466a5576b",
+  "source_commit": "7d8a1381adb861e661246d1197fccb3c42eef87c",
   "updated_at": "2026-12-13",
-  "status": "NC_B4_contextual_design_closed_critical_validation_authorization_required",
-  "stage": "NC_B4_contextual_composition_design_closed",
-  "current_task": "await_NC_B4_contextual_validation_authorization",
-  "next_action": "Solicitar autorización única NC-B4 de predictor de consecuencia condicionado por historia y acción, comparación L/P/E/B y validación agrupada de composición, transferencia a historias inéditas, revisión/reorganización y repertorio, cap600s. Si aprobada, congelar contrato definitivo/semillas/fuentes, preflight oportunidad/costo, ejecutar condicional sin tuning ni reabrir C4.",
+  "status": "NC_B4_authorized_contract_frozen_implementation_next",
+  "stage": "NC_B4_contextual_composition",
+  "current_task": "implement_freeze_candidate_and_runner_then_preflight",
+  "next_action": "Implementar candidata contextual L/P/E y runner B/L/P/E exactos al contrato, congelar y ejecutar preflight antes de datos; ejecutar una sola vez si pasa y cabe en cap.",
   "acceptance": "NC-B4 oportunidad analítica PASS: 208 XOR y136 MUX particiones balanceadas rango11; techo .5 de alias/tabla en holdout, predictor contextual con oportunidad1. Diseño único 8 casos,4 brazos,222208 decisiones propuestas, T100%, conjunto>=7/8 y>=3/4 por familia, sin ejecución. Cap0.",
   "authorization": {
     "route": "B",
-    "user_approval": "2026-12-13: Apruebo, continuar (respuesta directa a NC-B2 implementación y validación agrupada cap600s local).",
-    "scope": "Revisión y diseño documental ruta B, no campaña nueva automática, reapertura STOP, cambio de V1/gates, promoción o integración.",
+    "user_approval": "2026-12-13: Apruebo, continuar (respuesta directa al lote NC-B4 implementación/validación agrupada cap600s local).",
+    "scope": "NC-B4 agrupada prospectiva: implementación separada, fixture, preflight de coste, ejecución condicional y auditoría dentro de cap600, sin reabrir STOP/integrar/promover/modificar V1.",
     "delegation": {
       "enabled": true,
       "authorized_by_user": true,
@@ -25,7 +25,7 @@
       "nc_low_risk_local_lot_cap_seconds": 600,
       "individual_routine_approval_required": false
     },
-    "active_experimental_cap_seconds": 0,
+    "active_experimental_cap_seconds": 600,
     "paid_budget": 0,
     "critical": "nueva orientación científica, excepción, reapertura STOP, cambio de gates/alcance, integración, recursos no autorizados, acceso privado, licencia/publicación"
   },
@@ -79,25 +79,28 @@
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Autorización explícita de NC-B4 agrupada y cap600, después contrato definitivo, preflight de fuentes y presupuesto. Cap activo0; no datos abiertos.",
+  "future_execution_dependency": "Fuentes base NC-B2.zip verificadas; nueva candidata/runner, guardas y presupuesto prospectivo. No datos abiertos.",
   "active_units": [
     {
       "id": "NC-B4",
-      "status": "design_closed_critical_authorization_pending",
+      "status": "contract_frozen_no_data",
+      "cap_seconds": 600,
+      "owner": "canonical_main_single_writer",
       "depends_on": [
-        "autorización científica única y cap600",
-        "contrato final semillas fuentes y preflight"
+        "candidata y runner congelados",
+        "fuentes exactas",
+        "fixture 100%",
+        "coste conservador <=500s"
       ],
-      "owner": "canonical_main_single_writer"
+      "measured_preflight_seconds": 0
     }
   ],
   "parallel_limit": 3,
   "read_next": [
+    "protocols/NC_B4_contract.md",
     "protocols/NC_B4_contextual_composition_design.md",
-    "evidence/NC_B3_reference_review_20261213.md",
     "neurocore/composition_core.py",
-    "neurocore/predictive_core.py",
-    "protocols/NC_B2_contract.md"
+    "experiments/ncb2.py"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -125,7 +128,8 @@
     "evidence/NC_B2_closure_20261213.md",
     "evidence/NC_B2/manifest.json",
     "evidence/NC_B3_reference_review_20261213.md",
-    "protocols/NC_B4_contextual_composition_design.md"
+    "protocols/NC_B4_contextual_composition_design.md",
+    "protocols/NC_B4_contract.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -138,10 +142,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "b89c787e9d0715318222ac81395e571466a5576b",
+  "last_confirmed_non_state_write": "7d8a1381adb861e661246d1197fccb3c42eef87c",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "b89c787e9d0715318222ac81395e571466a5576b",
-    "record": "protocols/NC_B4_contextual_composition_design.md"
+    "base_commit": "7d8a1381adb861e661246d1197fccb3c42eef87c",
+    "record": "protocols/NC_B4_contract.md"
   }
 }
