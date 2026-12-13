@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "contract_commit": "6ce5d248cbbfe871b514dc531b8074c895094006",
+  "contract_blob": "dec6923fd2c5512ac629d903a55cda3c67c7b092",
+  "status": "pass_technical_limited",
+  "input": {
+    "bodylab_pin": "a54a72bbea20a8b94f7dd62d679c03e5906bc207",
+    "artifact_id": 16698718921,
+    "zip_sha256": "8a3e5ca3252c019c0559972e51aa0113bcf715d47ad78221ac0351026da87186",
+    "gzip_sha256": "464ca4c38b67c45fd9981db51dfd9ac4b471d4cdb2e0a4b22abf48547dc445d3",
+    "manifest_files_verified": 258,
+    "v1_source_archive_sha256": "881fb20d465c99f13fd04421e1810334010d77ac0df038fbdbecd747b33699bc",
+    "v1_remote_blobs": 8,
+    "v1_local_executable_blobs": 6,
+    "c2_blob": "f9a246310483c1b707c870f916d63a164b3d2ebb",
+    "c5_blob": "d6bf2736ffd25c50b208d46f1bebdfc1bf7de1b9"
+  },
+  "results": {
+    "cases": [
+      "D",
+      "G",
+      "R",
+      "S",
+      "V",
+      "X",
+      "Z"
+    ],
+    "samples": 2807,
+    "tokens": 5614,
+    "cues": 147,
+    "ticks": 5761,
+    "direct_snapshot_parity": 2807,
+    "unchanged_parameter_checks": 2807,
+    "restore": 7,
+    "original_trace_parity": 7,
+    "actions": {
+      "rest": 147,
+      "wait": 0
+    },
+    "profiles": {
+      "10": 2167,
+      "00": 640
+    },
+    "historical_receipts": {
+      "none": 2804,
+      "accepted": 2,
+      "raw": 1
+    },
+    "unique_projected_case_trajectories": 2,
+    "fixture_events": 8,
+    "project_rejects": 8,
+    "body_native_steps": 0,
+    "signals": 0
+  },
+  "resources": {
+    "cap": 120,
+    "principal_limit": 100,
+    "reserve": 20,
+    "preparation_conservative_charge": 25,
+    "runner_wall_s": 5.81,
+    "runner_inner_s": 4.663793777,
+    "peak_rss_KiB": 103700,
+    "audit_archive_conservative_charge": 20,
+    "accounted_total_s": 50.81,
+    "paid": 0,
+    "cap_closed": true,
+    "limitations": "Preparation and closing estimated conservatively; connector/admin wall not measured."
+  },
+  "archive": {
+    "name": "NC-F4-R_evidence_20261213.zip",
+    "bytes": 134219,
+    "sha256": "2f9bf212ee288491be661eacc77d395d2919b19e712d7288d7bff238c01ff1d3",
+    "entries": 17,
+    "source_file_id": "file_00000000b63c820eb519e406b10f9ec8",
+    "library_file_id": "libfile_7f0d946799a48191b18b7e24982f4c6e",
+    "library_backing_file": "file_000000000cdc820eb3376a85fbc36066",
+    "library_exact_byte_readback": true,
+    "runner_sha256": "257b145a87d8675d23aa305a71900a013e10c8aa637154fdfd3cc1a6b0d27932",
+    "result_sha256": "52edd799d2bff0eaed7b2a698a4e4451746dd44f50c274f581dc1b91ea06b07f",
+    "sqlite_sha256": "caa2e7c6009b0473494bf03114796011e07b5cf21cf98d25e00cca65d1c4dd57"
+  }
+}

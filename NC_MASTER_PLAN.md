@@ -112,3 +112,6 @@ Usuario «Apruebo, continuar» tras explicación y recomendación de orientació
 
 ## NC-F4 — compatibilidad documental y piloto diseñado (13/12/2026)
 [Contrato propuesto](protocols/NC_F4_consumer_compatibility.md): cortes Nilo 4f69bcb3, BodyLab a54a72bb (Session/4 B5-GP restringida), WorldLab ce723caf (W8.2). Priorizar V1 y replay owner-local aislado sin efectos ni aprendizaje, con C2/C5; J no necesario para este flujo, no integración ni equivalencia funcional. Cap0, V1 8/8, CI0/0. Próxima decisión crítica: autorizar piloto técnico replay/fixture condicional, cap120 propuesto/reserva20, sin ejecutar otros labs, promoción, instalación ni entrenamiento; o diferir.
+
+## NC-F4-R — piloto replay aislado PASS delimitado (13/12/2026)
+[Cierre](evidence/NC_F4_R_closure_20261213.md), [manifiesto](evidence/NC_F4_R_manifest.json): 7/7 casos,2807 muestras,5761 ticks lógicos,147 decisiones rest,2807 snapshots directos iguales y parámetros invariantes,7 restores, C2 fixture sin señales/efectos. Sólo dos cintas distintas y body_touch constante; no prueba de aprendizaje. ZIP y Biblioteca readback exactos. Cap120 cerrado, cargo50.81s estimado/medido, V1 intacta. B5-A aún pendiente; próxima decisión crítica: piloto cerrado BodyLab condicional a perfil aceptado, oportunidad y contrato/permiso, no integración Nilo/WorldLab. No más replay por inercia.
