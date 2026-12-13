@@ -129,7 +129,7 @@ def benchmark():
         result[mode]=dur
     return result
 
-def run(i,mode):
+def run(i,mode,checkpoint=None):
     b=bank(i);m=new(mode,BASE+i);r=random.Random(BASE+i);records=[];checkpoints=[];coverage=collections.Counter();probes={}
     for a in b['ids'][:4]:reg(m,a)
     for phase,events in enumerate(b['tape']):
@@ -148,6 +148,7 @@ def run(i,mode):
             else:coverage[phase,c,x,j]+=1
         if probe:assert m.parameter_digest()==before;probes[str(phase)]=dict(rows=rows,hits=dict(hits))
         checkpoints.append(dict(phase=phase,parameter=m.parameter_digest(),snapshot=digest(m.snapshot()),tick=m.tick));records.append(seq)
+        if checkpoint is not None:checkpoint(phase,seq,checkpoints[-1],probes.get(str(phase)))
     result=dict(i=i,mode=mode,tape_hash=digest(dump(b)),records=records,coverage=[[list(k),v] for k,v in sorted(coverage.items())],probes=probes,checkpoints=checkpoints)
     result['checks']=score(b,result);result['passed']=all(result['checks'].values());return result
 

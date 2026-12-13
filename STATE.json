@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "60bd6de55cedecb4852f13c39b082abd774f881a",
+  "source_commit": "fa0f95024101a21d4b29b3f916174321c625ec3e",
   "updated_at": "2026-12-13",
-  "status": "NC_B4_cost_STOP_no_data_resource_authorization_required",
-  "stage": "NC_B4_instrumental_stop_predata",
-  "current_task": "await_resource_decision_NC_B4",
-  "next_action": "Solicitar autorización únicamente para cap agregado650s inclusive21.47s ya medidos, reserva100s intacta, sin cambiar contrato científico. Si se aprueba, enmienda recursos y ejecución condicional única, sin repetir preflight por inercia ni reabrir C4.",
+  "status": "NC_B4_resource_amendment_approved_execution_next",
+  "stage": "NC_B4_contextual_composition",
+  "current_task": "execute_once_and_archive_NC_B4",
+  "next_action": "Ejecutar una sola vez driver de NC-B4 con fuentes exactas, preflight histórico conservado, ledger agregado y checkpoint por fase. Auditar y archivar resultados o parciales.",
   "acceptance": "NC-B4 pre-data T858/858, equivalencia292/292, coste negativo; STOP instrumental, no resultado científico. Preservar cap/ledger/criterios y fuentes.",
   "authorization": {
     "route": "B",
-    "user_approval": "2026-12-13: Apruebo, continuar (respuesta directa al lote NC-B4 implementación/validación agrupada cap600s local).",
-    "scope": "NC-B4 contrato y fuentes congelados; STOP instrumental por coste prospectivo, sin datos. Cap600 detenido; nueva ejecución sólo tras autorización crítica de recursos, conservando acumulado y reserva.",
+    "user_approval": "2026-12-13: Apruebo, continuar (respuesta directa a cap agregado650s, reserva100s y cálculo previo incluido).",
+    "scope": "NC-B4 campaña única, cap650 agregado, umbral550 y 21.47s previos; contrato científico intacto; no integración ni reapertura STOP.",
     "delegation": {
       "enabled": true,
       "authorized_by_user": true,
@@ -25,7 +25,7 @@
       "nc_low_risk_local_lot_cap_seconds": 600,
       "individual_routine_approval_required": false
     },
-    "active_experimental_cap_seconds": 0,
+    "active_experimental_cap_seconds": 650,
     "paid_budget": 0,
     "critical": "nueva orientación científica, excepción, reapertura STOP, cambio de gates/alcance, integración, recursos no autorizados, acceso privado, licencia/publicación"
   },
@@ -79,18 +79,18 @@
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Cost forecast corregido516.113s>500s. T858/858 y equivalencia292/292. Ningún dato de desarrollo abierto; autorización crítica de recursos >600s o cierre instrumental.",
+  "future_execution_dependency": "Cap650 autorizado, 21.47s medidos anteriores, reserva100, forecast516.113s. No datos abiertos en este commit.",
   "active_units": [
     {
       "id": "NC-B4",
-      "status": "STOP_instrumental_cost_no_data",
-      "cap_seconds": 600,
+      "status": "resource_amendment_approved_no_data",
+      "cap_seconds": 650,
       "owner": "canonical_main_single_writer",
       "depends_on": [
-        "candidata y runner congelados",
         "fuentes exactas",
-        "fixture 100%",
-        "coste conservador <=500s"
+        "fixture100% previo",
+        "forecast516.113<=550",
+        "ledger y timeout"
       ],
       "measured_preflight_seconds": 21.47,
       "forecast_corrected_seconds": 516.1130686326334,
@@ -99,12 +99,10 @@
   ],
   "parallel_limit": 3,
   "read_next": [
-    "evidence/NC_B4_cost_stop_20261213.md",
+    "protocols/NC_B4_resource_amendment.md",
     "protocols/NC_B4_contract.md",
-    "evidence/NC_B4/preflight_v2.json",
-    "evidence/NC_B4/equivalence.json",
     "experiments/ncb4.py",
-    "neurocore/contextual_core.py"
+    "experiments/ncb4_execute.py"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -137,7 +135,8 @@
     "evidence/NC_B4/preflight_v1.json",
     "evidence/NC_B4_cost_stop_20261213.md",
     "evidence/NC_B4/preflight_v2.json",
-    "evidence/NC_B4/equivalence.json"
+    "evidence/NC_B4/equivalence.json",
+    "protocols/NC_B4_resource_amendment.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -150,10 +149,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "60bd6de55cedecb4852f13c39b082abd774f881a",
+  "last_confirmed_non_state_write": "fa0f95024101a21d4b29b3f916174321c625ec3e",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "60bd6de55cedecb4852f13c39b082abd774f881a",
-    "record": "evidence/NC_B4_cost_stop_20261213.md"
+    "base_commit": "fa0f95024101a21d4b29b3f916174321c625ec3e",
+    "record": "protocols/NC_B4_resource_amendment.md"
   }
 }
