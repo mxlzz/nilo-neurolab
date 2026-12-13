@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "7d8a1381adb861e661246d1197fccb3c42eef87c",
+  "source_commit": "589893e587352417bde0bf9c844fcd782fea56dd",
   "updated_at": "2026-12-13",
-  "status": "NC_B4_authorized_contract_frozen_implementation_next",
+  "status": "NC_B4_candidate_frozen_runner_preflight_next",
   "stage": "NC_B4_contextual_composition",
-  "current_task": "implement_freeze_candidate_and_runner_then_preflight",
-  "next_action": "Implementar candidata contextual L/P/E y runner B/L/P/E exactos al contrato, congelar y ejecutar preflight antes de datos; ejecutar una sola vez si pasa y cabe en cap.",
+  "current_task": "build_grouped_runner_and_full_preflight",
+  "next_action": "Candidata contextual congelada; construir runner agrupado con bank/fixtures/auditoría, verificar código local exacto y oportunidad/costo antes de datos.",
   "acceptance": "NC-B4 oportunidad analítica PASS: 208 XOR y136 MUX particiones balanceadas rango11; techo .5 de alias/tabla en holdout, predictor contextual con oportunidad1. Diseño único 8 casos,4 brazos,222208 decisiones propuestas, T100%, conjunto>=7/8 y>=3/4 por familia, sin ejecución. Cap0.",
   "authorization": {
     "route": "B",
@@ -83,7 +83,7 @@
   "active_units": [
     {
       "id": "NC-B4",
-      "status": "contract_frozen_no_data",
+      "status": "candidate_frozen_no_data",
       "cap_seconds": 600,
       "owner": "canonical_main_single_writer",
       "depends_on": [
@@ -98,8 +98,7 @@
   "parallel_limit": 3,
   "read_next": [
     "protocols/NC_B4_contract.md",
-    "protocols/NC_B4_contextual_composition_design.md",
-    "neurocore/composition_core.py",
+    "neurocore/contextual_core.py",
     "experiments/ncb2.py"
   ],
   "evidence_refs": [
@@ -142,10 +141,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "7d8a1381adb861e661246d1197fccb3c42eef87c",
+  "last_confirmed_non_state_write": "589893e587352417bde0bf9c844fcd782fea56dd",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "7d8a1381adb861e661246d1197fccb3c42eef87c",
-    "record": "protocols/NC_B4_contract.md"
+    "base_commit": "589893e587352417bde0bf9c844fcd782fea56dd",
+    "record": "neurocore/contextual_core.py"
   }
 }
