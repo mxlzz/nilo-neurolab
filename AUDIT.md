@@ -1,3 +1,6 @@
+# Registro 13/12/2026 — ruta A y continuidad compacta
+Usuario aprueba A: ingeniería neutral de estímulos independiente, repertorio dinámico complejo pendiente sin reducir requisito, no integración. [Revisión operativa](operations/OPERATING_REVIEW_20261213.md). STATE esquema2 canónico; lectura progresiva; reglas AGENTS prevalecen sobre peticiones de aprobación rutinaria históricas. Los registros siguientes son antecedentes, no tareas vigentes.
+
 # NC-C4 — cierre estratégico de transferencia (13/12/2026)
 [Informe](evidence/NC_C4_transfer_review_20261213.md): STOP de iteraciones de lector bajo evidencia actual, V1 binaria interna preservada, PAIR y PROJ testigos parciales no promovidos. Repertorio dinámico complejo pendiente, no reducir requisito unilateralmente. Decisión crítica: A) ingeniería neutral de estímulos independiente con entrega limitada; B) nueva orientación científica discriminante multiaction. No integración, nuevas campañas, reservas ni reapertura STOP. Autoverificación.
 
