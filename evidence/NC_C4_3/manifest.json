@@ -1,0 +1,133 @@
+{
+  "unit": "NC-C4.3",
+  "executed_date": "2026-12-12",
+  "closure_date": "2026-12-13",
+  "status": "negative_joint_partial_improvement_linear_reader",
+  "contract_commit": "b5bed6817954a0bbb73016119045f1a8a16ded9d",
+  "candidate_commit": "53c8577bd55bc34761c3a5bd14b398d4939ba512",
+  "archive_code_commit": "88e9753f590a6f75146f3bb64c3da56adba4926a",
+  "source_blobs": {
+    "neurocore/projected_actions.py": "52c6c131281f4eebf8592ce4cdaacdb6c86505eb",
+    "experiments/ncc43.py": "c74d2051e7b7c59f3c26b31a919a86cb4dcc93da",
+    "experiments/ncc43_archive.py": "87b491d744424263a7a6236b0660818c105a66f2"
+  },
+  "archive": {
+    "path": "evidence/NC_C4_3/results.zip",
+    "bytes": 749160,
+    "sha256": "2bc9ec5df8674fd69f5fc7bb07cb0f0183e02faf426697b85565c037f0bbf4ac",
+    "blob": "c4cbe5f918aefacf84025845ba4d75e9dfa9c45d",
+    "manifest_entries": 37,
+    "source_blobs_verified": 16,
+    "audit_sha256": "8cc4307b60dc87fcd83b1e50506239c881057daf5e48a1df0eaeaaa5808e1a42"
+  },
+  "cases": [
+    0,
+    3,
+    4,
+    7
+  ],
+  "seed_base": 20261212112000,
+  "decisions": 185304,
+  "arms": 12,
+  "O": 4,
+  "T": "PASS",
+  "PROJ": {
+    "A": 4,
+    "B": 4,
+    "D": 4,
+    "E": 4,
+    "F": 2,
+    "G": 4,
+    "J": 1,
+    "K": 4,
+    "M": 4,
+    "P": 2,
+    "P_opportunity": 2,
+    "Q": 4,
+    "R": 2,
+    "REORG": 2,
+    "S": 4,
+    "Tpos": 4,
+    "U": 3,
+    "V": 3
+  },
+  "PAIR": {
+    "A": 4,
+    "B": 4,
+    "D": 0,
+    "E": 4,
+    "F": 0,
+    "G": 4,
+    "J": 0,
+    "K": 4,
+    "M": 4,
+    "P": 2,
+    "P_opportunity": 2,
+    "Q": 0,
+    "R": 0,
+    "REORG": 1,
+    "S": 4,
+    "Tpos": 0,
+    "U": 2,
+    "V": 0
+  },
+  "TAB": {
+    "A": 0,
+    "B": 3,
+    "D": 4,
+    "F": 3,
+    "M": 4,
+    "P": 4,
+    "Q": 4,
+    "REORG": 3,
+    "S": 4,
+    "Tpos": 4,
+    "U": 3,
+    "V": 4
+  },
+  "P_coverage_failures": [
+    {
+      "case": 0,
+      "cell": "-1:a5",
+      "count": 23
+    },
+    {
+      "case": 7,
+      "cell": "-1:a4",
+      "count": 19
+    }
+  ],
+  "binary_status": "not_executed_conditional_stop",
+  "resource_fixtures": [
+    {
+      "K": 26,
+      "q_bytes": 284544,
+      "loss_bytes": 3648,
+      "unused_lms_bytes": 109200,
+      "snapshot_bytes": 561359,
+      "median_ms": 0.030706499956068,
+      "p95_ms": 0.055296499931500875
+    },
+    {
+      "K": 64,
+      "q_bytes": 700416,
+      "loss_bytes": 3648,
+      "unused_lms_bytes": 268800,
+      "snapshot_bytes": 1330770,
+      "median_ms": 0.041517499994370155,
+      "p95_ms": 0.0809208001555816
+    }
+  ],
+  "cap_seconds": 600,
+  "cap_closed": true,
+  "runner_wall_seconds": 253.61,
+  "runner_inner_seconds": 252.73654012499946,
+  "original_export_wall_seconds": null,
+  "recovery_audit_wall_seconds": 7.06,
+  "offline_audit": "PASS_self_reproduced_exact",
+  "independent": false,
+  "accepted": false,
+  "core_prior_versions_modified": false,
+  "nilo_modified": false,
+  "nilo_executed": false
+}
