@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "contract": "c22eb00711a59dc9d0c0592a7442d3a8eb1bc2c6",
+  "source_commit": "5dadc70a3dda72ba2305b761dfee93bba092c5bf",
+  "runner": "ee6bcc75d3a808e76783ab2d689567cde6430755",
+  "candidate": "b0e8a9150a07698975110c8c888bb2481fbd05cd",
+  "blobs": {
+    "experiments/ncb1_transport.py": "d56b88e304b6f5c0a2be1089fddb760344e18941",
+    "evidence/NC_B1/cases_0_1.b64": "e3000e9ab015716f65a8cf202f0f284a2bbb4cdd",
+    "evidence/NC_B1/cases_2_3.b64": "6254b06ff97539e65b7f08a04a1f2dfcddcd9d81",
+    "evidence/NC_B1/cases_4_5.b64": "9e95e01dd22512b0b0243e1bc866b7760d025340",
+    "evidence/NC_B1/cases_6_7.b64": "d4de5703bc889d39406a0356d75726e48f96dcfe",
+    "evidence/NC_B1/metadata.b64": "5710b43236e36aa008ea5bb46aaf535dad2c511b"
+  },
+  "case_raw_sha256": [
+    "acf2b97b796f14daec19448f703004c25c06ac480bab1ff09fe7509de0d17fda",
+    "4cb36c65f92844a65c16cb7bf65c9a1a878f5168606382cc213d51f0fac3f328",
+    "fc5002df4aa24ae0e47e0e90f7a7a8eb30f82520d39fa91361b96a6bdc9e5270",
+    "96aadd8445693510bb30622c58f9c2e4f7963b0bfb62877ea4fe364d7d28f007",
+    "9b67ce4adc2cdba8e651f7787433972f158bac521d8681a06449400a5e460d66",
+    "a66dcd1fc5611e16d630c10895b113b5796d88f511104002a06ba6719ced4497",
+    "dbd2cb072d7986b08a57205d8fe9687b009cae438aafd474f17f375d7b2fc64e",
+    "2b5c8690c2807e1761ebe0ab96719ba43db9fec9e68e1f98fefc911033a148dc"
+  ],
+  "metadata_raw_sha256": {
+    "results/fixture.json": "49fdae3eafde627cb188d12f1f10fc7d8bf99fd4a502609743c51764ad1f398a",
+    "results/summary.json": "5e7f123e0cab1c04b1ae47e145c6bf932ae214549a0c6dc5c6c0fd425c79ecb2",
+    "run.log": "d375a0b62993693dc302b228f1ab81c2862601aa160553b5d63958a5c846744c",
+    "run.time": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "raw_case_bytes": 206967,
+  "encoding": "gzip+base64 JSON; actual exploitation decisions and checkpoint hashes; decoder reconstructs original case JSON offline; 8/8 exact bytes verified locally. Metadata gzip+base64 JSON mapping original filenames to original UTF-8 contents.",
+  "local_wall_internal_seconds": 53.00358375199994,
+  "prior_measured_seconds": 0.21159745800014207,
+  "transport_measured_seconds": 1.54,
+  "external_wrapper_exit": "unobserved: container exec timeout disconnected while process continued; summary and last log complete; outer run.time empty; no process remained",
+  "environment": "Python 3.13.5 NumPy 2.3.5 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1"
+}
