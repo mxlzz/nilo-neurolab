@@ -485,3 +485,6 @@ PASS técnico 46 casos/326 checkpoints (26 rechazos transaccionales,3 restores,4
 
 ## NC-B1 — cierre local PASS (13/12/2026)
 [Cierre](evidence/NC_B1_closure_20261213.md) y [manifiesto](evidence/NC_B1/manifest.json): T592/592, F/T conjunto8/8 y paridad8/8, ranking F/T100% I50% D25%, diferencia +.50/+.75, 53.248 decisiones, NULL≤.5, cap300 cerrado; subtotal medido54.755s. Transporte exacto, auditoría propia, no superioridad neuronal ni composición general. V1 intacta; no promoción ni integración. NC-B2 revisión documental de composición no privilegiada valor directo/mediado, oportunidad y STOP; sin ejecución automática.
+
+## NC-B2 — composición por evidencia, diseño cerrado (13/12/2026)
+[Diseño](protocols/NC_B2_composition_design.md) PASS documental: Q=S+lambda*M con masa directa EMA y prior por consecuencia, no suma doble; comparación H/T/F/D/H0, 8 casos, 189.440 decisiones previstas, transferencia, corrección de expectativa sin y, reversión, conservación, retiro/retorno. Límites: u global contaminable bajo mediación heterogénea, revaloración global no garantizada, NULL indistinguible. Cap600 propuesto, activo0, nueva campaña científica requiere autorización única; no reapertura C4, modificación V1 ni integración. Sin entrenamiento ni evidencia nueva.
