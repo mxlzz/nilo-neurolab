@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "99ea9f0a9c939d3376ba60a6f4df0a6cf1001206",
+  "source_commit": "618348f2e2dccb30c94886da1739a6b724ae7f32",
   "updated_at": "2026-12-13",
-  "status": "NC_C5_closed_technical_pass_critical_orientation_required",
-  "stage": "NC_C5_closed_route_A",
-  "current_task": "await_substantive_orientation_repertoire",
-  "next_action": "Ruta A cerrada PASS técnico; decidir orientación crítica: ruta B documental nueva, discriminante, sobre repertorio dinámico sin reabrir C4 STOP, o diferir brecha y conservar referencia binaria. Recomendada B; ninguna ejecución/integración automática.",
-  "acceptance": "NC-C5 46 casos/326 checkpoints PASS, alcance técnico limitado. Para nueva orientación: autorización explícita y pregunta distinta, oportunidad/alternativas/coste antes de experimento; no alterar gates.",
+  "status": "NC_B0_documentary_opportunity_pass_contract_design_next",
+  "stage": "NC_B1_outcome_value_transfer_design",
+  "current_task": "design_discriminating_outcome_factorization_contract",
+  "next_action": "Diseñar contrato prospectivo agrupado NC-B1: transferencia de utilidad compartida a IDs nuevos tras consecuencia propia sin reward, controles directo/tabular y NULL no mediado; verificar identificabilidad de h, soporte, recursos, composición con capacidad anterior y criterios de STOP. No ejecutar entrenamiento bajo alcance documental.",
+  "acceptance": "Pregunta distinta de NC-C4, contexto legítimo identificable, oportunidad analítica y NULL, comparadores equivalentes, criterios y costes prospectivos, preservar V1 y STOP. Si no hay discriminación, detener.",
   "authorization": {
-    "route": "A",
-    "user_approval": "2026-12-13: perfecto. apruebo; optimización operativa y retorno automático",
-    "scope": "ingeniería neutral de estímulos independiente y optimización documental; no reducción de requisito repertorio",
+    "route": "B",
+    "user_approval": "2026-12-13: Apruebo la ruta B. Investigá mecanismos alternativos para repertorios dinámicos y continuá autónomamente dentro del alcance autorizado hasta necesitar una intervención crítica.",
+    "scope": "Ruta B investigación documental y diseño discriminante de repertorio dinámico; no reapertura NC-C4 ni ejecución automática, integración o cambio de núcleo congelado.",
     "delegation": {
       "enabled": true,
       "authorized_by_user": true,
@@ -45,7 +45,8 @@
     "NC5": "PASS local J7/8 R7/8 F/TR/K/E8/8; candidata interna V1 binaria, no release",
     "NC_C4": "STOP iteración lector: DYN/PAIR/PROJ negativos conjuntos; PROJ J1/4 R/F2/4 U/V3/4 REORG2/4 P2/4; binaria PROJ no ejecutada; no promoción",
     "CR11": "STOP instrumental externo",
-    "NC_C5": "PASS técnico local 46 casos/326 checkpoints, 26 rechazos y 3 restores; sin entrenamiento ni promoción"
+    "NC_C5": "PASS técnico local 46 casos/326 checkpoints, 26 rechazos y 3 restores; sin entrenamiento ni promoción",
+    "NC_B0": "PASS documental de oportunidad condicional; no entrenamiento ni capacidad probada"
   },
   "reserved_seeds": [
     "1400..1419",
@@ -74,12 +75,26 @@
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Decisión humana sustantiva sobre nueva orientación científica B o diferimiento; cap120 cerrado sin saldo; no autorización automática",
-  "active_units": [],
+  "future_execution_dependency": "NC-B1 diseño/contrato, preflight de identificabilidad y evaluación explícita de autorización antes de código/datos; no cap activo.",
+  "active_units": [
+    {
+      "id": "NC-B1",
+      "status": "documentary_design_ready",
+      "depends_on": [
+        "NC-B0 oportunidad condicional",
+        "NC-C4 STOP preservado",
+        "CR7/CR8 y DynamicCore fuentes fijadas"
+      ],
+      "owner": "canonical_main_single_writer"
+    }
+  ],
   "parallel_limit": 3,
   "read_next": [
-    "evidence/NC_C5_closure_20261213.md",
-    "evidence/NC_C4_transfer_review_20261213.md"
+    "evidence/NC_B0_outcome_factorization_20261213.md",
+    "neurocore/dynamic_actions.py",
+    "neurocore/history_reference.py",
+    "evidence/CR8_0_closure_20261210.md",
+    "METHODOLOGY.md"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -92,7 +107,8 @@
     "operations/OPERATING_REVIEW_20261213.md",
     "protocols/NC_C5_stimuli.md",
     "evidence/NC_C5_closure_20261213.md",
-    "evidence/NC_C5/manifest.json"
+    "evidence/NC_C5/manifest.json",
+    "evidence/NC_B0_outcome_factorization_20261213.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -105,10 +121,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "99ea9f0a9c939d3376ba60a6f4df0a6cf1001206",
+  "last_confirmed_non_state_write": "618348f2e2dccb30c94886da1739a6b724ae7f32",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "f94af6254c85cac4be801de53e2b9bdfb895881f",
-    "record": "evidence/NC_C5_closure_20261213.md"
+    "base_commit": "618348f2e2dccb30c94886da1739a6b724ae7f32",
+    "record": "evidence/NC_B0_outcome_factorization_20261213.md"
   }
 }
