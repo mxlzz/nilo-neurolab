@@ -67,3 +67,6 @@ PASS técnico 46 casos/326 checkpoints (26 rechazos transaccionales,3 restores,4
 
 ## Ruta B aprobada — NC-B0 (13/12/2026)
 Usuario aprobó investigar mecanismos alternativos para repertorio dinámico, continuidad autónoma dentro del alcance autorizado. [NC-B0](evidence/NC_B0_outcome_factorization_20261213.md) PASS documental de oportunidad condicional: reutilizar predictor por ID y valorar consecuencia compartida u(y), distinto de reintentar lector directo NC-C4; transferencia tras observación de consecuencia propia sin reward y límite NULL no mediado. Próxima NC-B1 contrato prospectivo/documental, sin entrenamiento automático, cap0. No promover candidato ni sustituir gates; API1.0, H/N/STOP/reservas intactos.
+
+## NC-B1 — diseño cerrado (13/12/2026)
+[Contrato prospectivo](protocols/NC_B1_contract.md) cerrado: h identificable analíticamente con estímulo redundante y wash activo; F/T factor compartido, I utilidad por ID, D valor directo tabular; 8 casos, cuatro brazos, 53.248 decisiones previstas, NULL contrafactual no mediado, conservación/retiro/retorno, soporte y STOP. Cap300s propuesto, activo0. No repetir C4 ni sustituir lector directo; componente separado, no prometer ventaja neuronal. Decisión crítica única: autorizar primer lote científico ruta B; sin ejecución ni nueva evidencia aún. H/gates/STOP/reservas intactos.
