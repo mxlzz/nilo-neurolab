@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
+  "source_commit": "7450134639295ce2461726185ed52fda058206b7",
   "updated_at": "2026-12-13",
-  "status": "NC_C5_neutral_stimulus_design_closed_technical_fixture_next",
+  "status": "NC_C5_fixture_contract_frozen_preflight",
   "stage": "NC_C5_neutral_stimulus_fixture",
-  "current_task": "freeze_and_verify_neutral_stimulus_technical_contract",
-  "next_action": "Diseño neutral cerrado; congelar contrato y ejecutar fixture técnico agrupado si runtime/manifiesto permiten, con API1.0 intacta y C2 reutilizado, sin entrenamiento. Cap prospectivo máximo120s bajo delegación, activo0 hasta contrato. Validar cinta, tiempo, rechazos, restore y aislamiento; STOP si dependencia/oportunidad falta.",
+  "current_task": "verify_runtime_sources_then_run_fixture",
+  "next_action": "Transferir fuentes exactas y comprobar hashes; ejecutar fixture único NC-C5 según contrato congelado si preflight PASS. STOP instrumental si no disponible; ningún entrenamiento.",
   "acceptance": "Igualdad exacta de cinta, acciones, snapshots y reloj en casos legales; rechazos transaccionales 100% en no soportados; cero señales artificiales o cambios de core; límites explícitos, sin evidencia de aprendizaje nueva.",
   "authorization": {
     "route": "A",
@@ -25,7 +25,7 @@
       "nc_low_risk_local_lot_cap_seconds": 600,
       "individual_routine_approval_required": false
     },
-    "active_experimental_cap_seconds": 0,
+    "active_experimental_cap_seconds": 120,
     "paid_budget": 0,
     "critical": "nueva orientación científica, excepción, reapertura STOP, cambio de gates/alcance, integración, recursos no autorizados, acceso privado, licencia/publicación"
   },
@@ -73,11 +73,11 @@
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Contrato técnico prospectivo, runtime y fuentes exactas; cap propuesto120s bajo delegación, activo0. No entrenamiento ni integración.",
+  "future_execution_dependency": "Preflight local exacto según protocols/NC_C5_fixture_contract.md",
   "active_units": [
     {
       "id": "NC-C5-fixture",
-      "status": "ready_contract_preflight",
+      "status": "contract_frozen_preflight",
       "depends_on": [
         "NC-C5 diseño cerrado",
         "API1.0 manifiesto y runtime disponibles"
@@ -87,10 +87,10 @@
   ],
   "parallel_limit": 3,
   "read_next": [
+    "protocols/NC_C5_fixture_contract.md",
     "protocols/NC_C5_stimuli.md",
-    "neurocore/NEUROCORE_1_API.md",
     "neurocore/NEUROCORE_1_MANIFEST.json",
-    "evidence/NC_C2_closure_20261212.md"
+    "compatibility/ncc2_adapter.py"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -114,10 +114,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "23df71d6cf1c5c5375fb005a36ae2a66f3a4f113",
+  "last_confirmed_non_state_write": "7450134639295ce2461726185ed52fda058206b7",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "23df71d6cf1c5c5375fb005a36ae2a66f3a4f113",
-    "record": "protocols/NC_C5_stimuli.md"
+    "base_commit": "7450134639295ce2461726185ed52fda058206b7",
+    "record": "protocols/NC_C5_fixture_contract.md"
   }
 }
