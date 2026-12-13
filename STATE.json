@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "b98a03178afbb37b08dba1a5d4845e51a60c0b1c",
+  "source_commit": "f85613e21aeee0a71b0a59fbe3169d937ed78841",
   "updated_at": "2026-12-13",
-  "status": "NC_B1_design_closed_critical_experiment_authorization_required",
-  "stage": "NC_B1_outcome_value_transfer_design_closed",
-  "current_task": "await_authorization_NC_B1_grouped_scientific_validation",
-  "next_action": "Diseño NC-B1 cerrado. Solicitar autorización sustantiva única de primer lote científico prospectivo cap300s local; si aprobada, congelar fuentes y semillas verificadas, ejecutar preflight/fixture/banco agrupado condicional y preservar STOP. Sin autorización, no código/datos experimentales.",
+  "status": "NC_B1_authorized_implementation_next",
+  "stage": "NC_B1_grouped_validation",
+  "current_task": "implement_freeze_and_validate_NC_B1",
+  "next_action": "Implementar candidata separada F/I y controles T/D, congelar fuentes antes de fixture/datos, ejecutar lote según contrato. Preflight de fuentes y h verificados; repetir captura en candidata como fixture; conservar resultados parciales y STOP.",
   "acceptance": "Contrato NC-B1: h identificable, T100%, F/T conjunto≥7/8, paridad8/8, mejora pareada específica F-I/F-D≥.25, NULL≤.5, cobertura/recursos prospectivos. No promoción ni alteración de gates.",
   "authorization": {
     "route": "B",
-    "user_approval": "2026-12-13: Apruebo la ruta B. Investigá mecanismos alternativos para repertorios dinámicos y continuá autónomamente dentro del alcance autorizado hasta necesitar una intervención crítica.",
-    "scope": "Ruta B investigación documental y diseño discriminante de repertorio dinámico; no reapertura NC-C4 ni ejecución automática, integración o cambio de núcleo congelado.",
+    "user_approval": "2026-12-13: Apruebo, continuar (respuesta directa a autorización NC-B1, implementación/validación agrupada y cap300s local).",
+    "scope": "NC-B1 implementación y validación científica agrupada según contrato c22eb007; ruta B delimitada; no reapertura C4, modificación V1, excepción, integración ni promoción automática.",
     "delegation": {
       "enabled": true,
       "authorized_by_user": true,
@@ -25,7 +25,7 @@
       "nc_low_risk_local_lot_cap_seconds": 600,
       "individual_routine_approval_required": false
     },
-    "active_experimental_cap_seconds": 0,
+    "active_experimental_cap_seconds": 300,
     "paid_budget": 0,
     "critical": "nueva orientación científica, excepción, reapertura STOP, cambio de gates/alcance, integración, recursos no autorizados, acceso privado, licencia/publicación"
   },
@@ -47,7 +47,7 @@
     "CR11": "STOP instrumental externo",
     "NC_C5": "PASS técnico local 46 casos/326 checkpoints, 26 rechazos y 3 restores; sin entrenamiento ni promoción",
     "NC_B0": "PASS documental de oportunidad condicional; no entrenamiento ni capacidad probada",
-    "NC_B1": "Diseño prospectivo cerrado; no ejecutado; autorización crítica primer lote científico pendiente"
+    "NC_B1": "Autorizada; preflight del sustrato PASS 72 checks, sin datos abiertos"
   },
   "reserved_seeds": [
     "1400..1419",
@@ -76,25 +76,25 @@
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Autorización expresa de NC-B1 científico agrupado y cap300s (actual0); después preflight runtime/manifest, semillas, código congelado y STOP.",
+  "future_execution_dependency": "Fuentes exactas, fixtures 100%, ledger agregado restante; cap300s local, reserva60s archivo/audit; preflight parcial consumió .185044s de ejecución medida. No datos de entrenamiento abiertos.",
   "active_units": [
     {
       "id": "NC-B1",
-      "status": "design_closed_critical_authorization_pending",
+      "status": "authorized_preflight_partial_pass",
       "depends_on": [
-        "autorización primer lote científico ruta B",
-        "preflight runtime y fuentes",
-        "verificación final semillas"
+        "congelar candidata y runner",
+        "fixture técnico completo"
       ],
-      "owner": "canonical_main_single_writer"
+      "owner": "canonical_main_single_writer",
+      "cap_seconds": 300,
+      "measured_preflight_seconds": 0.18504410400009874
     }
   ],
   "parallel_limit": 3,
   "read_next": [
     "protocols/NC_B1_contract.md",
-    "evidence/NC_B0_outcome_factorization_20261213.md",
-    "neurocore/dynamic_actions.py",
-    "neurocore/NEUROCORE_1_MANIFEST.json"
+    "evidence/NC_B1_preflight_20261213.md",
+    "neurocore/dynamic_actions.py"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -109,7 +109,8 @@
     "evidence/NC_C5_closure_20261213.md",
     "evidence/NC_C5/manifest.json",
     "evidence/NC_B0_outcome_factorization_20261213.md",
-    "protocols/NC_B1_contract.md"
+    "protocols/NC_B1_contract.md",
+    "evidence/NC_B1_preflight_20261213.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -122,10 +123,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "b98a03178afbb37b08dba1a5d4845e51a60c0b1c",
+  "last_confirmed_non_state_write": "f85613e21aeee0a71b0a59fbe3169d937ed78841",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "b98a03178afbb37b08dba1a5d4845e51a60c0b1c",
-    "record": "protocols/NC_B1_contract.md"
+    "base_commit": "f85613e21aeee0a71b0a59fbe3169d937ed78841",
+    "record": "evidence/NC_B1_preflight_20261213.md"
   }
 }
