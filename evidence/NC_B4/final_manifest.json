@@ -1,0 +1,258 @@
+{
+  "schema": 1,
+  "source_commit": "6ee3756b998c73bbf152c6c4b431aab590a03a4d",
+  "status": "negative_joint_partial_evidence_complete_eligible_arms",
+  "contract": "0c44d8c1cf719c79e0253c96de4bce4067853b28",
+  "candidate": "b40bca7c1a738bd01d2fd16177ab1cdbdb473500",
+  "runner": "a634d1c966408dbaae421b92af2fb61fc3ffdd92",
+  "driver": "0a5eb6b44a9a20989f403d02381de05d424703ce",
+  "archive": {
+    "filename": "NC-B4_final_evidence_20261213.zip",
+    "bytes": 7692092,
+    "sha256": "57e2f13dcbb83bfec55da7a04378e70d85ff5fa24b99639f96f0ce6124ee3c20",
+    "entries": 123,
+    "local_crc_and_122_hashes_verified": true,
+    "exported_file_id": "file_000000007dd0820ea462783708d85906",
+    "library_file_id": "libfile_8ca296ba804c81918805e5182af3f0db",
+    "library_backing_file": "file_000000009860820ea84d1fc07bef5c0e",
+    "library_upload_succeeded": true,
+    "library_byte_readback": false
+  },
+  "aggregate_sha256": "5048952248f85723237c73eb6e01ded7535a1c486fcdd8dedf9e0677fb06f7e1",
+  "raw_sha256": {
+    "0B": "a45bd9ad71151f23110cc65767a2808ed54e0c923d606ba4115941d661f6a58b",
+    "0L": "12a0b9449b1a6defc15d3fad5c9ca6370bac66a7b9d7617399f3e117a455adfb",
+    "0P": "775d20a00243b8b73b853d56b1e57224cb06f8bf1044f4f11dd7103380090587",
+    "1B": "00ed87ff3be081a13e56c417d3edf1b6c2180bae934cd012e59b3f19c66dd505",
+    "1E": "5a7f8ab8a6ab942e3fb53be218e3d57481442c39865de9f1d67ae0d5ae0f578d",
+    "1L": "a795f89f3e20e167e2986c4824be4a85d7b075e03d9f3f6b2b3eef9ffec71eb5",
+    "1P": "35e45ad40b29433272fc71824b84d5a47aa50dac3ce0915ebaf171827a2cc850",
+    "2B": "86303aaf9467760db87495202663f044147d11e920ad70af5776f8b9d7c3da21",
+    "2E": "f8fc05d568db954f5f9b0f672bab47baa00580257b9c38396d987e6f74368520",
+    "2L": "0bfde96fe9dbc6a1e715e835fe945fb7bd087476b8e0ffc2aebd91c25acfc533",
+    "2P": "bbaa0b6df5f5e3ba88a1d898042794553c29a9808f7602f965ee0ee1b254e834",
+    "3B": "f158f87a6ac67afe5f433e7c04d371c64f68ac21dae91cefc33c48958715f7b0",
+    "3E": "9971c42a79f5b8a9840c368155261a11df226d18d2b9357b97a9a873b2e4c5c3",
+    "3L": "dd0ec1cc79cbf44689a056064e3a35d60e2286f2e7ff511cf99b75be382d30bd",
+    "3P": "a14ddc9fad1b699e469317e626a816f6653549993d85a50722a257a14082fa9c",
+    "4B": "3ab525c62cca29c81e56d1481e95340294db2fb438429fcbded9631a6c90c2e3",
+    "4E": "a75da0ca797c23520f8c2572244f4856ebacbe1489db0029112ba44e9b6d70c8",
+    "4L": "b3b2c69d4c429a5e057a1534b362d795a8105ee656d7ffe6737b62a5a400ab8d",
+    "4P": "7edf77d44b08db9a1cb6d6a8e089fa7ccca8a84c097ab9b819cedb98d629e1cf",
+    "5B": "e5465b4b7c4a86901e3e5d6b2db23ca9ddcd7c7590ddb7152858417b69f81c82",
+    "5E": "b777265fadf7701f18394f58b1209b073c7ce8296449cf97c7b7d0abea30879c",
+    "5L": "9a8afa37c8bf3ef7d1c0366b6aa7b84655ac68a45c7bebf2a510c5b311d87e2d",
+    "5P": "36f3ba16ac0fa4a769a7ed5e0d5c8006564abd54cde4e998c5e931c1f57d4c98",
+    "6B": "88e873e2e9744b354ea7ebef1ae0fc02ea1ece560c89ca071e5bdfa105a3fc75",
+    "6E": "aa1462f5aa355f5dd226c82cd83bd0bbacbe2a7d8e0d6bb3d1b566461702ae14",
+    "6L": "61adbf7c73851e992ffad00ef1466af3431a262f5768be7b2f8efd2dca67ac9c",
+    "6P": "ceb6e59363293d272f616d93c5f8ca12549730d49565ed0ce85658b7354f4219",
+    "7B": "73caf810967166cc67c9b5c5c6a63cf77c99827ca81df236d636b41fd18eaabe",
+    "7E": "47f79566d373fd61800f39baddd3809efdbd4905e2ba754391147b7b2271880e",
+    "7L": "9e5fb1f6c8495c56204b09a1bdbc3546bbc2fc5b1cb9226bd72ef9311d3124ec",
+    "7P": "55fcb27ec8c8b14c059903dfc7e3bb059975e87f308c22af2ba9e08c7a491ac6"
+  },
+  "missing": {
+    "arm": "0E",
+    "partial_decisions": 2016,
+    "partial_sha256": "dfa0b6cc2de4bff0153dd47b0f0e5dbbc384d68ad961c28d671552aef628d0e9",
+    "not_imputed": true
+  },
+  "complete_arms": 31,
+  "resumed_arms": 29,
+  "paired_complete_cases": 7,
+  "complete_decisions": 215264,
+  "offline_audits": 31,
+  "results": {
+    "L": {
+      "pass": 0,
+      "complete": 8,
+      "XOR": 0,
+      "MUX": 0,
+      "holdout_expansion": [
+        2,
+        4,
+        4,
+        3,
+        4,
+        3,
+        2,
+        4
+      ],
+      "holdout_reorg": [
+        4,
+        3,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "P": {
+      "pass": 5,
+      "complete": 8,
+      "XOR": 3,
+      "MUX": 2,
+      "holdout_expansion": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "holdout_reorg": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "brier_pass": [
+        8,
+        8
+      ],
+      "direct_all_endpoints": 8,
+      "coverage": 8,
+      "failures": {
+        "case2": {
+          "checks": [
+            "cM10",
+            "cM12",
+            "margin10",
+            "margin12"
+          ],
+          "holdout": 3,
+          "train": 11,
+          "min_gap": 0.21245875772304493,
+          "brier": 0.0569152353099606
+        },
+        "case4": {
+          "checks": [
+            "margin10",
+            "margin12"
+          ],
+          "holdout": 4,
+          "train": 11,
+          "min_gap": 0.2186294928633786,
+          "brier": 0.02006777633171757
+        },
+        "case7": {
+          "checks": [
+            "cM10",
+            "cM12"
+          ],
+          "holdout": 4,
+          "train": 9,
+          "min_gap": 0.5965294548267512,
+          "brier": 0.009210049333072037
+        }
+      }
+    },
+    "E": {
+      "pass": 0,
+      "complete": 7,
+      "holdout_expansion": [
+        null,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "holdout_reorg": [
+        null,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    "B": {
+      "pass": 0,
+      "complete": 8,
+      "holdout_expansion": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "holdout_reorg": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "paired_advantage_bounds": {
+    "L_E_exp": [
+      0.5625,
+      0.6875
+    ],
+    "L_E_reorg": [
+      0.3125,
+      0.4375
+    ],
+    "L_B_exp": [
+      0.3125,
+      0.3125
+    ],
+    "L_B_reorg": [
+      0.0625,
+      0.0625
+    ],
+    "P_E_exp": [
+      0.75,
+      0.875
+    ],
+    "P_E_reorg": [
+      0.71875,
+      0.84375
+    ],
+    "P_B_exp": [
+      0.5,
+      0.5
+    ],
+    "P_B_reorg": [
+      0.46875,
+      0.46875
+    ]
+  },
+  "resources": {
+    "cap_seconds": 650,
+    "main_limit": 550,
+    "initial_authorized_debit": 96.773151618,
+    "local_verification_debit": 1,
+    "resume_wall_seconds": 352.01967490600055,
+    "charged_before_closure": 449.79282652400053,
+    "offline_audit_inner": 6.425579562000166,
+    "archive_inner": 0.27912454699981026,
+    "measured_plus_estimated_subtotal": 456.4975306330005,
+    "conservative_closure_charge": 10,
+    "accounted_total": 459.79282652400053,
+    "paid": 0,
+    "all_resumed_exit_codes": 0,
+    "limitations": "50s estimated interrupted arm; 1s prior offline audit and 1s local verification charged conservatively; 10s closure debit includes 6.705s internally measured; connector/admin wall not measured."
+  }
+}

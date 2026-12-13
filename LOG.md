@@ -503,3 +503,6 @@ PASS técnico 46 casos/326 checkpoints (26 rechazos transaccionales,3 restores,4
 
 ## NC-B4 — STOP instrumental parcial (13/12/2026)
 [Cierre](evidence/NC_B4_connection_stop_20261213.md), [manifiesto](evidence/NC_B4/partial_manifest.json): cap650 autorizado, ejecución interrumpida por conexión. L0 FAIL/P0 PASS auditados (13888 decisiones), E0 parcial2016, 29 brazos nunca iniciados. Sin casos pareados completos ni gate de campaña. ZIP original verificado local, exportado y subida Biblioteca confirmada sin readback. Cap detenido, error de estrategia de llamada larga declarado; no repetir, revisión documental de continuidad de no iniciados y decisión crítica si corresponde. V1/STOP/gates/reservas intactos.
+
+## NC-B4 — cierre (13/12/2026)
+[Cierre](evidence/NC_B4_closure_20261213.md), [manifiesto](evidence/NC_B4/final_manifest.json): 29/29 pendientes completados, 31 brazos auditados, E0 parcial, P5/8 L0/8 E0/7 B0/8; P holdout32/32 y31/32, Brier8/8 y cD8/8, falla reorg/margen3/8. Cap650 cerrado, cargo459.793s estimado/medido. Raw ZIP local verificado y Biblioteca subida sin readback. STOP conjunto sin tuning. NC-B5 revisión documental única de entrega/alcance, no nuevas campañas automáticas, V1/gates/STOP/reservas intactos.
