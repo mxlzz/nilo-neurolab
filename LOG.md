@@ -1,3 +1,7 @@
+
+# NC-C4 — revisión estratégica documental (13/12/2026)
+[Informe](evidence/NC_C4_strategic_review_20261213.md): cobertura P aislada no basta (J máximo2/4 si sólo P cambia); preservar candidatos, no nueva campaña ni promoción. Próxima unidad documental: identificabilidad de cobertura con información observable y presupuesto de visitas, sin entrenamiento ni cambio de gates; STOP si no discriminante. Autoverificación.
+
 # Bitácora
 
 - 2026-11-24: usuario aprueba diseño y migración. Corte original c0c06c95c176eb9c0e0df71853313d16acda0f27, sin cambio respecto del diseño. Destino vacío. H08b.19 validada localmente, N STOP, no ensayo nuevo.
