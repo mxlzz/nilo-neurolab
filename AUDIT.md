@@ -1,3 +1,6 @@
+# NC-C4 — identificabilidad de cobertura (13/12/2026)
+[Informe](evidence/NC_C4_coverage_identifiability_20261213.md): h es memoria interna observable antes de decisión, coincide con clave de predictor. Presupuesto P0 512+768 visitas; balance por recuento c,h,ID analíticamente viable, no garantiza U/V/REORG. No entrenamiento ni promoción. Próxima revisión agrupada de lectura U/V, representación y reorganización, o delimitación del repertorio si no discriminante. Autoverificación.
+
 
 # NC-C4 — revisión estratégica documental (13/12/2026)
 [Informe](evidence/NC_C4_strategic_review_20261213.md): cobertura P aislada no basta (J máximo2/4 si sólo P cambia); preservar candidatos, no nueva campaña ni promoción. Próxima unidad documental: identificabilidad de cobertura con información observable y presupuesto de visitas, sin entrenamiento ni cambio de gates; STOP si no discriminante. Autoverificación.
