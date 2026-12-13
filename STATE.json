@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "959e0928eb05324769e1b460315c72691f975057",
+  "source_commit": "df2c9615c4cc8b261e21c8cc1fa71d3dd43fb0fd",
   "updated_at": "2026-12-13",
-  "status": "NC_B2_authorized_contract_frozen_implementation_next",
+  "status": "NC_B2_candidate_frozen_runner_next",
   "stage": "NC_B2_grouped_validation",
-  "current_task": "implement_freeze_validate_composition",
-  "next_action": "Implementar candidata separada y runner agrupado reutilizando B1; verificar fuentes, fixture100%, ejecutar condicional dentro cap600s agregado y preservar STOP. Contrato congelado antes de código/datos.",
+  "current_task": "implement_freeze_grouped_NC_B2_runner",
+  "next_action": "Candidata CompositionCore/CompositionTable congelada antes de fixture/datos, hash local exacto; implementar y congelar runner reutilizando ncb1, probar todas guardas y ejecutar condicional.",
   "acceptance": "NC-B2 oportunidad analítica PASS: Q=S+lambda*M, corrección por evidencia directa, límites de identificabilidad; propuesta H/T conjunta≥7/8, paridad8/8, guardas, cobertura y STOP. No promoción, no modificación de gates.",
   "authorization": {
     "route": "B",
@@ -81,7 +81,7 @@
   "active_units": [
     {
       "id": "NC-B2",
-      "status": "contract_frozen_authorized_no_data",
+      "status": "candidate_frozen_no_data",
       "owner": "canonical_main_single_writer",
       "cap_seconds": 600,
       "depends_on": [
@@ -93,8 +93,7 @@
   "parallel_limit": 3,
   "read_next": [
     "protocols/NC_B2_contract.md",
-    "protocols/NC_B2_composition_design.md",
-    "neurocore/outcome_core.py",
+    "neurocore/composition_core.py",
     "experiments/ncb1.py"
   ],
   "evidence_refs": [
@@ -129,10 +128,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "959e0928eb05324769e1b460315c72691f975057",
+  "last_confirmed_non_state_write": "df2c9615c4cc8b261e21c8cc1fa71d3dd43fb0fd",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "959e0928eb05324769e1b460315c72691f975057",
-    "record": "protocols/NC_B2_contract.md"
+    "base_commit": "df2c9615c4cc8b261e21c8cc1fa71d3dd43fb0fd",
+    "record": "neurocore/composition_core.py"
   }
 }
