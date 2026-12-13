@@ -32,7 +32,7 @@ def pre(m,z,order):
     emit(m,z,order);lag,h=m.memory_values();assert (*lag,h)==context(z)
 def preds(m,c,x,ids,mode):
     if mode=='B':return [m.predict_at(c,x[-1],a) if (c,x[-1],a) in m.predictor else None for a in ids]
-    return [m.prediction(c,x,a) for a in ids]
+    return m.predictions(c,x,ids)
 def bank(i):
     r=random.Random(BASE+i+1000);ids=[f'a{j:02d}' for j in range(6)];r.shuffle(ids)
     ids[:2]=sorted(ids[:2],reverse=bool(i&1));ids[4:]=sorted(ids[4:],reverse=bool((i//2)&1));cs=list(CFG.cues);r.shuffle(cs);ys=list(range(3));r.shuffle(ys)
@@ -60,7 +60,8 @@ def target(b,phase,c,x):
     return fresh(u if phase in (10,12) else t)
 def active(b,phase):return sorted(b['ids'] if 3<=phase<=10 or phase==12 else b['ids'][:4])
 def event(m,mode,cue,z,order,dist,rng,learn,signal):
-    pre(m,z,order);c=CFG.cues.index(cue);x=context(z);ids=m.active();ps=preds(m,c,x,ids,mode);scores=m.scores(cue);assert list(scores)==list(ids);rank=max(ids,key=scores.get)
+    pre(m,z,order);c=CFG.cues.index(cue);x=context(z);ids=m.active();ps=preds(m,c,x,ids,mode);scores=m.scores(cue) if mode=='B' else m.scores_from(c,x,ids,ps);assert list(scores)==list(ids);rank=max(ids,key=scores.get)
+    if not learn:assert scores==m.scores(cue)
     m.observe(('cue',cue),m.tick+1);v=list(m.ready[1]);assert tuple(v[1:10])==x;a=m.decide();u,q=rng.random(),rng.random();assert a==(ids[int(q*len(ids))] if u<.5 else rank) and m.pending[4]==(u<.5) and m.pending[2]==v
     y=r=None
     if learn:
@@ -194,7 +195,7 @@ def audit(i,mode,res):
 def main(arg):
     t=time.monotonic()
     if arg=='fixture':
-        OUT.mkdir(exist_ok=False);f=fixture();bench=benchmark();seconds=time.monotonic()-t;forecast=sum(max(v) for v in bench.values())*6944*8*1.25+seconds+25;write(OUT/'preflight.json',dict(fixture=f,bench=bench,wall=seconds,forecast=forecast,pass_cost=forecast<=500));print('PREFLIGHT',sum(x['checks'] for x in f),seconds,forecast,flush=True);return
+        OUT.mkdir(exist_ok=False);f=fixture();bench=benchmark();seconds=time.monotonic()-t;forecast=sum(max(v) for v in bench.values())*6944*8*1.25+seconds+25+9.64+2.0;write(OUT/'preflight.json',dict(fixture=f,bench=bench,wall=seconds,forecast=forecast,pass_cost=forecast<=500));print('PREFLIGHT',sum(x['checks'] for x in f),seconds,forecast,flush=True);return
     preflight=load(OUT/'preflight.json');assert preflight['pass_cost'];i,mode=arg.split(':');i=int(i);assert 0<=i<8 and mode in MODES
     path=OUT/f'case{i}_{mode}.json.gz';assert not path.exists();res=run(i,mode);assert audit(i,mode,res);raw=dump(res);path.write_bytes(gzip.compress(raw.encode(),mtime=0));assert gzip.decompress(path.read_bytes()).decode()==raw
     summary=dict(i=i,mode=mode,checks=res['checks'],passed=res['passed'],sha256=digest(raw),bytes=len(raw),wall=time.monotonic()-t);write(OUT/f'case{i}_{mode}.summary.json',summary);print(summary,flush=True)

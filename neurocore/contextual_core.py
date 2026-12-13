@@ -41,13 +41,36 @@ class ContextualCore(OutcomeCore):
         s,l=self.mass.get((c,x,a),(0.,1.))
         if l!=1.:return s/(1.-l)
         p=self.prediction(c,x,a);return 0. if p is None else sum(w*v for w,v in zip(p,self.u))
+    def predictions(self,c,x,ids):
+        # Share only deterministic intermediate arithmetic, never learned state.
+        out=[]
+        if self.variant=='L':
+            h=np.tanh(self.W@np.asarray(x,dtype=float)+self.b)
+            for a in ids:
+                if (c,a) not in self.heads:out.append(None);continue
+                V,b=self.heads[c,a];z=V@h+b;z-=z.max();p=np.exp(z);p/=p.sum();out.append(tuple(map(float,p)))
+        elif self.variant=='P':
+            f=self._features(x)
+            for a in ids:
+                if (c,a) not in self.raw:out.append(None);continue
+                z=np.clip(f@self._cache[c,a][3],0.,1.);total=z.sum();out.append(tuple(map(float,z/total)) if total else (1/3,)*3)
+        else:out=[self.raw.get((c,a),{}).get(x) for a in ids]
+        return out
+    def scores_from(self,c,x,ids,ps):
+        out={}
+        for a,p in zip(ids,ps):
+            s,l=self.mass.get((c,x,a),(0.,1.));out[a]=s/(1.-l) if l!=1. else 0. if p is None else sum(w*v for w,v in zip(p,self.u))
+        return out
+    def _scores_at(self,c,x,ids):
+        missing=[a for a in ids if (c,x,a) not in self.mass];ps=dict(zip(missing,self.predictions(c,x,missing)))
+        return self.scores_from(c,x,ids,[ps.get(a) for a in ids])
     def scores(self,cue,available=None):
         need(cue in self.config.cues,'cue');c=self.config.cues.index(cue);x=self._context(self.shared._v())
-        return {a:self.value(c,x,a) for a in self._available(available)}
+        return self._scores_at(c,x,self._available(available))
     def decide(self,available=None):
         need(self.ready is not None and self.pending is None,'decide');ids=self._available(available)
         if not ids:self.ready=None;return None
-        c,v,tr=self.ready;x=self._context(v);a=max(ids,key=lambda a:self.value(c,x,a));e=False
+        c,v,tr=self.ready;x=self._context(v);scores=self._scores_at(c,x,ids);a=max(ids,key=scores.get);e=False
         if self.learning and len(ids)>1:
             u,b=self.rng.random(),self.rng.random();e=u<.5
             if e:a=ids[int(b*len(ids))]

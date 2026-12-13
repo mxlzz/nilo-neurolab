@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "f8963f99a17aff6c50628ede26193c683e9aeaaf",
+  "source_commit": "0fae1df46a9b2153b871d312899b482e5a9fa5b6",
   "updated_at": "2026-12-13",
-  "status": "NC_B4_technical_pass_cost_preflight_failed_optimization_pending",
+  "status": "NC_B4_optimized_sources_frozen_equivalence_preflight_next",
   "stage": "NC_B4_contextual_composition",
-  "current_task": "optimize_redundant_prediction_calculation_predata",
-  "next_action": "Coste prospectivo541.604s excede500; T858/858. No abrir datos. Optimizar exclusivamente cálculo redundante del runner/candidata preservando ecuaciones, verificar equivalencia y repetir sólo fixture neutral/coste con ledger agregado. Si no cabe, STOP instrumental.",
+  "current_task": "verify_neutral_equivalence_and_recheck_cost",
+  "next_action": "Verificar equivalencia exacta de versiones neutral (acciones, probabilidades, valores, snapshots); repetir fixture y costo con 9.64s previos y contabilizar equivalencia. Si supera500s, STOP instrumental; no datos.",
   "acceptance": "NC-B4 oportunidad analítica PASS: 208 XOR y136 MUX particiones balanceadas rango11; techo .5 de alias/tabla en holdout, predictor contextual con oportunidad1. Diseño único 8 casos,4 brazos,222208 decisiones propuestas, T100%, conjunto>=7/8 y>=3/4 por familia, sin ejecución. Cap0.",
   "authorization": {
     "route": "B",
@@ -83,7 +83,7 @@
   "active_units": [
     {
       "id": "NC-B4",
-      "status": "technical_858_pass_cost_preflight_negative_no_data",
+      "status": "predata_arithmetic_optimization_frozen",
       "cap_seconds": 600,
       "owner": "canonical_main_single_writer",
       "depends_on": [
@@ -98,7 +98,7 @@
   "parallel_limit": 3,
   "read_next": [
     "protocols/NC_B4_contract.md",
-    "evidence/NC_B4/preflight_v1.json",
+    "evidence/NC_B4_preflight_20261213.md",
     "neurocore/contextual_core.py",
     "experiments/ncb4.py"
   ],
@@ -143,10 +143,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "f8963f99a17aff6c50628ede26193c683e9aeaaf",
+  "last_confirmed_non_state_write": "0fae1df46a9b2153b871d312899b482e5a9fa5b6",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "f8963f99a17aff6c50628ede26193c683e9aeaaf",
-    "record": "evidence/NC_B4/preflight_v1.json"
+    "base_commit": "0fae1df46a9b2153b871d312899b482e5a9fa5b6",
+    "record": "neurocore/contextual_core.py + experiments/ncb4.py"
   }
 }
