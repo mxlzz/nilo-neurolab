@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "ca2c4216d311f10bd6c25bbd2273961efbc3453c",
+  "source_commit": "8a6697a0671f1437ca9af29cbaea6f02648c4d72",
   "updated_at": "2026-12-13",
-  "status": "NC_B4_connection_STOP_partial_evidence_closed_review_next",
+  "status": "NC_B4_strategy_audit_closed_resume_authorization_required",
   "stage": "NC_B4_instrumental_partial",
-  "current_task": "review_viability_of_unstarted_arm_continuation_without_repetition",
-  "next_action": "Revisar documentalmente si se puede continuar sólo29 brazos nunca iniciados, caso0 E parcial sin replay/exclusión, criterios y denominador intactos, costo conservador y mecanismo síncrono por brazo; elevar decisión crítica de reanudación si viable. No abrir datos automáticamente.",
-  "acceptance": "NC-B4 parcial: L0 FAIL, P0 PASS, E0 fases0/1/2=2016 decisiones sin auditoría completa; 13888 completas auditadas; 29 brazos no iniciados, 0 casos pareados completos. STOP conexión; no gate científico concluido.",
+  "current_task": "await_single_resume_authorization_with_conservative_ledger",
+  "next_action": "Solicitar autorización única para completar sólo29 brazos NC-B4 nunca iniciados, cap650 sin aumento, cargo conservador50s por E no medido y análisis de E0 faltante por cotas sobre8. Si aprobada, control por llamada corta y ledger, preservar originales; no repetir E0/L0/P0 ni alterar criterios. Cerrar luego revisión de referencia, sin campañas nuevas.",
+  "acceptance": "Auditoría estratégica alineada; B4 original SHA/CRC31/31 y audit offline L/P2/2; errata P22/22 L13/22. 29 no iniciados, caso0 E faltante. Viabilidad condicional 545.827s estimados<=550 con débito inicial96.773s (50s E estimado), cap650 intacto; reactivación requiere autorización crítica.",
   "authorization": {
     "route": "B",
     "user_approval": "2026-12-13: Apruebo, continuar (respuesta directa a cap agregado650s, reserva100s y cálculo previo incluido).",
-    "scope": "NC-B4 cap650 detenido por STOP instrumental tras datos parciales; revisión documental de viabilidad autorizada, no reanudación automática, no repetición de brazo iniciado ni cambio de gates.",
+    "scope": "Revisión estratégica y operativa cerrada; cap650 detenido por STOP instrumental; no datos nuevos ni reanudación automática. Propuesta cargo conservador y continuación sin aumento, autorización crítica pendiente.",
     "delegation": {
       "enabled": true,
       "authorized_by_user": true,
@@ -50,7 +50,7 @@
     "NC_B1": "PASS local condicional 8/8; F/T ranking100% paridad8/8, I50%, D25%; 53248 decisiones; no superioridad neuronal ni composición completa.",
     "NC_B2": "PASS local H/T/H0 8/8; F/D0/8; T885/885; 189440 decisiones; H0 suficiente, sin ventaja H sobre H0/T, sin promoción.",
     "NC_B3": "Auditoría documental cerrada: referencias V1 y B2 complementarias, no cerebro unificado; aliasing decisional demostrado analíticamente, no nuevo ensayo.",
-    "NC_B4": "STOP instrumental parcial conexión; L caso0 FAIL y P caso0 PASS, E parcial, 29 brazos no iniciados. No gate de campaña evaluable."
+    "NC_B4": "Parcial instrumental: P0 22/22 PASS, L0 13/22 FAIL, E0 tres fases, 29 brazos no iniciados. No gate de campaña; propuesta de cotas de datos faltantes sobre denominador8."
   },
   "reserved_seeds": [
     "1400..1419",
@@ -75,18 +75,18 @@
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
   "blockers": [
-    "NC-B4 ejecución parcial interrumpida por timeout de conexión; caso0 E sin snapshot para reanudar, 29 brazos no abiertos, cap detenido. Composición contextual no validada globalmente.",
+    "NC-B4 STOP instrumental; E0 irrecuperable sin repetir y costo exterior no certificado. Continuación de 29 no iniciados viable condicional a cargo conservador y autorización única.",
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Revisión documental de viabilidad de completar sólo brazos no abiertos, preservar incompleto y reglas, presupuesto conservador sin saldo exacto; autorización crítica si reanudar. Archivo ZIP exportado verificado localmente, Biblioteca subida confirmada sin readback.",
+  "future_execution_dependency": "Cap650 sin ampliación, reserva100, débito conservador propuesto96.773151618s, forecast545.827478808s; autorización crítica de reanudación y contabilización estimada, guardar ledger, llamadas <=20s, no repetir. No nuevos datos abiertos.",
   "active_units": [],
   "parallel_limit": 3,
   "read_next": [
-    "evidence/NC_B4_connection_stop_20261213.md",
-    "evidence/NC_B4/partial_manifest.json",
+    "evidence/NC_B4_strategic_operational_review_20261213.md",
     "protocols/NC_B4_contract.md",
     "protocols/NC_B4_resource_amendment.md",
+    "evidence/NC_B4/partial_manifest.json",
     "experiments/ncb4_execute.py"
   ],
   "evidence_refs": [
@@ -123,7 +123,8 @@
     "evidence/NC_B4/equivalence.json",
     "protocols/NC_B4_resource_amendment.md",
     "evidence/NC_B4_connection_stop_20261213.md",
-    "evidence/NC_B4/partial_manifest.json"
+    "evidence/NC_B4/partial_manifest.json",
+    "evidence/NC_B4_strategic_operational_review_20261213.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -136,10 +137,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "ca2c4216d311f10bd6c25bbd2273961efbc3453c",
+  "last_confirmed_non_state_write": "8a6697a0671f1437ca9af29cbaea6f02648c4d72",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "ca2c4216d311f10bd6c25bbd2273961efbc3453c",
-    "record": "evidence/NC_B4_connection_stop_20261213.md"
+    "base_commit": "8a6697a0671f1437ca9af29cbaea6f02648c4d72",
+    "record": "evidence/NC_B4_strategic_operational_review_20261213.md"
   }
 }
