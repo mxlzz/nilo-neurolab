@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "NC_C4_2_D_offline_diagnosis_complete_NC_C4_3_delegated_readout_review",
-  "stage": "NC_C4_3_documentary_analytic_screening",
-  "current_task": "screen_existing_absolute_reward_readouts_and_conditional_minimal_engineering_validation",
-  "next_action": "NC-C4.3 cribado agrupado por delegación: revisar RLS/FIR, tablas factorizadas y estimadores de recompensa absoluta por ID; conservar memoria/encoder/selector y versiones. Elegir una única alternativa sólo si justifica hipótesis discriminante, escalabilidad lineal en K y regresión funcional, con contrato prospectivo, semillas nuevas y cap local agregado <=600s. No tuning ni nueva excepción, no prueba si no hay oportunidad; si cambio sustantivo o falta valor, delimitar/replantear. No aprobación rutinaria.",
+  "status": "NC_C4_3_joint_negative_partial_linear_improvement_recovered_strategic_review_delegated",
+  "stage": "NC_C4_strategic_repertoire_review",
+  "current_task": "review_repertoire_requirements_and_marginal_value_without_new_training",
+  "next_action": "Revisión estratégica agrupada NC-C4 no crítica por delegación: matriz de capacidades/requisitos de repertorio, distinguir cobertura P de déficit U/V/reorganización, evaluar mecanismos existentes de adquisición/cobertura y valor marginal de otra intervención frente a delimitar repertorio y reordenar ingeniería NC. No nuevo entrenamiento, tuning, ajuste de umbrales ni iteración automática de PROJ. Si hay cambio sustantivo o decisión crítica, explicar opciones; en otro caso continuar unidad útil dentro de orientación aprobada.",
   "scientific_next": "No nueva campaña autorizada; NC5.0 PASS local, NC2 global parcial y G05/R-ACT-I3c/G09 abiertos; preservar H/N y negativos.",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
@@ -31,14 +31,14 @@
     "26000..26019"
   ],
   "blockers": [
-    "NC-C4.2 negativa conjunta; diagnóstico final exacto 3336 decisiones, 3072 targets, 208 errores intrapar y150 fuera; par oracle mejora neta74 pero pierde112 aciertos, sin shrink empeora. Crédito relativo condicionado sesgado y coste O(K²); no suficiencia multiaction, NC-C4.3 cribado no crítico delegado. Percepción diferida hasta resolver/delimitar repertorio. Sin bloqueo humano.",
+    "NC-C4.3 J1/4 R/F2/4, Tpos/Q/A/D4/4, REORG2/4, P2/4 por cobertura; coste lineal de lector, no suficiencia multiaction conjunta. Regresión binaria no ejecutada por STOP condicional. Revisión estratégica documental delegada, sin bloqueo humano actual; percepción diferida hasta resolver/delimitar repertorio.",
     "NC5.0 J7/8, R7/8 por caso3 Q contextual negativo; NC2 global parcial, NC3.1 caso5 negativo rápido; no generalización abierta ni validación exhaustiva.",
     "NeuroCore1.0 candidata interna, API1.0, núcleo RelativeCore FULL intacto; 0.4/0.3/0.1 preservadas. No integración Nilo ni release público.",
     "CR11 STOP técnico externo sin runtime; no reabrir por inercia.",
     "H parcial; G05/R-ACT-I3c/G09 abiertas, STOP y reservas intactos.",
     "Licencia raíz/gobernanza pendientes; Rust diferido, CI/archivo histórico parciales; autoverificación."
   ],
-  "future_execution_dependency": "NC-C4.2-D cap60s cerrado11.19s medidos. NC-C4.3 diseño documental/analítico por delegación; ejecución únicamente si contrato previo con cap nuevo acotado, oportunidad, controles, nueva cohorte desarrollo e hipótesis discriminante. Sin integración, otros repos, pago, instalación, CI, reservas, STOP, nueva excepción causal ni tuning.",
+  "future_execution_dependency": "NC-C4.3 cap600s cerrado; wall runner253.61s, export original no medido recuperable; auditor de recuperación7.06s sin entrenamiento. Próxima revisión documental no crítica, sin nueva ejecución ni cap asignado. No integración, otros repos, pago, instalación, CI, reservas, STOP ni excepción causal.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
@@ -286,9 +286,12 @@
     "evidence/NC_C4_2/manifest.json",
     "evidence/NC_C4_2_closure_20261212.md",
     "protocols/NC_C4_2_D.md",
-    "evidence/NC_C4_2_D_closure_20261212.md"
+    "evidence/NC_C4_2_D_closure_20261212.md",
+    "protocols/NC_C4_3_contract.md",
+    "evidence/NC_C4_3/manifest.json",
+    "evidence/NC_C4_3_closure_20261213.md"
   ],
-  "last_confirmed_non_state_write": "c198f3668f195b165fbcc4be04335de1a3842ac9",
+  "last_confirmed_non_state_write": "540d0031c82ae879dc89fb721b7d18ee0c54b4fa",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -993,7 +996,9 @@
     "evidence/NC_C4_1/manifest.json",
     "evidence/NC_C4_2/results.zip",
     "evidence/NC_C4_2/manifest.json",
-    "evidence/NC_C4_2_D/results.zip"
+    "evidence/NC_C4_2_D/results.zip",
+    "evidence/NC_C4_3/results.zip",
+    "evidence/NC_C4_3/manifest.json"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
@@ -1012,7 +1017,7 @@
     "simulation": "documentary_pass",
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "input_preflight": {
     "drive_exe_gen_data_sha256": "exact_match",
     "cd_archive": "verified_exact_in_windows",
@@ -5876,7 +5881,7 @@
       "manifest_blobs_verified": 8,
       "operations": 26,
       "protocol": "protocols/NC_C1.md",
-      "proposed_next": "NC-C4.3_absolute_reward_readout_screening",
+      "proposed_next": "NC-C4_strategic_repertoire_review",
       "cap_proposed_seconds": null,
       "cap_approved": false,
       "integration_authorized": false,
@@ -6079,6 +6084,44 @@
           "new_training": false,
           "core_modified": false
         }
+      },
+      "nc_c4_3": {
+        "status": "negative_joint_partial_improvement_linear_reader",
+        "approval_mode": "delegated_noncritical",
+        "explicit_individual_approval": false,
+        "cap_seconds": 600,
+        "cap_closed": true,
+        "contract_commit": "b5bed6817954a0bbb73016119045f1a8a16ded9d",
+        "candidate_commit": "53c8577bd55bc34761c3a5bd14b398d4939ba512",
+        "archive_code_commit": "88e9753f590a6f75146f3bb64c3da56adba4926a",
+        "closure_commit": "540d0031c82ae879dc89fb721b7d18ee0c54b4fa",
+        "manifest": "evidence/NC_C4_3/manifest.json",
+        "archive": "evidence/NC_C4_3/results.zip",
+        "archive_blob": "c4cbe5f918aefacf84025845ba4d75e9dfa9c45d",
+        "candidate": "neurocore/projected_actions.py",
+        "cases": 4,
+        "decisions": 185304,
+        "PROJ_J": 1,
+        "PROJ_R": 2,
+        "PROJ_F": 2,
+        "PROJ_Tpos": 4,
+        "PROJ_Q": 4,
+        "PROJ_D": 4,
+        "PROJ_P": 2,
+        "PROJ_V": 3,
+        "PROJ_REORG": 2,
+        "PAIR_J": 0,
+        "TAB_A": 0,
+        "TAB_F": 3,
+        "binary_status": "not_executed_conditional_stop",
+        "runner_wall_seconds": 253.61,
+        "original_export_wall_seconds": null,
+        "recovery_audit_wall_seconds": 7.06,
+        "offline_audit": "PASS_self_reproduced_exact",
+        "accepted": false,
+        "previous_versions_preserved": true,
+        "nilo_modified": false,
+        "nilo_executed": false
       }
     }
   }
