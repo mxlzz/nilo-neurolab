@@ -1,3 +1,7 @@
+
+# NC-C4 — revisión estratégica documental (13/12/2026)
+[Informe](evidence/NC_C4_strategic_review_20261213.md): cobertura P aislada no basta (J máximo2/4 si sólo P cambia); preservar candidatos, no nueva campaña ni promoción. Próxima unidad documental: identificabilidad de cobertura con información observable y presupuesto de visitas, sin entrenamiento ni cambio de gates; STOP si no discriminante. Autoverificación.
+
 # Prioridad operativa — revisión estratégica de repertorio tras NC-C4.3
 
 NC-C4.3 recuperada y cerrada negativa conjunta con mejoras parciales: PROJ J1/4 R/F2/4 Tpos/Q/A/D4/4 V3/4 REORG2/4 P2/4 por cobertura insuficiente (predicciones correctas), PAIR J/R/F0/4 y TAB F3/4 A0/4 en misma cohorte. O/T PASS; 185304 decisiones en 12 brazos-caso, auditoría offline reproducida exacta, binaria NO EJECUTADA por STOP condicional. K26/64: Q+loss 288192/704064B, mediana decide .0307/.0415ms, crecimiento lineal en K a dimensiones fijas; snapshots .561/1.331MB. No promover ni tuning ni reiteración automática. [Cierre](evidence/NC_C4_3_closure_20261213.md), [manifest](evidence/NC_C4_3/manifest.json), [ZIP](evidence/NC_C4_3/results.zip). Próxima tarea no crítica: revisión estratégica agrupada de evidencia, oportunidad/cobertura y requisitos mínimos del repertorio (sin nuevos entrenamientos), delimitar si hay camino discriminante distinto o si corresponde conservar versiones y reordenar ingeniería dentro de NC. No nueva campaña automática, integración, reserva, excepción ni STOP histórico.
