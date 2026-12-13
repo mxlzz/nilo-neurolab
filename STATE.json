@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "NC_C4_strategic_review_closed_coverage_identifiability_pending",
-  "stage": "NC_C4_coverage_identifiability",
-  "current_task": "audit_observable_context_coverage_and_visit_budget",
-  "next_action": "Unidad documental/analítica delegada: identificar cobertura desde contexto accesible a política, presupuesto de visitas y posibilidad de balancear exploración sin h/target privilegiados ni mayor presupuesto. Separar U/V de P; STOP si no contraste discriminante. Sin entrenamiento ni nueva campaña, tuning, promoción, integración o reservas.",
+  "status": "NC_C4_coverage_identifiability_closed_transfer_review_pending",
+  "stage": "NC_C4_transfer_reorganization_review",
+  "current_task": "review_transfer_readout_and_reorganization_discriminants",
+  "next_action": "Revisión documental agrupada delegada: contrastar lectura U/V, representación adquirida y reorganización PROJ frente a TAB/V1; establecer pregunta discriminante distinta o recomendar delimitación. Sin entrenamiento, tuning, nueva campaña, promoción, integración, reservas ni reapertura STOP.",
   "scientific_next": "No nueva campaña autorizada; NC5.0 PASS local, NC2 global parcial y G05/R-ACT-I3c/G09 abiertos; preservar H/N y negativos.",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
@@ -31,14 +31,14 @@
     "26000..26019"
   ],
   "blockers": [
-    "NC-C4.3 J1/4; revisión estratégica cerrada: P aislada permitiría como máximo J2/4, bajo gate3/4. U/V/REORG abiertos. Identificabilidad de cobertura y presupuesto pendientes, sin bloqueo humano.",
+    "NC-C4.3 J1/4; h de P observable en memoria interna, presupuesto 512+768 P0, balance por recuento viable analíticamente sin garantía. P aislada máximo J2/4. U/V/REORG abiertos; revisión documental pendiente, sin bloqueo humano.",
     "NC5.0 J7/8, R7/8 por caso3 Q contextual negativo; NC2 global parcial, NC3.1 caso5 negativo rápido; no generalización abierta ni validación exhaustiva.",
     "NeuroCore1.0 candidata interna, API1.0, núcleo RelativeCore FULL intacto; 0.4/0.3/0.1 preservadas. No integración Nilo ni release público.",
     "CR11 STOP técnico externo sin runtime; no reabrir por inercia.",
     "H parcial; G05/R-ACT-I3c/G09 abiertas, STOP y reservas intactos.",
     "Licencia raíz/gobernanza pendientes; Rust diferido, CI/archivo histórico parciales; autoverificación."
   ],
-  "future_execution_dependency": "Revisión documental cerrada; siguiente análisis sin entrenamiento, sin cap experimental nuevo, sin CI, integración o reservas.",
+  "future_execution_dependency": "Análisis documental de cobertura cerrado, próxima revisión documental sin nuevo cap experimental ni ejecución.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
@@ -290,9 +290,10 @@
     "protocols/NC_C4_3_contract.md",
     "evidence/NC_C4_3/manifest.json",
     "evidence/NC_C4_3_closure_20261213.md",
-    "evidence/NC_C4_strategic_review_20261213.md"
+    "evidence/NC_C4_strategic_review_20261213.md",
+    "evidence/NC_C4_coverage_identifiability_20261213.md"
   ],
-  "last_confirmed_non_state_write": "c6c0e8a17bcbeaa0ab5ee6eeba46e6b997dba48f",
+  "last_confirmed_non_state_write": "5d8c50cf1989d0401e9db72599e47acc75aa3f98",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -1000,7 +1001,8 @@
     "evidence/NC_C4_2_D/results.zip",
     "evidence/NC_C4_3/results.zip",
     "evidence/NC_C4_3/manifest.json",
-    "evidence/NC_C4_strategic_review_20261213.md"
+    "evidence/NC_C4_strategic_review_20261213.md",
+    "evidence/NC_C4_coverage_identifiability_20261213.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
