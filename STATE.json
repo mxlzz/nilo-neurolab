@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "0b05a08a4b5485dcd15a24ef1dffd68aee61a601",
+  "source_commit": "54ea63fcbc636a21c5d86c6b57df879e5343e7b0",
   "updated_at": "2026-12-13",
   "status": "NC_B1_candidate_source_frozen_runner_next",
   "stage": "NC_B1_grouped_validation",
   "current_task": "freeze_grouped_runner_and_execute_NC_B1",
-  "next_action": "Candidata F/I y controles T/D persistidos antes de fixtures/datos; implementar/congelar runner agrupado fiel al contrato, recuperar exacto local, fixture y ejecución condicional dentro del cap agregado.",
+  "next_action": "Implementar/congelar runner completo NC-B1 (fixture, 8 casos × 4 brazos, cobertura, probes, NULL, ledger, archivo/audit), verificar fuentes exactas y ejecutar condicional dentro de cap300 agregado. Candidata F/I y T/D smoke PASS; sin datos abiertos.",
   "acceptance": "Contrato NC-B1: h identificable, T100%, F/T conjunto≥7/8, paridad8/8, mejora pareada específica F-I/F-D≥.25, NULL≤.5, cobertura/recursos prospectivos. No promoción ni alteración de gates.",
   "authorization": {
     "route": "B",
@@ -47,7 +47,7 @@
     "CR11": "STOP instrumental externo",
     "NC_C5": "PASS técnico local 46 casos/326 checkpoints, 26 rechazos y 3 restores; sin entrenamiento ni promoción",
     "NC_B0": "PASS documental de oportunidad condicional; no entrenamiento ni capacidad probada",
-    "NC_B1": "Autorizada; preflight del sustrato PASS 72 checks, sin datos abiertos"
+    "NC_B1": "Autorizada, preflight sustrato PASS72 checks y fuente F/T/I/D smoke PASS4; banco no ejecutado"
   },
   "reserved_seeds": [
     "1400..1419",
@@ -76,24 +76,25 @@
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Runner y fixture pendientes; cap300s agregado (preflight interior .185044s medido), conservar reserva60s y no abrir datos antes de ambos fuentes exactas y T100%.",
+  "future_execution_dependency": "Runner congelado y fixture T100% pendientes, cap300 agregado con subtotal medido .211597458s; no abrir datos hasta cumplir.",
   "active_units": [
     {
       "id": "NC-B1",
-      "status": "candidate_source_frozen_no_data",
+      "status": "candidate_source_frozen_smoke_pass_no_data",
       "depends_on": [
         "congelar candidata y runner",
         "fixture técnico completo"
       ],
       "owner": "canonical_main_single_writer",
       "cap_seconds": 300,
-      "measured_preflight_seconds": 0.18504410400009874
+      "measured_preflight_seconds": 0.21159745800014207
     }
   ],
   "parallel_limit": 3,
   "read_next": [
     "protocols/NC_B1_contract.md",
     "neurocore/outcome_core.py",
+    "evidence/NC_B1_candidate_smoke_20261213.md",
     "evidence/NC_B1_preflight_20261213.md"
   ],
   "evidence_refs": [
@@ -110,7 +111,8 @@
     "evidence/NC_C5/manifest.json",
     "evidence/NC_B0_outcome_factorization_20261213.md",
     "protocols/NC_B1_contract.md",
-    "evidence/NC_B1_preflight_20261213.md"
+    "evidence/NC_B1_preflight_20261213.md",
+    "evidence/NC_B1_candidate_smoke_20261213.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -123,10 +125,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "0b05a08a4b5485dcd15a24ef1dffd68aee61a601",
+  "last_confirmed_non_state_write": "54ea63fcbc636a21c5d86c6b57df879e5343e7b0",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "0b05a08a4b5485dcd15a24ef1dffd68aee61a601",
-    "record": "neurocore/outcome_core.py"
+    "base_commit": "54ea63fcbc636a21c5d86c6b57df879e5343e7b0",
+    "record": "evidence/NC_B1_candidate_smoke_20261213.md"
   }
 }
