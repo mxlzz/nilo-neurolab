@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "7450134639295ce2461726185ed52fda058206b7",
+  "source_commit": "99ea9f0a9c939d3376ba60a6f4df0a6cf1001206",
   "updated_at": "2026-12-13",
-  "status": "NC_C5_fixture_contract_frozen_preflight",
-  "stage": "NC_C5_neutral_stimulus_fixture",
-  "current_task": "verify_runtime_sources_then_run_fixture",
-  "next_action": "Transferir fuentes exactas y comprobar hashes; ejecutar fixture único NC-C5 según contrato congelado si preflight PASS. STOP instrumental si no disponible; ningún entrenamiento.",
-  "acceptance": "Igualdad exacta de cinta, acciones, snapshots y reloj en casos legales; rechazos transaccionales 100% en no soportados; cero señales artificiales o cambios de core; límites explícitos, sin evidencia de aprendizaje nueva.",
+  "status": "NC_C5_closed_technical_pass_critical_orientation_required",
+  "stage": "NC_C5_closed_route_A",
+  "current_task": "await_substantive_orientation_repertoire",
+  "next_action": "Ruta A cerrada PASS técnico; decidir orientación crítica: ruta B documental nueva, discriminante, sobre repertorio dinámico sin reabrir C4 STOP, o diferir brecha y conservar referencia binaria. Recomendada B; ninguna ejecución/integración automática.",
+  "acceptance": "NC-C5 46 casos/326 checkpoints PASS, alcance técnico limitado. Para nueva orientación: autorización explícita y pregunta distinta, oportunidad/alternativas/coste antes de experimento; no alterar gates.",
   "authorization": {
     "route": "A",
     "user_approval": "2026-12-13: perfecto. apruebo; optimización operativa y retorno automático",
@@ -25,7 +25,7 @@
       "nc_low_risk_local_lot_cap_seconds": 600,
       "individual_routine_approval_required": false
     },
-    "active_experimental_cap_seconds": 120,
+    "active_experimental_cap_seconds": 0,
     "paid_budget": 0,
     "critical": "nueva orientación científica, excepción, reapertura STOP, cambio de gates/alcance, integración, recursos no autorizados, acceso privado, licencia/publicación"
   },
@@ -44,7 +44,8 @@
     "NC2": "global parcial",
     "NC5": "PASS local J7/8 R7/8 F/TR/K/E8/8; candidata interna V1 binaria, no release",
     "NC_C4": "STOP iteración lector: DYN/PAIR/PROJ negativos conjuntos; PROJ J1/4 R/F2/4 U/V3/4 REORG2/4 P2/4; binaria PROJ no ejecutada; no promoción",
-    "CR11": "STOP instrumental externo"
+    "CR11": "STOP instrumental externo",
+    "NC_C5": "PASS técnico local 46 casos/326 checkpoints, 26 rechazos y 3 restores; sin entrenamiento ni promoción"
   },
   "reserved_seeds": [
     "1400..1419",
@@ -73,24 +74,12 @@
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Preflight local exacto según protocols/NC_C5_fixture_contract.md",
-  "active_units": [
-    {
-      "id": "NC-C5-fixture",
-      "status": "contract_frozen_preflight",
-      "depends_on": [
-        "NC-C5 diseño cerrado",
-        "API1.0 manifiesto y runtime disponibles"
-      ],
-      "owner": "canonical_main_single_writer"
-    }
-  ],
+  "future_execution_dependency": "Decisión humana sustantiva sobre nueva orientación científica B o diferimiento; cap120 cerrado sin saldo; no autorización automática",
+  "active_units": [],
   "parallel_limit": 3,
   "read_next": [
-    "protocols/NC_C5_fixture_contract.md",
-    "protocols/NC_C5_stimuli.md",
-    "neurocore/NEUROCORE_1_MANIFEST.json",
-    "compatibility/ncc2_adapter.py"
+    "evidence/NC_C5_closure_20261213.md",
+    "evidence/NC_C4_transfer_review_20261213.md"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -101,7 +90,9 @@
     "evidence/NC_C4_coverage_identifiability_20261213.md",
     "evidence/NC_C4_transfer_review_20261213.md",
     "operations/OPERATING_REVIEW_20261213.md",
-    "protocols/NC_C5_stimuli.md"
+    "protocols/NC_C5_stimuli.md",
+    "evidence/NC_C5_closure_20261213.md",
+    "evidence/NC_C5/manifest.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -114,10 +105,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "7450134639295ce2461726185ed52fda058206b7",
+  "last_confirmed_non_state_write": "99ea9f0a9c939d3376ba60a6f4df0a6cf1001206",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "7450134639295ce2461726185ed52fda058206b7",
-    "record": "protocols/NC_C5_fixture_contract.md"
+    "base_commit": "f94af6254c85cac4be801de53e2b9bdfb895881f",
+    "record": "evidence/NC_C5_closure_20261213.md"
   }
 }

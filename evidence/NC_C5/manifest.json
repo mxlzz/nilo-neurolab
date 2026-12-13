@@ -1,0 +1,58 @@
+{
+  "unit": "NC-C5",
+  "contract": "protocols/NC_C5_fixture_contract.md",
+  "contract_commit": "f94af6254c85cac4be801de53e2b9bdfb895881f",
+  "contract_blob": "230ec3cc0d38228dc32f29d362248b16fb249a81",
+  "source_commit": "9093f67f8c00e869368b797297814d93aee19ded",
+  "files": {
+    "compatibility/ncc5_stimuli.py": "d6bf2736ffd25c50b208d46f1bebdfc1bf7de1b9",
+    "experiments/ncc5.py": "f8f205da1915a1225abd5cb6b3207ca14b615d8a",
+    "compatibility/ncc2_adapter.py": "f9a246310483c1b707c870f916d63a164b3d2ebb"
+  },
+  "core_manifest": "neurocore/NEUROCORE_1_MANIFEST.json",
+  "core_github_exact": "8/8",
+  "core_local_executable_exact": "6/6",
+  "result": {
+    "path": "evidence/NC_C5/result.b64",
+    "encoding": "base64(gzip(canonical JSON UTF-8 + newline))",
+    "blob": "2bfe14813c14b142e71a1b8947db7ae2c3a7f364",
+    "raw_bytes": 68919,
+    "gzip_bytes": 8602,
+    "raw_sha256": "6644a0f7d05b2c9b701930243691c05f025cfa65af326c559fc9684ccd3fbba5",
+    "gzip_sha256": "2172063d26acbd16d662bcd2a12621e4f6a43372092513a467df1b8cd8b5b7bc"
+  },
+  "execution": {
+    "command": "PYTHONPATH=. OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 timeout 120s python experiments/ncc5.py result.json",
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "seeds": [
+      101,
+      102
+    ],
+    "cap_seconds": 120,
+    "runner_inner_wall_seconds": 3.3952702859999704,
+    "exit_code": 0,
+    "status": "PASS",
+    "cases": 46,
+    "checkpoints": 326,
+    "counts": {
+      "event": 204,
+      "decide": 45,
+      "finish": 45,
+      "reject": 26,
+      "restore": 3,
+      "retry": 1,
+      "reopen": 1,
+      "result": 1
+    },
+    "training": false,
+    "signals": false,
+    "core_changes": 0
+  },
+  "audit": {
+    "status": "PASS_self",
+    "checks": "decode exact raw bytes, SHA256, case/record counts, hash format, distinct tapes 4+16 each depth",
+    "independent": false,
+    "full_snapshots_archived": false
+  }
+}
