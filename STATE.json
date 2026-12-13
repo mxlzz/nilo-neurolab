@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
-  "status": "NC_C4_3_joint_negative_partial_linear_improvement_recovered_strategic_review_delegated",
-  "stage": "NC_C4_strategic_repertoire_review",
-  "current_task": "review_repertoire_requirements_and_marginal_value_without_new_training",
-  "next_action": "Revisión estratégica agrupada NC-C4 no crítica por delegación: matriz de capacidades/requisitos de repertorio, distinguir cobertura P de déficit U/V/reorganización, evaluar mecanismos existentes de adquisición/cobertura y valor marginal de otra intervención frente a delimitar repertorio y reordenar ingeniería NC. No nuevo entrenamiento, tuning, ajuste de umbrales ni iteración automática de PROJ. Si hay cambio sustantivo o decisión crítica, explicar opciones; en otro caso continuar unidad útil dentro de orientación aprobada.",
+  "status": "NC_C4_strategic_review_closed_coverage_identifiability_pending",
+  "stage": "NC_C4_coverage_identifiability",
+  "current_task": "audit_observable_context_coverage_and_visit_budget",
+  "next_action": "Unidad documental/analítica delegada: identificar cobertura desde contexto accesible a política, presupuesto de visitas y posibilidad de balancear exploración sin h/target privilegiados ni mayor presupuesto. Separar U/V de P; STOP si no contraste discriminante. Sin entrenamiento ni nueva campaña, tuning, promoción, integración o reservas.",
   "scientific_next": "No nueva campaña autorizada; NC5.0 PASS local, NC2 global parcial y G05/R-ACT-I3c/G09 abiertos; preservar H/N y negativos.",
   "scientific_state": {
     "H": "closed_partial_user_approved_local_mechanisms_association_unresolved",
@@ -31,14 +31,14 @@
     "26000..26019"
   ],
   "blockers": [
-    "NC-C4.3 J1/4 R/F2/4, Tpos/Q/A/D4/4, REORG2/4, P2/4 por cobertura; coste lineal de lector, no suficiencia multiaction conjunta. Regresión binaria no ejecutada por STOP condicional. Revisión estratégica documental delegada, sin bloqueo humano actual; percepción diferida hasta resolver/delimitar repertorio.",
+    "NC-C4.3 J1/4; revisión estratégica cerrada: P aislada permitiría como máximo J2/4, bajo gate3/4. U/V/REORG abiertos. Identificabilidad de cobertura y presupuesto pendientes, sin bloqueo humano.",
     "NC5.0 J7/8, R7/8 por caso3 Q contextual negativo; NC2 global parcial, NC3.1 caso5 negativo rápido; no generalización abierta ni validación exhaustiva.",
     "NeuroCore1.0 candidata interna, API1.0, núcleo RelativeCore FULL intacto; 0.4/0.3/0.1 preservadas. No integración Nilo ni release público.",
     "CR11 STOP técnico externo sin runtime; no reabrir por inercia.",
     "H parcial; G05/R-ACT-I3c/G09 abiertas, STOP y reservas intactos.",
     "Licencia raíz/gobernanza pendientes; Rust diferido, CI/archivo histórico parciales; autoverificación."
   ],
-  "future_execution_dependency": "NC-C4.3 cap600s cerrado; wall runner253.61s, export original no medido recuperable; auditor de recuperación7.06s sin entrenamiento. Próxima revisión documental no crítica, sin nueva ejecución ni cap asignado. No integración, otros repos, pago, instalación, CI, reservas, STOP ni excepción causal.",
+  "future_execution_dependency": "Revisión documental cerrada; siguiente análisis sin entrenamiento, sin cap experimental nuevo, sin CI, integración o reservas.",
   "audit_refs": [
     "AUDIT.md",
     "evidence/MIGRATION_VERIFICATION.md",
@@ -289,9 +289,10 @@
     "evidence/NC_C4_2_D_closure_20261212.md",
     "protocols/NC_C4_3_contract.md",
     "evidence/NC_C4_3/manifest.json",
-    "evidence/NC_C4_3_closure_20261213.md"
+    "evidence/NC_C4_3_closure_20261213.md",
+    "evidence/NC_C4_strategic_review_20261213.md"
   ],
-  "last_confirmed_non_state_write": "540d0031c82ae879dc89fb721b7d18ee0c54b4fa",
+  "last_confirmed_non_state_write": "c6c0e8a17bcbeaa0ab5ee6eeba46e6b997dba48f",
   "evidence_refs": [
     "MIGRATION_MANIFEST.json",
     "evidence/ARCHIVE_MANIFEST.json",
@@ -998,7 +999,8 @@
     "evidence/NC_C4_2/manifest.json",
     "evidence/NC_C4_2_D/results.zip",
     "evidence/NC_C4_3/results.zip",
-    "evidence/NC_C4_3/manifest.json"
+    "evidence/NC_C4_3/manifest.json",
+    "evidence/NC_C4_strategic_review_20261213.md"
   ],
   "migration": {
     "status": "operational_verified_archive_partial",
