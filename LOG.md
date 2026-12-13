@@ -497,3 +497,6 @@ PASS técnico 46 casos/326 checkpoints (26 rechazos transaccionales,3 restores,4
 
 ## NC-B4 — oportunidad contextual y diseño cerrado (13/12/2026)
 [Diseño](protocols/NC_B4_contextual_composition_design.md): 208 XOR y136 MUX particiones holdout balanceadas rango11, alias/tabla techo.5; nueva predicción de consecuencias por historia y acción, comparar encoder compartido L, polinomio P, tabla exacta E y H0 alias B. H0 estable para reward directo, 8 casos y 222208 decisiones prospectivas; composición, transferencia/reorg, conservación y altas/bajas. Cap600 propuesto, activo0; nueva campaña científica fuera del permiso documental requiere autorización única, después detalles prospectivos y preflight sin trámites rutinarios. No reabrir C4, promover, integrar ni alterar V1/gates/reservas. Sin código o entrenamiento.
+
+## NC-B4 — STOP instrumental pre-data (13/12/2026)
+[Cierre de preflight](evidence/NC_B4_cost_stop_20261213.md): T858/858 dos veces, optimización exacta292/292, forecast corregido516.113s>500s; subtotal exterior21.47s, no datos experimentales. Cap600 detenido; propuesta cap agregado650 inclusive acumulado y reserva100 intacta, autorización crítica sólo recursos. No cambios científicos, no nueva evidencia funcional, V1/B2 y STOP históricos intactos.
