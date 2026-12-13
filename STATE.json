@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "ec35d4104b69eb4c99d69cc24d4c98d313c236d5",
+  "source_commit": "42e37e15fb4deff57ab3948098cdb4c64f28d0b6",
   "updated_at": "2026-12-13",
-  "status": "NC_F2_candidate_frozen_runner_preflight_next",
+  "status": "NC_F2_runner_frozen_neutral_preflight_next",
   "stage": "NC_F2_joint_effect_contextual_value",
-  "current_task": "implement_grouped_runner_and_preflight",
-  "next_action": "Candidata JointCore congelada y smoke básico de recibo/restauración; implementar runner y fixture completo, congelar fuentes y verificar presupuesto prospectivo antes de datos.",
+  "current_task": "neutral_fixture_cost_and_opportunity_preflight",
+  "next_action": "Ejecutar fixture neutral definitivo y benchmark, verificar costo<=240s incluidos cargos previos, fuentes exactas, oportunidad analítica; no datos si falla. Si pasa, ejecutar un brazo por invocación corta con ledger.",
   "acceptance": "F2 contrato prospectivo: 8 casos×3 modos,109056 decisiones, T100%, soporte56 celdas≥16, J conjunto≥7/8 y ventaja pareada≥.25 vs G/D, transferencia/revisión sin reward nuevo, cap300/reserva60. No resultados aún.",
   "authorization": {
     "route": "B",
@@ -86,7 +86,7 @@
   "active_units": [
     {
       "id": "NC-F2",
-      "status": "candidate_frozen_no_data",
+      "status": "candidate_and_runner_frozen_no_data",
       "cap_seconds": 300,
       "main_limit_seconds": 240,
       "owner": "canonical_main_single_writer",
@@ -102,8 +102,7 @@
   "read_next": [
     "protocols/NC_F2_contract.md",
     "neurocore/multioutcome.py",
-    "experiments/ncb2.py",
-    "METHODOLOGY.md"
+    "experiments/ncf2.py"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -160,10 +159,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "ec35d4104b69eb4c99d69cc24d4c98d313c236d5",
+  "last_confirmed_non_state_write": "42e37e15fb4deff57ab3948098cdb4c64f28d0b6",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "ec35d4104b69eb4c99d69cc24d4c98d313c236d5",
-    "record": "neurocore/multioutcome.py"
+    "base_commit": "42e37e15fb4deff57ab3948098cdb4c64f28d0b6",
+    "record": "experiments/ncf2.py"
   }
 }
