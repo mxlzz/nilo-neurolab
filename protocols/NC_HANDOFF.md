@@ -5,3 +5,6 @@ Recomendación: evaluar compatibilidad y diseñar adaptación externa mínima an
 
 ## Decisión confirmada (12/12/2026)
 Usuario acepta NeuroCore1.0 interna y autoriza evaluación documental sin integración. NC-C1 PASS documental: 8/8 blobs de entrega, 26 operaciones Nilo, una acción física pendiente, Python portable3.12.10 vs NeuroCore3.13.5/NumPy2.3.5; compatibilidad parcial, no ejecución. [Contrato](protocols/NC_C1.md). Propuesta NC-C2 aislada, cap300s nuevo sujeto a autorización; sin cambios del núcleo ni otros repos, H/gates/STOP/reservas intactos.
+
+## NC-B cerrado y transición funcional aprobada (13/12/2026)
+Conservar entrega interna V1 y referencias experimentales separadas B2/B4; [revisión](../evidence/NC_B5_delivery_review_20261213.md) y [dossier/hoja de ruta](NC_FUNCTIONAL_ROADMAP.md). Brecha dinámica/contextual no derogada. Sin integración efectiva ni entrega unificada certificada.

@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "febef5c89215edf31ced70798fc4e5bb685edc6a",
+  "source_commit": "989b6e365d8ce5b4714308bb5214e7bd8dc08334",
   "updated_at": "2026-12-13",
-  "status": "NC_B5_delivery_review_closed_scope_decision_required",
-  "stage": "NC_B5_reference_delivery_scope_gate",
-  "current_task": "await_reference_scope_decision",
-  "next_action": "Elevar decisión crítica: recomendar cierre delimitado etapa NC-B, conservar V1 interna aceptada, B2 H0 referencia experimental y B4 P testigo parcial; diferir brecha de composición compleja sin derogarla, orientar necesidades futuras por contrato consumidor; no integrar ni declarar objetivo general cumplido. Alternativa exigir nueva orientación discriminante para unificar antes de piloto.",
-  "acceptance": "NC-B5 revisión cerrada: V1 8/8 intactos, alcance binario local NC5 J7/8; B2 H0 8/8 contextual simple con catálogo dinámico; B4 P5/8 negativo conjunto, no promoción. C2/C5 sólo ingeniería local. Entrega delimitada documentada, aceptación de alcance pendiente.",
+  "status": "NC_B_closed_limited_functional_orientation_approved_F1_next",
+  "stage": "NC_F1_functional_interface_and_opportunity",
+  "current_task": "functional_requirements_and_neutral_interface_gap_triage",
+  "next_action": "F1 documental agrupada: matriz observación→intención→recibo→aprendizaje a partir de cortes Nilo/BodyLab/WorldLab, evaluar pérdida de información y compatibilidad V1/H0/P, seleccionar una brecha funcional discriminante y oportunidad de banco neutral o STOP. Sin integrar, entrenar ni cambiar gates por continuidad.",
+  "acceptance": "NC-B cerrado limitado por usuario, V1/H0/P preservados con alcance. F1 exige requisitos trazables y una diferencia funcional medible no repetición de B2/B4; interfaz neutral sin señal privilegiada, sin dependencia de labs ni recompensa corporal impuesta.",
   "authorization": {
     "route": "B",
-    "user_approval": "2026-12-13: Apruebo, continuar (respuesta a reanudación29 no iniciados y cargo conservador50s, cap650 sin incremento).",
-    "scope": "NC-B5 revisión documental cerrada; cap0. No nuevas campañas, integración, promoción, cambio de gates ni cierre unilateral de requisito dinámico combinado. Decisión crítica de alcance.",
+    "user_approval": "2026-12-13: Apruebo, continuar (respuesta a recomendación de transición funcional y explicación de necesidades de Nilo).",
+    "scope": "Cierre delimitado NC-B, orientación funcional documental NC-F; conservar objetivo y requisito dinámico combinado. No integración, nueva campaña automática, reapertura STOP, promoción ni cambios de gates. Delegación ordinaria vigente.",
     "delegation": {
       "enabled": true,
       "authorized_by_user": true,
@@ -51,7 +51,7 @@
     "NC_B2": "PASS local H/T/H0 8/8; F/D0/8; T885/885; 189440 decisiones; H0 suficiente, sin ventaja H sobre H0/T, sin promoción.",
     "NC_B3": "Auditoría documental cerrada: referencias V1 y B2 complementarias, no cerebro unificado; aliasing decisional demostrado analíticamente, no nuevo ensayo.",
     "NC_B4": "Cerrado negativo conjunto: P5/8 (XOR3 MUX2), L0/8, E0/7, B0/8; P holdout32/32 inicial y31/32 reorg, Brier8/8, cD8/8. 31 brazos completos, E0 parcial no imputado. No promoción.",
-    "NC_B5": "PASS documental de revisión de entrega; referencias separadas, no cerebro unificado; recomendar cierre limitado NC-B y diferimiento explícito de brecha, decisión usuario."
+    "NC_B5": "Revisión de entrega aceptada; etapa NC-B cerrada delimitada, brecha combinada diferida sin derogación; V1 interna, H0 experimental y P parcial conservados."
   },
   "reserved_seeds": [
     "1400..1419",
@@ -76,18 +76,18 @@
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
   "blockers": [
-    "No referencia unificada validada con representación compleja y repertorio dinámico; P5/8, L0/8. Decidir cierre limitado o nueva orientación discriminante; no tuning.",
+    "Brecha de representación compleja+repertorio dinámico pendiente, no derogada; priorizar requisitos funcionales observables y oportunidad discriminante, no tuning de B4.",
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Decisión crítica de alcance de entrega; no cálculo activo. Referencias existentes y fuentes exactas, copia Biblioteca B4 no readback binario. No integración ni nuevo diseño automático.",
+  "future_execution_dependency": "F1 documental autorizada; cortes públicos Nilo/BodyLab/WorldLab fijados y dossier funcional, sin requerir ejecución externa ni acceso privado. Cap0.",
   "active_units": [],
   "parallel_limit": 3,
   "read_next": [
-    "evidence/NC_B5_delivery_review_20261213.md",
-    "protocols/NC_HANDOFF.md",
+    "protocols/NC_FUNCTIONAL_ROADMAP.md",
     "neurocore/NEUROCORE_1_API.md",
-    "evidence/NC_B4_closure_20261213.md"
+    "protocols/NC_C1.md",
+    "evidence/NC_B5_delivery_review_20261213.md"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -128,7 +128,8 @@
     "protocols/NC_B4_resume.md",
     "evidence/NC_B4_closure_20261213.md",
     "evidence/NC_B4/final_manifest.json",
-    "evidence/NC_B5_delivery_review_20261213.md"
+    "evidence/NC_B5_delivery_review_20261213.md",
+    "protocols/NC_FUNCTIONAL_ROADMAP.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -141,10 +142,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "febef5c89215edf31ced70798fc4e5bb685edc6a",
+  "last_confirmed_non_state_write": "989b6e365d8ce5b4714308bb5214e7bd8dc08334",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "febef5c89215edf31ced70798fc4e5bb685edc6a",
-    "record": "evidence/NC_B5_delivery_review_20261213.md"
+    "base_commit": "989b6e365d8ce5b4714308bb5214e7bd8dc08334",
+    "record": "protocols/NC_FUNCTIONAL_ROADMAP.md"
   }
 }

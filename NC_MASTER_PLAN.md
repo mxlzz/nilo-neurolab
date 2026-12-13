@@ -94,3 +94,6 @@ Usuario aprobó investigar mecanismos alternativos para repertorio dinámico, co
 
 ## NC-B5 — revisión de entrega cerrada (13/12/2026)
 [Revisión y alternativas](evidence/NC_B5_delivery_review_20261213.md): V1 interna binaria ya aceptada, H0 B2 referencia experimental dinámica elemental 8/8, P B4 testigo parcial 5/8 negativo conjunto. No cerebro unificado. Recomendar cierre delimitado etapa NC-B y diferir brecha sin derogarla, orientar inversión futura por requisitos discriminantes de consumidor. Decisión crítica de alcance, no nueva campaña/ajustes ni integración automática. V1 8/8, H/gates/STOP/reservas intactos, cap0.
+
+## Transición funcional aprobada — 13/12/2026
+Usuario «Apruebo, continuar» tras explicación y recomendación de orientación funcional. NC-B cerrado delimitado, V1 interna/H0 experimental/P parcial conservados; brecha dinámica/contextual no derogada. [Hoja de ruta funcional y cortes públicos](protocols/NC_FUNCTIONAL_ROADMAP.md). F1 documental de frontera y oportunidad, sin integración, nuevas campañas automáticas, cambios de gates, promoción o reapertura STOP; cap0.
