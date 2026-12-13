@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "9d0466f57423e5baac7ae93632b97f0081e3aaca",
+  "source_commit": "9d02595794f95408b606eb5c63231b1ae1c93463",
   "updated_at": "2026-12-13",
-  "status": "NC_B2_runner_frozen_fixture_next",
+  "status": "NC_B2_fixture_pass_grouped_execution_next",
   "stage": "NC_B2_grouped_validation",
-  "current_task": "verify_fixture_then_execute_grouped_NC_B2",
-  "next_action": "Runner y candidata congelados, verificar fixture técnico completo, registrar preflight/smoke y ejecutar condicional banco bajo cap600 agregado; preservar resultados y STOP.",
+  "current_task": "execute_grouped_NC_B2_and_archive",
+  "next_action": "Fixture T885/885 PASS, runner exacto. Ejecutar campaña NC-B2 bajo contrato y ledger agregado600s; sesión streaming no disponible, usar síncrono acotado, conservar casos/brazos/archivos y auditar sin repetición. No datos abiertos.",
   "acceptance": "NC-B2 oportunidad analítica PASS: Q=S+lambda*M, corrección por evidencia directa, límites de identificabilidad; propuesta H/T conjunta≥7/8, paridad8/8, guardas, cobertura y STOP. No promoción, no modificación de gates.",
   "authorization": {
     "route": "B",
@@ -48,7 +48,7 @@
     "NC_C5": "PASS técnico local 46 casos/326 checkpoints, 26 rechazos y 3 restores; sin entrenamiento ni promoción",
     "NC_B0": "PASS documental de oportunidad condicional; no entrenamiento ni capacidad probada",
     "NC_B1": "PASS local condicional 8/8; F/T ranking100% paridad8/8, I50%, D25%; 53248 decisiones; no superioridad neuronal ni composición completa.",
-    "NC_B2": "Autorizada, contrato prospectivo definitivo congelado; no evidencia experimental"
+    "NC_B2": "Contrato/candidata/runner congelados; smoke5/5 y T885/885 PASS técnico; no evidencia científica todavía."
   },
   "reserved_seeds": [
     "1400..1419",
@@ -77,25 +77,26 @@
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Fixture100%, cap600 agregado y reserva100; smoke interior .084792475s medido; no datos abiertos.",
+  "future_execution_dependency": "Campaña agrupada pendiente, cap600 agregado activo con subtotal medido2.078654147s y reserva100; no background ni datos abiertos.",
   "active_units": [
     {
       "id": "NC-B2",
-      "status": "runner_frozen_no_data",
+      "status": "fixture_pass_no_data",
       "owner": "canonical_main_single_writer",
       "cap_seconds": 600,
       "depends_on": [
         "candidata y runner congelados",
         "preflight runtime y fixture100%"
       ],
-      "measured_smoke_seconds": 0.08479247499963094
+      "measured_preflight_seconds": 2.0786541469997246
     }
   ],
   "parallel_limit": 3,
   "read_next": [
     "protocols/NC_B2_contract.md",
+    "experiments/ncb2.py",
     "neurocore/composition_core.py",
-    "experiments/ncb2.py"
+    "evidence/NC_B2_preflight_20261213.md"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -116,7 +117,9 @@
     "evidence/NC_B1_closure_20261213.md",
     "evidence/NC_B1/manifest.json",
     "protocols/NC_B2_composition_design.md",
-    "protocols/NC_B2_contract.md"
+    "protocols/NC_B2_contract.md",
+    "evidence/NC_B2_preflight_20261213.md",
+    "evidence/NC_B2/preflight_fixture.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -129,10 +132,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "9d0466f57423e5baac7ae93632b97f0081e3aaca",
+  "last_confirmed_non_state_write": "9d02595794f95408b606eb5c63231b1ae1c93463",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "9d0466f57423e5baac7ae93632b97f0081e3aaca",
-    "record": "experiments/ncb2.py"
+    "base_commit": "9d02595794f95408b606eb5c63231b1ae1c93463",
+    "record": "evidence/NC_B2_preflight_20261213.md"
   }
 }
