@@ -100,3 +100,6 @@ Usuario «Apruebo, continuar» tras explicación y recomendación de orientació
 
 ## NC-F1 — frontera funcional cerrada (13/12/2026)
 [Dictamen](protocols/NC_F1_functional_boundary.md): conservar identidad de efectos simultáneos y relevancia contextual aprendida; 4 perfiles binarios no caben en3 categorías fijas, u global no permite inversión de valoración mediada sin recompensa nueva. Reutilizar C2/C5 para administración; F2 diseño único con predictor conjunto como referencia y factorización sólo si aporta, sin motivación/cuerpo/integración, cap0, V1/gates/STOP intactos.
+
+## NC-F2 — contrato agrupado y autorización delegada (13/12/2026)
+[Contrato](protocols/NC_F2_contract.md): predictor categórico lossless de4 perfiles y utilidad por cue, J/G/D,8 casos,109056 decisiones, transferencia/revisión selectiva de acciones nuevas sin reward y catálogo variable. Reutilizar H0 y sustrato DynamicCore sin entrenar encoder ternario; no prueba causal neuronal. Factorización diferida por falta de necesidad. Lote NC no crítico dentro de orientación funcional aprobada, cap300 nuevo/reserva60, guardas pre-data y llamadas cortas por brazo/caso. No datos abiertos, V1/gates/STOP intactos.

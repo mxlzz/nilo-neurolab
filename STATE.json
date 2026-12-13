@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "9107601627ec6353edf768f6e3b9da19bde50cae",
+  "source_commit": "b699b9d924586b2c82219d70038fc32d26ca4c70",
   "updated_at": "2026-12-13",
-  "status": "NC_F1_functional_boundary_closed_F2_design_next",
-  "stage": "NC_F2_functional_learning_design",
-  "current_task": "design_minimal_multichannel_outcome_and_contextual_relevance_test",
-  "next_action": "F2 documental agrupado: precisar contraste de consecuencias simultáneas y relevancia contextual aprendida, reutilizar B2 H0 y comparar tabla conjunta lossless, factorización sólo si aporta y controles equiparables. Evaluar oportunidad/soporte/costo/NULL y contrato único o STOP. Sin código/datos automáticos, motivación ni integración.",
-  "acceptance": "F1 PASS documental: frontera observación/disponibilidad/intención/recibo/aprendizaje/tiempo, dos efectos binarios generan4 perfiles>3 categorías, utilidad global no representa inversión de relevancia con mismos efectos; alcance analítico condicionado. F2 debe justificar contraste nuevo y reutilización mínima.",
+  "status": "NC_F2_contract_frozen_delegated_implementation_next",
+  "stage": "NC_F2_joint_effect_contextual_value",
+  "current_task": "implement_and_verify_grouped_F2_candidate_runner",
+  "next_action": "Implementar candidata separada J/G/D y runner conforme contrato F2, congelar fuentes y preflight neutral técnico/costo antes de datos; ejecutar condicional por brazo/caso dentro de cap300, sin aprobación rutinaria.",
+  "acceptance": "F2 contrato prospectivo: 8 casos×3 modos,109056 decisiones, T100%, soporte56 celdas≥16, J conjunto≥7/8 y ventaja pareada≥.25 vs G/D, transferencia/revisión sin reward nuevo, cap300/reserva60. No resultados aún.",
   "authorization": {
     "route": "B",
     "user_approval": "2026-12-13: Apruebo, continuar (respuesta a recomendación de transición funcional y explicación de necesidades de Nilo).",
-    "scope": "Orientación funcional NC-F documental; F1 cerrado, diseño F2 autorizado, delegación ordinaria vigente; sin nueva campaña automática, cambios de gates, promoción, integración ni reapertura STOP.",
+    "scope": "NC-F2 extensión mínima del mecanismo B2 dentro de orientación funcional aprobada, autorización delegada AGENTS registrada prospectivamente; cap300 agregado y reserva60, ejecución condicional a guardas. No motivación, integración, promoción, nuevos gates ni reapertura STOP.",
     "delegation": {
       "enabled": true,
       "authorized_by_user": true,
@@ -25,7 +25,7 @@
       "nc_low_risk_local_lot_cap_seconds": 600,
       "individual_routine_approval_required": false
     },
-    "active_experimental_cap_seconds": 0,
+    "active_experimental_cap_seconds": 300,
     "paid_budget": 0,
     "critical": "nueva orientación científica, excepción, reapertura STOP, cambio de gates/alcance, integración, recursos no autorizados, acceso privado, licencia/publicación"
   },
@@ -52,7 +52,8 @@
     "NC_B3": "Auditoría documental cerrada: referencias V1 y B2 complementarias, no cerebro unificado; aliasing decisional demostrado analíticamente, no nuevo ensayo.",
     "NC_B4": "Cerrado negativo conjunto: P5/8 (XOR3 MUX2), L0/8, E0/7, B0/8; P holdout32/32 inicial y31/32 reorg, Brier8/8, cD8/8. 31 brazos completos, E0 parcial no imputado. No promoción.",
     "NC_B5": "Revisión de entrega aceptada; etapa NC-B cerrada delimitada, brecha combinada diferida sin derogación; V1 interna, H0 experimental y P parcial conservados.",
-    "NC_F1": "Frontera funcional y oportunidad documental cerradas; brecha de identidad de efectos simultáneos y relevancia contextual; no ensayo ni nueva capacidad demostrada."
+    "NC_F1": "Frontera funcional y oportunidad documental cerradas; brecha de identidad de efectos simultáneos y relevancia contextual; no ensayo ni nueva capacidad demostrada.",
+    "NC_F2": "Contrato prospectivo y autorización delegada de extensión de efectos conjuntos/contexto; no implementación ni entrenamiento."
   },
   "reserved_seeds": [
     "1400..1419",
@@ -81,14 +82,29 @@
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "F2 documental; antecedentes fijados y fuentes públicas, cap activo0. No datos abiertos.",
-  "active_units": [],
+  "future_execution_dependency": "Construir candidata y runner separados, preflight sin semillas de desarrollo, ejecución individual corta y ledger; cap300 nuevo, sin reutilizar saldo.",
+  "active_units": [
+    {
+      "id": "NC-F2",
+      "status": "contract_frozen_no_data",
+      "cap_seconds": 300,
+      "main_limit_seconds": 240,
+      "owner": "canonical_main_single_writer",
+      "depends_on": [
+        "fuentes congeladas y exactas",
+        "fixture T100%",
+        "forecast conservador dentro de240s"
+      ],
+      "measured_preflight_seconds": 0
+    }
+  ],
   "parallel_limit": 3,
   "read_next": [
-    "protocols/NC_F1_functional_boundary.md",
-    "protocols/NC_FUNCTIONAL_ROADMAP.md",
+    "protocols/NC_F2_contract.md",
+    "neurocore/dynamic_actions.py",
     "neurocore/composition_core.py",
-    "protocols/NC_B2_contract.md"
+    "experiments/ncb2.py",
+    "METHODOLOGY.md"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -131,7 +147,8 @@
     "evidence/NC_B4/final_manifest.json",
     "evidence/NC_B5_delivery_review_20261213.md",
     "protocols/NC_FUNCTIONAL_ROADMAP.md",
-    "protocols/NC_F1_functional_boundary.md"
+    "protocols/NC_F1_functional_boundary.md",
+    "protocols/NC_F2_contract.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -144,10 +161,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "9107601627ec6353edf768f6e3b9da19bde50cae",
+  "last_confirmed_non_state_write": "b699b9d924586b2c82219d70038fc32d26ca4c70",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "9107601627ec6353edf768f6e3b9da19bde50cae",
-    "record": "protocols/NC_F1_functional_boundary.md"
+    "base_commit": "b699b9d924586b2c82219d70038fc32d26ca4c70",
+    "record": "protocols/NC_F2_contract.md"
   }
 }
