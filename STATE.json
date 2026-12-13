@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "df2c9615c4cc8b261e21c8cc1fa71d3dd43fb0fd",
+  "source_commit": "9d0466f57423e5baac7ae93632b97f0081e3aaca",
   "updated_at": "2026-12-13",
-  "status": "NC_B2_candidate_frozen_runner_next",
+  "status": "NC_B2_runner_frozen_fixture_next",
   "stage": "NC_B2_grouped_validation",
-  "current_task": "implement_freeze_grouped_NC_B2_runner",
-  "next_action": "Candidata CompositionCore/CompositionTable congelada antes de fixture/datos, hash local exacto; implementar y congelar runner reutilizando ncb1, probar todas guardas y ejecutar condicional.",
+  "current_task": "verify_fixture_then_execute_grouped_NC_B2",
+  "next_action": "Runner y candidata congelados, verificar fixture técnico completo, registrar preflight/smoke y ejecutar condicional banco bajo cap600 agregado; preservar resultados y STOP.",
   "acceptance": "NC-B2 oportunidad analítica PASS: Q=S+lambda*M, corrección por evidencia directa, límites de identificabilidad; propuesta H/T conjunta≥7/8, paridad8/8, guardas, cobertura y STOP. No promoción, no modificación de gates.",
   "authorization": {
     "route": "B",
@@ -77,24 +77,25 @@
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Fuentes y runner exactos, fixture100%, timeout agregado, cap600 activo; no datos abiertos.",
+  "future_execution_dependency": "Fixture100%, cap600 agregado y reserva100; smoke interior .084792475s medido; no datos abiertos.",
   "active_units": [
     {
       "id": "NC-B2",
-      "status": "candidate_frozen_no_data",
+      "status": "runner_frozen_no_data",
       "owner": "canonical_main_single_writer",
       "cap_seconds": 600,
       "depends_on": [
         "candidata y runner congelados",
         "preflight runtime y fixture100%"
-      ]
+      ],
+      "measured_smoke_seconds": 0.08479247499963094
     }
   ],
   "parallel_limit": 3,
   "read_next": [
     "protocols/NC_B2_contract.md",
     "neurocore/composition_core.py",
-    "experiments/ncb1.py"
+    "experiments/ncb2.py"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -128,10 +129,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "df2c9615c4cc8b261e21c8cc1fa71d3dd43fb0fd",
+  "last_confirmed_non_state_write": "9d0466f57423e5baac7ae93632b97f0081e3aaca",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "df2c9615c4cc8b261e21c8cc1fa71d3dd43fb0fd",
-    "record": "neurocore/composition_core.py"
+    "base_commit": "9d0466f57423e5baac7ae93632b97f0081e3aaca",
+    "record": "experiments/ncb2.py"
   }
 }
