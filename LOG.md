@@ -491,3 +491,6 @@ PASS técnico 46 casos/326 checkpoints (26 rechazos transaccionales,3 restores,4
 
 ## NC-B2 — cierre local PASS (13/12/2026)
 [Cierre](evidence/NC_B2_closure_20261213.md), [manifiesto](evidence/NC_B2/manifest.json): H/T/H0 8/8, F/D0/8, T885/885, paridad H/T8/8, cobertura≥17, 189440 decisiones; exterior229.43s, cap600 cerrado. H0 suficiente para banco, no ventaja H ni neuronal. Raw ZIP local verificado y Biblioteca subida/readback tamaño, no readback binario en este alcance; hashes y métricas en main. V1 intacto. NC-B3 auditoría documental de cobertura/valor marginal, sin integración ni nueva ejecución automática.
+
+## NC-B3 — auditoría de referencia cerrada (13/12/2026)
+[Revisión](evidence/NC_B3_reference_review_20261213.md): B2 raw exportación original SHA/CRC,34/34 archivos internos y8/8 casos verificados, 189440 decisiones recuento offline exacto. V1 y B2 complementarios, no arquitectura única. B2 usa clave (cue,h,ID) y no lee z/lag completos; historias distintas con cue/h iguales y óptimas opuestas tienen techo .5 en sondas balanceadas. NC-B4 revisión/diseño único de predicción contextual condicionada por acción y composición, comparar reutilización y referencias fuertes, oportunidad o STOP; sin reabrir C4, nueva campaña automática, promoción, integración, cambio de gates o cap. Cap0. H/N y reservas intactos.
