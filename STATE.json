@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "85744ab2e04c7d495b4d7d85e406a4daf35ea33b",
+  "source_commit": "4fb2f7a37b79703f2709e5ab238a12b28b13189e",
   "updated_at": "2026-12-13",
-  "status": "NC_F3_closed_documentary_F4_orientation_approval_required",
-  "stage": "NC_F3_closed",
-  "current_task": "await_critical_F4_documentary_compatibility_orientation",
-  "next_action": "Solicitar autorización única para F4 diseño documental de compatibilidad con consumidor (cortes públicos, piloto aislado delimitado y regresión pertinente), sin promoción, integración ejecutada, código ni entrenamiento. Alternativa diferir. No abrir ensayo por inercia.",
-  "acceptance": "F3 PASS documental: dossier V1/H0/P/J y matriz F1, V1 8/8 blobs exactos, J/runner/wrapper coinciden manifiesto, CI0/0, regresión proporcional definida; sin ejecución ni promoción.",
+  "status": "NC_F4_closed_documentary_pilot_execution_approval_required",
+  "stage": "NC_F4_closed",
+  "current_task": "await_critical_isolated_replay_pilot_authorization",
+  "next_action": "Solicitar autorización única del piloto técnico aislado V1 replay/fixture BodyLab público, cap120s propuesto/reserva20, condicionado a fuentes/entorno/licencia, sin ejecutar otros labs, entrenamiento, promoción, instalación ni integración. Congelar contrato exacto pre-data si aprobado.",
+  "acceptance": "F4 PASS documental: cortes actuales Nilo/Body/World, Session/4 restringida, W8.2, piloto V1 replay owner-local y contrato propuesto, V1 8/8 CI0/0. Sin código ni ejecución.",
   "authorization": {
     "route": "B",
-    "user_approval": "2026-12-13: Apruebo, continuar (respuesta a recomendación de transición funcional y explicación de necesidades de Nilo).",
-    "scope": "F3 documental cerrado; F4 fuera de autorización actual según roadmap. Sólo decisión crítica de orientación documental; cap0, sin promoción, integración, nueva campaña, reapertura STOP o cambio gates.",
+    "user_approval": "2026-12-13: Apruebo, continuar (respuesta a solicitud explícita F4 diseño documental de compatibilidad y piloto aislado).",
+    "scope": "F4 documental cerrado; autorización de ejecución del piloto técnico aislado pendiente. Cap0, sin ejecución otros labs, integración, promoción, instalación, entrenamiento, reapertura STOP, cambio gates.",
     "delegation": {
       "enabled": true,
       "authorized_by_user": true,
@@ -54,7 +54,8 @@
     "NC_B5": "Revisión de entrega aceptada; etapa NC-B cerrada delimitada, brecha combinada diferida sin derogación; V1 interna, H0 experimental y P parcial conservados.",
     "NC_F1": "Frontera funcional y oportunidad documental cerradas; brecha de identidad de efectos simultáneos y relevancia contextual; no ensayo ni nueva capacidad demostrada.",
     "NC_F2": "PASS agrupado local J8/8 vs G/D0/8; transferencia/revisión/reversión de valor contextual de efectos conjuntos, sin reward nuevo, catálogo4→8. No representación rica ni causalidad neuronal demostrada; no promoción.",
-    "NC_F3": "PASS documental de referencia delimitada y regresión pertinente; V1/H0/P/J no unificados; F4 orientación documental pendiente de aprobación crítica."
+    "NC_F3": "PASS documental de referencia delimitada y regresión pertinente; V1/H0/P/J no unificados; F4 orientación documental pendiente de aprobación crítica.",
+    "NC_F4": "PASS documental compatibilidad limitada y piloto replay/fixture V1 propuesto; no política aprendida ni integración."
   },
   "reserved_seeds": [
     "1400..1419",
@@ -79,17 +80,17 @@
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
   "blockers": [
-    "Brecha de representación rica con repertorio dinámico no derogada; F3 consolidó referencias separadas. F4 compatibilidad documental fuera del permiso actual, requiere decisión de orientación.",
+    "Brecha rica/dinámica no derogada; F4 piloto aislado de flujo propuesto, ejecución requiere autorización; cinta exacta/entorno/licencia aún por preflight.",
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Autorización crítica F4 documental; cap0, sin datos ni CI pendientes.",
+  "future_execution_dependency": "Autorización crítica piloto técnico aislado cap120s propuesto; preflight de cinta pública, fuentes exactas y condiciones de licencia/entorno; no datos ni CI pendientes.",
   "active_units": [],
   "parallel_limit": 3,
   "read_next": [
-    "evidence/NC_F3_reference_consolidation_20261213.md",
-    "protocols/NC_FUNCTIONAL_ROADMAP.md",
-    "neurocore/NEUROCORE_1_API.md"
+    "protocols/NC_F4_consumer_compatibility.md",
+    "neurocore/NEUROCORE_1_API.md",
+    "evidence/NC_C5_closure_20261213.md"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -141,7 +142,8 @@
     "evidence/NC_F2/equivalence.json",
     "evidence/NC_F2_closure_20261213.md",
     "evidence/NC_F2/final_manifest.json",
-    "evidence/NC_F3_reference_consolidation_20261213.md"
+    "evidence/NC_F3_reference_consolidation_20261213.md",
+    "protocols/NC_F4_consumer_compatibility.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -154,10 +156,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "85744ab2e04c7d495b4d7d85e406a4daf35ea33b",
+  "last_confirmed_non_state_write": "4fb2f7a37b79703f2709e5ab238a12b28b13189e",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "85744ab2e04c7d495b4d7d85e406a4daf35ea33b",
-    "record": "evidence/NC_F3_reference_consolidation_20261213.md"
+    "base_commit": "4fb2f7a37b79703f2709e5ab238a12b28b13189e",
+    "record": "protocols/NC_F4_consumer_compatibility.md"
   }
 }

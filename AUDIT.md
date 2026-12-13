@@ -567,3 +567,6 @@ Autoverificación de igualdad en ejecución, integridad original, contabilidad y
 
 ## NC-F3 — referencia funcional consolidada (13/12/2026)
 [Dictamen y dossier](evidence/NC_F3_reference_consolidation_20261213.md): V1 interna intacta 8/8, H0 experimental, P parcial negativo, J experimental efectos conjuntos PASS8/8; no unión de capacidades ni promoción. Regresión documental de identidad y evidencia previa suficiente para este alcance, sin repetir cohortes. Brecha rica dinámica y gates originales intactos, cap0. Recomendar F4 diseño documental de compatibilidad con consumidor, sin integración, promoción ni ejecución; autorización crítica de orientación F4 pendiente.
+
+## NC-F4 — compatibilidad documental y piloto diseñado (13/12/2026)
+[Contrato propuesto](protocols/NC_F4_consumer_compatibility.md): cortes Nilo 4f69bcb3, BodyLab a54a72bb (Session/4 B5-GP restringida), WorldLab ce723caf (W8.2). Priorizar V1 y replay owner-local aislado sin efectos ni aprendizaje, con C2/C5; J no necesario para este flujo, no integración ni equivalencia funcional. Cap0, V1 8/8, CI0/0. Próxima decisión crítica: autorizar piloto técnico replay/fixture condicional, cap120 propuesto/reserva20, sin ejecutar otros labs, promoción, instalación ni entrenamiento; o diferir.
