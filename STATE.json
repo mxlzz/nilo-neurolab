@@ -3,11 +3,11 @@
   "project": "mxlzz/nilo-neurolab",
   "source_commit": "c0c06c95c176eb9c0e0df71853313d16acda0f27",
   "updated_at": "2026-12-13",
-  "status": "NC_C5_neutral_stimulus_engineering_authorized",
-  "stage": "NC_C5_neutral_stimulus_design",
-  "current_task": "document_neutral_stimulus_interface_and_opportunity",
-  "next_action": "Ruta A aprobada: formalizar contrato neutral de estímulos, revisar API1.0 y NC-C1/C2, identificar requisitos representables y límites sin alterar núcleo ni integrar Nilo. Diseñar comprobación de paridad técnica y pérdida informacional/temporal; STOP si no hay oportunidad. No nuevo entrenamiento ni campaña automática.",
-  "acceptance": "Documento trazable con semántica, reloj, orden, ausencia/desconocido, codificación fija, invariantes, alternativas, límites y próxima unidad; distinguir ingeniería de evidencia de aprendizaje.",
+  "status": "NC_C5_neutral_stimulus_design_closed_technical_fixture_next",
+  "stage": "NC_C5_neutral_stimulus_fixture",
+  "current_task": "freeze_and_verify_neutral_stimulus_technical_contract",
+  "next_action": "Diseño neutral cerrado; congelar contrato y ejecutar fixture técnico agrupado si runtime/manifiesto permiten, con API1.0 intacta y C2 reutilizado, sin entrenamiento. Cap prospectivo máximo120s bajo delegación, activo0 hasta contrato. Validar cinta, tiempo, rechazos, restore y aislamiento; STOP si dependencia/oportunidad falta.",
+  "acceptance": "Igualdad exacta de cinta, acciones, snapshots y reloj en casos legales; rechazos transaccionales 100% en no soportados; cero señales artificiales o cambios de core; límites explícitos, sin evidencia de aprendizaje nueva.",
   "authorization": {
     "route": "A",
     "user_approval": "2026-12-13: perfecto. apruebo; optimización operativa y retorno automático",
@@ -73,24 +73,24 @@
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Sólo diseño documental actual; lote técnico gratuito condicional dentro de delegación tras contrato prospectivo y oportunidad. No entrenamiento, cambio de gates ni integración por inferencia.",
+  "future_execution_dependency": "Contrato técnico prospectivo, runtime y fuentes exactas; cap propuesto120s bajo delegación, activo0. No entrenamiento ni integración.",
   "active_units": [
     {
-      "id": "NC-C5-design",
-      "status": "ready_documentary",
+      "id": "NC-C5-fixture",
+      "status": "ready_contract_preflight",
       "depends_on": [
-        "NC-C4 cierre",
-        "ruta A aprobada"
+        "NC-C5 diseño cerrado",
+        "API1.0 manifiesto y runtime disponibles"
       ],
       "owner": "canonical_main_single_writer"
     }
   ],
   "parallel_limit": 3,
   "read_next": [
-    "protocols/NC_C1.md",
-    "evidence/NC_C2_closure_20261212.md",
+    "protocols/NC_C5_stimuli.md",
     "neurocore/NEUROCORE_1_API.md",
-    "evidence/NC_C4_transfer_review_20261213.md"
+    "neurocore/NEUROCORE_1_MANIFEST.json",
+    "evidence/NC_C2_closure_20261212.md"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -100,7 +100,8 @@
     "evidence/NC_C4_strategic_review_20261213.md",
     "evidence/NC_C4_coverage_identifiability_20261213.md",
     "evidence/NC_C4_transfer_review_20261213.md",
-    "operations/OPERATING_REVIEW_20261213.md"
+    "operations/OPERATING_REVIEW_20261213.md",
+    "protocols/NC_C5_stimuli.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -113,10 +114,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "1c6d17131e1c059961f6f98abb0f3f1141913b15",
+  "last_confirmed_non_state_write": "23df71d6cf1c5c5375fb005a36ae2a66f3a4f113",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "1c6d17131e1c059961f6f98abb0f3f1141913b15",
-    "record": "operations/OPERATING_REVIEW_20261213.md"
+    "base_commit": "23df71d6cf1c5c5375fb005a36ae2a66f3a4f113",
+    "record": "protocols/NC_C5_stimuli.md"
   }
 }

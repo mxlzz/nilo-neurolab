@@ -1,3 +1,6 @@
+# NC-C5 — diseño de estímulos neutral cerrado (13/12/2026)
+[Ruta A y contrato documental](protocols/NC_C5_stimuli.md): dos familias binarias y reloj explícito, traducción fija sin política externa; enumeración 16/16 cintas distintas, no prueba neuronal. Próximo fixture técnico condicional agrupado, cap prospectivo120s sin entrenamiento. Optimización verificada [informe](operations/OPERATING_REVIEW_20261213.md). Repertorio dinámico complejo pendiente; core/API intactos.
+
 # Registro 13/12/2026 — ruta A y continuidad compacta
 Usuario aprueba A: ingeniería neutral de estímulos independiente, repertorio dinámico complejo pendiente sin reducir requisito, no integración. [Revisión operativa](operations/OPERATING_REVIEW_20261213.md). STATE esquema2 canónico; lectura progresiva; reglas AGENTS prevalecen sobre peticiones de aprobación rutinaria históricas. Los registros siguientes son antecedentes, no tareas vigentes.
 
