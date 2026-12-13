@@ -549,3 +549,6 @@ Autoverificación de igualdad en ejecución, integridad original, contabilidad y
 
 ## NC-B1 — cierre local PASS (13/12/2026)
 [Cierre](evidence/NC_B1_closure_20261213.md) y [manifiesto](evidence/NC_B1/manifest.json): T592/592, F/T conjunto8/8 y paridad8/8, ranking F/T100% I50% D25%, diferencia +.50/+.75, 53.248 decisiones, NULL≤.5, cap300 cerrado; subtotal medido54.755s. Transporte exacto, auditoría propia, no superioridad neuronal ni composición general. V1 intacta; no promoción ni integración. NC-B2 revisión documental de composición no privilegiada valor directo/mediado, oportunidad y STOP; sin ejecución automática.
+
+## NC-B2 — cierre local PASS (13/12/2026)
+[Cierre](evidence/NC_B2_closure_20261213.md), [manifiesto](evidence/NC_B2/manifest.json): H/T/H0 8/8, F/D0/8, T885/885, paridad H/T8/8, cobertura≥17, 189440 decisiones; exterior229.43s, cap600 cerrado. H0 suficiente para banco, no ventaja H ni neuronal. Raw ZIP local verificado y Biblioteca subida/readback tamaño, no readback binario en este alcance; hashes y métricas en main. V1 intacto. NC-B3 auditoría documental de cobertura/valor marginal, sin integración ni nueva ejecución automática.

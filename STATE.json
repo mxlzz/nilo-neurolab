@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "e6dc09f8642e7d23178fb3d057dd2cfbb79c06fd",
+  "source_commit": "7d77f4bf608f4e3c4ecd23b5db981e229cc0acb6",
   "updated_at": "2026-12-13",
-  "status": "NC_B2_fixture_pass_sources_recovered_execution_next",
-  "stage": "NC_B2_grouped_validation",
-  "current_task": "execute_grouped_NC_B2_and_archive",
-  "next_action": "NC-B2.zip aportado por usuario y 11/11 blobs Python exactos verificados contra main. Si runtime nuevo, recuperar adjunto o fuente del Proyecto NC-B2.zip, normalizar separadores Windows, verificar hashes antes de ejecutar. Ejecutar campaña autorizada una sola vez según contrato y ledger; no hay datos abiertos.",
-  "acceptance": "NC-B2 oportunidad analítica PASS: Q=S+lambda*M, corrección por evidencia directa, límites de identificabilidad; propuesta H/T conjunta≥7/8, paridad8/8, guardas, cobertura y STOP. No promoción, no modificación de gates.",
+  "status": "NC_B2_closed_local_pass_reference_review_next",
+  "stage": "NC_B3_documentary_reference_review",
+  "current_task": "audit_reference_coverage_and_decide_closure",
+  "next_action": "NC-B3 auditoría estratégica documental de cobertura del objetivo y referencia: comparar H0 suficiente y H, V1 y mecanismos históricos, brechas de composición/retención/repertorio, criterio de entrega y valor marginal; no integrar, no promoción ni nueva campaña automática.",
+  "acceptance": "NC-B2 PASS local H/T/H0 8/8, F/D0/8, paridad H/T8/8, T885/885, cobertura≥17; cap cerrado. NC-B3 decisión documental de suficiencia y brechas, conservar gates.",
   "authorization": {
     "route": "B",
     "user_approval": "2026-12-13: Apruebo, continuar (respuesta directa a NC-B2 implementación y validación agrupada cap600s local).",
-    "scope": "NC-B2 agrupada autorizada según contrato prospectivo; no reapertura STOP, cambio de V1, excepción, integración ni promoción.",
+    "scope": "NC-B2 agrupada ejecutada/cerrada; revisión documental B dentro de mandato, sin nueva campaña automática, reapertura STOP, modificación V1, integración o promoción.",
     "delegation": {
       "enabled": true,
       "authorized_by_user": true,
@@ -25,7 +25,7 @@
       "nc_low_risk_local_lot_cap_seconds": 600,
       "individual_routine_approval_required": false
     },
-    "active_experimental_cap_seconds": 600,
+    "active_experimental_cap_seconds": 0,
     "paid_budget": 0,
     "critical": "nueva orientación científica, excepción, reapertura STOP, cambio de gates/alcance, integración, recursos no autorizados, acceso privado, licencia/publicación"
   },
@@ -48,7 +48,7 @@
     "NC_C5": "PASS técnico local 46 casos/326 checkpoints, 26 rechazos y 3 restores; sin entrenamiento ni promoción",
     "NC_B0": "PASS documental de oportunidad condicional; no entrenamiento ni capacidad probada",
     "NC_B1": "PASS local condicional 8/8; F/T ranking100% paridad8/8, I50%, D25%; 53248 decisiones; no superioridad neuronal ni composición completa.",
-    "NC_B2": "Contrato/candidata/runner congelados; smoke5/5 y T885/885 PASS técnico; no evidencia científica todavía."
+    "NC_B2": "PASS local H/T/H0 8/8; F/D0/8; T885/885; 189440 decisiones; H0 suficiente, sin ventaja H sobre H0/T, sin promoción."
   },
   "reserved_seeds": [
     "1400..1419",
@@ -73,29 +73,19 @@
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
   "blockers": [
-    "Repertorio dinámico complejo pendiente: NC-B1 prueba transferencia mediada local, no aprendizaje mixto directo/mediado ni criterio general; no reabrir C4 STOP.",
+    "Composición directa/mediada PASS local NC-B2; alcance complejo, utilidad heterogénea, revaloración global y cobertura de referencia pendientes; no reabrir C4 STOP.",
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Fuentes recuperadas vía adjunto NC-B2.zip; si no está montado, recuperar desde fuentes del Proyecto si usuario lo agregó; no asumir persistencia. Cap600 activo, subtotal previo2.078654147s y reserva100; comprobar contrato, metodología, ausencia de ejecución y fuentes antes de iniciar.",
-  "active_units": [
-    {
-      "id": "NC-B2",
-      "status": "fixture_pass_sources_recovered_no_data",
-      "owner": "canonical_main_single_writer",
-      "cap_seconds": 600,
-      "depends_on": [
-        "candidata y runner congelados",
-        "preflight runtime y fixture100%"
-      ],
-      "measured_preflight_seconds": 2.0786541469997246
-    }
-  ],
+  "future_execution_dependency": "NC-B3 documental; raw NC-B2 en ZIP exportado y Biblioteca, manifest y hashes en GitHub; materialización de copia no verificada binariamente. No cap activo.",
+  "active_units": [],
   "parallel_limit": 3,
   "read_next": [
-    "protocols/NC_B2_contract.md",
-    "evidence/NC_B2_preflight_20261213.md",
-    "evidence/NC_B2_runtime_recovery_20261213.md"
+    "evidence/NC_B2_closure_20261213.md",
+    "evidence/NC_B2/manifest.json",
+    "OBJECTIVE.md",
+    "evidence/NC_C4_transfer_review_20261213.md",
+    "evidence/NC5_0_closure_20261212.md"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -119,7 +109,9 @@
     "protocols/NC_B2_contract.md",
     "evidence/NC_B2_preflight_20261213.md",
     "evidence/NC_B2/preflight_fixture.json",
-    "evidence/NC_B2_runtime_recovery_20261213.md"
+    "evidence/NC_B2_runtime_recovery_20261213.md",
+    "evidence/NC_B2_closure_20261213.md",
+    "evidence/NC_B2/manifest.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -132,10 +124,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "e6dc09f8642e7d23178fb3d057dd2cfbb79c06fd",
+  "last_confirmed_non_state_write": "7d77f4bf608f4e3c4ecd23b5db981e229cc0acb6",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "e6dc09f8642e7d23178fb3d057dd2cfbb79c06fd",
-    "record": "STATE.json"
+    "base_commit": "7d77f4bf608f4e3c4ecd23b5db981e229cc0acb6",
+    "record": "evidence/NC_B2_closure_20261213.md"
   }
 }

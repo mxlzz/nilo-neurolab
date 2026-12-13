@@ -76,3 +76,6 @@ Usuario aprobó investigar mecanismos alternativos para repertorio dinámico, co
 
 ## NC-B2 — composición por evidencia, diseño cerrado (13/12/2026)
 [Diseño](protocols/NC_B2_composition_design.md) PASS documental: Q=S+lambda*M con masa directa EMA y prior por consecuencia, no suma doble; comparación H/T/F/D/H0, 8 casos, 189.440 decisiones previstas, transferencia, corrección de expectativa sin y, reversión, conservación, retiro/retorno. Límites: u global contaminable bajo mediación heterogénea, revaloración global no garantizada, NULL indistinguible. Cap600 propuesto, activo0, nueva campaña científica requiere autorización única; no reapertura C4, modificación V1 ni integración. Sin entrenamiento ni evidencia nueva.
+
+## NC-B2 — cierre local PASS (13/12/2026)
+[Cierre](evidence/NC_B2_closure_20261213.md), [manifiesto](evidence/NC_B2/manifest.json): H/T/H0 8/8, F/D0/8, T885/885, paridad H/T8/8, cobertura≥17, 189440 decisiones; exterior229.43s, cap600 cerrado. H0 suficiente para banco, no ventaja H ni neuronal. Raw ZIP local verificado y Biblioteca subida/readback tamaño, no readback binario en este alcance; hashes y métricas en main. V1 intacto. NC-B3 auditoría documental de cobertura/valor marginal, sin integración ni nueva ejecución automática.
