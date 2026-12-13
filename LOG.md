@@ -506,3 +506,6 @@ PASS técnico 46 casos/326 checkpoints (26 rechazos transaccionales,3 restores,4
 
 ## NC-B4 — cierre (13/12/2026)
 [Cierre](evidence/NC_B4_closure_20261213.md), [manifiesto](evidence/NC_B4/final_manifest.json): 29/29 pendientes completados, 31 brazos auditados, E0 parcial, P5/8 L0/8 E0/7 B0/8; P holdout32/32 y31/32, Brier8/8 y cD8/8, falla reorg/margen3/8. Cap650 cerrado, cargo459.793s estimado/medido. Raw ZIP local verificado y Biblioteca subida sin readback. STOP conjunto sin tuning. NC-B5 revisión documental única de entrega/alcance, no nuevas campañas automáticas, V1/gates/STOP/reservas intactos.
+
+## NC-B5 — revisión de entrega cerrada (13/12/2026)
+[Revisión y alternativas](evidence/NC_B5_delivery_review_20261213.md): V1 interna binaria ya aceptada, H0 B2 referencia experimental dinámica elemental 8/8, P B4 testigo parcial 5/8 negativo conjunto. No cerebro unificado. Recomendar cierre delimitado etapa NC-B y diferir brecha sin derogarla, orientar inversión futura por requisitos discriminantes de consumidor. Decisión crítica de alcance, no nueva campaña/ajustes ni integración automática. V1 8/8, H/gates/STOP/reservas intactos, cap0.
