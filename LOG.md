@@ -482,3 +482,6 @@ PASS técnico 46 casos/326 checkpoints (26 rechazos transaccionales,3 restores,4
 
 ## NC-B1 — diseño cerrado (13/12/2026)
 [Contrato prospectivo](protocols/NC_B1_contract.md) cerrado: h identificable analíticamente con estímulo redundante y wash activo; F/T factor compartido, I utilidad por ID, D valor directo tabular; 8 casos, cuatro brazos, 53.248 decisiones previstas, NULL contrafactual no mediado, conservación/retiro/retorno, soporte y STOP. Cap300s propuesto, activo0. No repetir C4 ni sustituir lector directo; componente separado, no prometer ventaja neuronal. Decisión crítica única: autorizar primer lote científico ruta B; sin ejecución ni nueva evidencia aún. H/gates/STOP/reservas intactos.
+
+## NC-B1 — cierre local PASS (13/12/2026)
+[Cierre](evidence/NC_B1_closure_20261213.md) y [manifiesto](evidence/NC_B1/manifest.json): T592/592, F/T conjunto8/8 y paridad8/8, ranking F/T100% I50% D25%, diferencia +.50/+.75, 53.248 decisiones, NULL≤.5, cap300 cerrado; subtotal medido54.755s. Transporte exacto, auditoría propia, no superioridad neuronal ni composición general. V1 intacta; no promoción ni integración. NC-B2 revisión documental de composición no privilegiada valor directo/mediado, oportunidad y STOP; sin ejecución automática.
