@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "fa0f95024101a21d4b29b3f916174321c625ec3e",
+  "source_commit": "ca2c4216d311f10bd6c25bbd2273961efbc3453c",
   "updated_at": "2026-12-13",
-  "status": "NC_B4_resource_amendment_approved_execution_next",
-  "stage": "NC_B4_contextual_composition",
-  "current_task": "execute_once_and_archive_NC_B4",
-  "next_action": "Ejecutar una sola vez driver de NC-B4 con fuentes exactas, preflight histórico conservado, ledger agregado y checkpoint por fase. Auditar y archivar resultados o parciales.",
-  "acceptance": "NC-B4 pre-data T858/858, equivalencia292/292, coste negativo; STOP instrumental, no resultado científico. Preservar cap/ledger/criterios y fuentes.",
+  "status": "NC_B4_connection_STOP_partial_evidence_closed_review_next",
+  "stage": "NC_B4_instrumental_partial",
+  "current_task": "review_viability_of_unstarted_arm_continuation_without_repetition",
+  "next_action": "Revisar documentalmente si se puede continuar sólo29 brazos nunca iniciados, caso0 E parcial sin replay/exclusión, criterios y denominador intactos, costo conservador y mecanismo síncrono por brazo; elevar decisión crítica de reanudación si viable. No abrir datos automáticamente.",
+  "acceptance": "NC-B4 parcial: L0 FAIL, P0 PASS, E0 fases0/1/2=2016 decisiones sin auditoría completa; 13888 completas auditadas; 29 brazos no iniciados, 0 casos pareados completos. STOP conexión; no gate científico concluido.",
   "authorization": {
     "route": "B",
     "user_approval": "2026-12-13: Apruebo, continuar (respuesta directa a cap agregado650s, reserva100s y cálculo previo incluido).",
-    "scope": "NC-B4 campaña única, cap650 agregado, umbral550 y 21.47s previos; contrato científico intacto; no integración ni reapertura STOP.",
+    "scope": "NC-B4 cap650 detenido por STOP instrumental tras datos parciales; revisión documental de viabilidad autorizada, no reanudación automática, no repetición de brazo iniciado ni cambio de gates.",
     "delegation": {
       "enabled": true,
       "authorized_by_user": true,
@@ -25,7 +25,7 @@
       "nc_low_risk_local_lot_cap_seconds": 600,
       "individual_routine_approval_required": false
     },
-    "active_experimental_cap_seconds": 650,
+    "active_experimental_cap_seconds": 0,
     "paid_budget": 0,
     "critical": "nueva orientación científica, excepción, reapertura STOP, cambio de gates/alcance, integración, recursos no autorizados, acceso privado, licencia/publicación"
   },
@@ -50,7 +50,7 @@
     "NC_B1": "PASS local condicional 8/8; F/T ranking100% paridad8/8, I50%, D25%; 53248 decisiones; no superioridad neuronal ni composición completa.",
     "NC_B2": "PASS local H/T/H0 8/8; F/D0/8; T885/885; 189440 decisiones; H0 suficiente, sin ventaja H sobre H0/T, sin promoción.",
     "NC_B3": "Auditoría documental cerrada: referencias V1 y B2 complementarias, no cerebro unificado; aliasing decisional demostrado analíticamente, no nuevo ensayo.",
-    "NC_B4": "Contrato y fuentes congelados, T858/858, optimización exacta292/292; STOP instrumental pre-data por coste516.113s>500; no entrenamiento."
+    "NC_B4": "STOP instrumental parcial conexión; L caso0 FAIL y P caso0 PASS, E parcial, 29 brazos no iniciados. No gate de campaña evaluable."
   },
   "reserved_seeds": [
     "1400..1419",
@@ -75,33 +75,18 @@
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
   "blockers": [
-    "NC-B4 presupuesto prospectivo no cumple:516.113s>500; no datos abiertos. Composición contextual sigue pendiente.",
+    "NC-B4 ejecución parcial interrumpida por timeout de conexión; caso0 E sin snapshot para reanudar, 29 brazos no abiertos, cap detenido. Composición contextual no validada globalmente.",
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Cap650 autorizado, 21.47s medidos anteriores, reserva100, forecast516.113s. No datos abiertos en este commit.",
-  "active_units": [
-    {
-      "id": "NC-B4",
-      "status": "resource_amendment_approved_no_data",
-      "cap_seconds": 650,
-      "owner": "canonical_main_single_writer",
-      "depends_on": [
-        "fuentes exactas",
-        "fixture100% previo",
-        "forecast516.113<=550",
-        "ledger y timeout"
-      ],
-      "measured_preflight_seconds": 21.47,
-      "forecast_corrected_seconds": 516.1130686326334,
-      "proposed_aggregate_cap_seconds": 650
-    }
-  ],
+  "future_execution_dependency": "Revisión documental de viabilidad de completar sólo brazos no abiertos, preservar incompleto y reglas, presupuesto conservador sin saldo exacto; autorización crítica si reanudar. Archivo ZIP exportado verificado localmente, Biblioteca subida confirmada sin readback.",
+  "active_units": [],
   "parallel_limit": 3,
   "read_next": [
-    "protocols/NC_B4_resource_amendment.md",
+    "evidence/NC_B4_connection_stop_20261213.md",
+    "evidence/NC_B4/partial_manifest.json",
     "protocols/NC_B4_contract.md",
-    "experiments/ncb4.py",
+    "protocols/NC_B4_resource_amendment.md",
     "experiments/ncb4_execute.py"
   ],
   "evidence_refs": [
@@ -136,7 +121,9 @@
     "evidence/NC_B4_cost_stop_20261213.md",
     "evidence/NC_B4/preflight_v2.json",
     "evidence/NC_B4/equivalence.json",
-    "protocols/NC_B4_resource_amendment.md"
+    "protocols/NC_B4_resource_amendment.md",
+    "evidence/NC_B4_connection_stop_20261213.md",
+    "evidence/NC_B4/partial_manifest.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -149,10 +136,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "fa0f95024101a21d4b29b3f916174321c625ec3e",
+  "last_confirmed_non_state_write": "ca2c4216d311f10bd6c25bbd2273961efbc3453c",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "fa0f95024101a21d4b29b3f916174321c625ec3e",
-    "record": "protocols/NC_B4_resource_amendment.md"
+    "base_commit": "ca2c4216d311f10bd6c25bbd2273961efbc3453c",
+    "record": "evidence/NC_B4_connection_stop_20261213.md"
   }
 }

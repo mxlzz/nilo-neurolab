@@ -500,3 +500,6 @@ PASS técnico 46 casos/326 checkpoints (26 rechazos transaccionales,3 restores,4
 
 ## NC-B4 — STOP instrumental pre-data (13/12/2026)
 [Cierre de preflight](evidence/NC_B4_cost_stop_20261213.md): T858/858 dos veces, optimización exacta292/292, forecast corregido516.113s>500s; subtotal exterior21.47s, no datos experimentales. Cap600 detenido; propuesta cap agregado650 inclusive acumulado y reserva100 intacta, autorización crítica sólo recursos. No cambios científicos, no nueva evidencia funcional, V1/B2 y STOP históricos intactos.
+
+## NC-B4 — STOP instrumental parcial (13/12/2026)
+[Cierre](evidence/NC_B4_connection_stop_20261213.md), [manifiesto](evidence/NC_B4/partial_manifest.json): cap650 autorizado, ejecución interrumpida por conexión. L0 FAIL/P0 PASS auditados (13888 decisiones), E0 parcial2016, 29 brazos nunca iniciados. Sin casos pareados completos ni gate de campaña. ZIP original verificado local, exportado y subida Biblioteca confirmada sin readback. Cap detenido, error de estrategia de llamada larga declarado; no repetir, revisión documental de continuidad de no iniciados y decisión crítica si corresponde. V1/STOP/gates/reservas intactos.
