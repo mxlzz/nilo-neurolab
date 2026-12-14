@@ -566,3 +566,6 @@ Usuario aprueba NeuroCore unificado independiente. [Hoja de ruta](protocols/NC_U
 
 ## NC-U4-A — PASS técnico, predictor ausente costoso (14/12/2026)
 [Cierre](evidence/NC_U4_A_closure_20261214.md), [manifiesto](evidence/NC_U4_A/manifest.json): fachada UnifiedBrain,12 checkpoints U3/216 decisiones exactas,58 comprobaciones, restore exacto de carga artificial32 IDs/8192 filas. Mediana conocido1.03ms vs ausente81.69ms en carga4096 filas, ~79x, sin extrapolar población. Cap150 cerrado cargo45.04s medido/estimado, archivo y readback exacto. Siguiente U4-B optimizar predictor con paridad/invalidación y auditar demanda temporal/perceptual, no promover producto final ni cambiar gates. V1/U3 intactos.
+
+## NC-U4-B — contrato prospectivo de optimización fiel (14/12/2026)
+[Contrato](protocols/NC_U4_B_predictor_contract.md): índices y utilidad efímeros por consulta, fit exacto y sin caché persistente; 12 checkpoints/216 sondas U3, guardas/actualizaciones/restore, misma carga U4-A, mediana ausente >=3x mejora y conocido <=2x costo, paridad exacta. Cap150 nuevo, no nueva cohorte ni cambio de política.
