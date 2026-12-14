@@ -551,3 +551,6 @@ Usuario aprueba NeuroCore unificado independiente. [Hoja de ruta](protocols/NC_U
 
 ## NC-U2-S-R — recuperación prospectiva instrumental (14/12/2026)
 [Contrato](protocols/NC_U2_S_recovery_contract.md): conservar tres pares no iniciados, nuevo A30104, omitir 30100, 32768 decisiones previstas, corregir filtro/ledger/guardado, mismo modelo y gates. Cap240 nuevo, no saldo. Sin datos aún.
+
+## NC-U2-S-R — PASS delimitado (14/12/2026)
+[Cierre](evidence/NC_U2_S_R_closure_20261214.md), [manifiesto](evidence/NC_U2_S_R/manifest.json): MC4/4,60/60 strict y24/24 caminos greedy, LAST13/60 strict y4/4 control empate inicial;32768 decisiones+12288 settle auditados, preflight4/4, fixture15/15+32/32 prefijo, ledger8/8, ZIP/Biblioteca readback exactos. Cap240 cerrado cargo80.69s medido/estimado. SequentialCore candidato experimental, no crédito causal general, G05 ni representación latente. NC-U3 diseño de interfaz sensorial y validación multidominio conjunta, sin dependencia otros labs ni aprobación rutinaria.

@@ -1,0 +1,680 @@
+{
+  "archive": {
+    "path": "NC-U2-S-R_evidence_20261214.zip",
+    "bytes": 1448298,
+    "sha256": "047e5fbddec8e9655287be6bb07a71fbc63f5721a22b84781fc732315839cfa7",
+    "entries": 112,
+    "verified_hashes": 111,
+    "library_file_id": "libfile_5025da8d8df881919e96f9ebc4a9bbd3",
+    "library_backing_file_id": "file_0000000039508212ba4006264a20f48f",
+    "readback": "cmp and SHA256 exact"
+  },
+  "summary": {
+    "source_git": {
+      "experiments/ncu2.py": "f4dea8de5864e31beda7ee6ca551f60b92eeb1b1",
+      "experiments/ncu2_audit.py": "495b2a7097a8f727f53f301b30323e93a80818a8",
+      "experiments/ncu2s.py": "69cb6543e1a22f612ad3b728286978a78fcea04c",
+      "experiments/ncu2s_audit.py": "a13957b81b642075353a01c6ea676089939edfb5",
+      "experiments/ncu2s_recovery.py": "c36371feab65542dcad5ff55987e17c76658f21d",
+      "experiments/ncu2s_recovery_audit.py": "234160b6266a5c43e1e9af169e13fd4219749e02",
+      "inherited/experiments/neurolab/kernel.py": "0d836ccc88080c131829414c40e670854481a65d",
+      "neurocore/api_v1.py": "ad9b9caaff596d3a7d427cdca3de9eeaa6292380",
+      "neurocore/core_v024.py": "32ac40aa9d2e7ccbfe92f5c0f7bbd8df974d80c8",
+      "neurocore/dynamic_actions.py": "a2bf00711c3236eaf88be4fe68481c29b860d903",
+      "neurocore/history_reference.py": "a4fe54afeff0ed99ab6d3b03c7881832f39d0166",
+      "neurocore/multioutcome.py": "311db58b14bd65a9da3ac5f6a0111b48722f5a06",
+      "neurocore/predictive_context.py": "80f9a7514e7511e4ea307495931ac3d8b913b73f",
+      "neurocore/predictive_core.py": "35775036c8afeceffd151f8ae8366657e580e381",
+      "neurocore/relative_core.py": "9adba2e71502de0d8422bf4c33c14e4e357c7b99",
+      "neurocore/sequential_core.py": "9a47da3c6743313090fb137f9e5333ae56592684",
+      "neurocore/unified_core.py": "61009e0a4b0f74ce74e5e03954b7b6256c7c9f00"
+    },
+    "results": [
+      {
+        "seed": 20261214030101,
+        "mode": "LAST",
+        "decisions": 3328,
+        "episodes": 1536,
+        "strict": 5,
+        "probes": 12,
+        "coverage": 135,
+        "passed": true,
+        "checkpoints": {
+          "calibrate": true,
+          "acquire": true,
+          "reverse": true,
+          "retain": true,
+          "final": true
+        },
+        "success": [
+          [
+            [
+              "acquire",
+              0
+            ],
+            106
+          ],
+          [
+            [
+              "acquire",
+              1
+            ],
+            99
+          ],
+          [
+            [
+              "reverse",
+              0
+            ],
+            273
+          ]
+        ],
+        "snapshot_bytes": 27849
+      },
+      {
+        "seed": 20261214030101,
+        "mode": "MC",
+        "decisions": 3328,
+        "episodes": 1536,
+        "strict": 12,
+        "probes": 12,
+        "coverage": 113,
+        "passed": true,
+        "checkpoints": {
+          "calibrate": true,
+          "acquire": true,
+          "reverse": true,
+          "retain": true,
+          "final": true
+        },
+        "success": [
+          [
+            [
+              "acquire",
+              0
+            ],
+            282
+          ],
+          [
+            [
+              "acquire",
+              1
+            ],
+            299
+          ],
+          [
+            [
+              "reverse",
+              0
+            ],
+            251
+          ]
+        ],
+        "snapshot_bytes": 28102
+      },
+      {
+        "seed": 20261214030102,
+        "mode": "LAST",
+        "decisions": 4864,
+        "episodes": 1536,
+        "strict": 3,
+        "probes": 18,
+        "coverage": 76,
+        "passed": true,
+        "checkpoints": {
+          "calibrate": true,
+          "acquire": true,
+          "reverse": true,
+          "retain": true,
+          "final": true
+        },
+        "success": [
+          [
+            [
+              "acquire",
+              0
+            ],
+            39
+          ],
+          [
+            [
+              "acquire",
+              1
+            ],
+            44
+          ],
+          [
+            [
+              "reverse",
+              0
+            ],
+            150
+          ]
+        ],
+        "snapshot_bytes": 31163
+      },
+      {
+        "seed": 20261214030102,
+        "mode": "MC",
+        "decisions": 4864,
+        "episodes": 1536,
+        "strict": 18,
+        "probes": 18,
+        "coverage": 77,
+        "passed": true,
+        "checkpoints": {
+          "calibrate": true,
+          "acquire": true,
+          "reverse": true,
+          "retain": true,
+          "final": true
+        },
+        "success": [
+          [
+            [
+              "acquire",
+              0
+            ],
+            157
+          ],
+          [
+            [
+              "acquire",
+              1
+            ],
+            144
+          ],
+          [
+            [
+              "reverse",
+              0
+            ],
+            137
+          ]
+        ],
+        "snapshot_bytes": 32339
+      },
+      {
+        "seed": 20261214030103,
+        "mode": "LAST",
+        "decisions": 4864,
+        "episodes": 1536,
+        "strict": 0,
+        "probes": 18,
+        "coverage": 73,
+        "passed": true,
+        "checkpoints": {
+          "calibrate": true,
+          "acquire": true,
+          "reverse": true,
+          "retain": true,
+          "final": true
+        },
+        "success": [
+          [
+            [
+              "acquire",
+              0
+            ],
+            44
+          ],
+          [
+            [
+              "acquire",
+              1
+            ],
+            25
+          ],
+          [
+            [
+              "reverse",
+              0
+            ],
+            10
+          ]
+        ],
+        "snapshot_bytes": 31156
+      },
+      {
+        "seed": 20261214030103,
+        "mode": "MC",
+        "decisions": 4864,
+        "episodes": 1536,
+        "strict": 18,
+        "probes": 18,
+        "coverage": 79,
+        "passed": true,
+        "checkpoints": {
+          "calibrate": true,
+          "acquire": true,
+          "reverse": true,
+          "retain": true,
+          "final": true
+        },
+        "success": [
+          [
+            [
+              "acquire",
+              0
+            ],
+            155
+          ],
+          [
+            [
+              "acquire",
+              1
+            ],
+            161
+          ],
+          [
+            [
+              "reverse",
+              0
+            ],
+            132
+          ]
+        ],
+        "snapshot_bytes": 32343
+      },
+      {
+        "seed": 20261214030104,
+        "mode": "LAST",
+        "decisions": 3328,
+        "episodes": 1536,
+        "strict": 5,
+        "probes": 12,
+        "coverage": 113,
+        "passed": true,
+        "checkpoints": {
+          "calibrate": true,
+          "acquire": true,
+          "reverse": true,
+          "retain": true,
+          "final": true
+        },
+        "success": [
+          [
+            [
+              "acquire",
+              0
+            ],
+            93
+          ],
+          [
+            [
+              "acquire",
+              1
+            ],
+            107
+          ],
+          [
+            [
+              "reverse",
+              0
+            ],
+            303
+          ]
+        ],
+        "snapshot_bytes": 27794
+      },
+      {
+        "seed": 20261214030104,
+        "mode": "MC",
+        "decisions": 3328,
+        "episodes": 1536,
+        "strict": 12,
+        "probes": 12,
+        "coverage": 113,
+        "passed": true,
+        "checkpoints": {
+          "calibrate": true,
+          "acquire": true,
+          "reverse": true,
+          "retain": true,
+          "final": true
+        },
+        "success": [
+          [
+            [
+              "acquire",
+              0
+            ],
+            314
+          ],
+          [
+            [
+              "acquire",
+              1
+            ],
+            294
+          ],
+          [
+            [
+              "reverse",
+              0
+            ],
+            285
+          ]
+        ],
+        "snapshot_bytes": 28049
+      }
+    ],
+    "preflight": [
+      {
+        "paths_per_context": 4,
+        "seed": 20261214030104,
+        "states": 6,
+        "unique_success": true
+      },
+      {
+        "paths_per_context": 4,
+        "seed": 20261214030101,
+        "states": 6,
+        "unique_success": true
+      },
+      {
+        "paths_per_context": 27,
+        "seed": 20261214030102,
+        "states": 10,
+        "unique_success": true
+      },
+      {
+        "paths_per_context": 27,
+        "seed": 20261214030103,
+        "states": 10,
+        "unique_success": true
+      }
+    ],
+    "fixture": {
+      "abort": true,
+      "activation_guard": true,
+      "continuation": true,
+      "corrupt_restore": true,
+      "direct_guard": true,
+      "full_guard": true,
+      "invalid_reward": true,
+      "isolation": true,
+      "learning_guard": true,
+      "mask_reject": true,
+      "none_zero": true,
+      "pending_restore": true,
+      "prefix_exact": 32,
+      "ready_restore": true,
+      "register_guard": true,
+      "trace_restore": true
+    },
+    "synthetic_audit": {
+      "audit": "PASS",
+      "decisions": 304,
+      "cases": [
+        {
+          "seed": 42,
+          "mode": "MC",
+          "decisions": 304,
+          "episodes": 24,
+          "strict": 8,
+          "probes": 12,
+          "coverage": 1,
+          "passed": false,
+          "checkpoints": {
+            "calibrate": true,
+            "acquire": true,
+            "reverse": true,
+            "retain": true,
+            "final": true
+          },
+          "success": [
+            [
+              [
+                "acquire",
+                0
+              ],
+              5
+            ],
+            [
+              [
+                "acquire",
+                1
+              ],
+              6
+            ],
+            [
+              [
+                "reverse",
+                0
+              ],
+              1
+            ]
+          ],
+          "snapshot_bytes": 27769
+        }
+      ]
+    },
+    "wall_s": 30.69,
+    "rss_kib": 102328,
+    "resources": {
+      "recovery/20261214030101_LAST.time": "wall=2.68 rss=99592 exit=0",
+      "recovery/20261214030101_MC.time": "wall=2.47 rss=99596 exit=0",
+      "recovery/20261214030102_LAST.time": "wall=3.82 rss=100000 exit=0",
+      "recovery/20261214030102_MC.time": "wall=3.71 rss=99728 exit=0",
+      "recovery/20261214030103_LAST.time": "wall=4.27 rss=100020 exit=0",
+      "recovery/20261214030103_MC.time": "wall=3.89 rss=100008 exit=0",
+      "recovery/30104_LAST.time": "wall=2.69 rss=99588 exit=0",
+      "recovery/30104_MC.time": "wall=2.82 rss=99596 exit=0",
+      "recovery/audit.time": "wall=1.24 rss=102328 exit=0",
+      "recovery/preflight.time": "wall=1.33 rss=99948 exit=0",
+      "recovery/synthetic.time": "wall=1.01 rss=98568 exit=0",
+      "recovery/synthetic_audit.time": "wall=0.76 rss=96912 exit=0"
+    },
+    "ledger": [
+      {
+        "mode": "MC",
+        "seed": 20261214030104,
+        "state": "START"
+      },
+      {
+        "mode": "MC",
+        "passed": true,
+        "seed": 20261214030104,
+        "state": "COMPLETE"
+      },
+      {
+        "mode": "LAST",
+        "seed": 20261214030104,
+        "state": "START"
+      },
+      {
+        "mode": "LAST",
+        "passed": true,
+        "seed": 20261214030104,
+        "state": "COMPLETE"
+      },
+      {
+        "mode": "MC",
+        "seed": 20261214030101,
+        "state": "START"
+      },
+      {
+        "mode": "MC",
+        "passed": true,
+        "seed": 20261214030101,
+        "state": "COMPLETE"
+      },
+      {
+        "mode": "LAST",
+        "seed": 20261214030101,
+        "state": "START"
+      },
+      {
+        "mode": "LAST",
+        "passed": true,
+        "seed": 20261214030101,
+        "state": "COMPLETE"
+      },
+      {
+        "mode": "MC",
+        "seed": 20261214030102,
+        "state": "START"
+      },
+      {
+        "mode": "MC",
+        "passed": true,
+        "seed": 20261214030102,
+        "state": "COMPLETE"
+      },
+      {
+        "mode": "LAST",
+        "seed": 20261214030102,
+        "state": "START"
+      },
+      {
+        "mode": "LAST",
+        "passed": true,
+        "seed": 20261214030102,
+        "state": "COMPLETE"
+      },
+      {
+        "mode": "MC",
+        "seed": 20261214030103,
+        "state": "START"
+      },
+      {
+        "mode": "MC",
+        "passed": true,
+        "seed": 20261214030103,
+        "state": "COMPLETE"
+      },
+      {
+        "mode": "LAST",
+        "seed": 20261214030103,
+        "state": "START"
+      },
+      {
+        "mode": "LAST",
+        "passed": true,
+        "seed": 20261214030103,
+        "state": "COMPLETE"
+      }
+    ],
+    "training_decisions": 32768,
+    "episodes": 12288,
+    "contract_blob": "6654ea6223413b82cffd26ba2dbf851e09da6c06",
+    "cap_seconds": 240,
+    "conservative_charged_seconds": 80.69,
+    "original_failure_ref": "evidence/NC_U2_S_instrumental_stop_20261214.md",
+    "scope": "development bounded terminal episodic return; not causal attribution nor independent replication"
+  },
+  "sha256_index": {
+    "experiments/ncu2.py": "5b7819e91e0fa38e042a2b10d5a7e6cb8dfd313a3783d26d2c0f8f9377b333df",
+    "experiments/ncu2_audit.py": "9ab33fa967b1ec31005e34ee4c65d807f7f50bfbfa3a548fcfb536a12b72c9b0",
+    "experiments/ncu2s.py": "1c383f2ef601f191a03a0ba98a211450264cfeced0c7d62d9bbb1107133a13da",
+    "experiments/ncu2s_audit.py": "9a322dcf972e40afe00d200c17927149f4bcb1c28f3d3275baa1b4a191f517e3",
+    "experiments/ncu2s_recovery.py": "0770cdde0fcb8f91c327a93491227973b5bb26898ed4260cccb99036321fea91",
+    "experiments/ncu2s_recovery_audit.py": "79b722a4d5cd8f70acd64695005e934fa03efa3f7175e81fd6ec5b25cca0decb",
+    "inherited/experiments/neurolab/kernel.py": "44a70b12218c12df4458ab301b90c8be98f2aa2deaa69a4a6d7926a8faa3240a",
+    "neurocore/api_v1.py": "5fed9e3bc4910313d3c1bac2563b4a88930deb50523ef4eee39cdc1c002c4b76",
+    "neurocore/core_v024.py": "6c9c531de64794bc92c14171cb165330d03d5c7810c7de99f050d9c8a76ba9c7",
+    "neurocore/dynamic_actions.py": "87ef7d873a6b76ddd3270733c3d43a841289cbe8eaa77f4377a6a91d34e0b654",
+    "neurocore/history_reference.py": "8427f02dda0d33a2f2b899a6db765720a1915b68d26cb1ab6c84ac8b5ec124f3",
+    "neurocore/multioutcome.py": "ad6adc01f98de3c33cf0b094e70543a13689bca725f1de1c0f8d753c7c1caf77",
+    "neurocore/predictive_context.py": "d7f2289fad16e3a48da41bf80f2611b8991dfb1a8a45833f6c81271c37c4e9f9",
+    "neurocore/predictive_core.py": "3dbf6c99c56075a792444e73d687b4fae1b6ace38fa515f0b72f0a87b4e7c561",
+    "neurocore/relative_core.py": "f6ac8847857847635699eb0d661a14956b761fd4aae79dedbb903b10aad76422",
+    "neurocore/sequential_core.py": "006c549a2be848dfb0f8338a20db6a57f8d05218c26a735ddc72860edda28596",
+    "neurocore/unified_core.py": "5b8ce6ce6129e02be025793237816d0e3f6991f261fadf495523f80021f38ed7",
+    "reference/20261214020100_U.json": "66dccee410c7fc1a38e1c1cdf394c3ba399655232fcd8a5a486b6837acfb9d5d",
+    "recovery/20261214030101_LAST.log": "da657007942b1dceccee14e3aff9c17209250c3f07e38115a17188f38a179cde",
+    "recovery/20261214030101_LAST.time": "721ed55fa86f33028307ccd627b7c7cd1e3c9fe4143477d53b34a9b842af26b3",
+    "recovery/20261214030101_MC.log": "513d6c4b6dc53b6ee8a9b51fb3e4d754220e0ca5de43151dee146128a68c9b24",
+    "recovery/20261214030101_MC.time": "6f15207986f4fcef1bec66a22ce6428c4546ba480cb7c1cdfb01b776424eb453",
+    "recovery/20261214030102_LAST.log": "3ba88d56bf52279bb1a0c091028a7ec94adf1b6d6d35b92e5dfe20b2ae6f78d5",
+    "recovery/20261214030102_LAST.time": "e41573e10d1928232b55be1c014a75ad0c009b13f151f485ddbc92affb72285b",
+    "recovery/20261214030102_MC.log": "2996580231fda013040d0250aba467f8c644022fb61f7cbe7a9d5e5a7f59c4b9",
+    "recovery/20261214030102_MC.time": "bbf2c217da3bf5f35d5a325007c54f17940fb853007003624b52c6518180838f",
+    "recovery/20261214030103_LAST.log": "d4ebd73cf297186ff4484729d456c5b0f574fd50c6451cd8061494c37af924c5",
+    "recovery/20261214030103_LAST.time": "c6a8d2c1aace0e08c463eedb65b1bdf84f6749159036e826d06e1ae650afdd4d",
+    "recovery/20261214030103_MC.log": "46863315d024732eb466e89bc2fe6478a87ac5739d27a84b110299239e21f8f5",
+    "recovery/20261214030103_MC.time": "2a231dcea755a5ffcb6dd8d4988c1dfd3f7e63c69b56478884eca73d684b20a7",
+    "recovery/30104_LAST.log": "d1bec74b5943072b2a3cb4d4d0f91f3ae61db8f9a02237ae75e312ed0b22fb41",
+    "recovery/30104_LAST.time": "c6b0169a4e90c112ce1bb6993ea9e5a8e97cdcaab5e06f9f4b56bc1d074eb6f9",
+    "recovery/30104_MC.log": "d9800a26bd10ca934152f49178f5561a62a3d72b4e35efb1da0089618423605a",
+    "recovery/30104_MC.time": "c74797313ce56989ee3601e73b5e0bc16dde3d4335590dd1d983107382759e2c",
+    "recovery/audit.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "recovery/audit.json": "2f212e22dbb598d75c8edc6504822167ace8d038d4a49911b05eddd286f6ee2a",
+    "recovery/audit.time": "8b18f61fd220e7319e5cefb847d61f5656284c42950eae33653bf75335549972",
+    "recovery/preflight/fixture.json": "e8936273c01cbe9187e63a5be955f3f604a6a6872ff882caed65066e340b1758",
+    "recovery/preflight/preflight.json": "0fec0cd7eb8d4c96ddace8ac4baa340509ddfe55515134fa651d0fccf3080f92",
+    "recovery/preflight.log": "e1229fbe5a1a923db3fb06887e62feebf9588b61a72cb90ac2e4ee5ee246e80d",
+    "recovery/preflight.time": "c8dcd022a557a924b581b883813c6c53b84df87492765e7e3ef4cb970cbe527d",
+    "recovery/science/20261214030101_LAST/acquire.json": "f07eb0852dd01c7b5d6307c764d5ac37b7edece19246ae584480c5414a80a863",
+    "recovery/science/20261214030101_LAST/calibrate.json": "59b6215237f81c5cc99e9aaebedf52a130d647db8b62d6b0a62de021d307b567",
+    "recovery/science/20261214030101_LAST/events.jsonl": "2635e5b376201037a71fbf9578c0704a042d35c0862fcf7b75d357ea63f951ce",
+    "recovery/science/20261214030101_LAST/final.json": "2024de124d9a21cc7ed739558b1a7ecd4cd31d30c51488da1a053313891d589e",
+    "recovery/science/20261214030101_LAST/retain.json": "48be608ae4daab39b9c212707d2df701158cf1e68c6ec8285c77ec4b1141ae79",
+    "recovery/science/20261214030101_LAST/reverse.json": "2b6be20253e8ea4ac0bc215a15145e1ed0cb30f68bbcbfb0da49a64e35c25f14",
+    "recovery/science/20261214030101_LAST.json": "ebe9649c589894f005f0e61bdf8710d9402e4a6b90e1cd2eaa0540968b5a05dc",
+    "recovery/science/20261214030101_MC/acquire.json": "4952729b9ea59f22c99ba9e06590274b2ad6a405cad85c3efe16f3f32b10a8d3",
+    "recovery/science/20261214030101_MC/calibrate.json": "a7a0c07531f5af4a150a3b7ebeefb1eb5fa7c3cfd606fa71cc8544cede217a8e",
+    "recovery/science/20261214030101_MC/events.jsonl": "e834ecd52beeb9f3072e1cf8ceb4a7330c4c66a140d0f8a94683d14073795b8e",
+    "recovery/science/20261214030101_MC/final.json": "97cc501df6db15e9591f47c559c8a49750423a09ac36af3443eb48aa7eeea0b3",
+    "recovery/science/20261214030101_MC/retain.json": "ce3d5bfcade216ecbda57cbffd5304ada9e135522710a75b0f0c2a78561c9775",
+    "recovery/science/20261214030101_MC/reverse.json": "2132abac5f2c56ac0976c8e98313b2ea66c16cb11058482d1e09663676d6c5a5",
+    "recovery/science/20261214030101_MC.json": "6261933ed5b3579099d77c8d5d725be3bdf10d0736e06f0a970d2397ba789bb8",
+    "recovery/science/20261214030102_LAST/acquire.json": "996a6740bae9486443df07c8513de487ee483baec85996fdfdaed0765805287e",
+    "recovery/science/20261214030102_LAST/calibrate.json": "a4816ccfb0b84c96223a42cba7df5bb6d5f5df07f04e65056a00c6c5867d9d2c",
+    "recovery/science/20261214030102_LAST/events.jsonl": "86ed2a45ae1b6eaca6b4621f1fbd96918525e1a444ea9c7de152f5759e06253e",
+    "recovery/science/20261214030102_LAST/final.json": "28ef7fc1c6c60dd9bad4ce4c8a8172b3502ff30f0e5c38ffe0626671b4eecdb9",
+    "recovery/science/20261214030102_LAST/retain.json": "c61d8ed648d12e0c1747e8cdd137e123fd529a8bfac26b8eba1cd2c1b9393959",
+    "recovery/science/20261214030102_LAST/reverse.json": "49b6b5f9f5ecdc9ea60354bac5ae58badbf0f345c720075cbbece71365bad360",
+    "recovery/science/20261214030102_LAST.json": "0ebf3fed478191c7994dc282fde29100e8fee5b55e1dde88ffc8579b91d2b732",
+    "recovery/science/20261214030102_MC/acquire.json": "dd1076a383d4a44df5e92b24d09e8ecaefe39b16a25c148b36d5a8d424501cc3",
+    "recovery/science/20261214030102_MC/calibrate.json": "f6ed2c9abec41c52f5d7de04da21fac50f8c5b7172966b6b9cf6606c6f9a31d6",
+    "recovery/science/20261214030102_MC/events.jsonl": "7ff4d19b11ec492e365ad8a57e494e09615308c6506d83d004134c38195b8ce3",
+    "recovery/science/20261214030102_MC/final.json": "81652d98cba5ae4cd0fb48d2a452c0221f6efed2c7df9ad4e30dee1ac1b88c78",
+    "recovery/science/20261214030102_MC/retain.json": "e2a3aec9c1594714d1facfd8cb8892f7a77c0af895e3e2bdda44e713d89d4dd2",
+    "recovery/science/20261214030102_MC/reverse.json": "3ce241673432b1ed1c481273398cb3d648ca45525c1bfa4f0d6dfa34224ccbc6",
+    "recovery/science/20261214030102_MC.json": "2a518ce6e918b9cedff72f9d55e060e1c6a7a7cb50cfb78fecc0222f1887a288",
+    "recovery/science/20261214030103_LAST/acquire.json": "3f275a5a0b0cafb33774dcbf0821787da6a4ef552697cdecc9cf72a915c2b00f",
+    "recovery/science/20261214030103_LAST/calibrate.json": "3f8e29e1a2773fd585aba098cda0e811cccdedf67bf09ad94cb41cdbcc6387a7",
+    "recovery/science/20261214030103_LAST/events.jsonl": "2e896cbc9c25fc3ae76349f65b15d8b5f17229f8a1eb042e6a3f10642750b2fe",
+    "recovery/science/20261214030103_LAST/final.json": "041619840b6a185a112821a3f3f81b373a0e60a6db78cf5e70d6745c92a34ab7",
+    "recovery/science/20261214030103_LAST/retain.json": "6e52dd641c59f71f473e81682972d0c03f9434b3b5c4ab5ab838c65e51a2f273",
+    "recovery/science/20261214030103_LAST/reverse.json": "234e5c705e7164540773527694addb0f19f291b028f2f8331b5931c8b749c006",
+    "recovery/science/20261214030103_LAST.json": "2170789acdcfb0fdf6d2d1c19542141322fff83d335b6451782cca19e58c3641",
+    "recovery/science/20261214030103_MC/acquire.json": "dcd5aec78d2d7471d44e24525ec1e25d6154f1bc5710fc638362844fc4fda0f2",
+    "recovery/science/20261214030103_MC/calibrate.json": "5c2f485560e92f6651e07d824e7b8a0923306a21e38765f8c94fc5b8bdb5c7f3",
+    "recovery/science/20261214030103_MC/events.jsonl": "32c1d78b253c6dde61479f4d5aeafcda48f40535fd64379b7b220d005bb67eae",
+    "recovery/science/20261214030103_MC/final.json": "1010b5538e470cea81da23442f587534f5db492b9f8785bdbcacdff1beb75588",
+    "recovery/science/20261214030103_MC/retain.json": "57f5676e259ea2a90ab1e5ace8f9eaeb1f481b5bb68244b6f17886863495ba05",
+    "recovery/science/20261214030103_MC/reverse.json": "00f9bfcc20ed08c90c0f2bbbff301dda682de9081b192015a459ddf06b2e7429",
+    "recovery/science/20261214030103_MC.json": "268c2198b53b352e39d8ff03e0ef817946cc1411a4f635c00a19097419362636",
+    "recovery/science/20261214030104_LAST/acquire.json": "a63357f37d22e4d8f35ef59e30742008fdae7f981041cd64c4a9cacbdfc06524",
+    "recovery/science/20261214030104_LAST/calibrate.json": "9dabccac03135b6fb43155e5a10290d167bab64cbe3966b840d3bfd172d78668",
+    "recovery/science/20261214030104_LAST/events.jsonl": "998c7d745bff7b0c223038c784d0fe477cfb8337fee8a775fa6ba813454033b9",
+    "recovery/science/20261214030104_LAST/final.json": "2859eff6b1a54bb9ea267146785648ed77e5db24bbaa07f3a5cce5440a74c0a5",
+    "recovery/science/20261214030104_LAST/retain.json": "da8d50e047151d4c55bcc254aceb36f728324e349555788a2e445e53a3b30c47",
+    "recovery/science/20261214030104_LAST/reverse.json": "5e09ac42c4e9e0369e35f62707284ed1475a981685e4c70c8cd5ac94510279be",
+    "recovery/science/20261214030104_LAST.json": "38f647de22b1249f7ac316b392bae9bd0e076f42ac843ef2a52e009ad8c51875",
+    "recovery/science/20261214030104_MC/acquire.json": "f3be9da54122d7e8c85bd448072476d12a30a54adc5e91fd45e1e1635a8cde4c",
+    "recovery/science/20261214030104_MC/calibrate.json": "120cca54e3c8680418debef20484ca0e6ad0a37bebd2498aee7c6baca63dd3e4",
+    "recovery/science/20261214030104_MC/events.jsonl": "af9e960843188a4aaa871f580cc88a21c6a0f36d060adcf0a94a6bbb90fd4c50",
+    "recovery/science/20261214030104_MC/final.json": "25643b75c676080fe30dec94f663ac12c139bb02d3a3e19490bb9a540c1732ae",
+    "recovery/science/20261214030104_MC/retain.json": "ca030bb8aa474dc1fe94b799347f6dc9199807b4f2807a3bb1ad9ea52753a0fb",
+    "recovery/science/20261214030104_MC/reverse.json": "c42580c535636c3d4cc7baeabdbf5ac66eae0a2a674da0f6702238dc04f3293a",
+    "recovery/science/20261214030104_MC.json": "67522f29dd97e25b8e3d4c1c0c13b6ca5d5f49f5bfecded57ef74b5a12bb0fc3",
+    "recovery/science/ledger.jsonl": "542a0b4649b6c6f4a85e2df17f94912d11c5de2291be965e57b3ecd351c75b65",
+    "recovery/synthetic/42_MC/acquire.json": "0d980f4fad4e87de6039ac39884e3e2fc7d86ec465f3fd08aae077b4191b784e",
+    "recovery/synthetic/42_MC/calibrate.json": "c3b4ed27eef242e2c9f6847aaf2433dcf5d0b9367e482f4c05241512dcc0c8d5",
+    "recovery/synthetic/42_MC/events.jsonl": "9a32ccea5f0e3538875130d7bb513371270d46c39a317886ffc4209c0bab7210",
+    "recovery/synthetic/42_MC/final.json": "d2a8d10d3b14d172fa2d07cf92b918983c1f204a9a5ceb8e11476613331d4503",
+    "recovery/synthetic/42_MC/retain.json": "ee93877f1a45d4b516ec527e93076e3180a6a702319387945efb3da1ab6cc3fe",
+    "recovery/synthetic/42_MC/reverse.json": "2c4148433231629c1c35b1cbbb6df5a1e978f7dcdfed496439c9c9707b52ef9f",
+    "recovery/synthetic/42_MC.json": "cdd8bf928dda75b09f051dffae6f44bc88b0603664b72ae97fe08a5788b4dae5",
+    "recovery/synthetic/ledger.jsonl": "0917d3ac012be9799285b90ac0170c74969fd69ed6a5e6304f61efa670443e63",
+    "recovery/synthetic.log": "8f96357424f8a404693f1caedcca5d025e4e01ccb142d0f0105d34ac20c171d6",
+    "recovery/synthetic.time": "649168fd0c28252a60d5b9f6c894295a78eb4cbedb5114d0a253146bb6e2d323",
+    "recovery/synthetic_audit.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "recovery/synthetic_audit.json": "8bed978667dce3bd0b88cfefecb59fb39d0c26fa44ff047435d3af3acb9216a0",
+    "recovery/synthetic_audit.time": "eec789b369b3688cb7cfab324890f623193501f9502bfd249cffcc744d46b2a7"
+  }
+}
