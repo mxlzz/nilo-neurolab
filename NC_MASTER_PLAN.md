@@ -148,3 +148,6 @@ Usuario aprueba NeuroCore unificado independiente. [Hoja de ruta](protocols/NC_U
 
 ## NC-U3 — contrato prospectivo multidominio (14/12/2026)
 [Contrato](protocols/NC_U3_multidomain_contract.md): puerto configurable lossless en frame binario acotado (None≠0), misma instancia SequentialCore, selección contextual con combinaciones inéditas y navegación 3x2 con retorno terminal. 4 casos U/T, preflight exacto, retención cruzada, máscaras y aprendizaje propios; referencias MiniGrid/bsuite no instaladas, subproblemas propios sin nuevos paquetes. Cap400 prospectivo. No representación latente, memoria inter-frame ni éxito final por inferencia.
+
+## NC-U3 — PASS delimitado multidominio (14/12/2026)
+[Cierre](evidence/NC_U3_closure_20261214.md), [manifiesto](evidence/NC_U3/manifest.json): U/T4/4, U48/48 conocidas +24/24 inéditas strict vs T48/48 y0/24, ambos80/80 rutas,17770 decisiones +5120 settle auditados, fixture46+15+32/32, ledger8/8, readback ZIP exacto. Cap400 cerrado cargo80.93s medido/estimado. Frame lossless acotado, SequentialCore intacto, no representación latente ni memoria inter-frame/escala. NC-U4 auditoría de brechas/entrega, contrato API y recursos acumulativos; no producto final ni otros labs.
