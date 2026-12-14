@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "c9532c18dddb288ea9ab8c97d6ae20622edde0a5",
+  "source_commit": "2b9e44482e51361d2c965b596c67da0150a30c2d",
   "updated_at": "2026-12-14",
-  "status": "NC_U2_contract_registered_preflight_pending",
+  "status": "NC_U2_context_generalization_pass_sequence_design_next",
   "stage": "NC_U2",
-  "current_task": "NC_U2_preflight_implementation_grouped_validation",
-  "next_action": "Verificar fuentes, oportunidad y presupuesto del contrato NC-U2, implementar PredictiveContextCore separado y ejecutar U/T agrupados sólo si preflight PASS. Persistir evidencia y resultados, STOP sin tuning.",
-  "acceptance": "Contrato U2 congelado antes de código/datos, cap240 prospectivo, 4 casos dos dominios; aún sin resultados.",
+  "current_task": "NC_U2_sequential_credit_and_signal_contract_design",
+  "next_action": "Evaluar una única brecha de producto secuencial (crédito de varias decisiones con señales retardadas y percepción configurable), contrastar reutilización CR5/eligibility traces/TD(lambda)/modelo con baselines fuertes y oportunidad, preservar U1/U2/V1, agrupar contrato y ejecución condicional NC dentro delegación. No reabrir STOP ni repetir NC2/G05; distinguir suficiente producto de causalidad neuronal y gates. U3 después.",
+  "acceptance": "NC-U2 contextual PASS U4/4 y T4/4, 280/280 conocidos y56/56 inéditos U vs T0/56 estrictos;32000 eventos auditados, fixture15 + prefijo32/32, readback exacto. No crédito de cadena/generalización abierta/producto final.",
   "authorization": {
     "route": "NC-U",
     "user_approval": "2026-12-14: Apruebo el nuevo plan maestro de desarrollo acumulativo de NeuroCore, independiente de Nilo y BodyLab. Actualizá la documentación canónica, preservá las evidencias y restricciones científicas, e iniciá NC-U1. Reutilizá soluciones existentes, agrupá las validaciones y continuá autónomamente hasta necesitar una intervención crítica.",
-    "scope": "NC-U independiente aprobado; U2 lote NC prospectivo cap240, no saldo U1, sin CI, instalaciones, pago, licencia, integración, otros repos ni reapertura STOP.",
+    "scope": "NC-U acumulativo independiente aprobado; U2 contextual cap240 cerrado. Diseño/ejecución ordinaria nuevo lote agrupado sólo con oportunidad/contrato/cap prospectivo ≤600s según delegación. Sin integración/CI/instalación/licencia/otros repos/reapertura STOP.",
     "delegation": {
       "enabled": true,
       "authorized_by_user": true,
@@ -25,7 +25,7 @@
       "nc_low_risk_local_lot_cap_seconds": 600,
       "individual_routine_approval_required": false
     },
-    "active_experimental_cap_seconds": 240,
+    "active_experimental_cap_seconds": 0,
     "paid_budget": 0,
     "critical": "nueva orientación científica, excepción, reapertura STOP, cambio de gates/alcance, integración, recursos no autorizados, acceso privado, licencia/publicación"
   },
@@ -58,7 +58,8 @@
     "NC_F4": "PASS documental compatibilidad limitada y piloto replay/fixture V1 propuesto; no política aprendida ni integración.",
     "NC_F4_R": "PASS técnico replay de observaciones públicas y fixture sin señales, V1 intacta; no aprendizaje/acción física; 7 casos,2807 muestras,147 decisiones rest.",
     "NC_F4_C": "Factibilidad documental cerrada; B5-A aceptada, B5-AP transferencia sin cambio, gate de oportunidad no satisfecho; piloto no ejecutado/diferido, no resultado experimental.",
-    "NC_U1": "PASS local de coexistencia, exact-history y valoración contextual dinámica; 4/4, 60/60; no representación adquirida ni generalización a historias nuevas, crédito sólo una pendiente."
+    "NC_U1": "PASS local de coexistencia, exact-history y valoración contextual dinámica; 4/4, 60/60; no representación adquirida ni generalización a historias nuevas, crédito sólo una pendiente.",
+    "NC_U2": "PASS local generalización contextual afín, 4/4, efectos configurables 4/6 perfiles y memoria diseñada, no representación latente, crédito sólo pendiente única."
   },
   "reserved_seeds": [
     "1400..1419",
@@ -83,23 +84,17 @@
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
   "blockers": [
-    "U1 candidato experimental de historia exacta; representación adquirida, entradas/efectos configurables, generalización inédita y crédito de cadenas no demostrados. F4-C diferido sin dependencia operativa.",
+    "NC-U2 candidato predictivo experimental; crédito multidecisión, percepción/ausencia configurable, representaciones latentes y escalabilidad/generalización no afín aún no demostradas. F4-C diferido sin dependencia.",
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "U2 diseño prospectivo con oportunidad, baseline fuerte y coste; no otros labs. Preservar referencias y STOP. Cap0.",
-  "active_units": [
-    {
-      "id": "NC-U2",
-      "status": "preflight",
-      "cap_seconds": 240,
-      "reserve_seconds": 50,
-      "contract": "protocols/NC_U2_contract.md"
-    }
-  ],
+  "future_execution_dependency": "Diseño de crédito secuencial y señales: oportunidad identificable, controles, fuentes/entorno y recursos; preservar U2/V1/U1. No otros labs. Cap0.",
+  "active_units": [],
   "parallel_limit": 3,
   "read_next": [
-    "protocols/NC_U2_contract.md"
+    "evidence/NC_U2_closure_20261214.md",
+    "evidence/NC_U2/manifest.json",
+    "protocols/NC_U_ROADMAP.md"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -163,7 +158,9 @@
     "protocols/NC_U_ROADMAP.md",
     "evidence/NC_U1_closure_20261214.md",
     "evidence/NC_U1/manifest.json",
-    "protocols/NC_U2_contract.md"
+    "protocols/NC_U2_contract.md",
+    "evidence/NC_U2_closure_20261214.md",
+    "evidence/NC_U2/manifest.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -176,10 +173,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "c9532c18dddb288ea9ab8c97d6ae20622edde0a5",
+  "last_confirmed_non_state_write": "2b9e44482e51361d2c965b596c67da0150a30c2d",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "c9532c18dddb288ea9ab8c97d6ae20622edde0a5",
-    "record": "protocols/NC_U2_contract.md"
+    "base_commit": "2b9e44482e51361d2c965b596c67da0150a30c2d",
+    "record": "evidence/NC_U2_closure_20261214.md"
   }
 }
