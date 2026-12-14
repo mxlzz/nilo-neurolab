@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "157ef909a988d16bc73265b2243998ad4d8a3d0c",
+  "source_commit": "6cd1350da16acf98f564d1e0735eada8daf39946",
   "updated_at": "2026-12-13",
   "status": "NC_F4_C_authorized_waiting_bodylab_permanent_acceptance",
   "stage": "NC_F4_C_feasibility",
   "current_task": "check_bodylab_B5_A_permanent_acceptance_and_discriminating_opportunity",
-  "next_action": "Recomprobar BodyLab B5-A readback/aceptación permanente; si aceptada, evaluar oportunidad discriminante, dominio seguro, señales y fuentes/entorno/recursos según F4-C. No ejecutar automáticamente ni pedir aprobación rutinaria. Si oportunidad ausente, diferir con dictamen y requisito concreto.",
-  "acceptance": "Autorización condicional registrada, revisión física/documental concluida: R02 y relay CI success, aceptación permanente pendiente. V1 8/8, CI0/0, no nuevos datos.",
+  "next_action": "Consultar aceptación B5-A y su dictamen acumulativo; si aceptada, contrastar dominio de decisión seguro y oportunidad discriminante con cribado de ramas F4-C. Si insuficiente, diferir y comunicar requisito concreto, sin repetir cribados ni experimentos. Autorización condicional vigente.",
+  "acceptance": "Cribado analítico de ramas documentado: admisión no garantiza seguridad; neutral pierde rango o penetra según estado; frenado alternativo es testigo estrecho, no aprendizaje autónomo. BodyLab readback success, aceptación pendiente.",
   "authorization": {
     "route": "B",
     "user_approval": "2026-12-13: Apruebo, continuar (respuesta a piloto sensoriomotor cerrado aislado condicionado a prerrequisitos científicos y técnicos).",
@@ -82,14 +82,15 @@
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
   "blockers": [
-    "B5-A aceptación permanente pendiente (temporal verificable); además oportunidad discriminante y seguridad de exploración no demostradas; no ejecutar antes de gate. Brecha rica dinámica no derogada.",
+    "Aceptación formal BodyLab B5-A pendiente pese a readback success; alternativas seguras y oportunidad discriminante no demostradas; cribado F4-C documentado. Cap0.",
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "BodyLab 67f1d73f B5-A grouped_pass_relay_pending; verificar readback/aceptación y luego oportunidad, contrato y entorno/recursos. Cap0.",
+  "future_execution_dependency": "BodyLab e8ebc8a6 archive_committed_stored_pending; run49178838035 success. Consultar aceptación y dictamen; no ejecutar si falta oportunidad o contrato/recursos/entorno.",
   "active_units": [],
   "parallel_limit": 3,
   "read_next": [
+    "evidence/NC_F4_closed_loop_branch_screen_20261213.md",
     "evidence/NC_F4_closed_loop_feasibility_20261213.md"
   ],
   "evidence_refs": [
@@ -147,7 +148,8 @@
     "protocols/NC_F4_replay_contract.md",
     "evidence/NC_F4_R_closure_20261213.md",
     "evidence/NC_F4_R_manifest.json",
-    "evidence/NC_F4_closed_loop_feasibility_20261213.md"
+    "evidence/NC_F4_closed_loop_feasibility_20261213.md",
+    "evidence/NC_F4_closed_loop_branch_screen_20261213.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -160,10 +162,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "157ef909a988d16bc73265b2243998ad4d8a3d0c",
+  "last_confirmed_non_state_write": "6cd1350da16acf98f564d1e0735eada8daf39946",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "157ef909a988d16bc73265b2243998ad4d8a3d0c",
-    "record": "evidence/NC_F4_closed_loop_feasibility_20261213.md"
+    "base_commit": "6cd1350da16acf98f564d1e0735eada8daf39946",
+    "record": "evidence/NC_F4_closed_loop_branch_screen_20261213.md"
   }
 }

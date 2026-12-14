@@ -576,3 +576,6 @@ Autoverificación de igualdad en ejecución, integridad original, contabilidad y
 
 ## NC-F4-C — autorización y factibilidad condicionada (13/12/2026)
 [Revisión](evidence/NC_F4_closed_loop_feasibility_20261213.md): usuario aprobó piloto cerrado condicionado; B5-A R02 20796 pasos,18 restores,40 negativos, relay CI success, pendiente aceptación/readback permanente. Secuencias prescritas y dominio físico estrecho no garantizan exploración ni contraste de aprendizaje; Z co-móvil E24>A E12. Gate: aceptación, oportunidad discriminante, acciones legítimas/seguras, contrato y entorno/recursos; no ejecutar mientras falten. Cap0, V1 8/8. Próximo comprobar readback y reevaluar sin pedir aprobación rutinaria.
+
+## NC-F4-C — cribado de ramas prospectivo (13/12/2026)
+[Cribado](evidence/NC_F4_closed_loop_branch_screen_20261213.md): BodyLab readback final success, aceptación formal pendiente. Contraejemplos escalares concretos de orden energéticamente admisible pero penetrante, pérdida de rango y necesidad de frenado. Una bifurcación de frenado podría discriminar acceso, no prueba de exploración autónoma ni adaptación contextual. Cap0; requerir dominio de decisiones seguro y oportunidad útil, no repetir cribado ni replay. Autorización condicional vigente.
