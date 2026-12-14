@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "468e35e123756212494053a0c89669b377770574",
+  "source_commit": "9220bf3dda27fef56c0e1c121c49f5da7edce3f4",
   "updated_at": "2026-12-14",
-  "status": "NC_U1_contract_registered_preflight_pending",
-  "stage": "NC_U1",
-  "current_task": "NC_U1_preflight_implementation_grouped_validation",
-  "next_action": "Verificar fuentes exactas y oportunidad E01 según NC-U1, implementar candidato separado y ejecutar validación agrupada prospectiva dentro de cap150; persistir evidencia y auditar. STOP si preflight/fallo; preservar V1, gates y reservas.",
-  "acceptance": "Reorientación NC-U aprobada; contrato U1 congelado antes de código/datos, cap150 prospectivo; sin resultado experimental aún.",
+  "status": "NC_U1_closed_bounded_pass_NC_U2_design_next",
+  "stage": "NC_U2",
+  "current_task": "NC_U2_grouped_generalization_representation_design",
+  "next_action": "NC-U2: evaluar una arquitectura acumulativa sobre U1 que conserve su evidencia y generalice por experiencia a contextos/configuraciones inéditos, con señales/efectos configurables; contrastar referencias fuertes y oportunidad multidominio, agrupar contrato y validación condicional dentro de delegación. No reabrir C4/B4 ni tuning, preservar V1/U1 y gates; sin dependencias externas de labs.",
+  "acceptance": "NC-U1 PASS delimitado 4/4,60/60 strict,10240 entrenamiento U/J; 12/12 fixture, auditoría y readback exactos. U1 candidato experimental, no integración, release ni objetivo final cumplido.",
   "authorization": {
     "route": "NC-U",
     "user_approval": "2026-12-14: Apruebo el nuevo plan maestro de desarrollo acumulativo de NeuroCore, independiente de Nilo y BodyLab. Actualizá la documentación canónica, preservá las evidencias y restricciones científicas, e iniciá NC-U1. Reutilizá soluciones existentes, agrupá las validaciones y continuá autónomamente hasta necesitar una intervención crítica.",
-    "scope": "NC-U desarrollo acumulativo independiente, U1 contrato y ejecución ordinaria dentro de delegación; F4-C condicional diferido, no bloqueo. Sin integración, otros repos, CI, instalación, distribución, licencia, nueva excepción o reapertura STOP.",
+    "scope": "NC-U desarrollo acumulativo independiente aprobado; U1 cap150 cerrado, no saldo. U2 diseño/ejecución ordinaria sólo bajo contrato y cap prospectivo dentro de delegación NC. F4-C diferido. Sin integración, otros repos, instalación, CI, distribución, licencia ni reapertura STOP/excepción.",
     "delegation": {
       "enabled": true,
       "authorized_by_user": true,
@@ -25,7 +25,7 @@
       "nc_low_risk_local_lot_cap_seconds": 600,
       "individual_routine_approval_required": false
     },
-    "active_experimental_cap_seconds": 150,
+    "active_experimental_cap_seconds": 0,
     "paid_budget": 0,
     "critical": "nueva orientación científica, excepción, reapertura STOP, cambio de gates/alcance, integración, recursos no autorizados, acceso privado, licencia/publicación"
   },
@@ -58,7 +58,7 @@
     "NC_F4": "PASS documental compatibilidad limitada y piloto replay/fixture V1 propuesto; no política aprendida ni integración.",
     "NC_F4_R": "PASS técnico replay de observaciones públicas y fixture sin señales, V1 intacta; no aprendizaje/acción física; 7 casos,2807 muestras,147 decisiones rest.",
     "NC_F4_C": "Factibilidad documental cerrada; B5-A aceptada, B5-AP transferencia sin cambio, gate de oportunidad no satisfecho; piloto no ejecutado/diferido, no resultado experimental.",
-    "NC_U1": "Contrato inicial prospectivo; sin ejecución todavía."
+    "NC_U1": "PASS local de coexistencia, exact-history y valoración contextual dinámica; 4/4, 60/60; no representación adquirida ni generalización a historias nuevas, crédito sólo una pendiente."
   },
   "reserved_seeds": [
     "1400..1419",
@@ -83,24 +83,16 @@
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
   "blockers": [
-    "Brecha de núcleo unificado, representación adquirida+repertorio dinámico, generalización y crédito temporal aún no demostrados. F4-C diferido sin dependencia operativa.",
+    "U1 candidato experimental de historia exacta; representación adquirida, entradas/efectos configurables, generalización inédita y crédito de cadenas no demostrados. F4-C diferido sin dependencia operativa.",
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "U1 fuentes exactas y oportunidad preflight; U2/U3 dependientes de evidencia del candidato, no de otros labs.",
-  "active_units": [
-    {
-      "id": "NC-U1",
-      "status": "preflight",
-      "cap_seconds": 150,
-      "reserve_seconds": 30,
-      "contract": "protocols/NC_U1_contract.md",
-      "scope": "one grouped development lot, no paid resources"
-    }
-  ],
+  "future_execution_dependency": "U2 diseño prospectivo con oportunidad, baseline fuerte y coste; no otros labs. Preservar referencias y STOP. Cap0.",
+  "active_units": [],
   "parallel_limit": 3,
   "read_next": [
-    "protocols/NC_U1_contract.md",
+    "evidence/NC_U1_closure_20261214.md",
+    "evidence/NC_U1/manifest.json",
     "protocols/NC_U_ROADMAP.md"
   ],
   "evidence_refs": [
@@ -162,7 +154,9 @@
     "evidence/NC_F4_closed_loop_branch_screen_20261213.md",
     "evidence/NC_F4_C_disposition_20261214.md",
     "protocols/NC_U1_contract.md",
-    "protocols/NC_U_ROADMAP.md"
+    "protocols/NC_U_ROADMAP.md",
+    "evidence/NC_U1_closure_20261214.md",
+    "evidence/NC_U1/manifest.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -175,10 +169,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "468e35e123756212494053a0c89669b377770574",
+  "last_confirmed_non_state_write": "9220bf3dda27fef56c0e1c121c49f5da7edce3f4",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "468e35e123756212494053a0c89669b377770574",
-    "record": "protocols/NC_U1_contract.md"
+    "base_commit": "9220bf3dda27fef56c0e1c121c49f5da7edce3f4",
+    "record": "evidence/NC_U1_closure_20261214.md"
   }
 }

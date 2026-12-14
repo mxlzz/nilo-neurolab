@@ -1,0 +1,354 @@
+{
+  "archive": {
+    "path": "NC-U1_evidence_20261214.zip",
+    "bytes": 230154,
+    "sha256": "9fe98ceb706c0ac4782139107a90bbae18f769746d2ed155ed192c8a10a989b2",
+    "entries": 27,
+    "verified_hashes": 26,
+    "library_file_id": "libfile_c8ee2ef14d74819194105390304a60f0",
+    "library_backing_file_id": "file_0000000065c8820eb0bf1c0707304783",
+    "readback": "exact bytes, cmp and SHA256 verified"
+  },
+  "summary": {
+    "audit": "PASS",
+    "training_events": 10240,
+    "results": [
+      {
+        "seed": 20261214010100,
+        "arm": "UnifiedCore",
+        "correct": 15,
+        "probes": 15,
+        "coverage": 25,
+        "passed": true,
+        "snapshot_bytes": 23063,
+        "null_hits": 1,
+        "rows": {
+          "effects": 16,
+          "mass": 8,
+          "utility": 2
+        },
+        "balanced_hits": 14,
+        "final_digest": "1578e1dc45d8f3f26a1c11450a10acc4a7c66ac7bb1b4ef9e12e4cdace494e26",
+        "ticks": 14192,
+        "raw_sha256": "eff863616729e5e61148320276fa93fb3480200c9e74268decb7fb2b21b9f820"
+      },
+      {
+        "seed": 20261214010100,
+        "arm": "JointCore",
+        "correct": 8,
+        "probes": 15,
+        "coverage": 25,
+        "passed": false,
+        "snapshot_bytes": 22503,
+        "null_hits": 1,
+        "rows": {
+          "joint": 8,
+          "mass": 4,
+          "uc": 1,
+          "ug": 4
+        },
+        "balanced_hits": 7,
+        "final_digest": "dc8c6a50327dbcf29df7413a3dd3b85faa4501940f219c0223139a4a28431462",
+        "ticks": 14192,
+        "raw_sha256": "ca6eb47b7a72abb2a1a539f40b766ecf32ab0c8f649fd8616ddb9a0c26de763e"
+      },
+      {
+        "seed": 20261214010101,
+        "arm": "UnifiedCore",
+        "correct": 15,
+        "probes": 15,
+        "coverage": 23,
+        "passed": true,
+        "snapshot_bytes": 23025,
+        "null_hits": 1,
+        "rows": {
+          "effects": 16,
+          "mass": 8,
+          "utility": 2
+        },
+        "balanced_hits": 14,
+        "final_digest": "4c1d2ad7cbed290e469c032c4750f490c20957dc7852cce463f9e5c940fb9799",
+        "ticks": 14192,
+        "raw_sha256": "fe1729f056f8b06a19a97fe51682e33de2f0d3c9be4e08e5990af74c38c62858"
+      },
+      {
+        "seed": 20261214010101,
+        "arm": "JointCore",
+        "correct": 8,
+        "probes": 15,
+        "coverage": 26,
+        "passed": false,
+        "snapshot_bytes": 22456,
+        "null_hits": 1,
+        "rows": {
+          "joint": 8,
+          "mass": 4,
+          "uc": 1,
+          "ug": 4
+        },
+        "balanced_hits": 7,
+        "final_digest": "f8338d439dfc3975878e756da210a1ea03c60dfeb08ed87120c0dff305868e8b",
+        "ticks": 14192,
+        "raw_sha256": "f7a8ca96d6888a75a68a45ae49352f71d48ca25e48ecbf9f048dfe9f22289254"
+      },
+      {
+        "seed": 20261214010102,
+        "arm": "UnifiedCore",
+        "correct": 15,
+        "probes": 15,
+        "coverage": 25,
+        "passed": true,
+        "snapshot_bytes": 23058,
+        "null_hits": 1,
+        "rows": {
+          "effects": 16,
+          "mass": 8,
+          "utility": 2
+        },
+        "balanced_hits": 14,
+        "final_digest": "9bb9462772ff90c4a1cf8b3957c60d0c2658761a91f0b31e3b55b978b95b939b",
+        "ticks": 14192,
+        "raw_sha256": "0ed4a992c700888acf3ccca458e335b3a098e96485b49d84231aaccf5a39f4d4"
+      },
+      {
+        "seed": 20261214010102,
+        "arm": "JointCore",
+        "correct": 8,
+        "probes": 15,
+        "coverage": 28,
+        "passed": false,
+        "snapshot_bytes": 22498,
+        "null_hits": 1,
+        "rows": {
+          "joint": 8,
+          "mass": 4,
+          "uc": 1,
+          "ug": 4
+        },
+        "balanced_hits": 7,
+        "final_digest": "9546dc7ca405d2dd17ebeb3507a4aeb8a138518df2c90f283f4da49a7fcf9760",
+        "ticks": 14192,
+        "raw_sha256": "47ecbd84bbffb16beb3c495b3f10664f9d5db40505a2da3d1795dba5a372cc3d"
+      },
+      {
+        "seed": 20261214010103,
+        "arm": "UnifiedCore",
+        "correct": 15,
+        "probes": 15,
+        "coverage": 19,
+        "passed": true,
+        "snapshot_bytes": 23083,
+        "null_hits": 1,
+        "rows": {
+          "effects": 16,
+          "mass": 8,
+          "utility": 2
+        },
+        "balanced_hits": 14,
+        "final_digest": "3ba57cda9ea891c27558815b2030146eab8468aa3594a753c1858e040fb76014",
+        "ticks": 14192,
+        "raw_sha256": "d52b3ca4075dd64cbd27df48193dee3088efbc8042062cf09f6ba9dd1b7599a8"
+      },
+      {
+        "seed": 20261214010103,
+        "arm": "JointCore",
+        "correct": 8,
+        "probes": 15,
+        "coverage": 19,
+        "passed": false,
+        "snapshot_bytes": 22524,
+        "null_hits": 1,
+        "rows": {
+          "joint": 8,
+          "mass": 4,
+          "uc": 1,
+          "ug": 4
+        },
+        "balanced_hits": 7,
+        "final_digest": "4d5369595177c3c07afab86fe44a45dab40d7216220b0e7adc95dbc0f8715fda",
+        "ticks": 14192,
+        "raw_sha256": "fb6106a79c488d3f28dcaf78e6372faedd7495fe4a1c0ce7e7a261dfb3463f59"
+      }
+    ],
+    "fixture": {
+      "bad_restore": true,
+      "continuation": true,
+      "duplicate_consequence": true,
+      "empty_mask": true,
+      "invalid_mask": true,
+      "isolation": true,
+      "no_feedback_close": true,
+      "none_zero_distinct": true,
+      "pending_register": true,
+      "pending_restore": true,
+      "ready_restore": true,
+      "retire_return": true
+    },
+    "timing": {
+      "wall_s": 4.678989878999971,
+      "peak_KiB": 98452
+    },
+    "external_wall_s": 5.73,
+    "audit_wall_s": 0.93,
+    "prep_conservative_s": 25,
+    "closure_conservative_s": 15,
+    "charged_s": 46.66,
+    "contract_commit": "ec657ecfc2aa4ae60549acf274f109f5de2a9845",
+    "source_commit": "9220bf3dda27fef56c0e1c121c49f5da7edce3f4",
+    "source_git": {
+      "neurocore/api_v1.py": "ad9b9caaff596d3a7d427cdca3de9eeaa6292380",
+      "neurocore/relative_core.py": "9adba2e71502de0d8422bf4c33c14e4e357c7b99",
+      "neurocore/predictive_core.py": "35775036c8afeceffd151f8ae8366657e580e381",
+      "neurocore/core_v024.py": "32ac40aa9d2e7ccbfe92f5c0f7bbd8df974d80c8",
+      "neurocore/history_reference.py": "a4fe54afeff0ed99ab6d3b03c7881832f39d0166",
+      "inherited/experiments/neurolab/kernel.py": "0d836ccc88080c131829414c40e670854481a65d",
+      "neurocore/dynamic_actions.py": "a2bf00711c3236eaf88be4fe68481c29b860d903",
+      "neurocore/multioutcome.py": "311db58b14bd65a9da3ac5f6a0111b48722f5a06",
+      "neurocore/unified_core.py": "61009e0a4b0f74ce74e5e03954b7b6256c7c9f00",
+      "experiments/ncu1.py": "01cb8a326e9544a936dca8054ceb2fadc146359c",
+      "experiments/ncu1_audit.py": "8404c6f12026f832af23759909ed2a3a6f512e2f"
+    },
+    "preflight": {
+      "local_executable_sources_exact": "8/8",
+      "histories": [
+        {
+          "tokens": [
+            0,
+            0
+          ],
+          "lags": [
+            -1,
+            -1
+          ],
+          "h": -1
+        },
+        {
+          "tokens": [
+            1,
+            0
+          ],
+          "lags": [
+            -1,
+            1
+          ],
+          "h": -1
+        }
+      ],
+      "candidate_balanced_ceiling": 1,
+      "J_balanced_ceiling": 0.5
+    },
+    "scope": "development; engineering functional witness, not independent confirmation or neuronal advantage",
+    "contract_blob": "e483ee27dba2c1d9787798f89f1dd72f78124f99",
+    "existing_v1_manifest_exact": "8/8",
+    "ci": [
+      0,
+      0
+    ]
+  },
+  "index": {
+    "neurocore/api_v1.py": {
+      "bytes": 3371,
+      "sha256": "5fed9e3bc4910313d3c1bac2563b4a88930deb50523ef4eee39cdc1c002c4b76"
+    },
+    "neurocore/relative_core.py": {
+      "bytes": 2807,
+      "sha256": "f6ac8847857847635699eb0d661a14956b761fd4aae79dedbb903b10aad76422"
+    },
+    "neurocore/predictive_core.py": {
+      "bytes": 5185,
+      "sha256": "3dbf6c99c56075a792444e73d687b4fae1b6ace38fa515f0b72f0a87b4e7c561"
+    },
+    "neurocore/core_v024.py": {
+      "bytes": 11656,
+      "sha256": "6c9c531de64794bc92c14171cb165330d03d5c7810c7de99f050d9c8a76ba9c7"
+    },
+    "neurocore/history_reference.py": {
+      "bytes": 6238,
+      "sha256": "8427f02dda0d33a2f2b899a6db765720a1915b68d26cb1ab6c84ac8b5ec124f3"
+    },
+    "inherited/experiments/neurolab/kernel.py": {
+      "bytes": 8503,
+      "sha256": "44a70b12218c12df4458ab301b90c8be98f2aa2deaa69a4a6d7926a8faa3240a"
+    },
+    "neurocore/dynamic_actions.py": {
+      "bytes": 9816,
+      "sha256": "87ef7d873a6b76ddd3270733c3d43a841289cbe8eaa77f4377a6a91d34e0b654"
+    },
+    "neurocore/multioutcome.py": {
+      "bytes": 5346,
+      "sha256": "ad6adc01f98de3c33cf0b094e70543a13689bca725f1de1c0f8d753c7c1caf77"
+    },
+    "neurocore/unified_core.py": {
+      "bytes": 5388,
+      "sha256": "5b8ce6ce6129e02be025793237816d0e3f6991f261fadf495523f80021f38ed7"
+    },
+    "experiments/ncu1.py": {
+      "bytes": 5774,
+      "sha256": "c504e4744ca7f16a79286cb33bb280818a57c3fb5d3d7846c9f0d2519f27044c"
+    },
+    "experiments/ncu1_audit.py": {
+      "bytes": 4069,
+      "sha256": "bfe919c9a0b4046c78f75ee3365ae8b5c6833b46e4a558cc828f817ba81cc85f"
+    },
+    "logs/u1.log": {
+      "bytes": 320,
+      "sha256": "6cb478842977c48a86d90fe476bbd5869d9f2c1c1a59e410dc4b7878f0fda30b"
+    },
+    "logs/u1.time": {
+      "bytes": 11,
+      "sha256": "760f209d149dc4b23bd3b24520ac3376820d88077938e00d8446b2b3bf5390c8"
+    },
+    "logs/audit.time": {
+      "bytes": 11,
+      "sha256": "0fa2dbf7a42a58cd3381484dccf588fe43be672014ea9ab755c73b1dea1e9e97"
+    },
+    "results/20261214010100_JointCore.json": {
+      "bytes": 147714,
+      "sha256": "ca6eb47b7a72abb2a1a539f40b766ecf32ab0c8f649fd8616ddb9a0c26de763e"
+    },
+    "results/20261214010100_UnifiedCore.json": {
+      "bytes": 150169,
+      "sha256": "eff863616729e5e61148320276fa93fb3480200c9e74268decb7fb2b21b9f820"
+    },
+    "results/20261214010101_JointCore.json": {
+      "bytes": 147520,
+      "sha256": "f7a8ca96d6888a75a68a45ae49352f71d48ca25e48ecbf9f048dfe9f22289254"
+    },
+    "results/20261214010101_UnifiedCore.json": {
+      "bytes": 150078,
+      "sha256": "fe1729f056f8b06a19a97fe51682e33de2f0d3c9be4e08e5990af74c38c62858"
+    },
+    "results/20261214010102_JointCore.json": {
+      "bytes": 147706,
+      "sha256": "47ecbd84bbffb16beb3c495b3f10664f9d5db40505a2da3d1795dba5a372cc3d"
+    },
+    "results/20261214010102_UnifiedCore.json": {
+      "bytes": 150046,
+      "sha256": "0ed4a992c700888acf3ccca458e335b3a098e96485b49d84231aaccf5a39f4d4"
+    },
+    "results/20261214010103_JointCore.json": {
+      "bytes": 147736,
+      "sha256": "fb6106a79c488d3f28dcaf78e6372faedd7495fe4a1c0ce7e7a261dfb3463f59"
+    },
+    "results/20261214010103_UnifiedCore.json": {
+      "bytes": 150181,
+      "sha256": "d52b3ca4075dd64cbd27df48193dee3088efbc8042062cf09f6ba9dd1b7599a8"
+    },
+    "results/audit.json": {
+      "bytes": 1725,
+      "sha256": "060e57170a5afb48dfda6e987c16c2a78bd99a4a2cbf8141e2f8d25067d496b7"
+    },
+    "results/fixture.json": {
+      "bytes": 287,
+      "sha256": "556963c06fe759331267c71288774fa88a516a985278de3cd1fecefb5a48698b"
+    },
+    "results/timing.json": {
+      "bytes": 48,
+      "sha256": "5a4c6c2784e8442bd152ad9e73c79f4c7262b8a1367b7988601a4b8773cc48af"
+    },
+    "summary.json": {
+      "bytes": 5848,
+      "sha256": "db6c771963d7b4ac9c6a709c4d66bd2aa4db48d179ec0cc7f4897cc56684b0b5"
+    }
+  }
+}
