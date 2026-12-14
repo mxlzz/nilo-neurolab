@@ -1,0 +1,361 @@
+{
+  "summary": {
+    "source_git": {
+      "experiments/ncu3.py": "8bf0d6766c91a25fefefe1f97b508bf07826c6fb",
+      "experiments/ncu2_audit.py": "495b2a7097a8f727f53f301b30323e93a80818a8",
+      "experiments/ncu2s_recovery.py": "c36371feab65542dcad5ff55987e17c76658f21d",
+      "experiments/ncu2s.py": "69cb6543e1a22f612ad3b728286978a78fcea04c",
+      "experiments/ncu3_audit.py": "c303c94584d86f0e13a9fe7034a8a6f46925f51a",
+      "experiments/ncu2s_audit.py": "a13957b81b642075353a01c6ea676089939edfb5",
+      "experiments/ncu2s_recovery_audit.py": "234160b6266a5c43e1e9af169e13fd4219749e02",
+      "experiments/ncu2.py": "f4dea8de5864e31beda7ee6ca551f60b92eeb1b1",
+      "neurocore/dynamic_actions.py": "a2bf00711c3236eaf88be4fe68481c29b860d903",
+      "neurocore/predictive_core.py": "35775036c8afeceffd151f8ae8366657e580e381",
+      "neurocore/sequential_core.py": "9a47da3c6743313090fb137f9e5333ae56592684",
+      "neurocore/multioutcome.py": "311db58b14bd65a9da3ac5f6a0111b48722f5a06",
+      "neurocore/predictive_context.py": "80f9a7514e7511e4ea307495931ac3d8b913b73f",
+      "neurocore/relative_core.py": "9adba2e71502de0d8422bf4c33c14e4e357c7b99",
+      "neurocore/unified_core.py": "61009e0a4b0f74ce74e5e03954b7b6256c7c9f00",
+      "neurocore/api_v1.py": "ad9b9caaff596d3a7d427cdca3de9eeaa6292380",
+      "neurocore/core_v024.py": "32ac40aa9d2e7ccbfe92f5c0f7bbd8df974d80c8",
+      "neurocore/sensor_frame.py": "6a2e47f6c1cb21d665f46a70b8d3bd1bbc269dce",
+      "neurocore/history_reference.py": "a4fe54afeff0ed99ab6d3b03c7881832f39d0166",
+      "inherited/experiments/neurolab/kernel.py": "0d836ccc88080c131829414c40e670854481a65d",
+      "neurocore/api_unified.py": "120132f33d20922f8e31569a4eac7739a01a555d",
+      "experiments/ncu4a.py": "777d85a8f4b99b54d2535ded998e03cb146db11e"
+    },
+    "source_archive_sha256": "98eaf954e229ed832175f85d28a339d1f4a032591d0ae4a12ae4eac50d6fcefe",
+    "source_archive_library": "libfile_8e30bb14f588819184a44dab1c9471c7",
+    "source_commit": "8c09db7c7d5c46df6ec3ae9b960781e3de40ec71",
+    "contract_commit": "750e48805414b939b1904588f14aa30b8015b8a2",
+    "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=. /usr/bin/time -f \"%e %M %x\" timeout 90s python experiments/ncu4a.py .",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "source_git_exact": 22,
+    "parity_checkpoints": 12,
+    "parity_decisions": 216,
+    "fixture_checks": 58,
+    "measurements": {
+      "parity": [
+        {
+          "seed": 20261214040100,
+          "stage": "sense",
+          "decisions": 6,
+          "archived_snapshot_sha256": "62dc798367906d424aa5fcff033dae9e6a7380789dcbaaee09d482df34012b62"
+        },
+        {
+          "seed": 20261214040100,
+          "stage": "joint",
+          "decisions": 24,
+          "archived_snapshot_sha256": "60374c23d4659a5d0015d59e71cea3f675ea33cdd82f604a757ff79e529864a6"
+        },
+        {
+          "seed": 20261214040100,
+          "stage": "final",
+          "decisions": 24,
+          "archived_snapshot_sha256": "cab99e2e5eddce646f4e660d74931692ccfbdb5709886a193f5361f1558227ac"
+        },
+        {
+          "seed": 20261214040101,
+          "stage": "sense",
+          "decisions": 6,
+          "archived_snapshot_sha256": "d43fc20c1e2c732e10a7443617b2920ee7b8c67797a13096ee1e0ae8be206bdf"
+        },
+        {
+          "seed": 20261214040101,
+          "stage": "joint",
+          "decisions": 24,
+          "archived_snapshot_sha256": "98dfb98ec87fc969a2805aa3bce58cf1d77f86d848635570e8b3a7486738ba80"
+        },
+        {
+          "seed": 20261214040101,
+          "stage": "final",
+          "decisions": 24,
+          "archived_snapshot_sha256": "35ef4ab8998e7f05acbb36a4f8c77351dae70750b31311d17c86ffd7fd664b02"
+        },
+        {
+          "seed": 20261214040102,
+          "stage": "sense",
+          "decisions": 6,
+          "archived_snapshot_sha256": "93c851569c032f7ca7666ef2a1c92c31e197fbe6a3e805c5961b35f5a5fc07f7"
+        },
+        {
+          "seed": 20261214040102,
+          "stage": "joint",
+          "decisions": 24,
+          "archived_snapshot_sha256": "4f8767bbcbce8ed5a25555ed4484303a766f2da86ca7964611c142ceaa13aa3e"
+        },
+        {
+          "seed": 20261214040102,
+          "stage": "final",
+          "decisions": 24,
+          "archived_snapshot_sha256": "87b6b6736fd37ae04b68ae6585049b5522340aaca3b529d8c7ad35f1facb64b1"
+        },
+        {
+          "seed": 20261214040103,
+          "stage": "sense",
+          "decisions": 6,
+          "archived_snapshot_sha256": "cdff1547ffe05c4aa4fc3b5d1a0d8abc981bc512d8eac3578715a670ba6f2896"
+        },
+        {
+          "seed": 20261214040103,
+          "stage": "joint",
+          "decisions": 24,
+          "archived_snapshot_sha256": "6b2188c1a7b3d848646577c4bbf2f02706d30c453a0c0b6143114d4370da2282"
+        },
+        {
+          "seed": 20261214040103,
+          "stage": "final",
+          "decisions": 24,
+          "archived_snapshot_sha256": "a640bab3bc18b308e1f57c6dc2219c8238b113c10b377a8efed15ab6f13b22de"
+        }
+      ],
+      "fixture": [
+        "register",
+        "register",
+        "wrong_cue",
+        "bad_mask",
+        "duplicate_mask",
+        "mask_list",
+        "bad_type",
+        "missing",
+        "extra",
+        "bad_range",
+        "bad_activation",
+        "bad_advance",
+        "choose",
+        "empty_advances",
+        "choose",
+        "pending_reject",
+        "pending_restore",
+        "effect_none_reject",
+        "consequence",
+        "duplicate_receipt",
+        "feedback",
+        "none_noop",
+        "advance",
+        "feedback",
+        "zero_reward",
+        "choose",
+        "consequence",
+        "defer",
+        "trace_restore",
+        "open_trace_register_reject",
+        "open_trace_learning_reject",
+        "choose",
+        "consequence",
+        "defer",
+        "trace_full_reject",
+        "advance",
+        "settle",
+        "choose",
+        "defer",
+        "abort_episode",
+        "choose",
+        "finish_without_feedback",
+        "set_active",
+        "retired_mask_reject",
+        "set_active",
+        "set_learning",
+        "choose",
+        "set_learning",
+        "isolation",
+        "copy",
+        "corrupt_restore",
+        "schema_mismatch",
+        "ready_restore_reject",
+        "duplicate_schema",
+        "capacity_limit",
+        "effect_limit",
+        "bad_seed",
+        "bad_depth"
+      ],
+      "resources": [
+        {
+          "contexts": 128,
+          "rows": 4096,
+          "snapshot_bytes": 600105,
+          "snapshot_seconds": 0.0670622520001416,
+          "restore_and_readback_seconds": 0.2603598030000285,
+          "timings": {
+            "known": {
+              "samples_ms": [
+                1.1292039998807013,
+                1.0816449998856115,
+                0.9637219998239743,
+                0.9969109999019565,
+                1.0702679999212705,
+                0.9312949998729891,
+                0.8198509999601811,
+                1.3705989999834856
+              ],
+              "median_ms": 1.0335894999116135,
+              "max_ms": 1.3705989999834856
+            },
+            "missing": {
+              "samples_ms": [
+                144.37875999988137,
+                73.09652499998265,
+                95.87734200022169,
+                82.62150299992754,
+                84.68450499981373,
+                80.76790599989181,
+                79.79743700002473,
+                78.49846699991758
+              ],
+              "median_ms": 81.69470449990968,
+              "max_ms": 144.37875999988137
+            }
+          },
+          "rss_kib": 116892
+        },
+        {
+          "contexts": 256,
+          "rows": 8192,
+          "snapshot_bytes": 1130217,
+          "snapshot_seconds": 0.14943837199984955,
+          "restore_and_readback_seconds": 0.5034329640000124,
+          "timings": {
+            "known": {
+              "samples_ms": [
+                0.9900879999804602,
+                1.0174389999519917,
+                0.7519559999309422,
+                0.8093010001175571,
+                0.9212959998876613,
+                0.8970510000381182,
+                0.8949969999321183,
+                0.989588000038566
+              ],
+              "median_ms": 0.9091734999628898,
+              "max_ms": 1.0174389999519917
+            }
+          },
+          "rss_kib": 136380
+        }
+      ],
+      "total_seconds": 3.7605816889999915,
+      "rss_kib": 136380,
+      "passed": true
+    },
+    "external_wall_seconds": 5.04,
+    "external_rss_kib": 136380,
+    "cap_seconds": 150,
+    "conservative_preparation_and_closure_seconds": 40,
+    "conservative_total_charge_seconds": 45.04,
+    "note": "Synthetic resource rows not scientific training. Original U3 archive required to reproduce parity; no archived checkpoints duplicated.",
+    "contract_blob": "5cc3284718ba24b03570fd62136f00f0eca42b99"
+  },
+  "archive": {
+    "path": "NC-U4-A_evidence_20261214.zip",
+    "bytes": 63411,
+    "sha256": "7bd23b4cb93839687810bca1b94249540f548ed9623e056b1b183f05ba6907e7",
+    "entries": 26,
+    "verified_hashes": 25,
+    "library_file_id": "libfile_ec88600740b481919e4fe0c39ba83202",
+    "library_backing_file_id": "file_000000005338820e9b07ac83ed8f7f54",
+    "readback": "cmp and SHA256 exact"
+  },
+  "files": {
+    "experiments/ncu2.py": {
+      "sha256": "5b7819e91e0fa38e042a2b10d5a7e6cb8dfd313a3783d26d2c0f8f9377b333df",
+      "bytes": 9967
+    },
+    "experiments/ncu2_audit.py": {
+      "sha256": "9ab33fa967b1ec31005e34ee4c65d807f7f50bfbfa3a548fcfb536a12b72c9b0",
+      "bytes": 5710
+    },
+    "experiments/ncu2s.py": {
+      "sha256": "1c383f2ef601f191a03a0ba98a211450264cfeced0c7d62d9bbb1107133a13da",
+      "bytes": 8876
+    },
+    "experiments/ncu2s_audit.py": {
+      "sha256": "9a322dcf972e40afe00d200c17927149f4bcb1c28f3d3275baa1b4a191f517e3",
+      "bytes": 4821
+    },
+    "experiments/ncu2s_recovery.py": {
+      "sha256": "0770cdde0fcb8f91c327a93491227973b5bb26898ed4260cccb99036321fea91",
+      "bytes": 10598
+    },
+    "experiments/ncu2s_recovery_audit.py": {
+      "sha256": "79b722a4d5cd8f70acd64695005e934fa03efa3f7175e81fd6ec5b25cca0decb",
+      "bytes": 6855
+    },
+    "experiments/ncu3.py": {
+      "sha256": "8b30ab988328622dcf790d6a030f90ef98f3fd2358dd980143595a00b1fa52e6",
+      "bytes": 10708
+    },
+    "experiments/ncu3_audit.py": {
+      "sha256": "891e3b8911d464dc3bb4df2cb81085c015cacddb193e624829a17321b87e6aa8",
+      "bytes": 7272
+    },
+    "experiments/ncu4a.py": {
+      "sha256": "a4fa39bd39f5c07915995583c1b4b7432dd6977a8044ed2005fa532c419f96c3",
+      "bytes": 8191
+    },
+    "inherited/experiments/neurolab/kernel.py": {
+      "sha256": "44a70b12218c12df4458ab301b90c8be98f2aa2deaa69a4a6d7926a8faa3240a",
+      "bytes": 8503
+    },
+    "neurocore/api_unified.py": {
+      "sha256": "37b77e19d07d83309fd64fa27800757668e1ed8c34e3b0c74bd51a71e92ccf82",
+      "bytes": 5202
+    },
+    "neurocore/api_v1.py": {
+      "sha256": "5fed9e3bc4910313d3c1bac2563b4a88930deb50523ef4eee39cdc1c002c4b76",
+      "bytes": 3371
+    },
+    "neurocore/core_v024.py": {
+      "sha256": "6c9c531de64794bc92c14171cb165330d03d5c7810c7de99f050d9c8a76ba9c7",
+      "bytes": 11656
+    },
+    "neurocore/dynamic_actions.py": {
+      "sha256": "87ef7d873a6b76ddd3270733c3d43a841289cbe8eaa77f4377a6a91d34e0b654",
+      "bytes": 9816
+    },
+    "neurocore/history_reference.py": {
+      "sha256": "8427f02dda0d33a2f2b899a6db765720a1915b68d26cb1ab6c84ac8b5ec124f3",
+      "bytes": 6238
+    },
+    "neurocore/multioutcome.py": {
+      "sha256": "ad6adc01f98de3c33cf0b094e70543a13689bca725f1de1c0f8d753c7c1caf77",
+      "bytes": 5346
+    },
+    "neurocore/predictive_context.py": {
+      "sha256": "d7f2289fad16e3a48da41bf80f2611b8991dfb1a8a45833f6c81271c37c4e9f9",
+      "bytes": 6686
+    },
+    "neurocore/predictive_core.py": {
+      "sha256": "3dbf6c99c56075a792444e73d687b4fae1b6ace38fa515f0b72f0a87b4e7c561",
+      "bytes": 5185
+    },
+    "neurocore/relative_core.py": {
+      "sha256": "f6ac8847857847635699eb0d661a14956b761fd4aae79dedbb903b10aad76422",
+      "bytes": 2807
+    },
+    "neurocore/sensor_frame.py": {
+      "sha256": "169cde1659785edcaa13a7dea61118bdfb07994d8fe02fc55da8c4090929df71",
+      "bytes": 2939
+    },
+    "neurocore/sequential_core.py": {
+      "sha256": "006c549a2be848dfb0f8338a20db6a57f8d05218c26a735ddc72860edda28596",
+      "bytes": 3263
+    },
+    "neurocore/unified_core.py": {
+      "sha256": "5b8ce6ce6129e02be025793237816d0e3f6991f261fadf495523f80021f38ed7",
+      "bytes": 5388
+    },
+    "u4a/results.json": {
+      "sha256": "4df06a25812f06ce9b7f0303f4a20d5aa79e6702ab982734226dbfdb20e02166",
+      "bytes": 5227
+    },
+    "u4a/stderr.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "u4a/time.txt": {
+      "sha256": "2314b663f3adb98e2cf595ba48de9136a2e0b24f1f43a7ed71f48c684583a1e5",
+      "bytes": 14
+    }
+  }
+}

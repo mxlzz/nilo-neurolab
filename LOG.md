@@ -563,3 +563,6 @@ Usuario aprueba NeuroCore unificado independiente. [Hoja de ruta](protocols/NC_U
 
 ## NC-U4-A — auditoría de brechas y contrato de API interna (14/12/2026)
 [Contrato](protocols/NC_U4_API_contract.md): U3 no producto final; fijar schema por cue y máscara antes de mutación, snapshot/config versionado, límite explícito y recursos 32 IDs/8192 filas; paridad de 12 checkpoints U3 y fixture, sin nueva cohorte. Cap150 prospectivo. Medir coste antes de ampliar memoria inter-frame/representación. V1 y candidato intactos; no congelar capacidades finales.
+
+## NC-U4-A — PASS técnico, predictor ausente costoso (14/12/2026)
+[Cierre](evidence/NC_U4_A_closure_20261214.md), [manifiesto](evidence/NC_U4_A/manifest.json): fachada UnifiedBrain,12 checkpoints U3/216 decisiones exactas,58 comprobaciones, restore exacto de carga artificial32 IDs/8192 filas. Mediana conocido1.03ms vs ausente81.69ms en carga4096 filas, ~79x, sin extrapolar población. Cap150 cerrado cargo45.04s medido/estimado, archivo y readback exacto. Siguiente U4-B optimizar predictor con paridad/invalidación y auditar demanda temporal/perceptual, no promover producto final ni cambiar gates. V1/U3 intactos.

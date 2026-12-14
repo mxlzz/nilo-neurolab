@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "7eab9c368b92e88caeeb688e2c60117c5169b680",
+  "source_commit": "8c09db7c7d5c46df6ec3ae9b960781e3de40ec71",
   "updated_at": "2026-12-14",
-  "status": "NC_U4_A_contract_registered_preflight_pending",
+  "status": "NC_U4_A_technical_pass_predictor_bottleneck_NC_U4_B_next",
   "stage": "NC_U4",
-  "current_task": "NC_U4_A_api_resource_validation",
-  "next_action": "Implementar fachada interna fiel y validar paridad de estados archivados/guardas/recursos según contrato U4-A; congelar fuentes antes de ejecutar, persistir evidencia. No declarar producto final.",
-  "acceptance": "Auditoría de brechas y contrato U4-A prospectivo, cap150, sin resultado técnico todavía.",
+  "current_task": "NC_U4_B_predictor_cost_optimization_and_temporal_gap_design",
+  "next_action": "NC-U4-B: optimizar costo de generalización ausente sin cambiar política/semántica, contrastar cache derivada/indexado y reutilización de utilidad/ajustes, fijar contrato prospectivo de paridad/invalidación y mejora de costo con misma carga instrumental; evaluar memoria inter-frame/observaciones mayores sólo si requisito discriminante. Preservar fachada U4-A, SequentialCore, V1 y gates. Sin otros labs, no aprobación rutinaria.",
+  "acceptance": "U4-A PASS técnico,12/12 checkpoints y216 decisiones exactas,58 comprobaciones; synthetic 32 IDs/8192 filas restore exacto; costo ausente 81.69ms vs conocido1.03ms mediana parcial. No producto final ni nueva evidencia científica.",
   "authorization": {
     "route": "NC-U",
     "user_approval": "2026-12-14: Apruebo el nuevo plan maestro de desarrollo acumulativo de NeuroCore, independiente de Nilo y BodyLab. Actualizá la documentación canónica, preservá las evidencias y restricciones científicas, e iniciá NC-U1. Reutilizá soluciones existentes, agrupá las validaciones y continuá autónomamente hasta necesitar una intervención crítica.",
-    "scope": "NC-U aprobado; U4-A ingeniería interna y recursos cap150, sin nueva cohorte, integración, CI, instalación, gasto, publicación ni reapertura STOP.",
+    "scope": "NC-U aprobado; U4-A cap150 cerrado sin saldo, U4-B ingeniería ordinaria bajo contrato prospectivo y cap ≤600s dentro delegación. Sin integración, otros repos, instalación, CI, gasto, licencia/publicación ni reapertura STOP.",
     "delegation": {
       "enabled": true,
       "authorized_by_user": true,
@@ -25,7 +25,7 @@
       "nc_low_risk_local_lot_cap_seconds": 600,
       "individual_routine_approval_required": false
     },
-    "active_experimental_cap_seconds": 150,
+    "active_experimental_cap_seconds": 0,
     "paid_budget": 0,
     "critical": "nueva orientación científica, excepción, reapertura STOP, cambio de gates/alcance, integración, recursos no autorizados, acceso privado, licencia/publicación"
   },
@@ -61,7 +61,8 @@
     "NC_U1": "PASS local de coexistencia, exact-history y valoración contextual dinámica; 4/4, 60/60; no representación adquirida ni generalización a historias nuevas, crédito sólo una pendiente.",
     "NC_U2": "PASS local generalización contextual afín, 4/4, efectos configurables 4/6 perfiles y memoria diseñada, no representación latente, crédito sólo pendiente única.",
     "NC_U2_S": "PASS recuperación NC-U2-S-R, mecanismo terminal MC de 2/3 decisiones junto aprendizaje de un paso; no atribución causal individual, representación latente, crédito general ni gates originales.",
-    "NC_U3": "PASS local de coexistencia selección contextual/navegación y codec de sensores optional lossless acotado. No generalización abierta, representación latente, temporalidad inter-frame ni superioridad navegación frente MC tabular."
+    "NC_U3": "PASS local de coexistencia selección contextual/navegación y codec de sensores optional lossless acotado. No generalización abierta, representación latente, temporalidad inter-frame ni superioridad navegación frente MC tabular.",
+    "NC_U4_A": "PASS técnico de API candidata; algoritmo U3 intacto. Coste de inferencia ausente material, no memoria inter-frame ni representación latente ni escalabilidad demostrada."
   },
   "reserved_seeds": [
     "1400..1419",
@@ -86,23 +87,17 @@
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
   "blockers": [
-    "Candidato SequentialCore+Frame experimental: límites sensoriales/temporales, representación adquirida, escala/recursos, API y portabilidad pendientes de auditoría U4. F4-C diferido sin dependencia operativa.",
+    "API U4-A candidata técnica; coste predictor ausente medido ~79x conocido en carga parcial, percepción/temporalidad inter-frame, representación adquirida, escala/portabilidad y entrega final pendientes. F4-C diferido sin dependencia operativa.",
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "NC-U4 definir brechas y frontera de entrega verificable, contrato y recursos prospectivos si corresponde. No otros labs. Cap0.",
-  "active_units": [
-    {
-      "id": "NC-U4-A",
-      "status": "preflight",
-      "cap_seconds": 150,
-      "reserve_seconds": 30,
-      "contract": "protocols/NC_U4_API_contract.md"
-    }
-  ],
+  "future_execution_dependency": "U4-B contrato de optimización fiel con oportunidad de costo y paridad, evaluar brecha temporal/perceptual relevante; cap0, no otros labs.",
+  "active_units": [],
   "parallel_limit": 3,
   "read_next": [
-    "protocols/NC_U4_API_contract.md"
+    "evidence/NC_U4_A_closure_20261214.md",
+    "evidence/NC_U4_A/manifest.json",
+    "protocols/NC_U_ROADMAP.md"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -177,7 +172,9 @@
     "protocols/NC_U3_multidomain_contract.md",
     "evidence/NC_U3_closure_20261214.md",
     "evidence/NC_U3/manifest.json",
-    "protocols/NC_U4_API_contract.md"
+    "protocols/NC_U4_API_contract.md",
+    "evidence/NC_U4_A_closure_20261214.md",
+    "evidence/NC_U4_A/manifest.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -190,10 +187,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "7eab9c368b92e88caeeb688e2c60117c5169b680",
+  "last_confirmed_non_state_write": "8c09db7c7d5c46df6ec3ae9b960781e3de40ec71",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "7eab9c368b92e88caeeb688e2c60117c5169b680",
-    "record": "protocols/NC_U4_API_contract.md"
+    "base_commit": "8c09db7c7d5c46df6ec3ae9b960781e3de40ec71",
+    "record": "evidence/NC_U4_A_closure_20261214.md"
   }
 }
