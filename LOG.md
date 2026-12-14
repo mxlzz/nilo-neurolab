@@ -545,3 +545,6 @@ Usuario aprueba NeuroCore unificado independiente. [Hoja de ruta](protocols/NC_U
 
 ## NC-U2-S — contrato agrupado secuencial (14/12/2026)
 [Contrato](protocols/NC_U2_sequence_contract.md): extensión U2 con trazas de episodio y retorno Monte Carlo terminal, comparación LAST, transición ramificada 2/3 decisiones y 2/3 acciones, 4 casos,32768 decisiones previstas incl. calibración en la misma instancia. Inversión selectiva, retención, paridad U2, snapshot/guardas y auditoría. Cap240 (190+50), sin percepción heterogénea aún, gates/STOP/V1/U1/U2 intactos; no claim causal neuronal ni ventaja sobre TD.
+
+## NC-U2-S — parada instrumental (14/12/2026)
+[Dictamen y archivo](evidence/NC_U2_S_instrumental_stop_20261214.md): preflight4/4, fixture15/15 + prefijo32/32; TypeError en filtro de support tras calibración inicial, 0 episodios, 0 casos completos, 7 brazos no iniciados. No evidencia científica de crédito secuencial. Archivo original verificado y readback exacto. Cap240 cerrado cargo41.45s estimado/medido. U2 intacto. Próxima unidad: contrato correctivo instrumental, sin tuning ni repetición de semilla afectada, persistencia incremental, tres pares no iniciados + nuevo par A preregistrado; conservar STOP original y gates.
