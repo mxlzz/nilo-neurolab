@@ -133,3 +133,6 @@ Usuario aprueba NeuroCore unificado independiente. [Hoja de ruta](protocols/NC_U
 
 ## NC-U2 — PASS delimitado de generalización contextual (14/12/2026)
 [Cierre](evidence/NC_U2_closure_20261214.md), [manifiesto](evidence/NC_U2/manifest.json): U4/4,280/280 conocidos y56/56 inéditos vs T280/280 y0/56 estrictos;280/280 predicciones efectos holdout;32000 decisiones, cobertura≥4,15 fixture y prefijo U1 32/32, auditoría y ZIP/Biblioteca readback exactos. Cap240 cerrado cargo78.23s estimado/medido. Candidata NC-U2 lineal predictiva + exacta, no representación latente ni generalización abierta; V1/U1 preservados. Siguiente brecha secuencial/crédito multidecisión y señales/ausencias configurables, contrato agrupado condicional, sin reabrir gates/STOP ni dependencia otros labs.
+
+## NC-U2-S — contrato agrupado secuencial (14/12/2026)
+[Contrato](protocols/NC_U2_sequence_contract.md): extensión U2 con trazas de episodio y retorno Monte Carlo terminal, comparación LAST, transición ramificada 2/3 decisiones y 2/3 acciones, 4 casos,32768 decisiones previstas incl. calibración en la misma instancia. Inversión selectiva, retención, paridad U2, snapshot/guardas y auditoría. Cap240 (190+50), sin percepción heterogénea aún, gates/STOP/V1/U1/U2 intactos; no claim causal neuronal ni ventaja sobre TD.
