@@ -569,3 +569,6 @@ Usuario aprueba NeuroCore unificado independiente. [Hoja de ruta](protocols/NC_U
 
 ## NC-U4-B — contrato prospectivo de optimización fiel (14/12/2026)
 [Contrato](protocols/NC_U4_B_predictor_contract.md): índices y utilidad efímeros por consulta, fit exacto y sin caché persistente; 12 checkpoints/216 sondas U3, guardas/actualizaciones/restore, misma carga U4-A, mediana ausente >=3x mejora y conocido <=2x costo, paridad exacta. Cap150 nuevo, no nueva cohorte ni cambio de política.
+
+## NC-U4-B — PASS técnico de optimización fiel (14/12/2026)
+[Cierre](evidence/NC_U4_B_closure_20261214.md), [manifiesto](evidence/NC_U4_B/manifest.json):12 checkpoints/216 decisiones exactas,58+106 controles; mediana ausente78.47→11.37ms (6.90x), conocido equivalente, snapshots exactos. Cap150 cerrado cargo55.92s medido/estimado, ZIP/readback exacto. Candidato optativo U4-B, sin nueva evidencia cognitiva ni escala poblacional. Próximo U4-C oportunidad de memoria inter-frame/percepción/representación útil; preservar U4-A/V1, no microoptimización por inercia ni reapertura STOP.
