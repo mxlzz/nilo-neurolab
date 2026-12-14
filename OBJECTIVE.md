@@ -21,3 +21,6 @@ Orientar la investigación al núcleo mínimo de aprendizaje conjunto: adquisici
 
 ## Plan maestro NC aprobado (10/12/2026)
 Se mantiene íntegro el objetivo científico y se incorpora NeuroCore como línea de desarrollo funcional acumulativo en el mismo repositorio, para entregar un cerebro reutilizable listo para futura integración. [Plan maestro](NC_MASTER_PLAN.md). Independencia y gates intactos; integración efectiva requiere aprobación separada.
+
+## Reorientación NC-U aprobada (14/12/2026)
+Desarrollo acumulativo de un candidato cognitivo generalizable y configurable, independiente de Nilo/BodyLab/WorldLab, con capacidades conjuntas y validación multidominio. [Hoja de ruta](protocols/NC_U_ROADMAP.md) y plan maestro. NeuroCore1.0 interna conservada; F4-C diferido, no dependencia operativa. Objetivo científico y restricciones originales íntegros, sin reapertura STOP ni integración por inferencia. Aceptación tecnológica separada de gates científicos.

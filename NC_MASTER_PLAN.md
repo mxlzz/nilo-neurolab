@@ -121,3 +121,6 @@ Usuario «Apruebo, continuar» tras explicación y recomendación de orientació
 
 ## NC-F4-C — factibilidad cerrada, piloto diferido (14/12/2026)
 [Dictamen y requisito de coordinación](evidence/NC_F4_C_disposition_20261214.md): B5-A accepted, B5-AP Session/5 transferencia sin cambio físico (run49303958856 success, aceptación producto pendiente). Falta dominio de exploración y oportunidad discriminante, no transporte; no ejecutar ni esperar otro empaquetado. Handoff propone acciones físicamente tratables, observación local y oportunidades repetibles con control reposo/reactivo. No se modificó ni asignó trabajo a otro lab. Decisión de coordinación del programa: sincronizar requisito con BodyLab o diferir hasta evidencia pertinente. Autorización condicional conservada, cap0, V1 exacta.
+
+## NC-U — reorientación aprobada y contrato inicial (14/12/2026)
+Usuario aprueba NeuroCore unificado independiente. [Hoja de ruta](protocols/NC_U_ROADMAP.md) y [NC-U1](protocols/NC_U1_contract.md): preservar V1 y STOP, candidato separado con memoria E01+repertorio dinámico+efectos conjuntos+valor contextual de historia completa; referencia tabular exacta, no representación aprendida ni generalización abierta. Contrato prospectivo, 4 casos U/J, 10240 decisiones entrenamiento, cap150 (120+30), sin otras dependencias/CI/instalación. F4-C diferido no bloquea. No datos todavía.
