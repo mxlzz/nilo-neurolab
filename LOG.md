@@ -560,3 +560,6 @@ Usuario aprueba NeuroCore unificado independiente. [Hoja de ruta](protocols/NC_U
 
 ## NC-U3 — PASS delimitado multidominio (14/12/2026)
 [Cierre](evidence/NC_U3_closure_20261214.md), [manifiesto](evidence/NC_U3/manifest.json): U/T4/4, U48/48 conocidas +24/24 inéditas strict vs T48/48 y0/24, ambos80/80 rutas,17770 decisiones +5120 settle auditados, fixture46+15+32/32, ledger8/8, readback ZIP exacto. Cap400 cerrado cargo80.93s medido/estimado. Frame lossless acotado, SequentialCore intacto, no representación latente ni memoria inter-frame/escala. NC-U4 auditoría de brechas/entrega, contrato API y recursos acumulativos; no producto final ni otros labs.
+
+## NC-U4-A — auditoría de brechas y contrato de API interna (14/12/2026)
+[Contrato](protocols/NC_U4_API_contract.md): U3 no producto final; fijar schema por cue y máscara antes de mutación, snapshot/config versionado, límite explícito y recursos 32 IDs/8192 filas; paridad de 12 checkpoints U3 y fixture, sin nueva cohorte. Cap150 prospectivo. Medir coste antes de ampliar memoria inter-frame/representación. V1 y candidato intactos; no congelar capacidades finales.

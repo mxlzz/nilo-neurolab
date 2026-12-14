@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "506682522e1696100ca8648d1d22eda30a3ae752",
+  "source_commit": "7eab9c368b92e88caeeb688e2c60117c5169b680",
   "updated_at": "2026-12-14",
-  "status": "NC_U3_bounded_pass_NC_U4_delivery_gap_audit_next",
+  "status": "NC_U4_A_contract_registered_preflight_pending",
   "stage": "NC_U4",
-  "current_task": "NC_U4_delivery_gap_api_resource_audit",
-  "next_action": "Auditar requisitos de entrega y brechas funcionales/costo de SequentialCore+Frame, revisar alternativas existentes y priorizar contraste esencial o ingeniería agrupada de API/configuración/persistencia/recursos; contrato prospectivo y regresión pertinente dentro delegación, no repetir cohortes ni reabrir STOP. No declarar producto final ni integración/publicación. Sin otros labs.",
-  "acceptance": "NC-U3 PASS delimitado 4/4 U/T, U72/72 sense (24/24 inéditas), ambos80/80 rutas,17770 decisiones+5120 settle, fixture46+15+32/32, readback exacto. No representación latente/temporalidad inter-frame/generalización abierta/producto final.",
+  "current_task": "NC_U4_A_api_resource_validation",
+  "next_action": "Implementar fachada interna fiel y validar paridad de estados archivados/guardas/recursos según contrato U4-A; congelar fuentes antes de ejecutar, persistir evidencia. No declarar producto final.",
+  "acceptance": "Auditoría de brechas y contrato U4-A prospectivo, cap150, sin resultado técnico todavía.",
   "authorization": {
     "route": "NC-U",
     "user_approval": "2026-12-14: Apruebo el nuevo plan maestro de desarrollo acumulativo de NeuroCore, independiente de Nilo y BodyLab. Actualizá la documentación canónica, preservá las evidencias y restricciones científicas, e iniciá NC-U1. Reutilizá soluciones existentes, agrupá las validaciones y continuá autónomamente hasta necesitar una intervención crítica.",
-    "scope": "NC-U aprobado; U3 cap400 cerrado sin saldo; NC-U4 auditoría y lotes ordinarios prospectivos dentro delegación y gates. Sin integración, CI, instalación, licencia/publicación, gasto, otros repos ni reapertura STOP.",
+    "scope": "NC-U aprobado; U4-A ingeniería interna y recursos cap150, sin nueva cohorte, integración, CI, instalación, gasto, publicación ni reapertura STOP.",
     "delegation": {
       "enabled": true,
       "authorized_by_user": true,
@@ -25,7 +25,7 @@
       "nc_low_risk_local_lot_cap_seconds": 600,
       "individual_routine_approval_required": false
     },
-    "active_experimental_cap_seconds": 0,
+    "active_experimental_cap_seconds": 150,
     "paid_budget": 0,
     "critical": "nueva orientación científica, excepción, reapertura STOP, cambio de gates/alcance, integración, recursos no autorizados, acceso privado, licencia/publicación"
   },
@@ -91,12 +91,18 @@
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
   "future_execution_dependency": "NC-U4 definir brechas y frontera de entrega verificable, contrato y recursos prospectivos si corresponde. No otros labs. Cap0.",
-  "active_units": [],
+  "active_units": [
+    {
+      "id": "NC-U4-A",
+      "status": "preflight",
+      "cap_seconds": 150,
+      "reserve_seconds": 30,
+      "contract": "protocols/NC_U4_API_contract.md"
+    }
+  ],
   "parallel_limit": 3,
   "read_next": [
-    "evidence/NC_U3_closure_20261214.md",
-    "evidence/NC_U3/manifest.json",
-    "protocols/NC_U_ROADMAP.md"
+    "protocols/NC_U4_API_contract.md"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -170,7 +176,8 @@
     "evidence/NC_U2_S_R/manifest.json",
     "protocols/NC_U3_multidomain_contract.md",
     "evidence/NC_U3_closure_20261214.md",
-    "evidence/NC_U3/manifest.json"
+    "evidence/NC_U3/manifest.json",
+    "protocols/NC_U4_API_contract.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -183,10 +190,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "506682522e1696100ca8648d1d22eda30a3ae752",
+  "last_confirmed_non_state_write": "7eab9c368b92e88caeeb688e2c60117c5169b680",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "506682522e1696100ca8648d1d22eda30a3ae752",
-    "record": "evidence/NC_U3_closure_20261214.md"
+    "base_commit": "7eab9c368b92e88caeeb688e2c60117c5169b680",
+    "record": "protocols/NC_U4_API_contract.md"
   }
 }
