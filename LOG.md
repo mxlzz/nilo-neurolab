@@ -527,3 +527,6 @@ PASS técnico 46 casos/326 checkpoints (26 rechazos transaccionales,3 restores,4
 
 ## NC-F4-C — cribado de ramas prospectivo (13/12/2026)
 [Cribado](evidence/NC_F4_closed_loop_branch_screen_20261213.md): BodyLab readback final success, aceptación formal pendiente. Contraejemplos escalares concretos de orden energéticamente admisible pero penetrante, pérdida de rango y necesidad de frenado. Una bifurcación de frenado podría discriminar acceso, no prueba de exploración autónoma ni adaptación contextual. Cap0; requerir dominio de decisiones seguro y oportunidad útil, no repetir cribado ni replay. Autorización condicional vigente.
+
+## NC-F4-C — factibilidad cerrada, piloto diferido (14/12/2026)
+[Dictamen y requisito de coordinación](evidence/NC_F4_C_disposition_20261214.md): B5-A accepted, B5-AP Session/5 transferencia sin cambio físico (run49303958856 success, aceptación producto pendiente). Falta dominio de exploración y oportunidad discriminante, no transporte; no ejecutar ni esperar otro empaquetado. Handoff propone acciones físicamente tratables, observación local y oportunidades repetibles con control reposo/reactivo. No se modificó ni asignó trabajo a otro lab. Decisión de coordinación del programa: sincronizar requisito con BodyLab o diferir hasta evidencia pertinente. Autorización condicional conservada, cap0, V1 exacta.

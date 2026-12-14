@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "6cd1350da16acf98f564d1e0735eada8daf39946",
-  "updated_at": "2026-12-13",
-  "status": "NC_F4_C_authorized_waiting_bodylab_permanent_acceptance",
-  "stage": "NC_F4_C_feasibility",
-  "current_task": "check_bodylab_B5_A_permanent_acceptance_and_discriminating_opportunity",
-  "next_action": "Consultar aceptación B5-A y su dictamen acumulativo; si aceptada, contrastar dominio de decisión seguro y oportunidad discriminante con cribado de ramas F4-C. Si insuficiente, diferir y comunicar requisito concreto, sin repetir cribados ni experimentos. Autorización condicional vigente.",
-  "acceptance": "Cribado analítico de ramas documentado: admisión no garantiza seguridad; neutral pierde rango o penetra según estado; frenado alternativo es testigo estrecho, no aprendizaje autónomo. BodyLab readback success, aceptación pendiente.",
+  "source_commit": "fbb72f9cb467bf7c7b7f3219cc8afb5540c02c47",
+  "updated_at": "2026-12-14",
+  "status": "NC_F4_C_feasibility_closed_pilot_deferred_program_coordination_required",
+  "stage": "NC_F4_C_closed",
+  "current_task": "await_program_coordination_or_evidence_of_discriminating_physical_domain",
+  "next_action": "Presentar requisito de coordinación a usuario: orientar oportunidad funcional compatible en BodyLab según su mandato, o diferir piloto hasta evidencia pertinente. No esperar B5-AP como solución ni reabrir campañas. Autorización F4-C condicional vigente; si hay evidencia nueva relevante, reexaminar gate.",
+  "acceptance": "F4-C revisión documental cerrada: B5-A restricted_accepted, Session/5 transferencia sin cambio físico, oportunidad discriminante de exploración no demostrada; piloto no ejecutado y diferido. V1 8/8, CI0/0.",
   "authorization": {
     "route": "B",
     "user_approval": "2026-12-13: Apruebo, continuar (respuesta a piloto sensoriomotor cerrado aislado condicionado a prerrequisitos científicos y técnicos).",
-    "scope": "NC-F4-C aprobado condicionalmente; factibilidad y ejecución sólo si perfil aceptado, oportunidad, contrato, entorno/licencia y recursos prospectivos aplicables; cap activo0, sin integración Nilo/WorldLab, modificaciones ajenas, instalación, distribución o reapertura STOP.",
+    "scope": "F4-C condicional preservado; piloto diferido sin cap activo, requiere dominio aceptado y oportunidad discriminante, contrato prospectivo, recursos y entorno/licencia. Sin integración Nilo/WorldLab, modificaciones ajenas, instalación, distribución o reapertura STOP.",
     "delegation": {
       "enabled": true,
       "authorized_by_user": true,
@@ -57,7 +57,7 @@
     "NC_F3": "PASS documental de referencia delimitada y regresión pertinente; V1/H0/P/J no unificados; F4 orientación documental pendiente de aprobación crítica.",
     "NC_F4": "PASS documental compatibilidad limitada y piloto replay/fixture V1 propuesto; no política aprendida ni integración.",
     "NC_F4_R": "PASS técnico replay de observaciones públicas y fixture sin señales, V1 intacta; no aprendizaje/acción física; 7 casos,2807 muestras,147 decisiones rest.",
-    "NC_F4_C": "Factibilidad documental condicionada; B5-A R02 y relay success, readback/aceptación pendiente, oportunidad de aprendizaje aún no demostrada. No ensayo."
+    "NC_F4_C": "Factibilidad documental cerrada; B5-A aceptada, B5-AP transferencia sin cambio, gate de oportunidad no satisfecho; piloto no ejecutado/diferido, no resultado experimental."
   },
   "reserved_seeds": [
     "1400..1419",
@@ -82,16 +82,15 @@
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
   "blockers": [
-    "Aceptación formal BodyLab B5-A pendiente pese a readback success; alternativas seguras y oportunidad discriminante no demostradas; cribado F4-C documentado. Cap0.",
+    "B5-A ya aceptada; falta dominio de exploración y oportunidad discriminante física demostrada. Requisito de coordinación documentado; Session/5 no lo resuelve. Brecha rica dinámica intacta.",
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "BodyLab e8ebc8a6 archive_committed_stored_pending; run49178838035 success. Consultar aceptación y dictamen; no ejecutar si falta oportunidad o contrato/recursos/entorno.",
+  "future_execution_dependency": "Evidencia de dominio seguro y oportunidad discriminante según dictamen NC_F4_C_disposition_20261214, no mera aceptación de Session/5. Coordinación del programa o diferimiento; cap0.",
   "active_units": [],
   "parallel_limit": 3,
   "read_next": [
-    "evidence/NC_F4_closed_loop_branch_screen_20261213.md",
-    "evidence/NC_F4_closed_loop_feasibility_20261213.md"
+    "evidence/NC_F4_C_disposition_20261214.md"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -149,7 +148,8 @@
     "evidence/NC_F4_R_closure_20261213.md",
     "evidence/NC_F4_R_manifest.json",
     "evidence/NC_F4_closed_loop_feasibility_20261213.md",
-    "evidence/NC_F4_closed_loop_branch_screen_20261213.md"
+    "evidence/NC_F4_closed_loop_branch_screen_20261213.md",
+    "evidence/NC_F4_C_disposition_20261214.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -162,10 +162,10 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "6cd1350da16acf98f564d1e0735eada8daf39946",
+  "last_confirmed_non_state_write": "fbb72f9cb467bf7c7b7f3219cc8afb5540c02c47",
   "transaction": {
     "mode": "atomic_git_commit",
-    "base_commit": "6cd1350da16acf98f564d1e0735eada8daf39946",
-    "record": "evidence/NC_F4_closed_loop_branch_screen_20261213.md"
+    "base_commit": "fbb72f9cb467bf7c7b7f3219cc8afb5540c02c47",
+    "record": "evidence/NC_F4_C_disposition_20261214.md"
   }
 }
