@@ -606,3 +606,6 @@ Usuario aprueba NeuroCore unificado independiente. [Hoja de ruta](protocols/NC_U
 
 ## NC-U2-S-R — PASS delimitado (14/12/2026)
 [Cierre](evidence/NC_U2_S_R_closure_20261214.md), [manifiesto](evidence/NC_U2_S_R/manifest.json): MC4/4,60/60 strict y24/24 caminos greedy, LAST13/60 strict y4/4 control empate inicial;32768 decisiones+12288 settle auditados, preflight4/4, fixture15/15+32/32 prefijo, ledger8/8, ZIP/Biblioteca readback exactos. Cap240 cerrado cargo80.69s medido/estimado. SequentialCore candidato experimental, no crédito causal general, G05 ni representación latente. NC-U3 diseño de interfaz sensorial y validación multidominio conjunta, sin dependencia otros labs ni aprobación rutinaria.
+
+## NC-U3 — contrato prospectivo multidominio (14/12/2026)
+[Contrato](protocols/NC_U3_multidomain_contract.md): puerto configurable lossless en frame binario acotado (None≠0), misma instancia SequentialCore, selección contextual con combinaciones inéditas y navegación 3x2 con retorno terminal. 4 casos U/T, preflight exacto, retención cruzada, máscaras y aprendizaje propios; referencias MiniGrid/bsuite no instaladas, subproblemas propios sin nuevos paquetes. Cap400 prospectivo. No representación latente, memoria inter-frame ni éxito final por inferencia.
