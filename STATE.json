@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "6742ab58b0419f6cc07c09280b4d93596e1d7393",
+  "source_commit": "51250055c08a384529ccc6b390db9132345037fd",
   "updated_at": "2026-12-20",
-  "status": "NC_U4_D_internal_delivery_closed_partial_provenance",
+  "status": "NC_U4_E_revision_preregistered",
   "stage": "NC_U4",
-  "current_task": "NC_U_selective_revision_opportunity",
-  "next_action": "Auditar oportunidad de revisión selectiva acumulativa sobre candidato U4-D intacto: comprobar mecanismos existentes, contrastes previos y posibilidad de cambio de contingencia sin destruir otras capacidades; diseñar contrato prospectivo sólo si oportunidad identificable dentro NC-U. Sin rescate, integración, release ni gates nuevos.",
+  "current_task": "NC_U4_E_preflight_and_execution",
+  "next_action": "Ejecutar preflight NC-U4-E sobre checkpoint recuperado, congelar runner, verificar persistencia completa y ejecutar lote sólo si preflight PASS; conservar negativos y auditar. Contrato prospectivo cap120s.",
   "acceptance": "NC-U4-D entrega funcional recuperada: U/T4/4 reportados, U8/8 contextos inéditos y16/16 temporal vs T0, navegación40/40 ambos; checkpoint y visor recuperados, auditoría original reportada PASS, diarios completos no recuperados, layout navegador real no verificado. No cierre científico íntegro.",
   "authorization": {
     "route": "NC-U",
@@ -25,7 +25,7 @@
       "nc_low_risk_local_lot_cap_seconds": 600,
       "individual_routine_approval_required": false
     },
-    "active_experimental_cap_seconds": 0,
+    "active_experimental_cap_seconds": 120,
     "paid_budget": 0,
     "critical": "nueva orientación científica, excepción, reapertura STOP, cambio de gates/alcance, integración, recursos no autorizados, acceso privado, licencia/publicación"
   },
@@ -94,13 +94,13 @@
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Auditoría de oportunidad de revisión selectiva; cap0 hasta contrato prospectivo.",
+  "future_execution_dependency": "Preflight, fuentes exactas, CI inactivo y disponibilidad de archivo completo según contrato NC-U4-E.",
   "active_units": [],
   "parallel_limit": 3,
   "read_next": [
-    "evidence/NC_U4_D_disposition_20261220.md",
-    "protocols/NC_U_ROADMAP.md",
-    "protocols/NC_U4_D_delivery_contract.md"
+    "protocols/NC_U4_E_revision_contract.md",
+    "evidence/NC_U4_D_recovery_20261220.md",
+    "experiments/ncu4d.py"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -185,7 +185,8 @@
     "evidence/NC_U4_C_closure_20261220.md",
     "evidence/NC_U4_C/manifest.json",
     "evidence/NC_U4_D_recovery_20261220.md",
-    "evidence/NC_U4_D_disposition_20261220.md"
+    "evidence/NC_U4_D_disposition_20261220.md",
+    "protocols/NC_U4_E_revision_contract.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -198,11 +199,11 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "6742ab58b0419f6cc07c09280b4d93596e1d7393",
+  "last_confirmed_non_state_write": "51250055c08a384529ccc6b390db9132345037fd",
   "transaction": {
     "mode": "sequential_verified_git_commits",
-    "base_commit": "0f05b5e8597ba09455d0f5ca41d0f0eed504c4fd",
-    "last_non_state_commit": "6742ab58b0419f6cc07c09280b4d93596e1d7393",
-    "record": "evidence/NC_U4_D_disposition_20261220.md"
+    "base_commit": "8cb9aca310ac62b522d4c23f0262962cd3d6c268",
+    "last_non_state_commit": "51250055c08a384529ccc6b390db9132345037fd",
+    "record": "protocols/NC_U4_E_revision_contract.md"
   }
 }
