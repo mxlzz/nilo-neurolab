@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "6006681abbf1bcf65cd63d722eea73d5f8a2c4a9",
+  "source_commit": "6667650e5beef3cbd1554ab8cf56e305be8b886d",
   "updated_at": "2026-12-20",
-  "status": "NC_U4_C_local_pass_NC_U4_D_executable_delivery_next",
+  "status": "NC_U4_D_functional_delivery_recovered_evidence_partial",
   "stage": "NC_U4",
-  "current_task": "NC_U4_D_internal_executable_delivery_and_joint_regression",
-  "next_action": "NC-U4-D: auditar frontera de entrega interna U4-C; construir ejemplo autocontenido ejecutable/visible y validar conjuntamente sobre misma instancia memoria temporal, selección contextual, navegación/secuencia y persistencia, con regresión pertinente de comportamiento U4-B/U3 y límites de costo. Priorizar entrega usable, no microoptimizar ni abrir encoder nuevo sin oportunidad. Preregistrar lote/cap <=600s si corresponde; preservar U4-B/V1, sin otros labs, integración, release, licencia ni reapertura STOP/gates.",
-  "acceptance": "U4-C PASS funcional local: U/T4/4, 7168 decisiones, U32/32 strict holdout vs T0/32, elección T16/32 por empate, efectos U64/64; static16/16 y temporal conocida96/96 en sondas conjuntas/retención, cobertura mínima7, 30 guardas,4 restores. Auditoría aritmética PASS con recuperación sólo de serialización y datos intactos. Memoria diseñada per-cue, no encoder latente aprendido ni nueva causalidad/gate.",
+  "current_task": "NC_U4_D_evidence_disposition_and_strategic_review",
+  "next_action": "Resolver recuperación de diarios originales NC-U4-D mediante fuentes disponibles; si no recuperables, cerrar entrega interna con trazabilidad parcial explícita y evaluar brechas esenciales frente al objetivo. No repetir campaña por inercia ni promover versión o integrar.",
+  "acceptance": "NC-U4-D entrega funcional recuperada: U/T4/4 reportados, U8/8 contextos inéditos y16/16 temporal vs T0, navegación40/40 ambos; checkpoint y visor recuperados, auditoría original reportada PASS, diarios completos no recuperados, layout navegador real no verificado. No cierre científico íntegro.",
   "authorization": {
     "route": "NC-U",
     "user_approval": "2026-12-14: Apruebo el nuevo plan maestro de desarrollo acumulativo de NeuroCore, independiente de Nilo y BodyLab. Actualizá la documentación canónica, preservá las evidencias y restricciones científicas, e iniciá NC-U1. Reutilizá soluciones existentes, agrupá las validaciones y continuá autónomamente hasta necesitar una intervención crítica.",
@@ -64,7 +64,8 @@
     "NC_U3": "PASS local de coexistencia selección contextual/navegación y codec de sensores optional lossless acotado. No generalización abierta, representación latente, temporalidad inter-frame ni superioridad navegación frente MC tabular.",
     "NC_U4_A": "PASS técnico de API candidata; algoritmo U3 intacto. Coste de inferencia ausente material, no memoria inter-frame ni representación latente ni escalabilidad demostrada.",
     "NC_U4_B": "PASS técnico de optimización efímera fiel, 6.90x mediana en carga artificial ausente; no mejora cognitiva ni escala poblacional.",
-    "NC_U4_C": "PASS funcional local U/T4/4, 32/32 vs 0/32 strict holdout, 64/64 perfiles U, retención activa y coexistencia estática acotadas. Buffer diseñado y predictor preexistente, no encoder aprendido ni causalidad neuronal ni prueba de integración de navegación."
+    "NC_U4_C": "PASS funcional local U/T4/4, 32/32 vs 0/32 strict holdout, 64/64 perfiles U, retención activa y coexistencia estática acotadas. Buffer diseñado y predictor preexistente, no encoder aprendido ni causalidad neuronal ni prueba de integración de navegación.",
+    "NC_U4_D": "NC-U4-D entrega funcional recuperada: U/T4/4 reportados, U8/8 contextos inéditos y16/16 temporal vs T0, navegación40/40 ambos; checkpoint y visor recuperados, auditoría original reportada PASS, diarios completos no recuperados, layout navegador real no verificado. No cierre científico íntegro."
   },
   "reserved_seeds": [
     "1400..1419",
@@ -89,18 +90,18 @@
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
   "blockers": [
-    "U4-C memoria inter-frame de un frame y transferencia local acotadas; entrega conjunta ejecutable/visible y validación de escala pendientes, sin representación latente adquirida ni percepción abierta. F4-C diferido sin dependencia operativa.",
+    "NC-U4-D entrega funcional recuperada; trazabilidad experimental parcial y layout real pendiente. Escala, representación adquirida y percepción abierta no demostradas.",
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "U4-D frontera de entrega, contrato prospectivo y regresión conjunta pertinente; no dependencia otros labs. Cap0.",
+  "future_execution_dependency": "Disposición de evidencia NC-U4-D y revisión estratégica; cap0, sin nueva campaña autorizada por esta actualización.",
   "active_units": [],
   "parallel_limit": 3,
   "read_next": [
-    "evidence/NC_U4_C_closure_20261220.md",
-    "evidence/NC_U4_C/manifest.json",
+    "evidence/NC_U4_D_recovery_20261220.md",
+    "protocols/NC_U4_D_delivery_contract.md",
     "protocols/NC_U_ROADMAP.md",
-    "protocols/NC_U3_multidomain_contract.md"
+    "demos/NC_U4_D_README.md"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -183,7 +184,8 @@
     "evidence/NC_U4_B/manifest.json",
     "protocols/NC_U4_C_temporal_contract.md",
     "evidence/NC_U4_C_closure_20261220.md",
-    "evidence/NC_U4_C/manifest.json"
+    "evidence/NC_U4_C/manifest.json",
+    "evidence/NC_U4_D_recovery_20261220.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -196,11 +198,11 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "6006681abbf1bcf65cd63d722eea73d5f8a2c4a9",
+  "last_confirmed_non_state_write": "6667650e5beef3cbd1554ab8cf56e305be8b886d",
   "transaction": {
     "mode": "sequential_verified_git_commits",
-    "base_commit": "60fada49e02f51853a43f682f8ded2a54463df78",
-    "last_non_state_commit": "6006681abbf1bcf65cd63d722eea73d5f8a2c4a9",
-    "record": "evidence/NC_U4_C_closure_20261220.md"
+    "base_commit": "6667650e5beef3cbd1554ab8cf56e305be8b886d",
+    "last_non_state_commit": "6667650e5beef3cbd1554ab8cf56e305be8b886d",
+    "record": "evidence/NC_U4_D_recovery_20261220.md"
   }
 }
