@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "6667650e5beef3cbd1554ab8cf56e305be8b886d",
+  "source_commit": "6742ab58b0419f6cc07c09280b4d93596e1d7393",
   "updated_at": "2026-12-20",
-  "status": "NC_U4_D_functional_delivery_recovered_evidence_partial",
+  "status": "NC_U4_D_internal_delivery_closed_partial_provenance",
   "stage": "NC_U4",
-  "current_task": "NC_U4_D_evidence_disposition_and_strategic_review",
-  "next_action": "Resolver recuperación de diarios originales NC-U4-D mediante fuentes disponibles; si no recuperables, cerrar entrega interna con trazabilidad parcial explícita y evaluar brechas esenciales frente al objetivo. No repetir campaña por inercia ni promover versión o integrar.",
+  "current_task": "NC_U_selective_revision_opportunity",
+  "next_action": "Auditar oportunidad de revisión selectiva acumulativa sobre candidato U4-D intacto: comprobar mecanismos existentes, contrastes previos y posibilidad de cambio de contingencia sin destruir otras capacidades; diseñar contrato prospectivo sólo si oportunidad identificable dentro NC-U. Sin rescate, integración, release ni gates nuevos.",
   "acceptance": "NC-U4-D entrega funcional recuperada: U/T4/4 reportados, U8/8 contextos inéditos y16/16 temporal vs T0, navegación40/40 ambos; checkpoint y visor recuperados, auditoría original reportada PASS, diarios completos no recuperados, layout navegador real no verificado. No cierre científico íntegro.",
   "authorization": {
     "route": "NC-U",
@@ -90,18 +90,17 @@
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
   "blockers": [
-    "NC-U4-D entrega funcional recuperada; trazabilidad experimental parcial y layout real pendiente. Escala, representación adquirida y percepción abierta no demostradas.",
+    "U4-D entrega interna cerrada con trazabilidad parcial; diarios originales no recuperados en fuentes consultadas, layout real no verificado. Revisión selectiva conjunta, escala y representación adquirida pendientes.",
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Disposición de evidencia NC-U4-D y revisión estratégica; cap0, sin nueva campaña autorizada por esta actualización.",
+  "future_execution_dependency": "Auditoría de oportunidad de revisión selectiva; cap0 hasta contrato prospectivo.",
   "active_units": [],
   "parallel_limit": 3,
   "read_next": [
-    "evidence/NC_U4_D_recovery_20261220.md",
-    "protocols/NC_U4_D_delivery_contract.md",
+    "evidence/NC_U4_D_disposition_20261220.md",
     "protocols/NC_U_ROADMAP.md",
-    "demos/NC_U4_D_README.md"
+    "protocols/NC_U4_D_delivery_contract.md"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -185,7 +184,8 @@
     "protocols/NC_U4_C_temporal_contract.md",
     "evidence/NC_U4_C_closure_20261220.md",
     "evidence/NC_U4_C/manifest.json",
-    "evidence/NC_U4_D_recovery_20261220.md"
+    "evidence/NC_U4_D_recovery_20261220.md",
+    "evidence/NC_U4_D_disposition_20261220.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -198,11 +198,11 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "6667650e5beef3cbd1554ab8cf56e305be8b886d",
+  "last_confirmed_non_state_write": "6742ab58b0419f6cc07c09280b4d93596e1d7393",
   "transaction": {
     "mode": "sequential_verified_git_commits",
-    "base_commit": "6667650e5beef3cbd1554ab8cf56e305be8b886d",
-    "last_non_state_commit": "6667650e5beef3cbd1554ab8cf56e305be8b886d",
-    "record": "evidence/NC_U4_D_recovery_20261220.md"
+    "base_commit": "0f05b5e8597ba09455d0f5ca41d0f0eed504c4fd",
+    "last_non_state_commit": "6742ab58b0419f6cc07c09280b4d93596e1d7393",
+    "record": "evidence/NC_U4_D_disposition_20261220.md"
   }
 }
