@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "404da916c82433ec35cad575a681a537117f8086",
+  "source_commit": "1013b8187f21ca96c17b48970e5d7b806d4edc2f",
   "updated_at": "2026-12-22",
-  "status": "NC_U4_E_negative_joint_closed",
+  "status": "NC_U4_F_technical_pass",
   "stage": "NC_U4",
-  "current_task": "NC_U4_F_technical_resource_contract",
-  "next_action": "Prerregistrar caracterización técnica de costo, aislamiento y latencia de múltiples instancias del checkpoint U4-D intacto, sin reentrenamiento, con cap independiente delegado. No reabrir E ni promover candidato; evaluar límites de configuración y memoria antes de ejecutar.",
-  "acceptance": "U4-E preflight PASS y testigo local de inversión/retorno 16/16 temporal, sense6/6, move10/10, efectos8/8 con retención activa; cobertura control sin cambio12/11 inferior a16, aceptación conjunta NO PASS. Evidencia completa archivada y readback exacto; autoauditoría. No promoción.",
+  "current_task": "NC_U4_representation_opportunity_review",
+  "next_action": "Revisión documental dirigida de oportunidad de representación adquirida y memoria más allá de un frame, alternativas internas/externas y STOP previos. No repetir E ni promover candidato; decidir si cabe contrato NC ordinario o intervención crítica.",
+  "acceptance": "U4-F PASS técnico local N1/4/16 con 1680 decisiones,1344 sondas exactas, aislamiento/restore y paridad; no población ni aprendizaje. U4-E NO PASS conjunto intacto.",
   "authorization": {
     "route": "NC-U",
     "user_approval": "2026-12-14: Apruebo el nuevo plan maestro de desarrollo acumulativo de NeuroCore, independiente de Nilo y BodyLab. Actualizá la documentación canónica, preservá las evidencias y restricciones científicas, e iniciá NC-U1. Reutilizá soluciones existentes, agrupá las validaciones y continuá autónomamente hasta necesitar una intervención crítica.",
-    "scope": "NC-U aprobado; U4-C/D/E cerrados sin saldo. Diseño y ejecución ordinaria prospectiva dentro delegación/gates; sin CI, instalación, gasto, otros repos, publicación/licencia, integración ni reapertura STOP.",
+    "scope": "NC-U aprobado; U4-C/D/E/F cerrados sin saldo. Diseño y ejecución ordinaria prospectiva dentro delegación/gates; sin CI, instalación, gasto, otros repos, publicación/licencia, integración ni reapertura STOP.",
     "delegation": {
       "enabled": true,
       "authorized_by_user": true,
@@ -66,7 +66,8 @@
     "NC_U4_B": "PASS técnico de optimización efímera fiel, 6.90x mediana en carga artificial ausente; no mejora cognitiva ni escala poblacional.",
     "NC_U4_C": "PASS funcional local U/T4/4, 32/32 vs 0/32 strict holdout, 64/64 perfiles U, retención activa y coexistencia estática acotadas. Buffer diseñado y predictor preexistente, no encoder aprendido ni causalidad neuronal ni prueba de integración de navegación.",
     "NC_U4_D": "NC-U4-D entrega funcional recuperada: U/T4/4 reportados, U8/8 contextos inéditos y16/16 temporal vs T0, navegación40/40 ambos; checkpoint y visor recuperados, auditoría original reportada PASS, diarios completos no recuperados, layout navegador real no verificado. No cierre científico íntegro.",
-    "NC_U4_E": "U4-E preflight PASS y testigo local de inversión/retorno 16/16 temporal, sense6/6, move10/10, efectos8/8 con retención activa; cobertura control sin cambio12/11 inferior a16, aceptación conjunta NO PASS. Evidencia completa archivada y readback exacto; autoauditoría. No promoción."
+    "NC_U4_E": "U4-E preflight PASS y testigo local de inversión/retorno 16/16 temporal, sense6/6, move10/10, efectos8/8 con retención activa; cobertura control sin cambio12/11 inferior a16, aceptación conjunta NO PASS. Evidencia completa archivada y readback exacto; autoauditoría. No promoción.",
+    "NC_U4_F": "U4-F PASS técnico local N1/4/16 con 1680 decisiones,1344 sondas exactas, aislamiento/restore y paridad; no población ni aprendizaje. U4-E NO PASS conjunto intacto."
   },
   "reserved_seeds": [
     "1400..1419",
@@ -91,18 +92,19 @@
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
   "blockers": [
-    "U4-D entrega interna con trazabilidad parcial; U4-E revisión testigo local pero NO PASS conjunto por cobertura control. Escala y representación adquirida pendientes; sin promoción.",
+    "U4-D entrega interna trazabilidad parcial; U4-E revisión testigo local pero NO PASS conjunto por cobertura control. U4-F escala técnica local de clones caracterizada; representación adquirida, dinámica más larga y aplicación poblacional no demostradas.",
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Nuevo contrato técnico U4-F prospectivo, fuentes exactas, CI inactivo, archivo completo y preflight; no repetir E.",
+  "future_execution_dependency": "Revisión de oportunidad y nuevo contrato prospectivo sólo si no reabre STOP ni introduce excepción/orientación nueva; sin cap activo.",
   "active_units": [],
   "parallel_limit": 3,
   "read_next": [
-    "evidence/NC_U4_E_closure_20261222.md",
-    "evidence/NC_U4_E/manifest.json",
+    "evidence/NC_U4_F_closure_20261222.md",
     "protocols/NC_U_ROADMAP.md",
-    "protocols/NC_U4_API_contract.md"
+    "evidence/NC_C4_coverage_identifiability_20261213.md",
+    "evidence/NC_C4_transfer_review_20261213.md",
+    "evidence/NC_B4_closure_20261213.md"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -190,7 +192,10 @@
     "evidence/NC_U4_D_disposition_20261220.md",
     "protocols/NC_U4_E_revision_contract.md",
     "evidence/NC_U4_E_closure_20261222.md",
-    "evidence/NC_U4_E/manifest.json"
+    "evidence/NC_U4_E/manifest.json",
+    "protocols/NC_U4_F_resource_contract.md",
+    "evidence/NC_U4_F_closure_20261222.md",
+    "evidence/NC_U4_F/manifest.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -203,11 +208,11 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "404da916c82433ec35cad575a681a537117f8086",
+  "last_confirmed_non_state_write": "1013b8187f21ca96c17b48970e5d7b806d4edc2f",
   "transaction": {
     "mode": "sequential_verified_git_commits",
-    "base_commit": "f827b0e15217f19aef0da4cab116f1568b7395e9",
-    "last_non_state_commit": "404da916c82433ec35cad575a681a537117f8086",
-    "record": "evidence/NC_U4_E/manifest.json"
+    "base_commit": "17af51c71a24b1f27c211b0bc37c84d532236e44",
+    "last_non_state_commit": "1013b8187f21ca96c17b48970e5d7b806d4edc2f",
+    "record": "evidence/NC_U4_F/manifest.json"
   }
 }
