@@ -1,0 +1,382 @@
+{
+  "base": "17af51c71a24b1f27c211b0bc37c84d532236e44",
+  "contract_commit": "ba8305e70abc3e491951300ef94b3a761e4b19cf",
+  "runner_commit": "340fe5feed6f5869bd2dafdb27915a537b0d8ef8",
+  "source_checks": [
+    {
+      "path": "experiments/ncu3.py",
+      "local": "8bf0d6766c91a25fefefe1f97b508bf07826c6fb",
+      "remote": "8bf0d6766c91a25fefefe1f97b508bf07826c6fb",
+      "match": true
+    },
+    {
+      "path": "experiments/ncu4c.py",
+      "local": "99478d17076538d2f2eaeb8c9e8da008f0ef760e",
+      "remote": "99478d17076538d2f2eaeb8c9e8da008f0ef760e",
+      "match": true
+    },
+    {
+      "path": "experiments/ncu4d.py",
+      "local": "fe436ef74b32e41d0a8369718e5f3cff491b7a68",
+      "remote": "fe436ef74b32e41d0a8369718e5f3cff491b7a68",
+      "match": true
+    },
+    {
+      "path": "experiments/ncu4d_audit.py",
+      "local": "ee1f2ba764b1e7a972e5086f7bd1be10512f2413",
+      "remote": "ee1f2ba764b1e7a972e5086f7bd1be10512f2413",
+      "match": true
+    },
+    {
+      "path": "inherited/experiments/neurolab/kernel.py",
+      "local": "0d836ccc88080c131829414c40e670854481a65d",
+      "remote": "0d836ccc88080c131829414c40e670854481a65d",
+      "match": true
+    },
+    {
+      "path": "neurocore/api_unified.py",
+      "local": "120132f33d20922f8e31569a4eac7739a01a555d",
+      "remote": "120132f33d20922f8e31569a4eac7739a01a555d",
+      "match": true
+    },
+    {
+      "path": "neurocore/core_v024.py",
+      "local": "32ac40aa9d2e7ccbfe92f5c0f7bbd8df974d80c8",
+      "remote": "32ac40aa9d2e7ccbfe92f5c0f7bbd8df974d80c8",
+      "match": true
+    },
+    {
+      "path": "neurocore/dynamic_actions.py",
+      "local": "a2bf00711c3236eaf88be4fe68481c29b860d903",
+      "remote": "a2bf00711c3236eaf88be4fe68481c29b860d903",
+      "match": true
+    },
+    {
+      "path": "neurocore/history_reference.py",
+      "local": "a4fe54afeff0ed99ab6d3b03c7881832f39d0166",
+      "remote": "a4fe54afeff0ed99ab6d3b03c7881832f39d0166",
+      "match": true
+    },
+    {
+      "path": "neurocore/multioutcome.py",
+      "local": "311db58b14bd65a9da3ac5f6a0111b48722f5a06",
+      "remote": "311db58b14bd65a9da3ac5f6a0111b48722f5a06",
+      "match": true
+    },
+    {
+      "path": "neurocore/optimized_predictor.py",
+      "local": "d9c4ac3cbadbcd4a778b0a8e0d165824ab51d55a",
+      "remote": "d9c4ac3cbadbcd4a778b0a8e0d165824ab51d55a",
+      "match": true
+    },
+    {
+      "path": "neurocore/predictive_context.py",
+      "local": "80f9a7514e7511e4ea307495931ac3d8b913b73f",
+      "remote": "80f9a7514e7511e4ea307495931ac3d8b913b73f",
+      "match": true
+    },
+    {
+      "path": "neurocore/predictive_core.py",
+      "local": "35775036c8afeceffd151f8ae8366657e580e381",
+      "remote": "35775036c8afeceffd151f8ae8366657e580e381",
+      "match": true
+    },
+    {
+      "path": "neurocore/relative_core.py",
+      "local": "9adba2e71502de0d8422bf4c33c14e4e357c7b99",
+      "remote": "9adba2e71502de0d8422bf4c33c14e4e357c7b99",
+      "match": true
+    },
+    {
+      "path": "neurocore/sensor_frame.py",
+      "local": "6a2e47f6c1cb21d665f46a70b8d3bd1bbc269dce",
+      "remote": "6a2e47f6c1cb21d665f46a70b8d3bd1bbc269dce",
+      "match": true
+    },
+    {
+      "path": "neurocore/sequential_core.py",
+      "local": "9a47da3c6743313090fb137f9e5333ae56592684",
+      "remote": "9a47da3c6743313090fb137f9e5333ae56592684",
+      "match": true
+    },
+    {
+      "path": "neurocore/temporal_port.py",
+      "local": "a47f25f0efd3a2c1ec02561bcd4b3948330813cb",
+      "remote": "a47f25f0efd3a2c1ec02561bcd4b3948330813cb",
+      "match": true
+    },
+    {
+      "path": "neurocore/unified_core.py",
+      "local": "61009e0a4b0f74ce74e5e03954b7b6256c7c9f00",
+      "remote": "61009e0a4b0f74ce74e5e03954b7b6256c7c9f00",
+      "match": true
+    }
+  ],
+  "ci": {
+    "checks": [
+      {
+        "workflow_runs": []
+      },
+      {
+        "workflow_runs": []
+      },
+      {
+        "workflow_runs": []
+      },
+      {
+        "workflow_runs": []
+      }
+    ],
+    "status": {
+      "statuses": []
+    }
+  },
+  "archive": {
+    "name": "NC-U4-F_evidence_20261222.zip",
+    "file_id": "file_000000005e38820eb97b795041828dd8",
+    "library_file_id": "libfile_5511c0f0fce88191937a983ac000ba81",
+    "bytes": 385378,
+    "sha256": "5fdf947faaf12b8e712d3a6d8df959a50464200d8077634e12c72b7ac8025258",
+    "entries": 61,
+    "readback_exact": true,
+    "hashes": {
+      "audit_u4f.py": "3b43f880f2b9474f2c7b2c52862bcb3a1be30c647cd9647198e4b90a5debd9ef",
+      "contract.md": "fddb1fb051c01dd1691eef674e09c6de32ef81e6ea05ca1641f843504cb4dc75",
+      "f-results/audit.json": "09725383781cfbb2585131999036fffbb8e68b80e53a74aa48b66dc0601fd15c",
+      "f-results/n1/final_0.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n1/preflight.json": "bc829c2303de7577d4e0931d767db9953ed2a6caee10c7a9ee4a8c232378ca6e",
+      "f-results/n1/round0.json": "c4ff5dc5f2df77d52e16506dd3e7fe9b7a90074cbf239dbb81828045ebe6b3d4",
+      "f-results/n1/round1.json": "f0514775795855e5844e7e25591e06d0ff364afda8a64fadc4cb13ff4a850df8",
+      "f-results/n1/summary.json": "118f7fd2ee1dc597ef8934556c0fd0fec4a225572f3ff29e42bcc65ed7e90ab0",
+      "f-results/n16/final_0.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n16/final_1.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n16/final_10.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n16/final_11.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n16/final_12.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n16/final_13.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n16/final_14.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n16/final_15.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n16/final_2.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n16/final_3.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n16/final_4.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n16/final_5.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n16/final_6.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n16/final_7.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n16/final_8.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n16/final_9.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n16/preflight.json": "bc829c2303de7577d4e0931d767db9953ed2a6caee10c7a9ee4a8c232378ca6e",
+      "f-results/n16/round0.json": "96c812e5df7fddea3c8a9749eaa4adddc7cfb6def9255efa4c932af6f1bdc747",
+      "f-results/n16/round1.json": "9cc5b1f332a65d7d92346274a5fa119583da0a7a249fc7a3d52e5ad858e1f44a",
+      "f-results/n16/summary.json": "7c89cd72034d6fe37ccda8a1b24839d36276dd5a494066eba9bd05c09a14b8ed",
+      "f-results/n4/final_0.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n4/final_1.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n4/final_2.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n4/final_3.json": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb",
+      "f-results/n4/preflight.json": "bc829c2303de7577d4e0931d767db9953ed2a6caee10c7a9ee4a8c232378ca6e",
+      "f-results/n4/round0.json": "241ee50bca93b119e996a4974235940ece1533cb7466619629a7473575f467c8",
+      "f-results/n4/round1.json": "e1a9a2ecf512c913875353f4375ecc4e12c603f798c1380b3c5da5036b58195f",
+      "f-results/n4/summary.json": "2031481ff0641d56000c24cb33fa6e719203eb9eb7b1c95099ed647c90f4311e",
+      "f-results/run.log": "17930793316d6a8bd96ae972fb70017f25bf726809a1fc43dd54b92c87f4a5ad",
+      "f-results/time.log": "f1a0a4a472eee1de5b273401424bdff748b488a6364823ab6ca1ff2f5e36be6f",
+      "provenance.json": "5b86b5ab377d7516272e953c6c30864dd0b943b5a5b93f70170ab23b93754915",
+      "source/delivery/checkpoint.json": "7ef7980bf22cec24b3723b0a612f230f3b9af8c8ecc4d74c2424236b20277942",
+      "source/experiments/ncu3.py": "8b30ab988328622dcf790d6a030f90ef98f3fd2358dd980143595a00b1fa52e6",
+      "source/experiments/ncu4c.py": "0de6390b0958ea7505235e9fb7caa2b6aea69b911b4bba3f1aa0e700beea2415",
+      "source/experiments/ncu4d.py": "55a129139a592488a6024c57652aa37a9c5afcb775fbce887d70c18653e2d1a3",
+      "source/experiments/ncu4d_audit.py": "d4c9608a40bb775e83cf9ee37a1a3480712663c04a8e6644125e31c16eba7c2a",
+      "source/experiments/ncu4e.py": "94c27320ebedb238bc43f4cb7110d647686159bb5fac1f9567cb71ae22a52bab",
+      "source/experiments/ncu4f.py": "4ef4790346a5ffe172198356652ef21defb30c16b82db96025a04977fe8371a6",
+      "source/inherited/experiments/neurolab/kernel.py": "44a70b12218c12df4458ab301b90c8be98f2aa2deaa69a4a6d7926a8faa3240a",
+      "source/neurocore/api_unified.py": "37b77e19d07d83309fd64fa27800757668e1ed8c34e3b0c74bd51a71e92ccf82",
+      "source/neurocore/core_v024.py": "6c9c531de64794bc92c14171cb165330d03d5c7810c7de99f050d9c8a76ba9c7",
+      "source/neurocore/dynamic_actions.py": "87ef7d873a6b76ddd3270733c3d43a841289cbe8eaa77f4377a6a91d34e0b654",
+      "source/neurocore/history_reference.py": "8427f02dda0d33a2f2b899a6db765720a1915b68d26cb1ab6c84ac8b5ec124f3",
+      "source/neurocore/multioutcome.py": "ad6adc01f98de3c33cf0b094e70543a13689bca725f1de1c0f8d753c7c1caf77",
+      "source/neurocore/optimized_predictor.py": "7b5f89e53ae2e0582a154b7022389db0efe11d65a3dff08ae9a5fc757673184e",
+      "source/neurocore/predictive_context.py": "d7f2289fad16e3a48da41bf80f2611b8991dfb1a8a45833f6c81271c37c4e9f9",
+      "source/neurocore/predictive_core.py": "3dbf6c99c56075a792444e73d687b4fae1b6ace38fa515f0b72f0a87b4e7c561",
+      "source/neurocore/relative_core.py": "f6ac8847857847635699eb0d661a14956b761fd4aae79dedbb903b10aad76422",
+      "source/neurocore/sensor_frame.py": "169cde1659785edcaa13a7dea61118bdfb07994d8fe02fc55da8c4090929df71",
+      "source/neurocore/sequential_core.py": "006c549a2be848dfb0f8338a20db6a57f8d05218c26a735ddc72860edda28596",
+      "source/neurocore/temporal_port.py": "a824006c5113218f5f153b1e85258ffaf511e9d95d5fd4c4103b8f887f65e98c",
+      "source/neurocore/unified_core.py": "5b8ce6ce6129e02be025793237816d0e3f6991f261fadf495523f80021f38ed7"
+    }
+  },
+  "audit": {
+    "passed": true,
+    "instances": 21,
+    "decisions": 1680,
+    "probe_cases": 1344,
+    "parity": true,
+    "summaries": [
+      {
+        "continuation": true,
+        "isolation": true,
+        "n": 1,
+        "numpy": "2.3.5",
+        "passed": true,
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.16",
+        "restore_ms": [
+          49.793793
+        ],
+        "rounds": [
+          {
+            "decisions": 40,
+            "max_ms": 0.939043,
+            "median_ms": 0.380571,
+            "seconds": 0.026458436000211805,
+            "snapshot_sha256": "cbf892a96ef4881ff23d0924463420bfe36ef8320c31388f94d88dbd0036b99e"
+          },
+          {
+            "decisions": 40,
+            "max_ms": 0.616441,
+            "median_ms": 0.3717625,
+            "seconds": 0.024882320999950025,
+            "snapshot_sha256": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb"
+          }
+        ],
+        "rss_kib": 29656,
+        "seconds": 0.2209929360001297,
+        "serialize_ms": [
+          1.980874
+        ],
+        "snapshot_bytes": [
+          85333
+        ]
+      },
+      {
+        "continuation": true,
+        "isolation": true,
+        "n": 4,
+        "numpy": "2.3.5",
+        "passed": true,
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.16",
+        "restore_ms": [
+          25.297865,
+          21.626451,
+          21.906408,
+          21.444783
+        ],
+        "rounds": [
+          {
+            "decisions": 160,
+            "max_ms": 4.958689,
+            "median_ms": 0.380205,
+            "seconds": 0.10830001699991954,
+            "snapshot_sha256": "cbf892a96ef4881ff23d0924463420bfe36ef8320c31388f94d88dbd0036b99e"
+          },
+          {
+            "decisions": 160,
+            "max_ms": 0.740701,
+            "median_ms": 0.3719175,
+            "seconds": 0.09786797299989303,
+            "snapshot_sha256": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb"
+          }
+        ],
+        "rss_kib": 30832,
+        "seconds": 0.43326587899991864,
+        "serialize_ms": [
+          1.608475,
+          2.131734,
+          1.533141,
+          1.781479
+        ],
+        "snapshot_bytes": [
+          85333,
+          85333,
+          85333,
+          85333
+        ]
+      },
+      {
+        "continuation": true,
+        "isolation": true,
+        "n": 16,
+        "numpy": "2.3.5",
+        "passed": true,
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "python": "3.12.16",
+        "restore_ms": [
+          26.404974,
+          23.736171,
+          21.611828,
+          21.841888,
+          20.535105,
+          26.147791,
+          24.466906,
+          26.994524,
+          25.794663,
+          24.421236,
+          21.04308,
+          20.756743,
+          21.962332,
+          22.141977,
+          21.439865,
+          22.263022
+        ],
+        "rounds": [
+          {
+            "decisions": 640,
+            "max_ms": 2.741454,
+            "median_ms": 0.38439650000000003,
+            "seconds": 0.4281106190001083,
+            "snapshot_sha256": "cbf892a96ef4881ff23d0924463420bfe36ef8320c31388f94d88dbd0036b99e"
+          },
+          {
+            "decisions": 640,
+            "max_ms": 1.60478,
+            "median_ms": 0.382864,
+            "seconds": 0.4067395529998521,
+            "snapshot_sha256": "58d5ff14c882bff50a311281621ca59bdf73c786236d46980f476ef1a2226cdb"
+          }
+        ],
+        "rss_kib": 34596,
+        "seconds": 1.4003494610001326,
+        "serialize_ms": [
+          1.749451,
+          1.889124,
+          1.854932,
+          1.600003,
+          1.546812,
+          1.805988,
+          1.568445,
+          1.851798,
+          1.656259,
+          1.733256,
+          1.718624,
+          1.705343,
+          1.676379,
+          1.582416,
+          1.627655,
+          1.561685
+        ],
+        "snapshot_bytes": [
+          85333,
+          85333,
+          85333,
+          85333,
+          85333,
+          85333,
+          85333,
+          85333,
+          85333,
+          85333,
+          85333,
+          85333,
+          85333,
+          85333,
+          85333,
+          85333
+        ]
+      }
+    ],
+    "scope": "technical self-audit; no independent replication"
+  },
+  "execution_wall_seconds": 2.43,
+  "cap_seconds": 120,
+  "conservative_closure_seconds": 30,
+  "charged_upper_bound_seconds": 32.43,
+  "limitations": "Technical clone workloads, 21 instances across three sequential sizes, not independent subjects or population; CI scoped to HEAD checked, no global listing; no new cognitive or scientific gate."
+}
