@@ -578,3 +578,6 @@ Usuario aprueba NeuroCore unificado independiente. [Hoja de ruta](protocols/NC_U
 
 ## NC-U4-E — cierre negativo conjunto (22/12/2026)
 [Cierre](evidence/NC_U4_E_closure_20261222.md), [manifiesto](evidence/NC_U4_E/manifest.json): preflight PASS, una instancia recuperada, revisión inversión/retorno temporal16/16 y retención activa, sense6/6, navegación10/10, efectos8/8, filas estáticas exactas; coberturas revisión17/16, control sin cambio12/11 <16: global NO PASS. Frozen ranking original, tabla exacta holdout0/4. 4608 decisiones, 3072 con feedback; archivo 71 entradas y readback exacto, ejecución5.252s, cap120 cerrado. Sin promoción, rescate ni cambio de gates. Siguiente caracterización técnica de recursos/aislamiento agrupada, independiente del STOP de E.
+
+## NC-U4-F — PASS técnico de múltiples instancias (22/12/2026)
+[Cierre](evidence/NC_U4_F_closure_20261222.md), [manifiesto](evidence/NC_U4_F/manifest.json): clones U4-D N1/4/16, dos rondas,1680 decisiones,1344 casos exactos, aislamiento/restore/paridad PASS. Mediana choose ~0.37–0.38ms, RSS proceso 29656/30832/34596KiB, tiempo2.430s, cap120 cerrado, readback ZIP exacto. No población ni mejora cognitiva; U4-E NO PASS intacto. Próxima revisión documental de oportunidad de representaciones adquiridas/memoria más larga sin reabrir STOP.
