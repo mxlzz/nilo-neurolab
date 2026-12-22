@@ -1,0 +1,2090 @@
+{
+  "contract": "protocols/NC_U4_E_revision_contract.md",
+  "source_head": "f827b0e15217f19aef0da4cab116f1568b7395e9",
+  "runner_commit": "01335df70f5fec968a87413621d1a372694bc0bc",
+  "runner_blob": "b43ae8029256da501719da54dfc56b896a64a398",
+  "source_checks": [
+    {
+      "path": "experiments/ncu3.py",
+      "local": "8bf0d6766c91a25fefefe1f97b508bf07826c6fb",
+      "remote": "8bf0d6766c91a25fefefe1f97b508bf07826c6fb",
+      "match": true
+    },
+    {
+      "path": "experiments/ncu4c.py",
+      "local": "99478d17076538d2f2eaeb8c9e8da008f0ef760e",
+      "remote": "99478d17076538d2f2eaeb8c9e8da008f0ef760e",
+      "match": true
+    },
+    {
+      "path": "experiments/ncu4d.py",
+      "local": "fe436ef74b32e41d0a8369718e5f3cff491b7a68",
+      "remote": "fe436ef74b32e41d0a8369718e5f3cff491b7a68",
+      "match": true
+    },
+    {
+      "path": "experiments/ncu4d_audit.py",
+      "local": "ee1f2ba764b1e7a972e5086f7bd1be10512f2413",
+      "remote": "ee1f2ba764b1e7a972e5086f7bd1be10512f2413",
+      "match": true
+    },
+    {
+      "path": "inherited/experiments/neurolab/kernel.py",
+      "local": "0d836ccc88080c131829414c40e670854481a65d",
+      "remote": "0d836ccc88080c131829414c40e670854481a65d",
+      "match": true
+    },
+    {
+      "path": "neurocore/api_unified.py",
+      "local": "120132f33d20922f8e31569a4eac7739a01a555d",
+      "remote": "120132f33d20922f8e31569a4eac7739a01a555d",
+      "match": true
+    },
+    {
+      "path": "neurocore/core_v024.py",
+      "local": "32ac40aa9d2e7ccbfe92f5c0f7bbd8df974d80c8",
+      "remote": "32ac40aa9d2e7ccbfe92f5c0f7bbd8df974d80c8",
+      "match": true
+    },
+    {
+      "path": "neurocore/dynamic_actions.py",
+      "local": "a2bf00711c3236eaf88be4fe68481c29b860d903",
+      "remote": "a2bf00711c3236eaf88be4fe68481c29b860d903",
+      "match": true
+    },
+    {
+      "path": "neurocore/history_reference.py",
+      "local": "a4fe54afeff0ed99ab6d3b03c7881832f39d0166",
+      "remote": "a4fe54afeff0ed99ab6d3b03c7881832f39d0166",
+      "match": true
+    },
+    {
+      "path": "neurocore/multioutcome.py",
+      "local": "311db58b14bd65a9da3ac5f6a0111b48722f5a06",
+      "remote": "311db58b14bd65a9da3ac5f6a0111b48722f5a06",
+      "match": true
+    },
+    {
+      "path": "neurocore/optimized_predictor.py",
+      "local": "d9c4ac3cbadbcd4a778b0a8e0d165824ab51d55a",
+      "remote": "d9c4ac3cbadbcd4a778b0a8e0d165824ab51d55a",
+      "match": true
+    },
+    {
+      "path": "neurocore/predictive_context.py",
+      "local": "80f9a7514e7511e4ea307495931ac3d8b913b73f",
+      "remote": "80f9a7514e7511e4ea307495931ac3d8b913b73f",
+      "match": true
+    },
+    {
+      "path": "neurocore/predictive_core.py",
+      "local": "35775036c8afeceffd151f8ae8366657e580e381",
+      "remote": "35775036c8afeceffd151f8ae8366657e580e381",
+      "match": true
+    },
+    {
+      "path": "neurocore/relative_core.py",
+      "local": "9adba2e71502de0d8422bf4c33c14e4e357c7b99",
+      "remote": "9adba2e71502de0d8422bf4c33c14e4e357c7b99",
+      "match": true
+    },
+    {
+      "path": "neurocore/sensor_frame.py",
+      "local": "6a2e47f6c1cb21d665f46a70b8d3bd1bbc269dce",
+      "remote": "6a2e47f6c1cb21d665f46a70b8d3bd1bbc269dce",
+      "match": true
+    },
+    {
+      "path": "neurocore/sequential_core.py",
+      "local": "9a47da3c6743313090fb137f9e5333ae56592684",
+      "remote": "9a47da3c6743313090fb137f9e5333ae56592684",
+      "match": true
+    },
+    {
+      "path": "neurocore/temporal_port.py",
+      "local": "a47f25f0efd3a2c1ec02561bcd4b3948330813cb",
+      "remote": "a47f25f0efd3a2c1ec02561bcd4b3948330813cb",
+      "match": true
+    },
+    {
+      "path": "neurocore/unified_core.py",
+      "local": "61009e0a4b0f74ce74e5e03954b7b6256c7c9f00",
+      "remote": "61009e0a4b0f74ce74e5e03954b7b6256c7c9f00",
+      "match": true
+    }
+  ],
+  "archive": {
+    "name": "NC-U4-E_evidence_20261222.zip",
+    "library_file_id": "libfile_83f8c0c5d96c819197ec6788b6d35edc",
+    "file_id": "file_000000005384820e8ff8b455728312f8",
+    "bytes": 244561,
+    "sha256": "492d0e6678fd85ddf9795b57c616f52738cc872f25d7a4f14a0e57a98bb8bb59",
+    "readback_byte_exact": true,
+    "entries": 71,
+    "hashes": {
+      "audit_u4e.py": "53f5bdaf7b32a8a49d86f8f552c98df7c6bcddc1896c35044f19f4943af08701",
+      "contract.md": "bd4d80d960a68a1fbb7266ebf3c34b7b2a53d5f00f2262b06ec92d2108fcbcf5",
+      "provenance.json": "c7dc9829bbdfa7c6c88ec28991d7ead8d33858f87f8dc68e566e9439b82b49d2",
+      "runlog/launcher_first_attempt.txt": "3e737f6a9117cec194b02103b357f8668fae9adb86a8a8cd0bf25efab8948548",
+      "runlog/stderr.txt": "151ad29ed9f26cdd10c5ae5a851b208e3890380ee7a6bfd9ff592b73c9b6ad40",
+      "runlog/stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source/delivery/checkpoint.json": "7ef7980bf22cec24b3723b0a612f230f3b9af8c8ecc4d74c2424236b20277942",
+      "source/experiments/ncu3.py": "8b30ab988328622dcf790d6a030f90ef98f3fd2358dd980143595a00b1fa52e6",
+      "source/experiments/ncu4c.py": "0de6390b0958ea7505235e9fb7caa2b6aea69b911b4bba3f1aa0e700beea2415",
+      "source/experiments/ncu4d.py": "55a129139a592488a6024c57652aa37a9c5afcb775fbce887d70c18653e2d1a3",
+      "source/experiments/ncu4d_audit.py": "d4c9608a40bb775e83cf9ee37a1a3480712663c04a8e6644125e31c16eba7c2a",
+      "source/experiments/ncu4e.py": "94c27320ebedb238bc43f4cb7110d647686159bb5fac1f9567cb71ae22a52bab",
+      "source/inherited/experiments/neurolab/kernel.py": "44a70b12218c12df4458ab301b90c8be98f2aa2deaa69a4a6d7926a8faa3240a",
+      "source/neurocore/api_unified.py": "37b77e19d07d83309fd64fa27800757668e1ed8c34e3b0c74bd51a71e92ccf82",
+      "source/neurocore/core_v024.py": "6c9c531de64794bc92c14171cb165330d03d5c7810c7de99f050d9c8a76ba9c7",
+      "source/neurocore/dynamic_actions.py": "87ef7d873a6b76ddd3270733c3d43a841289cbe8eaa77f4377a6a91d34e0b654",
+      "source/neurocore/history_reference.py": "8427f02dda0d33a2f2b899a6db765720a1915b68d26cb1ab6c84ac8b5ec124f3",
+      "source/neurocore/multioutcome.py": "ad6adc01f98de3c33cf0b094e70543a13689bca725f1de1c0f8d753c7c1caf77",
+      "source/neurocore/optimized_predictor.py": "7b5f89e53ae2e0582a154b7022389db0efe11d65a3dff08ae9a5fc757673184e",
+      "source/neurocore/predictive_context.py": "d7f2289fad16e3a48da41bf80f2611b8991dfb1a8a45833f6c81271c37c4e9f9",
+      "source/neurocore/predictive_core.py": "3dbf6c99c56075a792444e73d687b4fae1b6ace38fa515f0b72f0a87b4e7c561",
+      "source/neurocore/relative_core.py": "f6ac8847857847635699eb0d661a14956b761fd4aae79dedbb903b10aad76422",
+      "source/neurocore/sensor_frame.py": "169cde1659785edcaa13a7dea61118bdfb07994d8fe02fc55da8c4090929df71",
+      "source/neurocore/sequential_core.py": "006c549a2be848dfb0f8338a20db6a57f8d05218c26a735ddc72860edda28596",
+      "source/neurocore/temporal_port.py": "a824006c5113218f5f153b1e85258ffaf511e9d95d5fd4c4103b8f887f65e98c",
+      "source/neurocore/unified_core.py": "5b8ce6ce6129e02be025793237816d0e3f6991f261fadf495523f80021f38ed7",
+      "u4e-results/audit.json": "fe75f89e52795af1930f6ee270ff47fd205608ce1366fdda0b93939c5422c321",
+      "u4e-results/frozen/baseline.json": "ad590b103d09eabcd383d494aad2e951e44e0defa1eae99f0b66a5b853078004",
+      "u4e-results/frozen/inversion.json": "8914fccd0e4342944469d3f7b00e159e81acee4e2430b94ac5cc914698b6600c",
+      "u4e-results/frozen/inversion_checkpoint.json": "1d070fcbc33d6e37e1cbdb3407bb50719887c2aed99231f754ba1cfbf50c3b3c",
+      "u4e-results/frozen/inversion_journal.jsonl": "9d6c0f30167654e3ac9047734c0d61a789e1d5724ff052339a05f63a093b4091",
+      "u4e-results/frozen/inversion_retained.json": "937984facda22296474eba981a69c5e8657d92f0dc931d0e9d6fa7dec4b7bab5",
+      "u4e-results/frozen/inversion_summary.json": "83bb6c6eeae9350a2d76a2402365990384248eeabd9f233364738ce9d9efb282",
+      "u4e-results/frozen/inversion_table.json": "293d7d9193a7286addb3fde813ed7e18b03480d150c47136ad919dcfc822eba8",
+      "u4e-results/frozen/return.json": "3d651d4b52a4c911b6bd40b3b6bff785646d6cdd01c3e0eedfbbb5272ebcfc72",
+      "u4e-results/frozen/return_checkpoint.json": "28a76916ff019fa1d5a56952ddf25145e01d9d6ccbf7f9d3ac1a06c229597844",
+      "u4e-results/frozen/return_journal.jsonl": "95484e2f680ca96acf0abddb1d54afe69720305e6ed0f83de8d691a50e334e2e",
+      "u4e-results/frozen/return_retained.json": "834d1701961205762565f252fe9e5140b5d45938c3b39a8af41fe20412460817",
+      "u4e-results/frozen/return_summary.json": "cd801898e352f22fa60f3ab25efb63ce5cb0b0fd7d7c44683ef16e57d6294a87",
+      "u4e-results/frozen/return_table.json": "293d7d9193a7286addb3fde813ed7e18b03480d150c47136ad919dcfc822eba8",
+      "u4e-results/ledger.jsonl": "dbe4bba60c9380adb4a9ffa68a1b952df30ae58722eda319de4a19e45073162d",
+      "u4e-results/preflight.json": "9a4eb997e35bd5948ad75c181e9b45acb35bafb8ce4be61e7118115dd53a81a4",
+      "u4e-results/preflight_baseline.json": "ad590b103d09eabcd383d494aad2e951e44e0defa1eae99f0b66a5b853078004",
+      "u4e-results/revision/baseline.json": "ad590b103d09eabcd383d494aad2e951e44e0defa1eae99f0b66a5b853078004",
+      "u4e-results/revision/inversion.json": "1114da4a5e0763986061679ebd51fa854f52ccb17abfcf040c95447ab92576a2",
+      "u4e-results/revision/inversion_checkpoint.json": "486af07a064dc41913f9137c39a9de034b0419bf2998d686dbd160750fdf8b12",
+      "u4e-results/revision/inversion_journal.jsonl": "caeca8ca00cc778e830eaa4a6e685d31f39c39ddff9738fdbef98c1e4d0ec994",
+      "u4e-results/revision/inversion_retained.json": "9143c08dfeb52bd08e494bf12702de82c5097997b645da0651283fc819c83798",
+      "u4e-results/revision/inversion_summary.json": "95a453831202c76d7bdb0f4a946f069717bc5ef232abdc9f29ec404a529e735d",
+      "u4e-results/revision/inversion_table.json": "04a641f13e23f367cd1c44dd9613f7fff003e8de731bf40442979ae908bf2bd5",
+      "u4e-results/revision/return.json": "d2e1d5cceae1648c2680c6a4455bc93aa43f29608f8b6e2641d30b362a54d81c",
+      "u4e-results/revision/return_checkpoint.json": "b592851eaccae2fca8f5987fc59303a455f813fd71d9806373c9139a587c1253",
+      "u4e-results/revision/return_journal.jsonl": "05a28c70420fe7e34bcf80cee133ec003cd33200471cf21ac89f5a1e94af9c55",
+      "u4e-results/revision/return_retained.json": "deeda82b426be7581b05f0762de29cf21683d0e78c3385bb90e2305ef37c3627",
+      "u4e-results/revision/return_summary.json": "bbc1230723859a757c9e80284104ce7b1d3097d9cf4f0ec74becea287a045e3e",
+      "u4e-results/revision/return_table.json": "041e4af8b134a0fac59eea26e320d9d6ecb32e5484022c3acbd581a75d73b61d",
+      "u4e-results/summary.json": "811b7109576e42b7289fb7f82b6b51d52ebeb44ae0ebbfa2656d549d4bfe64b2",
+      "u4e-results/unchanged/baseline.json": "ad590b103d09eabcd383d494aad2e951e44e0defa1eae99f0b66a5b853078004",
+      "u4e-results/unchanged/inversion.json": "2c69dd7b779476e260d52a85d11208f4dcf40801e6565e04d7d98d805931bb5f",
+      "u4e-results/unchanged/inversion_checkpoint.json": "adb36f8051a18fb13550e3853af4e127231caac7a1b4934b4ab35d748ae071c2",
+      "u4e-results/unchanged/inversion_journal.jsonl": "06618007fd749f41366fef84cc10fb64fbf0492cb5d21ddc4330cfb66242225c",
+      "u4e-results/unchanged/inversion_retained.json": "8f9bc33ce16955f4d625796813e5abebea79e9c3176abb806b735ec687d93b0b",
+      "u4e-results/unchanged/inversion_summary.json": "2d5a6a3f0681ddf6b23c8310fd5b59aabdc39fcf7069a95d4eaf65b906c4c537",
+      "u4e-results/unchanged/inversion_table.json": "94305d9ebad27d9fa74db19a197cadb42866bbec1684d5d56f2a7d35f388bc34",
+      "u4e-results/unchanged/return.json": "21ed77bb74009ebbabead5f3fed2f9bad7300df5bce4b312bec8f823833958f3",
+      "u4e-results/unchanged/return_checkpoint.json": "4c35a078377ea632261237c2638d6666638586cdffbdc71a1dcc1260169e5101",
+      "u4e-results/unchanged/return_journal.jsonl": "d13081da3c61458c875013d0317f0625ab5af0ac38a5b126e6f0d8b483b611ff",
+      "u4e-results/unchanged/return_retained.json": "d2d51fa45deaf1d7220c5833b11d13e60432d93e8d7d1007bd685dec1d8bcfb1",
+      "u4e-results/unchanged/return_summary.json": "0797db26be45e914d2130f196c80301780baa860622db4fd91cafcc71863a773",
+      "u4e-results/unchanged/return_table.json": "f715609b6e44471044994ad3e41c3486d5e15b30e629b7167b207885694f65f1"
+    }
+  },
+  "summary": {
+    "branches": {
+      "frozen": {
+        "baseline": {
+          "move": 10,
+          "sense": [
+            4,
+            2
+          ],
+          "temporal": [
+            12,
+            4
+          ],
+          "temporal_effects": 8
+        },
+        "inversion": {
+          "checkpoint_sha256": "1d070fcbc33d6e37e1cbdb3407bb50719887c2aed99231f754ba1cfbf50c3b3c",
+          "choose_ms": {
+            "max": 2.43681,
+            "median": 0.369331
+          },
+          "coverage": [
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              "t0",
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              "t1",
+              64
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "t0",
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "t1",
+              64
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              "t0",
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              "t1",
+              64
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              "t0",
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              "t1",
+              64
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              "t0",
+              0
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              "t1",
+              64
+            ],
+            [
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              "t0",
+              0
+            ],
+            [
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              "t1",
+              64
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              "t0",
+              64
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              "t1",
+              0
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                1
+              ],
+              "t0",
+              64
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                1
+              ],
+              "t1",
+              0
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              "t0",
+              64
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              "t1",
+              0
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              "t0",
+              64
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              "t1",
+              0
+            ],
+            [
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              "t0",
+              64
+            ],
+            [
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              "t1",
+              0
+            ],
+            [
+              [
+                1,
+                1,
+                1,
+                0
+              ],
+              "t0",
+              64
+            ],
+            [
+              [
+                1,
+                1,
+                1,
+                0
+              ],
+              "t1",
+              0
+            ]
+          ],
+          "coverage_min": 0,
+          "digest": "5a1b2bb5afadabeb7ac3ddb8861988f0d3caad6073aac2050102e98b7b3999ff",
+          "events": 768,
+          "hold_absent": true,
+          "passed": true,
+          "probe": {
+            "move": 10,
+            "sense": [
+              4,
+              2
+            ],
+            "temporal": [
+              12,
+              4
+            ],
+            "temporal_effects": 8
+          },
+          "retained": {
+            "move": 10,
+            "sense": [
+              4,
+              2
+            ],
+            "temporal": [
+              12,
+              4
+            ],
+            "temporal_effects": 8
+          },
+          "static_exact": true,
+          "table_hits": [
+            12,
+            0
+          ]
+        },
+        "return": {
+          "checkpoint_sha256": "28a76916ff019fa1d5a56952ddf25145e01d9d6ccbf7f9d3ac1a06c229597844",
+          "choose_ms": {
+            "max": 3.422838,
+            "median": 0.36907100000000004
+          },
+          "coverage": [
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              "t0",
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              "t1",
+              64
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "t0",
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "t1",
+              64
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              "t0",
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              "t1",
+              64
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              "t0",
+              0
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              "t1",
+              64
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              "t0",
+              0
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              "t1",
+              64
+            ],
+            [
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              "t0",
+              0
+            ],
+            [
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              "t1",
+              64
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              "t0",
+              64
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              "t1",
+              0
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                1
+              ],
+              "t0",
+              64
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                1
+              ],
+              "t1",
+              0
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              "t0",
+              64
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              "t1",
+              0
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              "t0",
+              64
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              "t1",
+              0
+            ],
+            [
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              "t0",
+              64
+            ],
+            [
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              "t1",
+              0
+            ],
+            [
+              [
+                1,
+                1,
+                1,
+                0
+              ],
+              "t0",
+              64
+            ],
+            [
+              [
+                1,
+                1,
+                1,
+                0
+              ],
+              "t1",
+              0
+            ]
+          ],
+          "coverage_min": 0,
+          "digest": "5a1b2bb5afadabeb7ac3ddb8861988f0d3caad6073aac2050102e98b7b3999ff",
+          "events": 768,
+          "hold_absent": true,
+          "passed": true,
+          "probe": {
+            "move": 10,
+            "sense": [
+              4,
+              2
+            ],
+            "temporal": [
+              12,
+              4
+            ],
+            "temporal_effects": 8
+          },
+          "retained": {
+            "move": 10,
+            "sense": [
+              4,
+              2
+            ],
+            "temporal": [
+              12,
+              4
+            ],
+            "temporal_effects": 8
+          },
+          "static_exact": true,
+          "table_hits": [
+            12,
+            0
+          ]
+        }
+      },
+      "revision": {
+        "baseline": {
+          "move": 10,
+          "sense": [
+            4,
+            2
+          ],
+          "temporal": [
+            12,
+            4
+          ],
+          "temporal_effects": 8
+        },
+        "inversion": {
+          "checkpoint_sha256": "486af07a064dc41913f9137c39a9de034b0419bf2998d686dbd160750fdf8b12",
+          "choose_ms": {
+            "max": 3.230668,
+            "median": 0.388115
+          },
+          "coverage": [
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              "t0",
+              44
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              "t1",
+              20
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "t0",
+              37
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "t1",
+              27
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              "t0",
+              44
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              "t1",
+              20
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              "t0",
+              40
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              "t1",
+              24
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              "t0",
+              38
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              "t1",
+              26
+            ],
+            [
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              "t0",
+              45
+            ],
+            [
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              "t1",
+              19
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              "t0",
+              20
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              "t1",
+              44
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                1
+              ],
+              "t0",
+              17
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                1
+              ],
+              "t1",
+              47
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              "t0",
+              23
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              "t1",
+              41
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              "t0",
+              18
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              "t1",
+              46
+            ],
+            [
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              "t0",
+              20
+            ],
+            [
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              "t1",
+              44
+            ],
+            [
+              [
+                1,
+                1,
+                1,
+                0
+              ],
+              "t0",
+              21
+            ],
+            [
+              [
+                1,
+                1,
+                1,
+                0
+              ],
+              "t1",
+              43
+            ]
+          ],
+          "coverage_min": 17,
+          "digest": "28b2da0249635ff083650bbac1c83f1f9ecae2409792c8dbeb4e1cb0166f8498",
+          "events": 768,
+          "hold_absent": true,
+          "passed": true,
+          "probe": {
+            "move": 10,
+            "sense": [
+              4,
+              2
+            ],
+            "temporal": [
+              12,
+              4
+            ],
+            "temporal_effects": 8
+          },
+          "retained": {
+            "move": 10,
+            "sense": [
+              4,
+              2
+            ],
+            "temporal": [
+              12,
+              4
+            ],
+            "temporal_effects": 8
+          },
+          "static_exact": true,
+          "table_hits": [
+            12,
+            0
+          ]
+        },
+        "return": {
+          "checkpoint_sha256": "b592851eaccae2fca8f5987fc59303a455f813fd71d9806373c9139a587c1253",
+          "choose_ms": {
+            "max": 4.156712,
+            "median": 0.38848499999999997
+          },
+          "coverage": [
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              "t0",
+              18
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              "t1",
+              46
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "t0",
+              16
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "t1",
+              48
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              "t0",
+              28
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              "t1",
+              36
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              "t0",
+              21
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              "t1",
+              43
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              "t0",
+              21
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              "t1",
+              43
+            ],
+            [
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              "t0",
+              22
+            ],
+            [
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              "t1",
+              42
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              "t0",
+              36
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              "t1",
+              28
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                1
+              ],
+              "t0",
+              42
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                1
+              ],
+              "t1",
+              22
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              "t0",
+              44
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              "t1",
+              20
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              "t0",
+              42
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              "t1",
+              22
+            ],
+            [
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              "t0",
+              41
+            ],
+            [
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              "t1",
+              23
+            ],
+            [
+              [
+                1,
+                1,
+                1,
+                0
+              ],
+              "t0",
+              42
+            ],
+            [
+              [
+                1,
+                1,
+                1,
+                0
+              ],
+              "t1",
+              22
+            ]
+          ],
+          "coverage_min": 16,
+          "digest": "32ad89a9cb7351c85d8ee955a89334675007f7485b7e9c7a99eeac1bc912e10d",
+          "events": 768,
+          "hold_absent": true,
+          "passed": true,
+          "probe": {
+            "move": 10,
+            "sense": [
+              4,
+              2
+            ],
+            "temporal": [
+              12,
+              4
+            ],
+            "temporal_effects": 8
+          },
+          "retained": {
+            "move": 10,
+            "sense": [
+              4,
+              2
+            ],
+            "temporal": [
+              12,
+              4
+            ],
+            "temporal_effects": 8
+          },
+          "static_exact": true,
+          "table_hits": [
+            12,
+            0
+          ]
+        }
+      },
+      "unchanged": {
+        "baseline": {
+          "move": 10,
+          "sense": [
+            4,
+            2
+          ],
+          "temporal": [
+            12,
+            4
+          ],
+          "temporal_effects": 8
+        },
+        "inversion": {
+          "checkpoint_sha256": "adb36f8051a18fb13550e3853af4e127231caac7a1b4934b4ab35d748ae071c2",
+          "choose_ms": {
+            "max": 14.795775,
+            "median": 0.39662200000000003
+          },
+          "coverage": [
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              "t0",
+              12
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              "t1",
+              52
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "t0",
+              13
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "t1",
+              51
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              "t0",
+              15
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              "t1",
+              49
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              "t0",
+              17
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              "t1",
+              47
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              "t0",
+              15
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              "t1",
+              49
+            ],
+            [
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              "t0",
+              14
+            ],
+            [
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              "t1",
+              50
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              "t0",
+              44
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              "t1",
+              20
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                1
+              ],
+              "t0",
+              41
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                1
+              ],
+              "t1",
+              23
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              "t0",
+              47
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              "t1",
+              17
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              "t0",
+              45
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              "t1",
+              19
+            ],
+            [
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              "t0",
+              46
+            ],
+            [
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              "t1",
+              18
+            ],
+            [
+              [
+                1,
+                1,
+                1,
+                0
+              ],
+              "t0",
+              50
+            ],
+            [
+              [
+                1,
+                1,
+                1,
+                0
+              ],
+              "t1",
+              14
+            ]
+          ],
+          "coverage_min": 12,
+          "digest": "1cee1ab0b95cf0f0819782d465089c27148f6331ebde6642195a4ad81e495bd6",
+          "events": 768,
+          "hold_absent": true,
+          "passed": false,
+          "probe": {
+            "move": 10,
+            "sense": [
+              4,
+              2
+            ],
+            "temporal": [
+              12,
+              4
+            ],
+            "temporal_effects": 8
+          },
+          "retained": {
+            "move": 10,
+            "sense": [
+              4,
+              2
+            ],
+            "temporal": [
+              12,
+              4
+            ],
+            "temporal_effects": 8
+          },
+          "static_exact": true,
+          "table_hits": [
+            12,
+            0
+          ]
+        },
+        "return": {
+          "checkpoint_sha256": "4c35a078377ea632261237c2638d6666638586cdffbdc71a1dcc1260169e5101",
+          "choose_ms": {
+            "max": 4.450478,
+            "median": 0.3857355
+          },
+          "coverage": [
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              "t0",
+              13
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              "t1",
+              51
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "t0",
+              11
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "t1",
+              53
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              "t0",
+              21
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              "t1",
+              43
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              "t0",
+              16
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              "t1",
+              48
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              "t0",
+              12
+            ],
+            [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              "t1",
+              52
+            ],
+            [
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              "t0",
+              11
+            ],
+            [
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              "t1",
+              53
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              "t0",
+              52
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              "t1",
+              12
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                1
+              ],
+              "t0",
+              47
+            ],
+            [
+              [
+                1,
+                0,
+                0,
+                1
+              ],
+              "t1",
+              17
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              "t0",
+              48
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                0
+              ],
+              "t1",
+              16
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              "t0",
+              46
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              "t1",
+              18
+            ],
+            [
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              "t0",
+              50
+            ],
+            [
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              "t1",
+              14
+            ],
+            [
+              [
+                1,
+                1,
+                1,
+                0
+              ],
+              "t0",
+              46
+            ],
+            [
+              [
+                1,
+                1,
+                1,
+                0
+              ],
+              "t1",
+              18
+            ]
+          ],
+          "coverage_min": 11,
+          "digest": "8c28de21c8eed1fe6bbd058ebb96fd069435a82d19817b29fd62868229327981",
+          "events": 768,
+          "hold_absent": true,
+          "passed": false,
+          "probe": {
+            "move": 10,
+            "sense": [
+              4,
+              2
+            ],
+            "temporal": [
+              12,
+              4
+            ],
+            "temporal_effects": 8
+          },
+          "retained": {
+            "move": 10,
+            "sense": [
+              4,
+              2
+            ],
+            "temporal": [
+              12,
+              4
+            ],
+            "temporal_effects": 8
+          },
+          "static_exact": true,
+          "table_hits": [
+            12,
+            0
+          ]
+        }
+      }
+    },
+    "numpy": "2.3.5",
+    "passed": false,
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "rss_kib": 31092,
+    "seconds": 5.088965195000128
+  },
+  "audit": {
+    "audit": "self arithmetic audit, not independent replication",
+    "branches": {
+      "frozen": {
+        "inversion": {
+          "count": 768,
+          "coverage_min": 0,
+          "checks": {
+            "endpoint": [
+              6,
+              16,
+              8,
+              10
+            ],
+            "_retained": [
+              6,
+              16,
+              8,
+              10
+            ]
+          },
+          "checkpoint_verified": true,
+          "pass_contract": true
+        },
+        "return": {
+          "count": 768,
+          "coverage_min": 0,
+          "checks": {
+            "endpoint": [
+              6,
+              16,
+              8,
+              10
+            ],
+            "_retained": [
+              6,
+              16,
+              8,
+              10
+            ]
+          },
+          "checkpoint_verified": true,
+          "pass_contract": true
+        }
+      },
+      "revision": {
+        "inversion": {
+          "count": 768,
+          "coverage_min": 17,
+          "checks": {
+            "endpoint": [
+              6,
+              16,
+              8,
+              10
+            ],
+            "_retained": [
+              6,
+              16,
+              8,
+              10
+            ]
+          },
+          "checkpoint_verified": true,
+          "pass_contract": true
+        },
+        "return": {
+          "count": 768,
+          "coverage_min": 16,
+          "checks": {
+            "endpoint": [
+              6,
+              16,
+              8,
+              10
+            ],
+            "_retained": [
+              6,
+              16,
+              8,
+              10
+            ]
+          },
+          "checkpoint_verified": true,
+          "pass_contract": true
+        }
+      },
+      "unchanged": {
+        "inversion": {
+          "count": 768,
+          "coverage_min": 12,
+          "checks": {
+            "endpoint": [
+              6,
+              16,
+              8,
+              10
+            ],
+            "_retained": [
+              6,
+              16,
+              8,
+              10
+            ]
+          },
+          "checkpoint_verified": true,
+          "pass_contract": false
+        },
+        "return": {
+          "count": 768,
+          "coverage_min": 11,
+          "checks": {
+            "endpoint": [
+              6,
+              16,
+              8,
+              10
+            ],
+            "_retained": [
+              6,
+              16,
+              8,
+              10
+            ]
+          },
+          "checkpoint_verified": true,
+          "pass_contract": false
+        }
+      }
+    },
+    "global_pass": false,
+    "reason": "unchanged coverage minima 12 and 11 below 16"
+  },
+  "execution_wall_seconds": 5.252,
+  "cap_seconds": 120,
+  "closure_local_calculation_conservative_seconds": 30,
+  "charged_upper_bound_seconds": 35.252,
+  "disposition": "negative_joint_coverage_control_no_tuning_no_promotion",
+  "limitations": [
+    "one recovered subject; no independent replication",
+    "CI checked for pinned head push/schedule/workflow_dispatch/pull_request and combined status, no repository-wide listing exposed",
+    "global contract not met; local revision witness descriptive only"
+  ]
+}
