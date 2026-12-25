@@ -581,3 +581,6 @@ Usuario aprueba NeuroCore unificado independiente. [Hoja de ruta](protocols/NC_U
 
 ## NC-U4-F — PASS técnico de múltiples instancias (22/12/2026)
 [Cierre](evidence/NC_U4_F_closure_20261222.md), [manifiesto](evidence/NC_U4_F/manifest.json): clones U4-D N1/4/16, dos rondas,1680 decisiones,1344 casos exactos, aislamiento/restore/paridad PASS. Mediana choose ~0.37–0.38ms, RSS proceso 29656/30832/34596KiB, tiempo2.430s, cap120 cerrado, readback ZIP exacto. No población ni mejora cognitiva; U4-E NO PASS intacto. Próxima revisión documental de oportunidad de representaciones adquiridas/memoria más larga sin reabrir STOP.
+
+## NC-U4-G — PASS técnico-funcional de escritura selectiva (25/12/2026)
+[Contrato](protocols/NC_U4_G_selective_contract.md), [cierre](evidence/NC_U4_G_closure_20261225.md), [manifiesto](evidence/NC_U4_G/manifest.json). Preflight y seis brazos PASS, 12288 decisiones, 6222 exploratorias, SELECT 32/32 ambas relevancias, FIX 32/16, FULL 32/32, retención activa y restores exactos, regresión sense6/6 temporal16/16 efectos8/8 navegación10/10, filas antiguas exactas. Deriva de scores ridge documentada, no paridad numérica ni promoción. Archivo íntegro readback exacto, run 11.524s, auditor 0.186s, cap180 cerrado. U4-E NO PASS y STOP preservados. Próxima revisión de entrega acumulativa interna, sin integración ni nuevo banco por inercia.
