@@ -587,3 +587,6 @@ Usuario aprueba NeuroCore unificado independiente. [Hoja de ruta](protocols/NC_U
 
 ## NC-U4 — revisión de entrega y visor G (25/12/2026)
 [Revisión](evidence/NC_U4_delivery_readiness_20261225.md), [entrega](evidence/NC_U4_G_viewer_delivery_20261225.md). Visor HTML offline de journals G, 6 brazos, 768 bloques, 192 sondas; verificación DOM modelado 192 consultas/12 rangos, readback exacto. No inferencia, render real ni integración. Cap técnico60 cerrado; U4-D intacto. Próxima evaluación de frontera de namespace/configuración y deriva de interpolación sólo si identificable, sin nuevo banco por inercia.
+
+## NC-U4-H — PASS técnico de aislamiento de interpolación (25/12/2026)
+[Contrato](protocols/NC_U4_H_namespace_contract.md), [cierre](evidence/NC_U4_H_closure_20261225.md), [manifiesto](evidence/NC_U4_H/manifest.json). 6 checkpoints G, sin entrenamiento; partición optativa por bit reservado del cue, D y G scores/perfiles/utilidades delta0.0 en sondas, 6/6 restores, filas/gate exactos, G holdout32/32 SELECT/FULL y FIX32/16, regresión D6/16/8/10. Run2.324s, audit .055s, cap60 cerrado, readback ZIP exacto. No promoción, no cambio de U4-E NO PASS ni gates. Próxima frontera consumidor abstracto local, evaluar reutilización de API/servidor antes de nueva implementación; integración/release crítica.
