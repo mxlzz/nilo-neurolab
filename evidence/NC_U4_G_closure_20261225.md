@@ -1,0 +1,17 @@
+# NC-U4-G — PASS técnico-funcional local (25/12/2026)
+[Contrato](../protocols/NC_U4_G_selective_contract.md) prospectivo commit 90ba66da03b5e3f59b4de238aae45c317e8b9fc1, [módulo](../neurocore/selective_port.py) 0b64f089a6eccc9975901997a8589faaa27a6ae2, [runner](../experiments/ncu4g.py) 16624bbe5f4979212841ff4965a3d49ecf57b420, [auditor](../experiments/ncu4g_audit.py) a4dc655aed3cec75fbe03cb8403d26d3980ce019, [manifiesto](NC_U4_G/manifest.json) commit 7d6ebe8a739eeb9390137a82f2c4e85003261d62. Base fijada dd989c68a8737f8f840dd50dea2cf1309a98e85f. Preflight PASS antes de datos; 17 fuentes heredadas cotejadas exactas. 6 brazos completos, 12.288 decisiones con feedback, 6222 exploratorias, 384 sondas holdout/retención, 384 episodios activos sin feedback; además regresión. Sin fallos de ejecución ni tuning. Una instancia recuperada, no seis independientes.
+| Caso / brazo | puerta | holdout y retención | min exploración | min clave/acción | regresión |
+|---|---:|---:|---:|---:|---|
+| 0 SELECT | 0 |32/32|236|245|PASS|
+| 0 FIX |0|32/32|236|245|PASS|
+| 0 FULL |0|32/32|236|58|PASS|
+| 2 SELECT |2|32/32|236|242|PASS|
+| 2 FIX |0|16/32|236|493|PASS (techo)|
+| 2 FULL |2|32/32|236|49|PASS|
+Cada brazo: sense 6/6, temporal 16/16, efectos 8/8, navegación 10/10; filas antiguas exactas, snapshot/restauración y continuación exactas, parámetros invariantes con 64 episodios activos sin feedback. Auditor aritmético separado del runner reprodujo gate, pérdidas, conteos, cobertura, ranking, resultados, regresión y filas a partir de diarios/snapshots sin importar candidato. Es autoverificación, no auditor independiente ni replay de todas las transiciones RNG.
+## Límites y decisión
+El principio CR8 funciona en esta capa configurada, no se aprende la estructura de las fuentes ni una representación neuronal abierta. FULL basta, sin ventaja comparativa científica; orden holdout nuevo pero bits ya vistos. El namespace distingue claves pero comparte ajuste ridge: puntajes heredados cambiaron (máx. SELECT caso2 0.3043015868, FULL ~0.38660943); perfil max diferencia 0.02302314286 en FIX caso2; ranking/efectos y filas exactos. No prometer paridad numérica general, robustez adversarial, inversión, selección sin trazas auxiliares, población, integración, release ni promoción. U4-D preservado intacto; U4-E NO PASS y todos STOP/gates intactos. API experimental idle-only, dependiente de pending[4]; no extrapolar cobertura de guardas a una API pública.
+## Persistencia
+Archivo íntegro privado 54 entradas, 287342 bytes SHA256 a45b254edc96961538c39b184cefd9a19b790d262e57de64591b4e796bd96816, Library libfile_512c2cb924bc8191bd582dd17d97f4e2 versión 0, readback byte por byte. Incluye contrato, fuentes congeladas, checkpoint inicial, seis finales, diarios, probes, logs, auditor y hashes. Run 11.524 s wall, auditor 0.186 s; cap180 cerrado con cargo conservador30s, no saldo. Sin CI, gasto, instalaciones u otros repos.
+## Continuidad
+U4-G queda cerrado PASS dentro de alcance. Siguiente paso ordinario: revisión de entrega interna acumulativa U4-D/G: frontera de compatibilidad (incluida contaminación de interpolación), API óptativa/guardas, costos y criterios concretos de demostrador reproducible sin cambiar gates. No introducir otra hipótesis ni repetir estos casos; si exige release/integración, nueva orientación o cambio sustantivo del contrato, elevar decisión crítica. Priorizar entrega usable y no proliferar bancos de ensayo.
