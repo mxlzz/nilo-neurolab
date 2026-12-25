@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "5261838096eac50fa48752064d09e7ff8a45f2d9",
+  "source_commit": "8991ed5c5294a4b75f77d41cab8214fe23faaaae",
   "updated_at": "2026-12-25",
-  "status": "NC_U4_G_closed_pass_local",
+  "status": "NC_U4_G_delivered_offline_review_closed",
   "stage": "NC_U4",
-  "current_task": "NC_U4_delivery_readiness_review",
-  "next_action": "Revisión de entrega interna acumulativa U4-D/G: contrastar compatibilidad, impacto de deriva ridge compartida, API optativa/guardas, recursos y demostrador reproducible. Evitar nuevos bancos o tuning por inercia; mantener U4-D disponible. Escalar sólo si requiere integración/release, cambio sustantivo de gates, nueva orientación o recursos no autorizados.",
-  "acceptance": "U4-G seis brazos PASS local: SELECT32/32 ambos casos, FIX32/16, FULL32/32; 12288 decisiones; regresión 6/16/8/10, fila antigua exacta, restore y retención activa. Deriva scores heredados documentada; no paridad numérica ni promoción. U4-E NO PASS intacto.",
+  "current_task": "NC_U4_G_namespace_and_consumer_boundary_review",
+  "next_action": "Evaluar técnicamente si separar namespace de interpolación (cue adicional/configuración o predictor particionado) y endurecer interfaz optativa aporta valor concreto para consumidor abstracto, sin tocar U4-D/V1, sin rescatar E ni promover G por inercia. Preregistrar sólo unidad ordinaria con oportunidad identificable. Si requiere orientación/gates/integración/release, elevar decisión crítica.",
+  "acceptance": "U4-G seis brazos PASS local: SELECT32/32 ambos casos, FIX32/16, FULL32/32; 12288 decisiones; regresión 6/16/8/10, fila antigua exacta, restore y retención activa. Deriva scores heredados documentada; no paridad numérica ni promoción. U4-E NO PASS intacto. Revisión entrega y visor G offline verificados (DOM modelado, 192 interacciones, readback exacto), no inferencia.",
   "authorization": {
     "route": "NC-U",
     "user_approval": "2026-12-14: Apruebo el nuevo plan maestro de desarrollo acumulativo de NeuroCore, independiente de Nilo y BodyLab. Actualizá la documentación canónica, preservá las evidencias y restricciones científicas, e iniciá NC-U1. Reutilizá soluciones existentes, agrupá las validaciones y continuá autónomamente hasta necesitar una intervención crítica.",
@@ -98,15 +98,16 @@
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Revisión de entrega interna U4-D/G sin cap activo; no cálculo automáticamente. Contrato prospectivo si se identifica nueva unidad ordinaria justificada.",
+  "future_execution_dependency": "Evaluación documental de frontera namespace/consumidor; cap0, no ejecución automática. Necesita contrato prospectivo si se identifica oportunidad.",
   "active_units": [],
   "parallel_limit": 3,
   "read_next": [
+    "evidence/NC_U4_G_viewer_delivery_20261225.md",
+    "evidence/NC_U4_delivery_readiness_20261225.md",
     "evidence/NC_U4_G_closure_20261225.md",
-    "evidence/NC_U4_G/manifest.json",
     "protocols/NC_U4_G_selective_contract.md",
-    "protocols/NC_U_ROADMAP.md",
-    "evidence/NC_U4_D_disposition_20261220.md"
+    "neurocore/selective_port.py",
+    "neurocore/predictive_context.py"
   ],
   "evidence_refs": [
     "evidence/NC5_0_closure_20261212.md",
@@ -201,7 +202,9 @@
     "evidence/NC_U4_representation_opportunity_20261222.md",
     "protocols/NC_U4_G_selective_contract.md",
     "evidence/NC_U4_G_closure_20261225.md",
-    "evidence/NC_U4_G/manifest.json"
+    "evidence/NC_U4_G/manifest.json",
+    "evidence/NC_U4_delivery_readiness_20261225.md",
+    "evidence/NC_U4_G_viewer_delivery_20261225.md"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -214,11 +217,11 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "5261838096eac50fa48752064d09e7ff8a45f2d9",
+  "last_confirmed_non_state_write": "8991ed5c5294a4b75f77d41cab8214fe23faaaae",
   "transaction": {
     "mode": "sequential_verified_git_commits",
-    "base_commit": "dd989c68a8737f8f840dd50dea2cf1309a98e85f",
-    "last_non_state_commit": "5261838096eac50fa48752064d09e7ff8a45f2d9",
-    "record": "evidence/NC_U4_G_closure_20261225.md"
+    "base_commit": "a95920615924ce03ffec41823efd620374310f3f",
+    "last_non_state_commit": "8991ed5c5294a4b75f77d41cab8214fe23faaaae",
+    "record": "evidence/NC_U4_G_viewer_delivery_20261225.md"
   }
 }
