@@ -584,3 +584,6 @@ Usuario aprueba NeuroCore unificado independiente. [Hoja de ruta](protocols/NC_U
 
 ## NC-U4-G — PASS técnico-funcional de escritura selectiva (25/12/2026)
 [Contrato](protocols/NC_U4_G_selective_contract.md), [cierre](evidence/NC_U4_G_closure_20261225.md), [manifiesto](evidence/NC_U4_G/manifest.json). Preflight y seis brazos PASS, 12288 decisiones, 6222 exploratorias, SELECT 32/32 ambas relevancias, FIX 32/16, FULL 32/32, retención activa y restores exactos, regresión sense6/6 temporal16/16 efectos8/8 navegación10/10, filas antiguas exactas. Deriva de scores ridge documentada, no paridad numérica ni promoción. Archivo íntegro readback exacto, run 11.524s, auditor 0.186s, cap180 cerrado. U4-E NO PASS y STOP preservados. Próxima revisión de entrega acumulativa interna, sin integración ni nuevo banco por inercia.
+
+## NC-U4 — revisión de entrega y visor G (25/12/2026)
+[Revisión](evidence/NC_U4_delivery_readiness_20261225.md), [entrega](evidence/NC_U4_G_viewer_delivery_20261225.md). Visor HTML offline de journals G, 6 brazos, 768 bloques, 192 sondas; verificación DOM modelado 192 consultas/12 rangos, readback exacto. No inferencia, render real ni integración. Cap técnico60 cerrado; U4-D intacto. Próxima evaluación de frontera de namespace/configuración y deriva de interpolación sólo si identificable, sin nuevo banco por inercia.
