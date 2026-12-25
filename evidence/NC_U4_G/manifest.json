@@ -1,0 +1,1544 @@
+{
+  "base_commit": "dd989c68a8737f8f840dd50dea2cf1309a98e85f",
+  "contract_commit": "90ba66da03b5e3f59b4de238aae45c317e8b9fc1",
+  "source_commit": "16624bbe5f4979212841ff4965a3d49ecf57b420",
+  "audit_commit": "a4dc655aed3cec75fbe03cb8403d26d3980ce019",
+  "source_checkpoint_sha256": "7ef7980bf22cec24b3723b0a612f230f3b9af8c8ecc4d74c2424236b20277942",
+  "archive": {
+    "name": "NC-U4-G_evidence_20261225.zip",
+    "library_file_id": "libfile_512c2cb924bc8191bd582dd17d97f4e2",
+    "file_id": "file_000000003874920eb4ea7fb049b3bae8",
+    "version": 0,
+    "bytes": 287342,
+    "sha256": "a45b254edc96961538c39b184cefd9a19b790d262e57de64591b4e796bd96816",
+    "readback": "exact",
+    "entries": 54,
+    "files": {
+      "g-log/audit.log": {
+        "bytes": 1303,
+        "sha256": "dacfec6c525894f99c064d3b5a74f5069f533779d790f5d2d215f3f14332ef81"
+      },
+      "g-log/run.log": {
+        "bytes": 44,
+        "sha256": "bc2eda79a1ce6d02756d936f0b9abc07eb00910bb8df8a2808954b770ae9e996"
+      },
+      "g-results/0_FIX/checkpoint.json": {
+        "bytes": 135511,
+        "sha256": "266cddbbe26f3c80341da0e52a51deb2ddfbf4f3112babeb893955eafd951a6b"
+      },
+      "g-results/0_FIX/probes.json": {
+        "bytes": 37789,
+        "sha256": "d1b956ac0c225f334d439714c082b4934b76f605efc6718d474511a7a1616d34"
+      },
+      "g-results/0_FIX/summary.json": {
+        "bytes": 716,
+        "sha256": "b47246861f100d1efdf2c27aa6db0979776d3c80e7bb5a61052d2ca64e5294a9"
+      },
+      "g-results/0_FIX/train.jsonl": {
+        "bytes": 413934,
+        "sha256": "e26a6a18a6c2e5b8621788477ef25ec9b8a265234fd8d4740fa12e2524128e62"
+      },
+      "g-results/0_FULL/checkpoint.json": {
+        "bytes": 138275,
+        "sha256": "77cfc368c65136eab4e35d812b39ea646732fc7e61e2cf44b76931b84aded03b"
+      },
+      "g-results/0_FULL/probes.json": {
+        "bytes": 36349,
+        "sha256": "ad079f767f37f4911920fde7c6e4d084ded8392f8467ea6e340754677db5edef"
+      },
+      "g-results/0_FULL/summary.json": {
+        "bytes": 715,
+        "sha256": "2fdd03c453bef6735041f75b8ac5bbfb96b9185b622dda70d3f43b20524e96fb"
+      },
+      "g-results/0_FULL/train.jsonl": {
+        "bytes": 404638,
+        "sha256": "0345e25d660b6b03f4e940850f27a6ce8dfdf114c363a8321358befa629cd49e"
+      },
+      "g-results/0_SELECT/checkpoint.json": {
+        "bytes": 135514,
+        "sha256": "110f4b84f147187dcb40f9c784a8e3a64c3654fd700bc6faf9c9387fbd5740d8"
+      },
+      "g-results/0_SELECT/probes.json": {
+        "bytes": 37789,
+        "sha256": "d1b956ac0c225f334d439714c082b4934b76f605efc6718d474511a7a1616d34"
+      },
+      "g-results/0_SELECT/summary.json": {
+        "bytes": 716,
+        "sha256": "d7a41b7a46569e8b35ce216d5a54faeab8bb30a44fff0aa7f565328ef8494c8a"
+      },
+      "g-results/0_SELECT/train.jsonl": {
+        "bytes": 413934,
+        "sha256": "e26a6a18a6c2e5b8621788477ef25ec9b8a265234fd8d4740fa12e2524128e62"
+      },
+      "g-results/2_FIX/checkpoint.json": {
+        "bytes": 135638,
+        "sha256": "ff582be33a2e32364ddf3a698fb0417b13da723b096e3e2a6386d40f9f5b8729"
+      },
+      "g-results/2_FIX/probes.json": {
+        "bytes": 39257,
+        "sha256": "fe99f3f3864d36918756c572e463942c2db2ecb3b2da7b9e621fad33015e7471"
+      },
+      "g-results/2_FIX/summary.json": {
+        "bytes": 716,
+        "sha256": "0d7d39482589a2ef7d1c9e22561b895f88a82e0a7a614955023ca271e8451109"
+      },
+      "g-results/2_FIX/train.jsonl": {
+        "bytes": 443732,
+        "sha256": "dcb9eb1b7f7f657bd88418f443549e9deb876673a75d902bac66faf69cd3281b"
+      },
+      "g-results/2_FULL/checkpoint.json": {
+        "bytes": 138269,
+        "sha256": "b0c5eb790a89cb07fe6f61bde35d5aefb68339c5882915563d70bdfb59a3430c"
+      },
+      "g-results/2_FULL/probes.json": {
+        "bytes": 35869,
+        "sha256": "a18e192c36c8c932c054823f30c27616f4ed984fd62c7028e0061273e1838060"
+      },
+      "g-results/2_FULL/summary.json": {
+        "bytes": 715,
+        "sha256": "c65ee0a2ab8352f8117078fa569bbf9a981665d002be9181f49b6611936c991f"
+      },
+      "g-results/2_FULL/train.jsonl": {
+        "bytes": 405460,
+        "sha256": "6404bc19be15a25c6ad4c46edaa7d6d176c75ee598e407869f2828662aa9de3a"
+      },
+      "g-results/2_SELECT/checkpoint.json": {
+        "bytes": 136592,
+        "sha256": "b31fa8da4a7225a850943376f5be3f96eaa32c8aa0ccf9c4d0c71f0e8d3fa754"
+      },
+      "g-results/2_SELECT/probes.json": {
+        "bytes": 37729,
+        "sha256": "b2ba33add18a5de1760af3db924aadb66ca01f3644bf23b875a13f540f68d087"
+      },
+      "g-results/2_SELECT/summary.json": {
+        "bytes": 716,
+        "sha256": "223f92151794f074214a432452764d0f75cc18aea7b90f13526f260e3b993c6e"
+      },
+      "g-results/2_SELECT/train.jsonl": {
+        "bytes": 415065,
+        "sha256": "afa97ab76ee1cdefc334638529bb48002112445f96f76644fe62bb0155a4d4a4"
+      },
+      "g-results/audit.json": {
+        "bytes": 2021,
+        "sha256": "a2ecc6fd6774856c01a38dd17de88d81815f1cfb614079669be240fcb3b662b0"
+      },
+      "g-results/ledger.jsonl": {
+        "bytes": 514,
+        "sha256": "86f25cbffe2d50c2d72abddfb3fc69684da3daa24f6d8fdfa1275843c181c535"
+      },
+      "g-results/preflight.json": {
+        "bytes": 10974,
+        "sha256": "2e7157248a098d79575b91f6bda0b0daaf8ed1f53d5e4dc4b3cc95f97d12e0f2"
+      },
+      "g-results/summary.json": {
+        "bytes": 4504,
+        "sha256": "46369765453dfbedd1ca35ef8ce833adc6fdc3b630439fb346ed418fcf9d1a9f"
+      },
+      "source/delivery/checkpoint.json": {
+        "bytes": 85333,
+        "sha256": "7ef7980bf22cec24b3723b0a612f230f3b9af8c8ecc4d74c2424236b20277942"
+      },
+      "source/experiments/ncu3.py": {
+        "bytes": 10708,
+        "sha256": "8b30ab988328622dcf790d6a030f90ef98f3fd2358dd980143595a00b1fa52e6"
+      },
+      "source/experiments/ncu4c.py": {
+        "bytes": 9638,
+        "sha256": "0de6390b0958ea7505235e9fb7caa2b6aea69b911b4bba3f1aa0e700beea2415"
+      },
+      "source/experiments/ncu4d.py": {
+        "bytes": 12006,
+        "sha256": "55a129139a592488a6024c57652aa37a9c5afcb775fbce887d70c18653e2d1a3"
+      },
+      "source/experiments/ncu4e.py": {
+        "bytes": 6999,
+        "sha256": "94c27320ebedb238bc43f4cb7110d647686159bb5fac1f9567cb71ae22a52bab"
+      },
+      "source/experiments/ncu4g.py": {
+        "bytes": 6039,
+        "sha256": "c43616b2ca2fcebf6db20c746f96277332a89ca8e7ced5dfa4143b796f868041"
+      },
+      "source/experiments/ncu4g_audit.py": {
+        "bytes": 4407,
+        "sha256": "549b23509b8172ab0d6fb1c3e83401e80755f0aee13449bede72e8cef9733ca7"
+      },
+      "source/neurocore/api_unified.py": {
+        "bytes": 5202,
+        "sha256": "37b77e19d07d83309fd64fa27800757668e1ed8c34e3b0c74bd51a71e92ccf82"
+      },
+      "source/neurocore/core_v024.py": {
+        "bytes": 11656,
+        "sha256": "6c9c531de64794bc92c14171cb165330d03d5c7810c7de99f050d9c8a76ba9c7"
+      },
+      "source/neurocore/dynamic_actions.py": {
+        "bytes": 9816,
+        "sha256": "87ef7d873a6b76ddd3270733c3d43a841289cbe8eaa77f4377a6a91d34e0b654"
+      },
+      "source/neurocore/history_reference.py": {
+        "bytes": 6238,
+        "sha256": "8427f02dda0d33a2f2b899a6db765720a1915b68d26cb1ab6c84ac8b5ec124f3"
+      },
+      "source/neurocore/multioutcome.py": {
+        "bytes": 5346,
+        "sha256": "ad6adc01f98de3c33cf0b094e70543a13689bca725f1de1c0f8d753c7c1caf77"
+      },
+      "source/neurocore/optimized_predictor.py": {
+        "bytes": 2454,
+        "sha256": "7b5f89e53ae2e0582a154b7022389db0efe11d65a3dff08ae9a5fc757673184e"
+      },
+      "source/neurocore/predictive_context.py": {
+        "bytes": 6686,
+        "sha256": "d7f2289fad16e3a48da41bf80f2611b8991dfb1a8a45833f6c81271c37c4e9f9"
+      },
+      "source/neurocore/predictive_core.py": {
+        "bytes": 5185,
+        "sha256": "3dbf6c99c56075a792444e73d687b4fae1b6ace38fa515f0b72f0a87b4e7c561"
+      },
+      "source/neurocore/relative_core.py": {
+        "bytes": 2807,
+        "sha256": "f6ac8847857847635699eb0d661a14956b761fd4aae79dedbb903b10aad76422"
+      },
+      "source/neurocore/selective_port.py": {
+        "bytes": 5029,
+        "sha256": "89478908e25b1f6a0e623658d4165b5915ff99a0de8bc337617a6ddab5b95e85"
+      },
+      "source/neurocore/sensor_frame.py": {
+        "bytes": 2939,
+        "sha256": "169cde1659785edcaa13a7dea61118bdfb07994d8fe02fc55da8c4090929df71"
+      },
+      "source/neurocore/sequential_core.py": {
+        "bytes": 3263,
+        "sha256": "006c549a2be848dfb0f8338a20db6a57f8d05218c26a735ddc72860edda28596"
+      },
+      "source/neurocore/temporal_port.py": {
+        "bytes": 4996,
+        "sha256": "a824006c5113218f5f153b1e85258ffaf511e9d95d5fd4c4103b8f887f65e98c"
+      },
+      "source/neurocore/unified_core.py": {
+        "bytes": 5388,
+        "sha256": "5b8ce6ce6129e02be025793237816d0e3f6991f261fadf495523f80021f38ed7"
+      },
+      "source/protocols/NC_U4_G_selective_contract.md": {
+        "bytes": 4783,
+        "sha256": "02a85161c519a58d65ea8d6293682272663606e0fe401d583b1a9ca386c78bc7"
+      },
+      "source_verification.json": {
+        "bytes": 2506,
+        "sha256": "dbf096ad3ba03bf0679efa84fc2f8cb54a8e02f842a167c9e48c65ade4235c03"
+      }
+    }
+  },
+  "summary": {
+    "arms": {
+      "0_FIX": {
+        "checkpoint_sha256": "266cddbbe26f3c80341da0e52a51deb2ddfbf4f3112babeb893955eafd951a6b",
+        "exploration_min": 236,
+        "gate": 0,
+        "gate_state": {
+          "errors": [
+            13.440404648425142,
+            530.9439283017772,
+            530.0326237787347
+          ],
+          "models": [
+            [
+              [
+                0,
+                0,
+                "t0"
+              ],
+              [
+                1,
+                1,
+                1,
+                251
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                "t1"
+              ],
+              [
+                271,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                "t0"
+              ],
+              [
+                245,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                "t1"
+              ],
+              [
+                1,
+                1,
+                1,
+                274
+              ]
+            ],
+            [
+              [
+                1,
+                0,
+                "t0"
+              ],
+              [
+                125,
+                1,
+                1,
+                135
+              ]
+            ],
+            [
+              [
+                1,
+                0,
+                "t1"
+              ],
+              [
+                130,
+                1,
+                1,
+                137
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                "t0"
+              ],
+              [
+                121,
+                1,
+                1,
+                117
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                "t1"
+              ],
+              [
+                142,
+                1,
+                1,
+                138
+              ]
+            ],
+            [
+              [
+                2,
+                0,
+                "t0"
+              ],
+              [
+                117,
+                1,
+                1,
+                136
+              ]
+            ],
+            [
+              [
+                2,
+                0,
+                "t1"
+              ],
+              [
+                130,
+                1,
+                1,
+                139
+              ]
+            ],
+            [
+              [
+                2,
+                1,
+                "t0"
+              ],
+              [
+                129,
+                1,
+                1,
+                116
+              ]
+            ],
+            [
+              [
+                2,
+                1,
+                "t1"
+              ],
+              [
+                142,
+                1,
+                1,
+                136
+              ]
+            ]
+          ],
+          "n": 1037
+        },
+        "hits": 32,
+        "key_min": 245,
+        "old_exact": true,
+        "passed": true,
+        "regression": {
+          "move": 10,
+          "sense": [
+            4,
+            2
+          ],
+          "temporal": [
+            12,
+            4
+          ],
+          "temporal_effects": 8
+        },
+        "restore": true,
+        "retained": 32,
+        "retention": true
+      },
+      "0_FULL": {
+        "checkpoint_sha256": "77cfc368c65136eab4e35d812b39ea646732fc7e61e2cf44b76931b84aded03b",
+        "exploration_min": 236,
+        "gate": 0,
+        "gate_state": {
+          "errors": [
+            13.440404648425142,
+            530.9439283017772,
+            530.0326237787347
+          ],
+          "models": [
+            [
+              [
+                0,
+                0,
+                "t0"
+              ],
+              [
+                1,
+                1,
+                1,
+                251
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                "t1"
+              ],
+              [
+                271,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                "t0"
+              ],
+              [
+                245,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                "t1"
+              ],
+              [
+                1,
+                1,
+                1,
+                274
+              ]
+            ],
+            [
+              [
+                1,
+                0,
+                "t0"
+              ],
+              [
+                125,
+                1,
+                1,
+                135
+              ]
+            ],
+            [
+              [
+                1,
+                0,
+                "t1"
+              ],
+              [
+                130,
+                1,
+                1,
+                137
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                "t0"
+              ],
+              [
+                121,
+                1,
+                1,
+                117
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                "t1"
+              ],
+              [
+                142,
+                1,
+                1,
+                138
+              ]
+            ],
+            [
+              [
+                2,
+                0,
+                "t0"
+              ],
+              [
+                117,
+                1,
+                1,
+                136
+              ]
+            ],
+            [
+              [
+                2,
+                0,
+                "t1"
+              ],
+              [
+                130,
+                1,
+                1,
+                139
+              ]
+            ],
+            [
+              [
+                2,
+                1,
+                "t0"
+              ],
+              [
+                129,
+                1,
+                1,
+                116
+              ]
+            ],
+            [
+              [
+                2,
+                1,
+                "t1"
+              ],
+              [
+                142,
+                1,
+                1,
+                136
+              ]
+            ]
+          ],
+          "n": 1037
+        },
+        "hits": 32,
+        "key_min": 58,
+        "old_exact": true,
+        "passed": true,
+        "regression": {
+          "move": 10,
+          "sense": [
+            4,
+            2
+          ],
+          "temporal": [
+            12,
+            4
+          ],
+          "temporal_effects": 8
+        },
+        "restore": true,
+        "retained": 32,
+        "retention": true
+      },
+      "0_SELECT": {
+        "checkpoint_sha256": "110f4b84f147187dcb40f9c784a8e3a64c3654fd700bc6faf9c9387fbd5740d8",
+        "exploration_min": 236,
+        "gate": 0,
+        "gate_state": {
+          "errors": [
+            13.440404648425142,
+            530.9439283017772,
+            530.0326237787347
+          ],
+          "models": [
+            [
+              [
+                0,
+                0,
+                "t0"
+              ],
+              [
+                1,
+                1,
+                1,
+                251
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                "t1"
+              ],
+              [
+                271,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                "t0"
+              ],
+              [
+                245,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                "t1"
+              ],
+              [
+                1,
+                1,
+                1,
+                274
+              ]
+            ],
+            [
+              [
+                1,
+                0,
+                "t0"
+              ],
+              [
+                125,
+                1,
+                1,
+                135
+              ]
+            ],
+            [
+              [
+                1,
+                0,
+                "t1"
+              ],
+              [
+                130,
+                1,
+                1,
+                137
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                "t0"
+              ],
+              [
+                121,
+                1,
+                1,
+                117
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                "t1"
+              ],
+              [
+                142,
+                1,
+                1,
+                138
+              ]
+            ],
+            [
+              [
+                2,
+                0,
+                "t0"
+              ],
+              [
+                117,
+                1,
+                1,
+                136
+              ]
+            ],
+            [
+              [
+                2,
+                0,
+                "t1"
+              ],
+              [
+                130,
+                1,
+                1,
+                139
+              ]
+            ],
+            [
+              [
+                2,
+                1,
+                "t0"
+              ],
+              [
+                129,
+                1,
+                1,
+                116
+              ]
+            ],
+            [
+              [
+                2,
+                1,
+                "t1"
+              ],
+              [
+                142,
+                1,
+                1,
+                136
+              ]
+            ]
+          ],
+          "n": 1037
+        },
+        "hits": 32,
+        "key_min": 245,
+        "old_exact": true,
+        "passed": true,
+        "regression": {
+          "move": 10,
+          "sense": [
+            4,
+            2
+          ],
+          "temporal": [
+            12,
+            4
+          ],
+          "temporal_effects": 8
+        },
+        "restore": true,
+        "retained": 32,
+        "retention": true
+      },
+      "2_FIX": {
+        "checkpoint_sha256": "ff582be33a2e32364ddf3a698fb0417b13da723b096e3e2a6386d40f9f5b8729",
+        "exploration_min": 236,
+        "gate": 0,
+        "gate_state": {
+          "errors": [
+            529.9138005194746,
+            530.7680097813986,
+            13.440373178109787
+          ],
+          "models": [
+            [
+              [
+                0,
+                0,
+                "t0"
+              ],
+              [
+                116,
+                1,
+                1,
+                136
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                "t1"
+              ],
+              [
+                130,
+                1,
+                1,
+                142
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                "t0"
+              ],
+              [
+                129,
+                1,
+                1,
+                117
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                "t1"
+              ],
+              [
+                139,
+                1,
+                1,
+                136
+              ]
+            ],
+            [
+              [
+                1,
+                0,
+                "t0"
+              ],
+              [
+                132,
+                1,
+                1,
+                128
+              ]
+            ],
+            [
+              [
+                1,
+                0,
+                "t1"
+              ],
+              [
+                128,
+                1,
+                1,
+                139
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                "t0"
+              ],
+              [
+                113,
+                1,
+                1,
+                125
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                "t1"
+              ],
+              [
+                141,
+                1,
+                1,
+                139
+              ]
+            ],
+            [
+              [
+                2,
+                0,
+                "t0"
+              ],
+              [
+                1,
+                1,
+                1,
+                252
+              ]
+            ],
+            [
+              [
+                2,
+                0,
+                "t1"
+              ],
+              [
+                268,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                1,
+                "t0"
+              ],
+              [
+                244,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                1,
+                "t1"
+              ],
+              [
+                1,
+                1,
+                1,
+                277
+              ]
+            ]
+          ],
+          "n": 1037
+        },
+        "hits": 16,
+        "key_min": 493,
+        "old_exact": true,
+        "passed": true,
+        "regression": {
+          "move": 10,
+          "sense": [
+            4,
+            2
+          ],
+          "temporal": [
+            12,
+            4
+          ],
+          "temporal_effects": 8
+        },
+        "restore": true,
+        "retained": 16,
+        "retention": true
+      },
+      "2_FULL": {
+        "checkpoint_sha256": "b0c5eb790a89cb07fe6f61bde35d5aefb68339c5882915563d70bdfb59a3430c",
+        "exploration_min": 236,
+        "gate": 2,
+        "gate_state": {
+          "errors": [
+            529.9138005194746,
+            530.7680097813986,
+            13.440373178109787
+          ],
+          "models": [
+            [
+              [
+                0,
+                0,
+                "t0"
+              ],
+              [
+                116,
+                1,
+                1,
+                136
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                "t1"
+              ],
+              [
+                130,
+                1,
+                1,
+                142
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                "t0"
+              ],
+              [
+                129,
+                1,
+                1,
+                117
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                "t1"
+              ],
+              [
+                139,
+                1,
+                1,
+                136
+              ]
+            ],
+            [
+              [
+                1,
+                0,
+                "t0"
+              ],
+              [
+                132,
+                1,
+                1,
+                128
+              ]
+            ],
+            [
+              [
+                1,
+                0,
+                "t1"
+              ],
+              [
+                128,
+                1,
+                1,
+                139
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                "t0"
+              ],
+              [
+                113,
+                1,
+                1,
+                125
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                "t1"
+              ],
+              [
+                141,
+                1,
+                1,
+                139
+              ]
+            ],
+            [
+              [
+                2,
+                0,
+                "t0"
+              ],
+              [
+                1,
+                1,
+                1,
+                252
+              ]
+            ],
+            [
+              [
+                2,
+                0,
+                "t1"
+              ],
+              [
+                268,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                1,
+                "t0"
+              ],
+              [
+                244,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                1,
+                "t1"
+              ],
+              [
+                1,
+                1,
+                1,
+                277
+              ]
+            ]
+          ],
+          "n": 1037
+        },
+        "hits": 32,
+        "key_min": 49,
+        "old_exact": true,
+        "passed": true,
+        "regression": {
+          "move": 10,
+          "sense": [
+            4,
+            2
+          ],
+          "temporal": [
+            12,
+            4
+          ],
+          "temporal_effects": 8
+        },
+        "restore": true,
+        "retained": 32,
+        "retention": true
+      },
+      "2_SELECT": {
+        "checkpoint_sha256": "b31fa8da4a7225a850943376f5be3f96eaa32c8aa0ccf9c4d0c71f0e8d3fa754",
+        "exploration_min": 236,
+        "gate": 2,
+        "gate_state": {
+          "errors": [
+            529.9138005194746,
+            530.7680097813986,
+            13.440373178109787
+          ],
+          "models": [
+            [
+              [
+                0,
+                0,
+                "t0"
+              ],
+              [
+                116,
+                1,
+                1,
+                136
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                "t1"
+              ],
+              [
+                130,
+                1,
+                1,
+                142
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                "t0"
+              ],
+              [
+                129,
+                1,
+                1,
+                117
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                "t1"
+              ],
+              [
+                139,
+                1,
+                1,
+                136
+              ]
+            ],
+            [
+              [
+                1,
+                0,
+                "t0"
+              ],
+              [
+                132,
+                1,
+                1,
+                128
+              ]
+            ],
+            [
+              [
+                1,
+                0,
+                "t1"
+              ],
+              [
+                128,
+                1,
+                1,
+                139
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                "t0"
+              ],
+              [
+                113,
+                1,
+                1,
+                125
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                "t1"
+              ],
+              [
+                141,
+                1,
+                1,
+                139
+              ]
+            ],
+            [
+              [
+                2,
+                0,
+                "t0"
+              ],
+              [
+                1,
+                1,
+                1,
+                252
+              ]
+            ],
+            [
+              [
+                2,
+                0,
+                "t1"
+              ],
+              [
+                268,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                1,
+                "t0"
+              ],
+              [
+                244,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                2,
+                1,
+                "t1"
+              ],
+              [
+                1,
+                1,
+                1,
+                277
+              ]
+            ]
+          ],
+          "n": 1037
+        },
+        "hits": 32,
+        "key_min": 242,
+        "old_exact": true,
+        "passed": true,
+        "regression": {
+          "move": 10,
+          "sense": [
+            4,
+            2
+          ],
+          "temporal": [
+            12,
+            4
+          ],
+          "temporal_effects": 8
+        },
+        "restore": true,
+        "retained": 32,
+        "retention": true
+      }
+    },
+    "numpy": "2.3.5",
+    "passed": true,
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "rss_kib": 30520,
+    "seconds": 11.361482023000008
+  },
+  "audit": {
+    "active_no_feedback": 384,
+    "arms": {
+      "0_FIX": {
+        "explored": 1037,
+        "gate": 0,
+        "hits": 32,
+        "losses": [
+          13.440404648425142,
+          530.9439283017772,
+          530.0326237787347
+        ],
+        "old_rows_exact": true,
+        "regression": [
+          6,
+          16,
+          8,
+          10
+        ],
+        "train": 2048
+      },
+      "0_FULL": {
+        "explored": 1037,
+        "gate": 0,
+        "hits": 32,
+        "losses": [
+          13.440404648425142,
+          530.9439283017772,
+          530.0326237787347
+        ],
+        "old_rows_exact": true,
+        "regression": [
+          6,
+          16,
+          8,
+          10
+        ],
+        "train": 2048
+      },
+      "0_SELECT": {
+        "explored": 1037,
+        "gate": 0,
+        "hits": 32,
+        "losses": [
+          13.440404648425142,
+          530.9439283017772,
+          530.0326237787347
+        ],
+        "old_rows_exact": true,
+        "regression": [
+          6,
+          16,
+          8,
+          10
+        ],
+        "train": 2048
+      },
+      "2_FIX": {
+        "explored": 1037,
+        "gate": 0,
+        "hits": 16,
+        "losses": [
+          529.9138005194746,
+          530.7680097813986,
+          13.440373178109787
+        ],
+        "old_rows_exact": true,
+        "regression": [
+          6,
+          16,
+          8,
+          10
+        ],
+        "train": 2048
+      },
+      "2_FULL": {
+        "explored": 1037,
+        "gate": 2,
+        "hits": 32,
+        "losses": [
+          529.9138005194746,
+          530.7680097813986,
+          13.440373178109787
+        ],
+        "old_rows_exact": true,
+        "regression": [
+          6,
+          16,
+          8,
+          10
+        ],
+        "train": 2048
+      },
+      "2_SELECT": {
+        "explored": 1037,
+        "gate": 2,
+        "hits": 32,
+        "losses": [
+          529.9138005194746,
+          530.7680097813986,
+          13.440373178109787
+        ],
+        "old_rows_exact": true,
+        "regression": [
+          6,
+          16,
+          8,
+          10
+        ],
+        "train": 2048
+      }
+    },
+    "holdout_and_retention_probes": 384,
+    "passed": true,
+    "train": 12288
+  },
+  "regression_max_delta": {
+    "0_FIX": [
+      0.0015108025225418764,
+      0
+    ],
+    "0_FULL": [
+      0.38660942974549084,
+      0
+    ],
+    "0_SELECT": [
+      0.0015108025225418764,
+      0
+    ],
+    "2_FIX": [
+      0.04482583279211172,
+      0.023023142859658452
+    ],
+    "2_FULL": [
+      0.3866094297357473,
+      0
+    ],
+    "2_SELECT": [
+      0.304301586819837,
+      0
+    ]
+  },
+  "budget": {
+    "authorized_seconds": 180,
+    "run_wall": 11.524,
+    "audit_wall": 0.186,
+    "archive_hash_wall": 0.1,
+    "conservative_charge_seconds": 30,
+    "closed": true,
+    "paid": 0
+  },
+  "commands": [
+    "cd original; timeout 120s env PYTHONPATH=. python experiments/ncu4g.py delivery/checkpoint.json ../g-results",
+    "timeout 20s python original/experiments/ncu4g_audit.py g-results original/delivery/checkpoint.json"
+  ],
+  "limitations": [
+    "single restored subject and deterministic clones; no independent replicates",
+    "order holdout only; all bit combinations seen",
+    "legacy rows exact, interpolated scores not identical; shared ridge",
+    "audit arithmetic is self-verification; restore/retention verified in original runner, not independent replay",
+    "no CI/global inventory complete, no promotion/integration",
+    "snapshot only idle; auxiliary transient traces consume memory; gate learned, feature schema designed"
+  ]
+}
