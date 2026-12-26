@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
   "project": "mxlzz/nilo-neurolab",
-  "source_commit": "84d0174e385ccb1cd52c8815f16a180b96606c55",
+  "source_commit": "a171fc234bf438467b1bc205000d38b64917da21",
   "updated_at": "2026-12-25",
-  "status": "NC_U4_H_closed_pass_technical",
+  "status": "NC_U4_I_closed_pass_technical_critical_scope_decision",
   "stage": "NC_U4",
-  "current_task": "NC_U4_abstract_consumer_interface_review",
-  "next_action": "Evaluar reutilización de API/servidor D y H para consumidor abstracto local con observación/acción/resultado y persistencia/recuperación, sin integración Nilo ni otros repos. Priorizar demostrador de feedback auténtico si oportunidad identificable; contrato técnico prospectivo antes de código/datos, sin repetir bancos. Escalar cambio de gates, nueva orientación, release o integración.",
-  "acceptance": "U4-G PASS local seis brazos 12288 decisiones, SELECT32/32 ambos; FIX32/16; FULL32/32. Visor offline verificado. U4-H PASS técnico 6/6, D y G delta0.0 en probes, filas y gate exactos, restore/continuidad; sin entrenamiento ni promoción. U4-E NO PASS intacto.",
+  "current_task": "NC_U4_scope_decision_integration_compatibility_or_independent",
+  "next_action": "Intervención crítica de alcance: decidir si autoriza piloto prospectivo aislado de compatibilidad con Nilo, inventario de interfaces y ensayo segregado, sin modificar investigaciones activas/merge/release/gasto/promoción, o mantener independencia NC-U y definir nueva oportunidad identificable sin reabrir STOP. No ejecutar ni modificar otros repos por inferencia.",
+  "acceptance": "U4-I PASS técnico 8 transacciones (6 feedback cambian parámetros, 2 noresult invariantes), paridad exacta H directo, 68 HTTP/50 rechazos, rollback/reinicio/continuación; ZIP ejecutable readback exacto, UI DOM modelado. U4-G/H PASS acotados, U4-E NO PASS intacto. No aceptación global ni promoción.",
   "authorization": {
     "route": "NC-U",
     "user_approval": "2026-12-14: Apruebo el nuevo plan maestro de desarrollo acumulativo de NeuroCore, independiente de Nilo y BodyLab. Actualizá la documentación canónica, preservá las evidencias y restricciones científicas, e iniciá NC-U1. Reutilizá soluciones existentes, agrupá las validaciones y continuá autónomamente hasta necesitar una intervención crítica.",
-    "scope": "NC-U aprobado; U4-C/D/E/F/G/H y visor cerrados sin saldo. Revisión ordinaria dentro delegación/gates; sin CI, instalación, gasto, otros repos, publicación/licencia, integración ni reapertura STOP.",
+    "scope": "NC-U aprobado; U4-C/D/E/F/G/H/I y visor cerrados sin saldo. Sin CI, instalación, gasto, otros repos, publicación/licencia, integración ni reapertura STOP; próximo cambio de alcance requiere decisión crítica.",
     "delegation": {
       "enabled": true,
       "authorized_by_user": true,
@@ -70,7 +70,8 @@
     "NC_U4_F": "U4-F PASS técnico local N1/4/16 con 1680 decisiones,1344 sondas exactas, aislamiento/restore y paridad; no población ni aprendizaje. U4-E NO PASS conjunto intacto.",
     "NC_U4_representation_review": "Oportunidad documental de adaptación mínima de CR8 a capa configurada, no implementación ni ensayo, PSR/causalidad general diferidos.",
     "NC_U4_G": "PASS técnico-funcional local, 6/6 brazos, SELECT32/32 ambos, FIX32/16, FULL32/32; 12288 decisiones, regresión 6/16/8/10 y filas antiguas exactas; deriva ridge scores documentada, no paridad numérica, adquisición abierta ni promoción. Archivo readback exacto.",
-    "NC_U4_H": "PASS técnico local 6/6 checkpoints G sin entrenamiento; partición opcional de namespace, delta0.0 D/G en probes, filas/gate/restore exactos; sin paridad universal, integración ni promoción; readback exacto."
+    "NC_U4_H": "PASS técnico local 6/6 checkpoints G sin entrenamiento; partición opcional de namespace, delta0.0 D/G en probes, filas/gate/restore exactos; sin paridad universal, integración ni promoción; readback exacto.",
+    "NC_U4_I": "PASS técnico local consumidor H, 8 transacciones, 68 HTTP, 50 rechazos, persistencia/recuperación/continuación exactas; seis cambios por feedback, dos invariancias; UI modelada y CLI Linux, no navegador real/Windows. Archivo exacto; no nueva capacidad científica ni promoción."
   },
   "reserved_seeds": [
     "1400..1419",
@@ -95,19 +96,17 @@
     "new_repo_experiment_execution": "tested_instrumental_failure"
   },
   "blockers": [
-    "U4-D trazabilidad histórica parcial; U4-E NO PASS conjunto; U4-F clones técnicos; U4-G selección adquirida local, U4-H aislamiento numérico exacto sólo para sondas. No representación abierta, adaptación prolongada, población, integración ni release.",
+    "U4-D trazabilidad parcial; U4-E NO PASS; F clones técnicos; G/H acotados; I consumidor abstracto selectivo con feedback local; representación abierta, adaptación prolongada, población, producto global e integración no demostrados. Próxima frontera de compatibilidad real requiere autorización crítica.",
     "NC2 global parcial, G05/R-ACT-I3c/G09 y fidelidad H no superadas.",
     "NeuroCore1.0 binaria interna preservada; no integración ni release; licencia/gobernanza y Rust diferidos; archivo histórico parcial."
   ],
-  "future_execution_dependency": "Evaluación de consumidor abstracto local y reutilización de interfaz; cap0 activo, no ejecución automática. Contrato prospectivo si oportunidad ordinaria.",
+  "future_execution_dependency": "Decisión crítica de alcance antes de piloto con Nilo o nueva orientación/reapertura. Cap0; no cálculo automático ni otra unidad experimental justificada por inercia.",
   "active_units": [],
   "parallel_limit": 3,
   "read_next": [
-    "evidence/NC_U4_H_closure_20261225.md",
-    "evidence/NC_U4_H/manifest.json",
-    "evidence/NC_U4_delivery_readiness_20261225.md",
-    "neurocore/partitioned_port.py",
-    "neurocore/api_unified.py",
+    "evidence/NC_U4_I_closure_20261225.md",
+    "evidence/NC_U4_I/manifest.json",
+    "protocols/NC_U4_I_consumer_contract.md",
     "protocols/NC_U_ROADMAP.md"
   ],
   "evidence_refs": [
@@ -208,7 +207,10 @@
     "evidence/NC_U4_G_viewer_delivery_20261225.md",
     "protocols/NC_U4_H_namespace_contract.md",
     "evidence/NC_U4_H_closure_20261225.md",
-    "evidence/NC_U4_H/manifest.json"
+    "evidence/NC_U4_H/manifest.json",
+    "protocols/NC_U4_I_consumer_contract.md",
+    "evidence/NC_U4_I_closure_20261225.md",
+    "evidence/NC_U4_I/manifest.json"
   ],
   "audit_refs": [
     "AUDIT.md",
@@ -221,11 +223,11 @@
     "blob": "b47547d658703fbc1d558edf4001893321f43f5b",
     "role": "inmutable, no operativo; inventario histórico, semillas, autorizaciones, contratos, hashes, negativos y evidencias; consultar por dependencia, colisión de semillas o auditoría; ejecutar reproducciones históricas con commit fijado"
   },
-  "last_confirmed_non_state_write": "84d0174e385ccb1cd52c8815f16a180b96606c55",
+  "last_confirmed_non_state_write": "a171fc234bf438467b1bc205000d38b64917da21",
   "transaction": {
     "mode": "sequential_verified_git_commits",
-    "base_commit": "716e856c2bfa183f10bdbb859da316d35490cc59",
-    "last_non_state_commit": "84d0174e385ccb1cd52c8815f16a180b96606c55",
-    "record": "evidence/NC_U4_H_closure_20261225.md"
+    "base_commit": "d88cd3b442ba76a9cb2e731f8deaf9127b1ffa6b",
+    "last_non_state_commit": "a171fc234bf438467b1bc205000d38b64917da21",
+    "record": "evidence/NC_U4_I_closure_20261225.md"
   }
 }
