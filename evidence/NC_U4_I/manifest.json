@@ -1,0 +1,306 @@
+{
+  "base_commit": "d88cd3b442ba76a9cb2e731f8deaf9127b1ffa6b",
+  "contract_commit": "b2489330e5aeccc5d510f36b49d8ae0bb8a09596",
+  "sources": {
+    "neurocore/consumer_port.py": "42e0c92e16a8b857a0eec9c977e05108abca6f59",
+    "demos/ncu4i_local.py": "c4c34739d49f3ae52b4cdf82ec6382902f856919",
+    "demos/ncu4i_viewer.html": "79645b2d85ac2dc3e4c5ad9a736aaabdaa0bece4",
+    "experiments/ncu4i.py": "8082bb59bb99aecbd5763cc4daf6483f8a722c49",
+    "demos/verify_ncu4i_viewer.js": "0bccef9bbefe9c63717b2b64f5ef3da84b1068ed",
+    "experiments/ncu4i_audit.py": "2fb37ab6a2150dcbe7defbe40f2f468252057790",
+    "demos/NC_U4_I_README.md": "58c815d114042451350191162e67458f4906842b",
+    "demos/START_NCU4I.bat": "89b27cb99323f639e8d205b8d2db7dfa23c9709f"
+  },
+  "input": {
+    "h_archive_sha256": "b6fb2fd6772c46a870aebef8ba1e6dad177e8b2914c87e540a7d47c0a2e85d4b",
+    "h_checkpoint_sha256": "837b0e3bb2d84371da4124a603b84f6c304f94bab8a6ea69839f2bc0705457eb",
+    "inherited_kernel_blob": "0d836ccc88080c131829414c40e670854481a65d"
+  },
+  "archive": {
+    "name": "NeuroCore_NC-U4-I_local.zip",
+    "library_file_id": "libfile_78f73afff2708191b0338c4549650d47",
+    "file_id": "file_00000000d50c920ea7316adca80df6b9",
+    "version": 0,
+    "bytes": 261067,
+    "sha256": "8a2d48882897132817646873465a991ab71e18e9b69ef66fb9fa5d8b999f6616",
+    "entries": 55,
+    "readback": "exact",
+    "files": {
+      "README.md": {
+        "bytes": 1921,
+        "sha256": "104813990e8f77eb0b798e0c2a100c80a038775a0bea9e05abe54f892ca90c08"
+      },
+      "START_NEUROCORE.bat": {
+        "bytes": 493,
+        "sha256": "2c7d0d4bec6ae741ac151a142b1459e8a4c78a40a8dca5ac19f3cc62f86b549b"
+      },
+      "delivery/checkpoint.json": {
+        "bytes": 234577,
+        "sha256": "837b0e3bb2d84371da4124a603b84f6c304f94bab8a6ea69839f2bc0705457eb"
+      },
+      "demos/ncu4i_local.py": {
+        "bytes": 4095,
+        "sha256": "3b954f27896e423705f5bdf0c121bced9859ab08f41d7f53596f16ff61b18b64"
+      },
+      "demos/ncu4i_viewer.html": {
+        "bytes": 5572,
+        "sha256": "e54dbe55a1ab5a93539043efa405da158c3846e1e25bd83e85cfa7705a37bf6d"
+      },
+      "demos/verify_ncu4i_viewer.js": {
+        "bytes": 2092,
+        "sha256": "c7d93784cca43db349cbd58b8a9db4ee300baba12165bdcafd522f5d49c2d3ec"
+      },
+      "evidence/failed_package_manifest.json": {
+        "bytes": 6846,
+        "sha256": "b67e6b1f2e014d9dfdd4cccee8ad58c49bab0531e3af14e87e9621f409213ff2"
+      },
+      "evidence/i-log/audit.log": {
+        "bytes": 240,
+        "sha256": "e773195a6c8fb5b87dadc08c8a11148e88ab8ee96a9abadd183d3f39ebac6e22"
+      },
+      "evidence/i-log/run.log": {
+        "bytes": 5018,
+        "sha256": "433a172c2e6f9709d31d43627f328fd3fe4dc55a3efddec40d54cd2935911a42"
+      },
+      "evidence/i-log/ui.log": {
+        "bytes": 112,
+        "sha256": "cb86c9948f537485c3b0da5a0ae5d1f765232de06b0675eb5b7029ec23b8523b"
+      },
+      "evidence/i-results/audit.json": {
+        "bytes": 216,
+        "sha256": "47d980d61215a8bdddd9beae7312d9eb55637a091fc8179c02de7684d505a3de"
+      },
+      "evidence/i-results/commit1.json": {
+        "bytes": 430494,
+        "sha256": "f5b0575794796ff944754bc40ac72a360826e4f2c25943082cfece27981179e5"
+      },
+      "evidence/i-results/commit2.json": {
+        "bytes": 430521,
+        "sha256": "90b8f15b2eb8a8d62f7eabfdfb6e796a9d57e7c262ee4915fc4427123dd28f8f"
+      },
+      "evidence/i-results/commit3.json": {
+        "bytes": 430521,
+        "sha256": "4b5e1ca533e41b8758b6e11911c05f692e2a7424c91aaafc4505db361c933942"
+      },
+      "evidence/i-results/commit4.json": {
+        "bytes": 430528,
+        "sha256": "d41b2784aed5f9847ee221a87b454f914e65baadb4b9d350d6b8d5f639ac8850"
+      },
+      "evidence/i-results/commit5.json": {
+        "bytes": 430535,
+        "sha256": "3308365d13d52be98e365e54d8ae4f809a9caf70cfd8759b051dff903e030a1b"
+      },
+      "evidence/i-results/commit6.json": {
+        "bytes": 430565,
+        "sha256": "674375b0b1712cc74261c4079edb9d93eb3d4c73f780ecdee7a8792d353e0a50"
+      },
+      "evidence/i-results/commit7.json": {
+        "bytes": 430565,
+        "sha256": "f23198b1e7efd1546ad21c5e382552bd3745ab8632b1952b6ab92840ab67df17"
+      },
+      "evidence/i-results/commit8.json": {
+        "bytes": 430569,
+        "sha256": "dfd16a69c3c8c9758f83a73f5d15493e47eac4294254c5f5ffeff668841ac358"
+      },
+      "evidence/i-results/corrupt.json": {
+        "bytes": 430568,
+        "sha256": "9d7957c2ef4215d4cefaa62eba7283d9d7475c3ebc689dcf2a9673e66e28d0cb"
+      },
+      "evidence/i-results/journal.json": {
+        "bytes": 19332,
+        "sha256": "28c75f26bb830f3fae3d5d072d8908a81e93d27128d524e008ee5a642740ed98"
+      },
+      "evidence/i-results/steps.json": {
+        "bytes": 2993,
+        "sha256": "516f3d9263e52b4f55aad7adf6bf49b365124823ad234511a59bde5363f0304b"
+      },
+      "evidence/i-results/summary.json": {
+        "bytes": 364,
+        "sha256": "7ca18045d8f0656c135514696c4ce05675ec30c8694d1cdac297523bac8f117f"
+      },
+      "evidence/i-results/work.json": {
+        "bytes": 430567,
+        "sha256": "9ea2fcec55a9d54b3de6b8cffa30af10435c35902fbea160ac19b0b326dd6c4a"
+      },
+      "evidence/inherited_verification.json": {
+        "bytes": 136,
+        "sha256": "3e3455bb6f4a403a5d515afccdea866f075efef2234d5ad6423b9efec41676be"
+      },
+      "evidence/package_smoke.log": {
+        "bytes": 74,
+        "sha256": "bbf91a76fe7cf1010da8686cb0f68139486525810182f88a9558813c2d7cdde6"
+      },
+      "evidence/packaging_failure.txt": {
+        "bytes": 551,
+        "sha256": "f47fdf531a02de73478439bda58636c986dfd5b8d025b4f96d5b94a187513b58"
+      },
+      "evidence/source_verification.json": {
+        "bytes": 3231,
+        "sha256": "36731c3183c1242170fef4aef7e409b46b5b1319b2fc5911bc37d2782dff8d90"
+      },
+      "experiments/ncu3.py": {
+        "bytes": 10708,
+        "sha256": "8b30ab988328622dcf790d6a030f90ef98f3fd2358dd980143595a00b1fa52e6"
+      },
+      "experiments/ncu4c.py": {
+        "bytes": 9638,
+        "sha256": "0de6390b0958ea7505235e9fb7caa2b6aea69b911b4bba3f1aa0e700beea2415"
+      },
+      "experiments/ncu4d.py": {
+        "bytes": 12006,
+        "sha256": "55a129139a592488a6024c57652aa37a9c5afcb775fbce887d70c18653e2d1a3"
+      },
+      "experiments/ncu4e.py": {
+        "bytes": 6999,
+        "sha256": "94c27320ebedb238bc43f4cb7110d647686159bb5fac1f9567cb71ae22a52bab"
+      },
+      "experiments/ncu4g.py": {
+        "bytes": 6039,
+        "sha256": "c43616b2ca2fcebf6db20c746f96277332a89ca8e7ced5dfa4143b796f868041"
+      },
+      "experiments/ncu4h.py": {
+        "bytes": 2785,
+        "sha256": "d0b45e77f7f46fd17aa984e172a04b899623faed3027b9742c909a99592ae80f"
+      },
+      "experiments/ncu4i.py": {
+        "bytes": 6349,
+        "sha256": "c1b7e0554013d9ce6b23ac49e2d98f86f6eb5f00decbaec7a49c89cc257c3fd3"
+      },
+      "experiments/ncu4i_audit.py": {
+        "bytes": 1989,
+        "sha256": "4dd11d0cd772dd2e9ed30dba200372ec8313739d423b3fc4ce8917fd2d8e5459"
+      },
+      "inherited/experiments/neurolab/kernel.py": {
+        "bytes": 8503,
+        "sha256": "44a70b12218c12df4458ab301b90c8be98f2aa2deaa69a4a6d7926a8faa3240a"
+      },
+      "neurocore/api_unified.py": {
+        "bytes": 5202,
+        "sha256": "37b77e19d07d83309fd64fa27800757668e1ed8c34e3b0c74bd51a71e92ccf82"
+      },
+      "neurocore/consumer_port.py": {
+        "bytes": 4615,
+        "sha256": "40ecd68ea49f6cc7d88e59fcd32c02405b396245243fd5bf67f416720f65f026"
+      },
+      "neurocore/core_v024.py": {
+        "bytes": 11656,
+        "sha256": "6c9c531de64794bc92c14171cb165330d03d5c7810c7de99f050d9c8a76ba9c7"
+      },
+      "neurocore/dynamic_actions.py": {
+        "bytes": 9816,
+        "sha256": "87ef7d873a6b76ddd3270733c3d43a841289cbe8eaa77f4377a6a91d34e0b654"
+      },
+      "neurocore/history_reference.py": {
+        "bytes": 6238,
+        "sha256": "8427f02dda0d33a2f2b899a6db765720a1915b68d26cb1ab6c84ac8b5ec124f3"
+      },
+      "neurocore/multioutcome.py": {
+        "bytes": 5346,
+        "sha256": "ad6adc01f98de3c33cf0b094e70543a13689bca725f1de1c0f8d753c7c1caf77"
+      },
+      "neurocore/optimized_predictor.py": {
+        "bytes": 2454,
+        "sha256": "7b5f89e53ae2e0582a154b7022389db0efe11d65a3dff08ae9a5fc757673184e"
+      },
+      "neurocore/partitioned_port.py": {
+        "bytes": 2577,
+        "sha256": "f8a5ae935b4a12c7bfd9931101363966e5116b7e98fa0391d0f81b30a8c5e2f9"
+      },
+      "neurocore/predictive_context.py": {
+        "bytes": 6686,
+        "sha256": "d7f2289fad16e3a48da41bf80f2611b8991dfb1a8a45833f6c81271c37c4e9f9"
+      },
+      "neurocore/predictive_core.py": {
+        "bytes": 5185,
+        "sha256": "3dbf6c99c56075a792444e73d687b4fae1b6ace38fa515f0b72f0a87b4e7c561"
+      },
+      "neurocore/relative_core.py": {
+        "bytes": 2807,
+        "sha256": "f6ac8847857847635699eb0d661a14956b761fd4aae79dedbb903b10aad76422"
+      },
+      "neurocore/selective_port.py": {
+        "bytes": 5029,
+        "sha256": "89478908e25b1f6a0e623658d4165b5915ff99a0de8bc337617a6ddab5b95e85"
+      },
+      "neurocore/sensor_frame.py": {
+        "bytes": 2939,
+        "sha256": "169cde1659785edcaa13a7dea61118bdfb07994d8fe02fc55da8c4090929df71"
+      },
+      "neurocore/sequential_core.py": {
+        "bytes": 3263,
+        "sha256": "006c549a2be848dfb0f8338a20db6a57f8d05218c26a735ddc72860edda28596"
+      },
+      "neurocore/temporal_port.py": {
+        "bytes": 4996,
+        "sha256": "a824006c5113218f5f153b1e85258ffaf511e9d95d5fd4c4103b8f887f65e98c"
+      },
+      "neurocore/unified_core.py": {
+        "bytes": 5388,
+        "sha256": "5b8ce6ce6129e02be025793237816d0e3f6991f261fadf495523f80021f38ed7"
+      },
+      "protocols/NC_U4_I_consumer_contract.md": {
+        "bytes": 4019,
+        "sha256": "06f4574c6b542630d7c929628d4ba2ad96fbd9a608ec9566fb926dc8a1e49333"
+      }
+    }
+  },
+  "summary": {
+    "changed": 6,
+    "checksum_rejected": true,
+    "fail_atomic": true,
+    "feedback": 6,
+    "final_digest": "0cfe3d95b6db0364798c62640d63583ba887fa015fba39527cf429f0d34f17d5",
+    "final_revision": 9,
+    "http_requests": 68,
+    "noresult": 2,
+    "numpy": "2.3.5",
+    "passed": true,
+    "python": "3.12.16",
+    "rejections": 50,
+    "restart_continuation": true,
+    "seconds": 1.917331835999903,
+    "seed_unchanged": true,
+    "transactions": 8
+  },
+  "audit": {
+    "passed": true,
+    "commits": 8,
+    "feedback": 6,
+    "noresult": 2,
+    "requests": 68,
+    "rejections": 50,
+    "final_revision": 9,
+    "limits": "journal and hashes only, direct H parity measured by original runner"
+  },
+  "delivery": {
+    "ui": "modeled DOM, mocked HTTP separate from real HTTP",
+    "cli_smoke": "PASS loopback GET, initial idle state",
+    "packaging_failure": {
+      "sha256": "292e2322dfdc2c5d8d11a8eacfb8198621d650e969dd2bd0c20d179aaa497915",
+      "cause": "missing inherited kernel",
+      "resolution": "exact copy from pinned GitHub, no runner repeat",
+      "initial_manifest": "evidence/failed_package_manifest.json"
+    }
+  },
+  "resources": {
+    "cap": 120,
+    "run_wall": 2.524,
+    "audit_wall": 0.148,
+    "conservative_charge_seconds": 20,
+    "closed": true,
+    "paid": 0
+  },
+  "commands": [
+    "cd original; timeout 75s env PYTHONPATH=. python experiments/ncu4i.py ../h-results/2_SELECT/checkpoint.json ../i-results",
+    "timeout 8s python original/experiments/ncu4i_audit.py i-results",
+    "timeout 8s node original/demos/verify_ncu4i_viewer.js original/demos/ncu4i_viewer.html",
+    "python -m demos.ncu4i_local --port 0 --state <temporary>"
+  ],
+  "limitations": [
+    "one writer and one local client; no power-loss guarantee or security sandbox",
+    "UI model not actual browser; Windows unverified",
+    "only H SELECT configured three binary sources and two actions in UI; abstract external feedback fixture, no scientific new capacity",
+    "one already-trained checkpoint; no promotion, new gate or integration",
+    "audit offline arithmetic self-verification; direct parity in original runner"
+  ]
+}
